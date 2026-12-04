@@ -15,7 +15,7 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
    - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
 
 2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.0.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
-   - Link do pobrania: *(wkrótce)*
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/dubbing-v1.0/thief_remastered_pl_dubbing_v1.0.zip)
    - Zawiera: polskie kwestie mówione w formacie WAV (PCM 16-bit, 22050 Hz, mono).
 
 > [!NOTE]
