@@ -1,0 +1,336 @@
+{
+  "voice": "ConTrick",
+  "generated_at": "2026-12-04T12:50:30+00:00",
+  "stt_cache": "stt/ConTrick.json",
+  "summary": {
+    "total_files": 13,
+    "with_audio_events": 0,
+    "with_pauses": 7,
+    "with_discrepancies": 7
+  },
+  "items": {
+    "CONDONE": {
+      "filename": "CONDONE.WAV",
+      "duration_s": 9.64,
+      "stt_en": "It is done. The rule of the Mansi stone line falls, falls to me.",
+      "stt_en_annotated": "It is done. [pause 2.98s] The rule of the Mansi stone line falls, [pause 0.40s] falls to me.",
+      "loc_en": "It is done! The rule of the mansy stone blind fools falls to me!",
+      "loc_pl": "Dokonało się! Rządy cłeczogłupków ślepych jak kamień na mnie spadają!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "done.",
+          "before_word": "The",
+          "start": 1.5,
+          "end": 4.48,
+          "duration_s": 2.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "falls,",
+          "before_word": "falls",
+          "start": 7.22,
+          "end": 7.62,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=2.98s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dokonało się!... [shouts] Rządy człekogłupków ślepych jak kamień na mnie spadają!"
+    },
+    "CONFAIL": {
+      "filename": "CONFAIL.WAV",
+      "duration_s": 2.86,
+      "stt_en": "It betrays me.",
+      "stt_en_annotated": "It betrays me.",
+      "loc_en": "It betrays me!",
+      "loc_pl": "Zdradza mnie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked, shouts] Zdradza mnie!"
+    },
+    "CONFIN": {
+      "filename": "CONFIN.WAV",
+      "duration_s": 12.038,
+      "stt_en": "Open for me. Open to me. Open my way. Open the path. Open for me. Open.",
+      "stt_en_annotated": "Open for me. [pause 0.52s] Open to me. [pause 0.44s] Open my way. [pause 0.54s] Open the path. [pause 0.40s] Open for me. [pause 0.72s] Open.",
+      "loc_en": "Open for me... Open to me... Open my way... Open the path... Open for me... Open!",
+      "loc_pl": "Otwórz się dla mnie... Otwórz się przede mną... Otwórz mą drogę... Otwórz ścieżkę... Otwórz się dla mnie... Otwórz!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me.",
+          "before_word": "Open",
+          "start": 1.44,
+          "end": 1.96,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "Open",
+          "start": 3.38,
+          "end": 3.82,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "way.",
+          "before_word": "Open",
+          "start": 5.72,
+          "end": 6.26,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "path.",
+          "before_word": "Open",
+          "start": 7.7,
+          "end": 8.1,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "Open.",
+          "start": 9.38,
+          "end": 10.1,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=5,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Otwórz się dla mnie... Otwórz się przede mną... Otwórz mą drogę... Otwórz ścieżkę... Otwórz się dla mnie... [shouts] Otwórz!"
+    },
+    "CONPOM1": {
+      "filename": "CONPOM1.WAV",
+      "duration_s": 17.573,
+      "stt_en": "Vine grow and twine, green and curl, Chokes and bind, leaves unfurl, Thorns ye spine, tumble wall, Wreath and vine cover all, Leafy mind, call the vine, Call the green, Bring ye forth, World is seen.",
+      "stt_en_annotated": "Vine grow and twine, green and curl, Chokes and bind, leaves unfurl, Thorns ye spine, tumble wall, Wreath and vine cover all, Leafy mind, call the vine, Call the green, Bring ye forth, World is seen.",
+      "loc_en": "Vine, grow and twine, Green and curl, chokes and bind, Leavies unfurl, thornsie spine, tumble wall, Wreath in vine, cover all, leafies mine! Call the vine, Call the green! Bringsie forth world be seen!",
+      "loc_pl": "Pnącze, rośnij i oplataj, Zielenią się skręcaj, duś i spętaj, Liście rozwijaj, ciernie kolące, Burz mury, Wieńcz w pnączach, zakryj wszystko, listki moje! Wzywaj pnącze, wzywaj zieleń! Sprowadź świat, niech go zobaczą!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Pnącze, rośnij i oplataj, Zielenią się skręcaj, duś i spętaj, Liście rozwijaj, ciernie kolące, Burz mury, Wieńcz w pnączach, zakryj wszystko, listki moje! Wzywaj pnącze, wzywaj zieleń! Sprowadź świat, niech go zobaczą!"
+    },
+    "CONPOM2": {
+      "filename": "CONPOM2.WAV",
+      "duration_s": 19.095,
+      "stt_en": "Storm black and blow, swirly gust, rain winds flow, pushing dust, storm clouds grow, darksy clouds, lightning throw, misty shrouds, freezy snow. Call the storm, call the gray, bringsy forth world's old way.",
+      "stt_en_annotated": "Storm black and blow, swirly gust, rain winds flow, pushing dust, storm clouds grow, darksy clouds, lightning throw, misty shrouds, freezy snow. [pause 0.48s] Call the storm, call the gray, [pause 0.48s] bringsy forth world's old way.",
+      "loc_en": "Storm, black and blow, Swirly gust, rain winds flow, Pushing dust, storm clouds grow, darksie clouds, lightning throw, misty shrouds, freezie snow! Call the storm, call the grey! Bringsie forth world's old way!",
+      "loc_pl": "Burzo, czarna i wiejąca, Wirujący podmuchu, wichry deszcz niosące, Pędzący pyle, chmury burzowe rosnące, Ciemne chmury, błyskawice rzucające, Mgliste całuny, mroźne śniegi sypiące! Wzywaj burzę, wzywaj szarość! Sprowadź świata dawną starość!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "snow.",
+          "before_word": "Call",
+          "start": 12.34,
+          "end": 12.82,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "gray,",
+          "before_word": "bringsy",
+          "start": 14.78,
+          "end": 15.26,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Burzo, czarna i wiejąca, Wirujący podmuchu, wichry deszcz niosące, Pędzący pyle, chmury burzowe rosnące, Ciemne chmury, błyskawice rzucające, Mgliste całuny, mroźne śniegi sypiące... Wzywaj burzę, wzywaj szarość — sprowadź świata dawną starość."
+    },
+    "CONPOM3": {
+      "filename": "CONPOM3.WAV",
+      "duration_s": 17.573,
+      "stt_en": "Flame burning heat, fences char, blazy sheet, black and tar, man flesh meat, melting gears, dance and leap, man fools fear, come to reap. Call the fire, call the red, bring thee forth, past not dead.",
+      "stt_en_annotated": "Flame burning heat, fences char, blazy sheet, black and tar, man flesh meat, melting gears, dance and leap, [pause 0.42s] man fools fear, come to reap. Call the fire, call the red, bring thee forth, past not dead.",
+      "loc_en": "Flame, burning heat, fences char, blazey sheet, black and tar manflesh meat, melting gears, dance and leap, manfools' fear, come to reap! Call the fire, call the red! Bringsie forth past not dead!",
+      "loc_pl": "Płomieniu, palący żarze, Płoty zwęglaj, płonąca zasłono, Czarne i smołą cłecze miącho spalone, Topiące tryby, tańcz i skacz, Strach cłekogłupków, przyjdź zbierać żniwo! Wzywaj ogień, wzywaj czerwień! Sprowadź przeszłość, co nie umarła!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "leap,",
+          "before_word": "man",
+          "start": 8.48,
+          "end": 8.9,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Płomieniu, palący żarze, Płoty zwęglaj, płonąca zasłono, Czarne i smołą cłecze miącho spalone, Topiące tryby, tańcz i skacz — strach cłekogłupków, przyjdź zbierać żniwo. Wzywaj ogień, wzywaj czerwień, sprowadź przeszłość, co nie umarła."
+    },
+    "CONPOM4": {
+      "filename": "CONPOM4.WAV",
+      "duration_s": 17.665,
+      "stt_en": "Tide rise and fall, river flood, rain and squall, churning mud, dam break all, sea waves wash, swampy squall, sewer slosh, drain pipes stall. Call the wave, call the blue, brings ye forth world anew.",
+      "stt_en_annotated": "Tide rise and fall, river flood, rain and squall, churning mud, [pause 0.40s] dam break all, sea waves wash, swampy squall, [pause 0.54s] sewer slosh, drain pipes stall. Call the wave, call the blue, brings ye forth world anew.",
+      "loc_en": "Tide, rise and fall, river flood, rain and squall, churny mud, dam break all, sea waves wash, swampy squall, sewer slosh, drainpipes stall! Call the wave, Call the blue! Bringsie forth world anew!",
+      "loc_pl": "Przypływie, wzbieraj i opadaj, Powodzi rzek, deszczu i szkwale, Mętne błoto, tamy wszystkie łam, Morskie fale biją, bagienny szkwale, Kanałów chlupocie, rury zatykaj! Wzywaj falę, wzywaj błękit! Sprowadź świat na nowo!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "mud,",
+          "before_word": "dam",
+          "start": 4.88,
+          "end": 5.28,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "squall,",
+          "before_word": "sewer",
+          "start": 8.88,
+          "end": 9.42,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Przypływie, wzbieraj i opadaj, Powodzi rzek, deszczu i szkwale, Mętne błoto — tamy wszystkie łam, Morskie fale biją, bagienny szkwale — kanałów chlupocie, rury zatykaj. Wzywaj falę, wzywaj błękit, sprowadź świat na nowo."
+    },
+    "CONPOM5": {
+      "filename": "CONPOM5.WAV",
+      "duration_s": 16.373,
+      "stt_en": "Stone grind and quake, shatter tile, column shake. Brick, a pile, chip and flake. Darky soil, windows break. Earthy toil, wall unmake. Call earth, call the brown. Bringsy back world thrown down.",
+      "stt_en_annotated": "Stone grind and quake, shatter tile, column shake. Brick, a pile, chip and flake. Darky soil, windows break. Earthy toil, wall unmake. Call earth, call the brown. Bringsy back world thrown down.",
+      "loc_en": "Stone, grind and quake, shatter tile, columns shake, brick unpile, chip and flake, darkie soil, windows break, earthie toil, wall unmake! Call earth, Call the brown! Bringsie back world thrown down!",
+      "loc_pl": "Kamieniu, miel i drżyj, Roztrzaskuj dachówki, kolumny chwiej, Cegły rozsypuj, krusz i łup, Ciemna ziemio, okna bij, Ziemny trudzie, mury burz! Wzywaj ziemię, wzywaj brąz! Sprowadź nazad świat strącony!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Kamieniu, miel i drżyj, Roztrzaskuj dachówki, kolumny chwiej, Cegły rozsypuj, krusz i łup, Ciemna ziemio, okna bij, Ziemny trudzie, mury burz! Wzywaj ziemię, wzywaj brąz! Sprowadź nazad świat strącony!"
+    },
+    "CONPOM6": {
+      "filename": "CONPOM6.WAV",
+      "duration_s": 15.22,
+      "stt_en": "Night smother light. Black break lamp. Done with bright. Dew and damp smother tight. Dark and high fools the sight. Stay inside. Fear the night. Call the dark. Call the black. Bring thee forth. I call it back.",
+      "stt_en_annotated": "Night smother light. Black break lamp. Done with bright. Dew and damp smother tight. Dark and high fools the sight. Stay inside. Fear the night. Call the dark. Call the black. Bring thee forth. I call it back.",
+      "loc_en": "Night, smother light, black break lamp, done with bright, dew and damp, smother tight, dark in hide, foolsie sight, stay inside, fear the night! Call the dark, Call the black! Bringsie forth! I call it back!",
+      "loc_pl": "Nocy, zdław światło, Ciemności rozbij lampę, dość już blasku, Roso i wilgoci, duś ciasno, Ukryj w mroku, oślep wzrok głupców, Zostań w środku, lękaj się nocy! Wzywaj mrok, wzywaj czerń! Sprowadź! Przyzywam ją z powrotem!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Nocy, zdław światło, Ciemności rozbij lampę, dość już blasku, Roso i wilgoci, duś ciasno, Ukryj w mroku, oślep wzrok głupców, Zostań w środku, lękaj się nocy! Wzywaj mrok, wzywaj czerń! Sprowadź! Przyzywam ją z powrotem!"
+    },
+    "CONSEE1": {
+      "filename": "CONSEE1.WAV",
+      "duration_s": 5.304,
+      "stt_en": "Garrett, my thiefy fool, lives you still?",
+      "stt_en_annotated": "Garrett, [pause 0.58s] my thiefy fool, [pause 0.54s] lives you still?",
+      "loc_en": "Garrett! My thiefsie fool! Lives you still?",
+      "loc_pl": "Garrett! Mój złodziejski głupku! Wciąż żyjesz?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Garrett,",
+          "before_word": "my",
+          "start": 0.56,
+          "end": 1.14,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "fool,",
+          "before_word": "lives",
+          "start": 2.44,
+          "end": 2.98,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously] Garecie... mój złodziejski głupku... wciąż żyjesz?"
+    },
+    "CONSEE2": {
+      "filename": "CONSEE2.WAV",
+      "duration_s": 5.027,
+      "stt_en": "Come chasing your death, cat. Better for you stays above.",
+      "stt_en_annotated": "Come chasing your death, cat. [pause 0.44s] Better for you stays above.",
+      "loc_en": "Comes chasing your death Garrett? Better for you stays above!",
+      "loc_pl": "Przylazłeś szukać śmierci, Garrettcie? Lepiej było siedzieć na górze!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "cat.",
+          "before_word": "Better",
+          "start": 1.84,
+          "end": 2.28,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Przylazłeś szukać śmierci, Garecie?... Lepiej było siedzieć na górze!"
+    },
+    "CONSEE3": {
+      "filename": "CONSEE3.WAV",
+      "duration_s": 2.444,
+      "stt_en": "Come cause your death now.",
+      "stt_en_annotated": "Come cause your death now.",
+      "loc_en": "Come calls your death now!",
+      "loc_pl": "Chodź, przyzwij swą śmierć!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Chodź, ściągnij na siebie śmierć!"
+    },
+    "CONSEE4": {
+      "filename": "CONSEE4.WAV",
+      "duration_s": 2.537,
+      "stt_en": "Your part is done.",
+      "stt_en_annotated": "Your part is done.",
+      "loc_en": "Your part is done!",
+      "loc_pl": "Twoja rola skończona!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Twoja rola skończona!"
+    }
+  }
+}

@@ -1,0 +1,6535 @@
+{
+  "voice": "mage2",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T18:59:56+00:00",
+  "items": {
+    "MG210401": {
+      "filename": "MG210401.WAV",
+      "source_audio": "ref/mage2/MG210401.WAV",
+      "duration_s": 4.658,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Many will not survive. We must try to redirect the current.",
+      "annotated_text": "Many will not survive. [pause 0.44s] We must try to redirect the current.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "survive.",
+          "before_word": "We",
+          "start": 1.54,
+          "end": 1.98,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Many",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.54
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.82
+        },
+        {
+          "text": "survive.",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.54
+        },
+        {
+          "text": "We",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.06
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.32
+        },
+        {
+          "text": "try",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.6
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.78
+        },
+        {
+          "text": "redirect",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.44
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.62
+        },
+        {
+          "text": "current.",
+          "type": "word",
+          "start": 3.68,
+          "end": 4.1
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:34+00:00"
+    },
+    "MG210403": {
+      "filename": "MG210403.WAV",
+      "source_audio": "ref/mage2/MG210403.WAV",
+      "duration_s": 8.717,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Dry and dead is much of the city. The sun will oppose and the conflict will end in flames.",
+      "annotated_text": "Dry and dead is much of the city. [pause 0.88s] The sun will oppose and the conflict will end in flames.",
+      "word_count": 19,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "city.",
+          "before_word": "The",
+          "start": 3.26,
+          "end": 4.14,
+          "duration_s": 0.88,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Dry",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.98
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.44
+        },
+        {
+          "text": "dead",
+          "type": "word",
+          "start": 1.58,
+          "end": 1.9
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.3
+        },
+        {
+          "text": "much",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.56
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.72
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.86
+        },
+        {
+          "text": "city.",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.26
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 4.14,
+          "end": 4.26
+        },
+        {
+          "text": "sun",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.64
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 4.7,
+          "end": 4.82
+        },
+        {
+          "text": "oppose",
+          "type": "word",
+          "start": 4.88,
+          "end": 5.58
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 5.64,
+          "end": 5.7
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.74,
+          "end": 5.8
+        },
+        {
+          "text": "conflict",
+          "type": "word",
+          "start": 5.88,
+          "end": 6.54
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 6.6,
+          "end": 6.78
+        },
+        {
+          "text": "end",
+          "type": "word",
+          "start": 6.9,
+          "end": 7.26
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 7.34,
+          "end": 7.5
+        },
+        {
+          "text": "flames.",
+          "type": "word",
+          "start": 7.6,
+          "end": 8.22
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:35+00:00"
+    },
+    "MG210405": {
+      "filename": "MG210405.WAV",
+      "source_audio": "ref/mage2/MG210405.WAV",
+      "duration_s": 4.336,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Winds of progress always head towards the grave.",
+      "annotated_text": "Winds of progress always head towards the grave.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Winds",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.78
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.86,
+          "end": 0.98
+        },
+        {
+          "text": "progress",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.66
+        },
+        {
+          "text": "always",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.28
+        },
+        {
+          "text": "head",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.58
+        },
+        {
+          "text": "towards",
+          "type": "word",
+          "start": 2.64,
+          "end": 3.02
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.16
+        },
+        {
+          "text": "grave.",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.76
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:35+00:00"
+    },
+    "MG210601": {
+      "filename": "mg210601.wav",
+      "source_audio": "ref/mage2/mg210601.wav",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, why is that around?",
+      "annotated_text": "Oh, [pause 0.40s] why [pause 0.56s] is that around?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "why",
+          "start": 0.32,
+          "end": 0.72,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "why",
+          "before_word": "is",
+          "start": 0.9,
+          "end": 1.46,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "text": "why",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.9
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.58
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.88
+        },
+        {
+          "text": "around?",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:36+00:00"
+    },
+    "MG210603": {
+      "filename": "mg210603.wav",
+      "source_audio": "ref/mage2/mg210603.wav",
+      "duration_s": 4.935,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Have they no breath in their lungs to ask me themselves?",
+      "annotated_text": "Have they no breath in their lungs to ask me themselves?",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Have",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.76
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.96
+        },
+        {
+          "text": "no",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.18
+        },
+        {
+          "text": "breath",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.74
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.0
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.2
+        },
+        {
+          "text": "lungs",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.7
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.86
+        },
+        {
+          "text": "ask",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.3
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.44
+        },
+        {
+          "text": "themselves?",
+          "type": "word",
+          "start": 3.48,
+          "end": 4.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:37+00:00"
+    },
+    "MG210605": {
+      "filename": "MG210605.WAV",
+      "source_audio": "ref/mage2/MG210605.WAV",
+      "duration_s": 21.539,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "\"Then report that Verlyn the librarian has progressed excellently with the project in the secret study. Tell them also that Verlyn has most skillfully filed the Ritual of Opening in its proper location. Tell them that Verlyn did masterfully tidy away many, many books, and that they need think of it no more.\"",
+      "annotated_text": "\"Then report that Verlyn the librarian has progressed excellently with the project in the secret study. [pause 1.06s] Tell them also that Verlyn has most skillfully filed the Ritual of Opening [pause 0.40s] in its proper location. [pause 0.98s] Tell them that Verlyn did masterfully tidy away many, many books, [pause 0.66s] and that they need think of it no more.\"",
+      "word_count": 53,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "study.",
+          "before_word": "Tell",
+          "start": 6.08,
+          "end": 7.14,
+          "duration_s": 1.06,
+          "severity": "long"
+        },
+        {
+          "after_word": "Opening",
+          "before_word": "in",
+          "start": 11.48,
+          "end": 11.88,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "location.",
+          "before_word": "Tell",
+          "start": 13.36,
+          "end": 14.34,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "books,",
+          "before_word": "and",
+          "start": 18.34,
+          "end": 19.0,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "\"Then",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.22
+        },
+        {
+          "text": "report",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.74
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "text": "Verlyn",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.34
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.46
+        },
+        {
+          "text": "librarian",
+          "type": "word",
+          "start": 1.5,
+          "end": 2.32
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.6
+        },
+        {
+          "text": "progressed",
+          "type": "word",
+          "start": 2.66,
+          "end": 3.28
+        },
+        {
+          "text": "excellently",
+          "type": "word",
+          "start": 3.4,
+          "end": 4.08
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.22
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.26,
+          "end": 4.36
+        },
+        {
+          "text": "project",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.9
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 4.96,
+          "end": 5.0
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.04,
+          "end": 5.14
+        },
+        {
+          "text": "secret",
+          "type": "word",
+          "start": 5.22,
+          "end": 5.58
+        },
+        {
+          "text": "study.",
+          "type": "word",
+          "start": 5.68,
+          "end": 6.08
+        },
+        {
+          "text": "Tell",
+          "type": "word",
+          "start": 7.14,
+          "end": 7.28
+        },
+        {
+          "text": "them",
+          "type": "word",
+          "start": 7.32,
+          "end": 7.48
+        },
+        {
+          "text": "also",
+          "type": "word",
+          "start": 7.56,
+          "end": 7.9
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 7.96,
+          "end": 8.14
+        },
+        {
+          "text": "Verlyn",
+          "type": "word",
+          "start": 8.18,
+          "end": 8.56
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 8.6,
+          "end": 8.78
+        },
+        {
+          "text": "most",
+          "type": "word",
+          "start": 8.88,
+          "end": 9.22
+        },
+        {
+          "text": "skillfully",
+          "type": "word",
+          "start": 9.32,
+          "end": 9.88
+        },
+        {
+          "text": "filed",
+          "type": "word",
+          "start": 10.08,
+          "end": 10.36
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 10.4,
+          "end": 10.5
+        },
+        {
+          "text": "Ritual",
+          "type": "word",
+          "start": 10.54,
+          "end": 10.86
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 10.9,
+          "end": 11.0
+        },
+        {
+          "text": "Opening",
+          "type": "word",
+          "start": 11.08,
+          "end": 11.48
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 11.88,
+          "end": 11.94
+        },
+        {
+          "text": "its",
+          "type": "word",
+          "start": 12.0,
+          "end": 12.18
+        },
+        {
+          "text": "proper",
+          "type": "word",
+          "start": 12.24,
+          "end": 12.6
+        },
+        {
+          "text": "location.",
+          "type": "word",
+          "start": 12.68,
+          "end": 13.36
+        },
+        {
+          "text": "Tell",
+          "type": "word",
+          "start": 14.34,
+          "end": 14.5
+        },
+        {
+          "text": "them",
+          "type": "word",
+          "start": 14.54,
+          "end": 14.7
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 14.74,
+          "end": 14.88
+        },
+        {
+          "text": "Verlyn",
+          "type": "word",
+          "start": 14.92,
+          "end": 15.32
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 15.36,
+          "end": 15.54
+        },
+        {
+          "text": "masterfully",
+          "type": "word",
+          "start": 15.66,
+          "end": 16.379
+        },
+        {
+          "text": "tidy",
+          "type": "word",
+          "start": 16.46,
+          "end": 16.74
+        },
+        {
+          "text": "away",
+          "type": "word",
+          "start": 16.82,
+          "end": 17.12
+        },
+        {
+          "text": "many,",
+          "type": "word",
+          "start": 17.3,
+          "end": 17.5
+        },
+        {
+          "text": "many",
+          "type": "word",
+          "start": 17.62,
+          "end": 17.86
+        },
+        {
+          "text": "books,",
+          "type": "word",
+          "start": 17.94,
+          "end": 18.34
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 19.0,
+          "end": 19.06
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 19.1,
+          "end": 19.22
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 19.26,
+          "end": 19.38
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 19.42,
+          "end": 19.62
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 19.68,
+          "end": 19.84
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 19.9,
+          "end": 19.94
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 19.98,
+          "end": 20.12
+        },
+        {
+          "text": "no",
+          "type": "word",
+          "start": 20.2,
+          "end": 20.42
+        },
+        {
+          "text": "more.\"",
+          "type": "word",
+          "start": 20.52,
+          "end": 20.92
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:38+00:00"
+    },
+    "MG210607": {
+      "filename": "mg210607.wav",
+      "source_audio": "ref/mage2/mg210607.wav",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Well, today or tomorrow.",
+      "annotated_text": "Well, today or tomorrow.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Well,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.38
+        },
+        {
+          "text": "today",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.54
+        },
+        {
+          "text": "or",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "text": "tomorrow.",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.78
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:39+00:00"
+    },
+    "MG2A0CH1": {
+      "filename": "mg2a0ch1.wav",
+      "source_audio": "ref/mage2/mg2a0ch1.wav",
+      "duration_s": 7.103,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Wind blows. Fire burns. Earth shakes. Water flows.",
+      "annotated_text": "Wind blows. [pause 0.52s] Fire burns. [pause 0.56s] Earth shakes. Water flows.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "blows.",
+          "before_word": "Fire",
+          "start": 1.24,
+          "end": 1.76,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "burns.",
+          "before_word": "Earth",
+          "start": 3.1,
+          "end": 3.66,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Wind",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.46
+        },
+        {
+          "text": "blows.",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.24
+        },
+        {
+          "text": "Fire",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.18
+        },
+        {
+          "text": "burns.",
+          "type": "word",
+          "start": 2.34,
+          "end": 3.1
+        },
+        {
+          "text": "Earth",
+          "type": "word",
+          "start": 3.66,
+          "end": 3.96
+        },
+        {
+          "text": "shakes.",
+          "type": "word",
+          "start": 4.16,
+          "end": 4.74
+        },
+        {
+          "text": "Water",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.66
+        },
+        {
+          "text": "flows.",
+          "type": "word",
+          "start": 5.86,
+          "end": 6.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:39+00:00"
+    },
+    "MG2A0CH2": {
+      "filename": "mg2a0ch2.wav",
+      "source_audio": "ref/mage2/mg2a0ch2.wav",
+      "duration_s": 5.719,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I shall walk the path until my return to the eternal fire.",
+      "annotated_text": "I shall walk the path until my return to the eternal fire.",
+      "word_count": 12,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "text": "walk",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.44
+        },
+        {
+          "text": "path",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.86
+        },
+        {
+          "text": "until",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.5
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.7
+        },
+        {
+          "text": "return",
+          "type": "word",
+          "start": 2.74,
+          "end": 3.44
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.68
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.72,
+          "end": 3.8
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 3.86,
+          "end": 4.4
+        },
+        {
+          "text": "fire.",
+          "type": "word",
+          "start": 4.6,
+          "end": 5.28
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:40+00:00"
+    },
+    "MG2A0CH3": {
+      "filename": "MG2A0CH3.WAV",
+      "source_audio": "ref/mage2/MG2A0CH3.WAV",
+      "duration_s": 10.239,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I shall build shelters from the winds, feel the countless waters, see the vast Earth, and burn in eternal fires.",
+      "annotated_text": "I shall build shelters from the winds, [pause 0.72s] feel the countless waters, [pause 0.64s] see the vast Earth, [pause 0.64s] and burn in eternal fires.",
+      "word_count": 20,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "winds,",
+          "before_word": "feel",
+          "start": 2.38,
+          "end": 3.1,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "waters,",
+          "before_word": "see",
+          "start": 4.82,
+          "end": 5.46,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Earth,",
+          "before_word": "and",
+          "start": 7.04,
+          "end": 7.68,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.22
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.46
+        },
+        {
+          "text": "build",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.82
+        },
+        {
+          "text": "shelters",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.44
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.68
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.84
+        },
+        {
+          "text": "winds,",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.38
+        },
+        {
+          "text": "feel",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.36
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.42,
+          "end": 3.54
+        },
+        {
+          "text": "countless",
+          "type": "word",
+          "start": 3.62,
+          "end": 4.14
+        },
+        {
+          "text": "waters,",
+          "type": "word",
+          "start": 4.24,
+          "end": 4.82
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.7
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.74,
+          "end": 5.9
+        },
+        {
+          "text": "vast",
+          "type": "word",
+          "start": 6.02,
+          "end": 6.56
+        },
+        {
+          "text": "Earth,",
+          "type": "word",
+          "start": 6.68,
+          "end": 7.04
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 7.68,
+          "end": 7.82
+        },
+        {
+          "text": "burn",
+          "type": "word",
+          "start": 7.92,
+          "end": 8.22
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 8.28,
+          "end": 8.34
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 8.42,
+          "end": 9.0
+        },
+        {
+          "text": "fires.",
+          "type": "word",
+          "start": 9.1,
+          "end": 9.78
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:41+00:00"
+    },
+    "MG2A0CO1": {
+      "filename": "MG2A0CO1.WAV",
+      "source_audio": "ref/mage2/MG2A0CO1.WAV",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.04,
+          "end": 0.6
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:42+00:00"
+    },
+    "MG2A0CO2": {
+      "filename": "MG2A0CO2.WAV",
+      "source_audio": "ref/mage2/MG2A0CO2.WAV",
+      "duration_s": 1.291,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.04,
+          "end": 0.7
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.7
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:42+00:00"
+    },
+    "MG2A0CO3": {
+      "filename": "MG2A0CO3.WAV",
+      "source_audio": "ref/mage2/MG2A0CO3.WAV",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.04,
+          "end": 0.54
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:43+00:00"
+    },
+    "MG2A0CO4": {
+      "filename": "mg2a0co4.wav",
+      "source_audio": "ref/mage2/mg2a0co4.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 2.0,
+          "end": 2.12
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 2.0,
+          "end": 2.12
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:44+00:00"
+    },
+    "MG2A0HU1": {
+      "filename": "MG2A0HU1.WAV",
+      "source_audio": "ref/mage2/MG2A0HU1.WAV",
+      "duration_s": 7.702,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.04,
+          "end": 3.7
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 3.7
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:45+00:00"
+    },
+    "MG2A0HU2": {
+      "filename": "MG2A0HU2.WAV",
+      "source_audio": "ref/mage2/MG2A0HU2.WAV",
+      "duration_s": 8.809,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 7.1,
+          "end": 7.9
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 7.1,
+          "end": 7.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:45+00:00"
+    },
+    "MG2A0HU3": {
+      "filename": "MG2A0HU3.WAV",
+      "source_audio": "ref/mage2/MG2A0HU3.WAV",
+      "duration_s": 5.904,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.08,
+          "end": 0.66
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.08,
+          "end": 0.66
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:46+00:00"
+    },
+    "MG2A1__1": {
+      "filename": "MG2A1__1.WAV",
+      "source_audio": "ref/mage2/MG2A1__1.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who troubles this place?",
+      "annotated_text": "Who troubles this place?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "troubles",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.14
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.46
+        },
+        {
+          "text": "place?",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.98
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:47+00:00"
+    },
+    "MG2A1__2": {
+      "filename": "MG2A1__2.WAV",
+      "source_audio": "ref/mage2/MG2A1__2.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Something is amiss.",
+      "annotated_text": "Something is amiss.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Something",
+          "type": "word",
+          "start": 0.1,
+          "end": 1.14
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.48
+        },
+        {
+          "text": "amiss.",
+          "type": "word",
+          "start": 1.54,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:48+00:00"
+    },
+    "MG2A1__3": {
+      "filename": "MG2A1__3.WAV",
+      "source_audio": "ref/mage2/MG2A1__3.WAV",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The winds are not at peace.",
+      "annotated_text": "The winds are not at peace.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.4
+        },
+        {
+          "text": "winds",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.86
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.02
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.28
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.5
+        },
+        {
+          "text": "peace.",
+          "type": "word",
+          "start": 1.58,
+          "end": 2.04
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:48+00:00"
+    },
+    "MG2A1_W1": {
+      "filename": "MG2A1_W1.WAV",
+      "source_audio": "ref/mage2/MG2A1_W1.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "My friend, there is a disturbance.",
+      "annotated_text": "My friend, [pause 0.40s] there is a disturbance.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "friend,",
+          "before_word": "there",
+          "start": 0.94,
+          "end": 1.34,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "My",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.5
+        },
+        {
+          "text": "friend,",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.94
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.48
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.6
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.68
+        },
+        {
+          "text": "disturbance.",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:49+00:00"
+    },
+    "MG2A1H_1": {
+      "filename": "MG2A1H_1.WAV",
+      "source_audio": "ref/mage2/MG2A1H_1.WAV",
+      "duration_s": 2.583,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "A sound ripples through the air.",
+      "annotated_text": "A sound ripples through the air.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.38
+        },
+        {
+          "text": "sound",
+          "type": "word",
+          "start": 0.48,
+          "end": 1.0
+        },
+        {
+          "text": "ripples",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.42
+        },
+        {
+          "text": "through",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.64
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.8
+        },
+        {
+          "text": "air.",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.12
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:50+00:00"
+    },
+    "MG2A1H_2": {
+      "filename": "MG2A1H_2.WAV",
+      "source_audio": "ref/mage2/MG2A1H_2.WAV",
+      "duration_s": 2.583,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Did I hear a noise?",
+      "annotated_text": "Did I hear a noise?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Did",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.68
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.96
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.34
+        },
+        {
+          "text": "noise?",
+          "type": "word",
+          "start": 1.44,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:50+00:00"
+    },
+    "MG2A1HW1": {
+      "filename": "MG2A1HW1.WAV",
+      "source_audio": "ref/mage2/MG2A1HW1.WAV",
+      "duration_s": 1.476,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Did you hear that?",
+      "annotated_text": "Did you hear that?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Did",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.42
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.66
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.98
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:51+00:00"
+    },
+    "MG2A1HW2": {
+      "filename": "MG2A1HW2.WAV",
+      "source_audio": "ref/mage2/MG2A1HW2.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Mysterious sounds.",
+      "annotated_text": "Mysterious sounds.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Mysterious",
+          "type": "word",
+          "start": 0.5,
+          "end": 1.22
+        },
+        {
+          "text": "sounds.",
+          "type": "word",
+          "start": 1.4,
+          "end": 2.04
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:52+00:00"
+    },
+    "MG2A1HW3": {
+      "filename": "MG2A1HW3.WAV",
+      "source_audio": "ref/mage2/MG2A1HW3.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Did you hear something as well?",
+      "annotated_text": "Did you hear something as well?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Did",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.68
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.82
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "text": "something",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.48
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.68
+        },
+        {
+          "text": "well?",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:52+00:00"
+    },
+    "MG2A1V_1": {
+      "filename": "MG2A1V_1.WAV",
+      "source_audio": "ref/mage2/MG2A1V_1.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What vision disturbs me?",
+      "annotated_text": "What vision disturbs me?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.44
+        },
+        {
+          "text": "vision",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.86
+        },
+        {
+          "text": "disturbs",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.58
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 1.68,
+          "end": 2.02
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:53+00:00"
+    },
+    "MG2A1VW1": {
+      "filename": "MG2A1VW1.WAV",
+      "source_audio": "ref/mage2/MG2A1VW1.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The light reveals a shadow to us.",
+      "annotated_text": "The light reveals a shadow to us.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "light",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "text": "reveals",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.28
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.42
+        },
+        {
+          "text": "shadow",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.88
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.1
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:54+00:00"
+    },
+    "MG2A1VW2": {
+      "filename": "MG2A1VW2.WAV",
+      "source_audio": "ref/mage2/MG2A1VW2.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Look, over there.",
+      "annotated_text": "Look, over there.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Look,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.66
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.88
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:54+00:00"
+    },
+    "MG2A2__1": {
+      "filename": "MG2A2__1.WAV",
+      "source_audio": "ref/mage2/MG2A2__1.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "There is a strange presence here.",
+      "annotated_text": "There is a strange presence here.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "There",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.28
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.42
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.56
+        },
+        {
+          "text": "strange",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.32
+        },
+        {
+          "text": "presence",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.96
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.44
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:55+00:00"
+    },
+    "MG2A2__2": {
+      "filename": "MG2A2__2.WAV",
+      "source_audio": "ref/mage2/MG2A2__2.WAV",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "All is not as it should be.",
+      "annotated_text": "All is not as it should be.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "All",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.24
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.44
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.96
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.16
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.6
+        },
+        {
+          "text": "be.",
+          "type": "word",
+          "start": 1.68,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:55+00:00"
+    },
+    "MG2A2__3": {
+      "filename": "MG2A2__3.WAV",
+      "source_audio": "ref/mage2/MG2A2__3.WAV",
+      "duration_s": 2.767,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Danger in the shadows.",
+      "annotated_text": "Danger in the shadows.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Danger",
+          "type": "word",
+          "start": 0.56,
+          "end": 1.24
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.4
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.54
+        },
+        {
+          "text": "shadows.",
+          "type": "word",
+          "start": 1.62,
+          "end": 2.38
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:56+00:00"
+    },
+    "MG2A2H_1": {
+      "filename": "MG2A2H_1.WAV",
+      "source_audio": "ref/mage2/MG2A2H_1.WAV",
+      "duration_s": 3.92,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The sound of an intruder disturbs the air.",
+      "annotated_text": "The sound of an intruder disturbs the air.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.66
+        },
+        {
+          "text": "sound",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.06
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.3
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.98
+        },
+        {
+          "text": "disturbs",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.74
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.8,
+          "end": 2.92
+        },
+        {
+          "text": "air.",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:57+00:00"
+    },
+    "MG2A2H_2": {
+      "filename": "MG2A2H_2.WAV",
+      "source_audio": "ref/mage2/MG2A2H_2.WAV",
+      "duration_s": 4.382,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Come out, come out at once, for I hear your presence.",
+      "annotated_text": "Come out, come out at once, [pause 0.46s] for I hear your presence.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "once,",
+          "before_word": "for",
+          "start": 1.52,
+          "end": 1.98,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "out,",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "out",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.88
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.1
+        },
+        {
+          "text": "once,",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.52
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.1
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.44
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.82
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.12
+        },
+        {
+          "text": "presence.",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.82
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:58+00:00"
+    },
+    "MG2A2SE1": {
+      "filename": "MG2A2SE1.WAV",
+      "source_audio": "ref/mage2/MG2A2SE1.WAV",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The shadows reveal your cowardice, intruder.",
+      "annotated_text": "The shadows reveal your cowardice, intruder.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.5
+        },
+        {
+          "text": "shadows",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.12
+        },
+        {
+          "text": "reveal",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.62
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "text": "cowardice,",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.44
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 2.52,
+          "end": 3.06
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:59+00:00"
+    },
+    "MG2A2SE2": {
+      "filename": "MG2A2SE2.WAV",
+      "source_audio": "ref/mage2/MG2A2SE2.WAV",
+      "duration_s": 3.367,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The eternal fire will reclaim you.",
+      "annotated_text": "The eternal fire will reclaim you.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.34
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.92
+        },
+        {
+          "text": "fire",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.94
+        },
+        {
+          "text": "reclaim",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.56
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 2.66,
+          "end": 2.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:59+00:00"
+    },
+    "MG2A2SE3": {
+      "filename": "MG2A2SE3.WAV",
+      "source_audio": "ref/mage2/MG2A2SE3.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I have eternity to seek you out.",
+      "annotated_text": "I have eternity to seek you out.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.2
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.88
+        },
+        {
+          "text": "eternity",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.72
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.8,
+          "end": 1.94
+        },
+        {
+          "text": "seek",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.3
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.54
+        },
+        {
+          "text": "out.",
+          "type": "word",
+          "start": 2.68,
+          "end": 3.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:00+00:00"
+    },
+    "MG2A2SE4": {
+      "filename": "MG2A2SE4.WAV",
+      "source_audio": "ref/mage2/MG2A2SE4.WAV",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Leave us while you can.",
+      "annotated_text": "Leave us [pause 0.58s] while you can.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "us",
+          "before_word": "while",
+          "start": 1.26,
+          "end": 1.84,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Leave",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.86
+        },
+        {
+          "text": "us",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.26
+        },
+        {
+          "text": "while",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.14
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.36
+        },
+        {
+          "text": "can.",
+          "type": "word",
+          "start": 2.5,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:01+00:00"
+    },
+    "MG2A2V_1": {
+      "filename": "MG2A2V_1.WAV",
+      "source_audio": "ref/mage2/MG2A2V_1.WAV",
+      "duration_s": 3.967,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I see you. Do not try to escape.",
+      "annotated_text": "I see you. [pause 0.48s] Do not try to escape.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "you.",
+          "before_word": "Do",
+          "start": 1.34,
+          "end": 1.82,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.5
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "text": "Do",
+          "type": "word",
+          "start": 1.82,
+          "end": 1.96
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.28
+        },
+        {
+          "text": "try",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.72
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.78,
+          "end": 2.86
+        },
+        {
+          "text": "escape.",
+          "type": "word",
+          "start": 2.92,
+          "end": 3.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:01+00:00"
+    },
+    "MG2A3B_1": {
+      "filename": "MG2A3B_1.WAV",
+      "source_audio": "ref/mage2/MG2A3B_1.WAV",
+      "duration_s": 6.826,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You have returned my brother to the eternal fire. I shall do the same to you.",
+      "annotated_text": "You have returned my brother to the eternal fire. [pause 0.54s] I shall do the same to you.",
+      "word_count": 16,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "fire.",
+          "before_word": "I",
+          "start": 3.4,
+          "end": 3.94,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.34
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "text": "returned",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.18
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.5
+        },
+        {
+          "text": "brother",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.0
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.18
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.32
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.84
+        },
+        {
+          "text": "fire.",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.4
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.94,
+          "end": 4.059
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 4.14,
+          "end": 4.34
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.48
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.64
+        },
+        {
+          "text": "same",
+          "type": "word",
+          "start": 4.8,
+          "end": 5.22
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.46
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 5.56,
+          "end": 6.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:02+00:00"
+    },
+    "MG2A3NA1": {
+      "filename": "MG2A3NA1.WAV",
+      "source_audio": "ref/mage2/MG2A3NA1.WAV",
+      "duration_s": 5.027,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I warn you, do not take up arms against me.",
+      "annotated_text": "I warn you, [pause 0.46s] do not take up arms against me.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "you,",
+          "before_word": "do",
+          "start": 1.26,
+          "end": 1.72,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "warn",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.98
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.26
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.82
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.3
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.56
+        },
+        {
+          "text": "up",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.74
+        },
+        {
+          "text": "arms",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.38
+        },
+        {
+          "text": "against",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.94
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 4.04,
+          "end": 4.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:03+00:00"
+    },
+    "MG2A3NA2": {
+      "filename": "MG2A3NA2.WAV",
+      "source_audio": "ref/mage2/MG2A3NA2.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Be still. Be still.",
+      "annotated_text": "Be still. Be still.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Be",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.16
+        },
+        {
+          "text": "still.",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.5
+        },
+        {
+          "text": "Be",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "still.",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:03+00:00"
+    },
+    "MG2A3NA3": {
+      "filename": "MG2A3NA3.WAV",
+      "source_audio": "ref/mage2/MG2A3NA3.WAV",
+      "duration_s": 4.013,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stand as still as a pond in the winter.",
+      "annotated_text": "Stand as still as a pond in the winter.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Stand",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.12
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.36
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.88
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.04
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.18
+        },
+        {
+          "text": "pond",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.68
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.82
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.86,
+          "end": 2.96
+        },
+        {
+          "text": "winter.",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:04+00:00"
+    },
+    "MG2A3NA4": {
+      "filename": "MG2A3NA4.WAV",
+      "source_audio": "ref/mage2/MG2A3NA4.WAV",
+      "duration_s": 4.105,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "To stir will only bring death.",
+      "annotated_text": "To stir will only bring death.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "To",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.54
+        },
+        {
+          "text": "stir",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.28
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.86
+        },
+        {
+          "text": "only",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.4
+        },
+        {
+          "text": "bring",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.94
+        },
+        {
+          "text": "death.",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:05+00:00"
+    },
+    "MG2A3S_1": {
+      "filename": "MG2A3S_1.WAV",
+      "source_audio": "ref/mage2/MG2A3S_1.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Do not flee.",
+      "annotated_text": "Do not flee.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Do",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.44
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.84
+        },
+        {
+          "text": "flee.",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:05+00:00"
+    },
+    "MG2A3S_2": {
+      "filename": "MG2A3S_2.WAV",
+      "source_audio": "ref/mage2/MG2A3S_2.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Do not try to escape.",
+      "annotated_text": "Do not try to escape.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Do",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "text": "try",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.72
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.86
+        },
+        {
+          "text": "escape.",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:06+00:00"
+    },
+    "MG2A3S_3": {
+      "filename": "MG2A3S_3.WAV",
+      "source_audio": "ref/mage2/MG2A3S_3.WAV",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You do not belong here.",
+      "annotated_text": "You do not belong here.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.94
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.4
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "text": "belong",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.4
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:07+00:00"
+    },
+    "MG2A3SE1": {
+      "filename": "MG2A3SE1.WAV",
+      "source_audio": "ref/mage2/MG2A3SE1.WAV",
+      "duration_s": 3.644,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Do you see death in the darkness?",
+      "annotated_text": "Do you see death in the darkness?",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Do",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.48
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.78
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.14
+        },
+        {
+          "text": "death",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.76
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.08
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.22
+        },
+        {
+          "text": "darkness?",
+          "type": "word",
+          "start": 2.3,
+          "end": 3.06
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:07+00:00"
+    },
+    "MG2A3SE2": {
+      "filename": "MG2A3SE2.WAV",
+      "source_audio": "ref/mage2/MG2A3SE2.WAV",
+      "duration_s": 4.013,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The shadows will not shelter you forever.",
+      "annotated_text": "The shadows will not shelter you forever.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.5
+        },
+        {
+          "text": "shadows",
+          "type": "word",
+          "start": 0.58,
+          "end": 1.14
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.44
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.86
+        },
+        {
+          "text": "shelter",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.38
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.66
+        },
+        {
+          "text": "forever.",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:08+00:00"
+    },
+    "MG2A3SE3": {
+      "filename": "MG2A3SE3.WAV",
+      "source_audio": "ref/mage2/MG2A3SE3.WAV",
+      "duration_s": 5.073,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Your fate is a hurricane that cannot be outrun.",
+      "annotated_text": "Your fate is a hurricane that cannot be outrun.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.76
+        },
+        {
+          "text": "fate",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.28
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.56
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.68
+        },
+        {
+          "text": "hurricane",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.48
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.76
+        },
+        {
+          "text": "cannot",
+          "type": "word",
+          "start": 2.8,
+          "end": 3.36
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.58
+        },
+        {
+          "text": "outrun.",
+          "type": "word",
+          "start": 3.68,
+          "end": 4.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:09+00:00"
+    },
+    "MG2ALMA1": {
+      "filename": "MG2ALMA1.WAV",
+      "source_audio": "ref/mage2/MG2ALMA1.WAV",
+      "duration_s": 3.874,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Your heart will quicken with every pulse of the alarm.",
+      "annotated_text": "Your heart will quicken with every pulse of the alarm.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "heart",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.8
+        },
+        {
+          "text": "quicken",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.22
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.46
+        },
+        {
+          "text": "every",
+          "type": "word",
+          "start": 1.58,
+          "end": 1.82
+        },
+        {
+          "text": "pulse",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.28
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.44
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.58
+        },
+        {
+          "text": "alarm.",
+          "type": "word",
+          "start": 2.66,
+          "end": 3.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:10+00:00"
+    },
+    "MG2ALMA2": {
+      "filename": "MG2ALMA2.WAV",
+      "source_audio": "ref/mage2/MG2ALMA2.WAV",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You will hear the sound of your undoing.",
+      "annotated_text": "You will hear the sound of your undoing.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.12
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.78
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 0.84,
+          "end": 0.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.16
+        },
+        {
+          "text": "sound",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.66
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.74,
+          "end": 1.84
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.08
+        },
+        {
+          "text": "undoing.",
+          "type": "word",
+          "start": 2.16,
+          "end": 3.06
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:10+00:00"
+    },
+    "MG2ALMW1": {
+      "filename": "MG2ALMW1.WAV",
+      "source_audio": "ref/mage2/MG2ALMW1.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sound the alarm.",
+      "annotated_text": "Sound the alarm.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sound",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.16
+        },
+        {
+          "text": "alarm.",
+          "type": "word",
+          "start": 1.2,
+          "end": 2.02
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:11+00:00"
+    },
+    "MG2AMB_1": {
+      "filename": "MG2AMB_1.WAV",
+      "source_audio": "ref/mage2/MG2AMB_1.WAV",
+      "duration_s": 1.753,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who attacks me?",
+      "annotated_text": "Who attacks me?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.42
+        },
+        {
+          "text": "attacks",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.96
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.28
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:11+00:00"
+    },
+    "MG2AMB_2": {
+      "filename": "MG2AMB_2.WAV",
+      "source_audio": "ref/mage2/MG2AMB_2.WAV",
+      "duration_s": 3.736,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah! An unseen foe strikes at me.",
+      "annotated_text": "Ah! [pause 0.60s] An unseen foe strikes at me.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "An",
+          "start": 0.42,
+          "end": 1.02,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah!",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.42
+        },
+        {
+          "text": "An",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.1
+        },
+        {
+          "text": "unseen",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.88
+        },
+        {
+          "text": "foe",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.3
+        },
+        {
+          "text": "strikes",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.84
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.06
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 3.12,
+          "end": 3.38
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:12+00:00"
+    },
+    "MG2AMB_3": {
+      "filename": "MG2AMB_3.WAV",
+      "source_audio": "ref/mage2/MG2AMB_3.WAV",
+      "duration_s": 3.967,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ugh. A dishonorable attack from behind.",
+      "annotated_text": "Ugh. [pause 0.70s] A dishonorable attack from behind.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ugh.",
+          "before_word": "A",
+          "start": 0.4,
+          "end": 1.1,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ugh.",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.4
+        },
+        {
+          "text": "A",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.16
+        },
+        {
+          "text": "dishonorable",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.96
+        },
+        {
+          "text": "attack",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.44
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.7
+        },
+        {
+          "text": "behind.",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.48
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:13+00:00"
+    },
+    "MG2AMBW1": {
+      "filename": "MG2AMBW1.WAV",
+      "source_audio": "ref/mage2/MG2AMBW1.WAV",
+      "duration_s": 1.614,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who attacks?",
+      "annotated_text": "Who attacks?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "attacks?",
+          "type": "word",
+          "start": 0.42,
+          "end": 1.14
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:13+00:00"
+    },
+    "MG2ATB_1": {
+      "filename": "MG2ATB_1.WAV",
+      "source_audio": "ref/mage2/MG2ATB_1.WAV",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Darkness shall overtake you.",
+      "annotated_text": "Darkness shall overtake you.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Darkness",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.76
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.06
+        },
+        {
+          "text": "overtake",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.64
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:14+00:00"
+    },
+    "MG2ATB_2": {
+      "filename": "MG2ATB_2.WAV",
+      "source_audio": "ref/mage2/MG2ATB_2.WAV",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Feel the sting of my anger.",
+      "annotated_text": "Feel the sting of my anger.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Feel",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.68
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.86
+        },
+        {
+          "text": "sting",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.36
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.56
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.96
+        },
+        {
+          "text": "anger.",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.56
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:15+00:00"
+    },
+    "MG2ATB_3": {
+      "filename": "MG2ATB_3.WAV",
+      "source_audio": "ref/mage2/MG2ATB_3.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I call upon the elements to smite you.",
+      "annotated_text": "I call upon the elements to smite you.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.46
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.72
+        },
+        {
+          "text": "upon",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.18
+        },
+        {
+          "text": "elements",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.66
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.84
+        },
+        {
+          "text": "smite",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.28
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:15+00:00"
+    },
+    "MG2BAK_1": {
+      "filename": "MG2BAK_1.WAV",
+      "source_audio": "ref/mage2/MG2BAK_1.WAV",
+      "duration_s": 2.168,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The wind has deceived me.",
+      "annotated_text": "The wind has deceived me.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.44
+        },
+        {
+          "text": "wind",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.02
+        },
+        {
+          "text": "deceived",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.54
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:16+00:00"
+    },
+    "MG2BAK_2": {
+      "filename": "MG2BAK_2.WAV",
+      "source_audio": "ref/mage2/MG2BAK_2.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "All is still.",
+      "annotated_text": "All is still.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "All",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.72
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.96
+        },
+        {
+          "text": "still.",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.48
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:17+00:00"
+    },
+    "MG2BAK_3": {
+      "filename": "MG2BAK_3.WAV",
+      "source_audio": "ref/mage2/MG2BAK_3.WAV",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sweet silence returns.",
+      "annotated_text": "Sweet silence returns.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sweet",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.74
+        },
+        {
+          "text": "silence",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.3
+        },
+        {
+          "text": "returns.",
+          "type": "word",
+          "start": 1.38,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:17+00:00"
+    },
+    "MG2BAK_4": {
+      "filename": "MG2BAK_4.WAV",
+      "source_audio": "ref/mage2/MG2BAK_4.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "It was a false vision.",
+      "annotated_text": "It was a false vision.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "It",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.36
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.52
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.66
+        },
+        {
+          "text": "false",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.1
+        },
+        {
+          "text": "vision.",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:18+00:00"
+    },
+    "MG2BAK_5": {
+      "filename": "MG2BAK_5.WAV",
+      "source_audio": "ref/mage2/MG2BAK_5.WAV",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "It was nothing.",
+      "annotated_text": "It was nothing.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "It",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.38
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.1
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:18+00:00"
+    },
+    "MG2BOD_1": {
+      "filename": "MG2BOD_1.WAV",
+      "source_audio": "ref/mage2/MG2BOD_1.WAV",
+      "duration_s": 5.581,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You have been wronged, but the eternal fire will purge all evil.",
+      "annotated_text": "You have been wronged, [pause 0.44s] but the eternal fire will purge all evil.",
+      "word_count": 12,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "wronged,",
+          "before_word": "but",
+          "start": 1.6,
+          "end": 2.04,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.88
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "wronged,",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.14
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.26
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.74
+        },
+        {
+          "text": "fire",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.24
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.46
+        },
+        {
+          "text": "purge",
+          "type": "word",
+          "start": 3.56,
+          "end": 4.019
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 4.28,
+          "end": 4.62
+        },
+        {
+          "text": "evil.",
+          "type": "word",
+          "start": 4.74,
+          "end": 5.16
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:19+00:00"
+    },
+    "MG2BOD_2": {
+      "filename": "MG2BOD_2.WAV",
+      "source_audio": "ref/mage2/MG2BOD_2.WAV",
+      "duration_s": 3.92,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "May your next path be more joyful than this one.",
+      "annotated_text": "May your next path be more joyful than this one.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "May",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.4
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.6
+        },
+        {
+          "text": "next",
+          "type": "word",
+          "start": 0.66,
+          "end": 1.0
+        },
+        {
+          "text": "path",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.38
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.56
+        },
+        {
+          "text": "more",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.9
+        },
+        {
+          "text": "joyful",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.56
+        },
+        {
+          "text": "than",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.78
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.06
+        },
+        {
+          "text": "one.",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.48
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:20+00:00"
+    },
+    "MG2CHGA1": {
+      "filename": "MG2CHGA1.WAV",
+      "source_audio": "ref/mage2/MG2CHGA1.WAV",
+      "duration_s": 4.013,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The force of the elements will fall upon you.",
+      "annotated_text": "The force of the elements will fall upon you.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.66
+        },
+        {
+          "text": "force",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.22
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.36
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.48
+        },
+        {
+          "text": "elements",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.98
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.24
+        },
+        {
+          "text": "fall",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.74
+        },
+        {
+          "text": "upon",
+          "type": "word",
+          "start": 2.8,
+          "end": 3.2
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.52
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:20+00:00"
+    },
+    "MG2CHGA2": {
+      "filename": "MG2CHGA2.WAV",
+      "source_audio": "ref/mage2/MG2CHGA2.WAV",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I shall steal your breath away, thief.",
+      "annotated_text": "I shall steal your breath away, thief.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.26
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.52
+        },
+        {
+          "text": "steal",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.92
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.14
+        },
+        {
+          "text": "breath",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.52
+        },
+        {
+          "text": "away,",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.94
+        },
+        {
+          "text": "thief.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:21+00:00"
+    },
+    "MG2CHGW1": {
+      "filename": "MG2CHGW1.WAV",
+      "source_audio": "ref/mage2/MG2CHGW1.WAV",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "This intruder will not stop us.",
+      "annotated_text": "This intruder will not stop us.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "This",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.54
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.78
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.16
+        },
+        {
+          "text": "stop",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.58
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 2.68,
+          "end": 3.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:22+00:00"
+    },
+    "MG2CHGW2": {
+      "filename": "MG2CHGW2.WAV",
+      "source_audio": "ref/mage2/MG2CHGW2.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The false one must not learn our ways.",
+      "annotated_text": "The false one must not learn our ways.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.42
+        },
+        {
+          "text": "false",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "text": "one",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.14
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.42
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "text": "learn",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.14
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.42
+        },
+        {
+          "text": "ways.",
+          "type": "word",
+          "start": 2.5,
+          "end": 3.12
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:22+00:00"
+    },
+    "MG2DET_1": {
+      "filename": "MG2DET_1.WAV",
+      "source_audio": "ref/mage2/MG2DET_1.WAV",
+      "duration_s": 3.321,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You cannot escape the inevitable.",
+      "annotated_text": "You cannot escape the inevitable.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.62
+        },
+        {
+          "text": "cannot",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.22
+        },
+        {
+          "text": "escape",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.84
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.22
+        },
+        {
+          "text": "inevitable.",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:23+00:00"
+    },
+    "MG2DIEA1": {
+      "filename": "MG2DIEA1.WAV",
+      "source_audio": "ref/mage2/MG2DIEA1.WAV",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[grunts]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[grunts]",
+          "v3_tag": "[groans]",
+          "start": 0.0,
+          "end": 0.36
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[grunts]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.36
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:24+00:00"
+    },
+    "MG2DIEA2": {
+      "filename": "MG2DIEA2.WAV",
+      "source_audio": "ref/mage2/MG2DIEA2.WAV",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.0,
+          "end": 0.26
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.26
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:24+00:00"
+    },
+    "MG2DIEA3": {
+      "filename": "MG2DIEA3.WAV",
+      "source_audio": "ref/mage2/MG2DIEA3.WAV",
+      "duration_s": 0.83,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groans]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groans]",
+          "v3_tag": "[groans]",
+          "start": 0.04,
+          "end": 0.8
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groans]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.8
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:25+00:00"
+    },
+    "MG2DIEC1": {
+      "filename": "MG2DIEC1.WAV",
+      "source_audio": "ref/mage2/MG2DIEC1.WAV",
+      "duration_s": 5.027,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screaming]",
+      "annotated_text": "[event: screaming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screaming]",
+          "v3_tag": "[event: screaming]",
+          "start": 0.06,
+          "end": 4.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screaming]",
+          "raw": "[screaming]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 4.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:26+00:00"
+    },
+    "MG2DIEC2": {
+      "filename": "MG2DIEC2.WAV",
+      "source_audio": "ref/mage2/MG2DIEC2.WAV",
+      "duration_s": 4.935,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.06,
+          "end": 4.86
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 4.86
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:26+00:00"
+    },
+    "MG2DIEC3": {
+      "filename": "MG2DIEC3.WAV",
+      "source_audio": "ref/mage2/MG2DIEC3.WAV",
+      "duration_s": 5.719,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screaming]",
+      "annotated_text": "[event: screaming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screaming]",
+          "v3_tag": "[event: screaming]",
+          "start": 0.04,
+          "end": 5.66
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screaming]",
+          "raw": "[screaming]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 5.66
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:27+00:00"
+    },
+    "MG2HHI_1": {
+      "filename": "MG2HHI_1.WAV",
+      "source_audio": "ref/mage2/MG2HHI_1.WAV",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sighs]",
+      "annotated_text": "[sighs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sighs]",
+          "v3_tag": "[sighs]",
+          "start": 0.0,
+          "end": 0.26
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[sighs]",
+          "raw": "[sighs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.26
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:28+00:00"
+    },
+    "MG2HHI_2": {
+      "filename": "MG2HHI_2.WAV",
+      "source_audio": "ref/mage2/MG2HHI_2.WAV",
+      "duration_s": 1.476,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[grunts]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[grunts]",
+          "v3_tag": "[groans]",
+          "start": 0.1,
+          "end": 0.46
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[grunts]",
+          "type": "audio_event",
+          "start": 0.1,
+          "end": 0.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:28+00:00"
+    },
+    "MG2HHI_3": {
+      "filename": "MG2HHI_3.WAV",
+      "source_audio": "ref/mage2/MG2HHI_3.WAV",
+      "duration_s": 1.015,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[grunts]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[grunts]",
+          "v3_tag": "[groans]",
+          "start": 0.0,
+          "end": 0.32
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[grunts]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:29+00:00"
+    },
+    "MG2HIT_1": {
+      "filename": "MG2HIT_1.WAV",
+      "source_audio": "ref/mage2/MG2HIT_1.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Your end approaches.",
+      "annotated_text": "Your end approaches.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.8
+        },
+        {
+          "text": "end",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.16
+        },
+        {
+          "text": "approaches.",
+          "type": "word",
+          "start": 1.24,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:29+00:00"
+    },
+    "MG2HIT_2": {
+      "filename": "MG2HIT_2.WAV",
+      "source_audio": "ref/mage2/MG2HIT_2.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Prepare yourself for death, intruder.",
+      "annotated_text": "Prepare yourself for death, intruder.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Prepare",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.78
+        },
+        {
+          "text": "yourself",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.42
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.66
+        },
+        {
+          "text": "death,",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.28
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 2.4,
+          "end": 3.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:30+00:00"
+    },
+    "MG2HITW1": {
+      "filename": "MG2HITW1.WAV",
+      "source_audio": "ref/mage2/MG2HITW1.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Soon he will cross our paths no more.",
+      "annotated_text": "Soon he will cross our paths no more.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Soon",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.94
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.06
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "text": "cross",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.62
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "text": "paths",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.32
+        },
+        {
+          "text": "no",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "text": "more.",
+          "type": "word",
+          "start": 2.66,
+          "end": 3.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:31+00:00"
+    },
+    "MG2HLO_1": {
+      "filename": "MG2HLO_1.WAV",
+      "source_audio": "ref/mage2/MG2HLO_1.WAV",
+      "duration_s": 1.707,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groans]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groans]",
+          "v3_tag": "[groans]",
+          "start": 0.08,
+          "end": 1.2
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groans]",
+          "type": "audio_event",
+          "start": 0.08,
+          "end": 1.2
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:31+00:00"
+    },
+    "MG2HLO_2": {
+      "filename": "MG2HLO_2.WAV",
+      "source_audio": "ref/mage2/MG2HLO_2.WAV",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 0.06,
+          "end": 1.48
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.48
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:32+00:00"
+    },
+    "MG2HLO_3": {
+      "filename": "MG2HLO_3.WAV",
+      "source_audio": "ref/mage2/MG2HLO_3.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 0.0,
+          "end": 1.34
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 1.34
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:33+00:00"
+    },
+    "MG2HLOW1": {
+      "filename": "MG2HLOW1.WAV",
+      "source_audio": "ref/mage2/MG2HLOW1.WAV",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, I am falling.",
+      "annotated_text": "Oh, [pause 0.74s] I am falling.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "I",
+          "start": 0.48,
+          "end": 1.22,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.48
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.28
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.5
+        },
+        {
+          "text": "falling.",
+          "type": "word",
+          "start": 1.66,
+          "end": 2.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:33+00:00"
+    },
+    "MG2HND_1": {
+      "filename": "MG2HND_1.WAV",
+      "source_audio": "ref/mage2/MG2HND_1.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I am unharmed, foolish one.",
+      "annotated_text": "I am unharmed, foolish one.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.58
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.76
+        },
+        {
+          "text": "unharmed,",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.66
+        },
+        {
+          "text": "foolish",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.18
+        },
+        {
+          "text": "one.",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:34+00:00"
+    },
+    "MG2HND_2": {
+      "filename": "MG2HND_2.WAV",
+      "source_audio": "ref/mage2/MG2HND_2.WAV",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I stand unscathed.",
+      "annotated_text": "I stand unscathed.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.66
+        },
+        {
+          "text": "stand",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.3
+        },
+        {
+          "text": "unscathed.",
+          "type": "word",
+          "start": 1.46,
+          "end": 2.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:35+00:00"
+    },
+    "MG2LAR_1": {
+      "filename": "MG2LAR_1.WAV",
+      "source_audio": "ref/mage2/MG2LAR_1.WAV",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The hands of a stranger are at work here.",
+      "annotated_text": "The hands of a stranger are at work here.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.54
+        },
+        {
+          "text": "hands",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.92
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.02
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.14
+        },
+        {
+          "text": "stranger",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.76
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 1.82,
+          "end": 1.94
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.12
+        },
+        {
+          "text": "work",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.46
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.8
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:35+00:00"
+    },
+    "MG2LAR_2": {
+      "filename": "MG2LAR_2.WAV",
+      "source_audio": "ref/mage2/MG2LAR_2.WAV",
+      "duration_s": 4.013,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "An intruder has brought chaos to our order.",
+      "annotated_text": "An intruder has brought chaos to our order.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "An",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 0.18,
+          "end": 1.2
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.42
+        },
+        {
+          "text": "brought",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.76
+        },
+        {
+          "text": "chaos",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.34
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.42,
+          "end": 2.58
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 2.7,
+          "end": 3.04
+        },
+        {
+          "text": "order.",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:36+00:00"
+    },
+    "MG2LOS_1": {
+      "filename": "MG2LOS_1.WAV",
+      "source_audio": "ref/mage2/MG2LOS_1.WAV",
+      "duration_s": 4.52,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He may have returned to darkness, but time is on my side.",
+      "annotated_text": "He may have returned to darkness, [pause 0.44s] but time is on my side.",
+      "word_count": 12,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "darkness,",
+          "before_word": "but",
+          "start": 1.9,
+          "end": 2.34,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "He",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.44
+        },
+        {
+          "text": "may",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.58
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.74
+        },
+        {
+          "text": "returned",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.32
+        },
+        {
+          "text": "darkness,",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.9
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.48
+        },
+        {
+          "text": "time",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.84
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.0
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.2
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 3.26,
+          "end": 3.52
+        },
+        {
+          "text": "side.",
+          "type": "word",
+          "start": 3.62,
+          "end": 4.14
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:37+00:00"
+    },
+    "MG2LOS_2": {
+      "filename": "MG2LOS_2.WAV",
+      "source_audio": "ref/mage2/MG2LOS_2.WAV",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The intruder eludes me for now.",
+      "annotated_text": "The intruder eludes me for now.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.12
+        },
+        {
+          "text": "eludes",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.6
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.84
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.06
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:37+00:00"
+    },
+    "MG2M1603": {
+      "filename": "MG2M1603.WAV",
+      "source_audio": "ref/mage2/MG2M1603.WAV",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The seasons move faster, invader.",
+      "annotated_text": "The seasons move faster, invader.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "seasons",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.28
+        },
+        {
+          "text": "move",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.68
+        },
+        {
+          "text": "faster,",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.3
+        },
+        {
+          "text": "invader.",
+          "type": "word",
+          "start": 2.38,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:38+00:00"
+    },
+    "MG2M1604": {
+      "filename": "MG2M1604.WAV",
+      "source_audio": "ref/mage2/MG2M1604.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He strikes as a dying wind.",
+      "annotated_text": "He strikes as a dying wind.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.62
+        },
+        {
+          "text": "strikes",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.18
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.32
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.42
+        },
+        {
+          "text": "dying",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.96
+        },
+        {
+          "text": "wind.",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:39+00:00"
+    },
+    "MG2M1609": {
+      "filename": "MG2M1609.WAV",
+      "source_audio": "ref/mage2/MG2M1609.WAV",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[grunts] The earth will protect me.",
+      "annotated_text": "[groans] The earth will protect me.",
+      "word_count": 5,
+      "audio_events": [
+        {
+          "raw": "[grunts]",
+          "v3_tag": "[groans]",
+          "start": 0.0,
+          "end": 0.86
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[grunts]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.86
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.0
+        },
+        {
+          "text": "earth",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.32
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "text": "protect",
+          "type": "word",
+          "start": 1.62,
+          "end": 2.06
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:39+00:00"
+    },
+    "MG2MIS_1": {
+      "filename": "MG2MIS_1.WAV",
+      "source_audio": "ref/mage2/MG2MIS_1.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "This is not where it should be.",
+      "annotated_text": "This is not where it should be.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "This",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.9
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.34
+        },
+        {
+          "text": "where",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.52
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.64
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.9
+        },
+        {
+          "text": "be.",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.18
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:40+00:00"
+    },
+    "MG2MIS_2": {
+      "filename": "MG2MIS_2.WAV",
+      "source_audio": "ref/mage2/MG2MIS_2.WAV",
+      "duration_s": 1.66,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Fevery.",
+      "annotated_text": "Fevery.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Fevery.",
+          "type": "word",
+          "start": 0.4,
+          "end": 1.14
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:41+00:00"
+    },
+    "MG2RBOD1": {
+      "filename": "MG2RBOD1.WAV",
+      "source_audio": "ref/mage2/MG2RBOD1.WAV",
+      "duration_s": 3.321,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Our brother has returned to the eternal fire.",
+      "annotated_text": "Our brother has returned to the eternal fire.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Our",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.5
+        },
+        {
+          "text": "brother",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.08
+        },
+        {
+          "text": "returned",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.72
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.84
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.3
+        },
+        {
+          "text": "fire.",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:41+00:00"
+    },
+    "MG2RBOD2": {
+      "filename": "MG2RBOD2.WAV",
+      "source_audio": "ref/mage2/MG2RBOD2.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He walks the final path.",
+      "annotated_text": "He walks the final path.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.48
+        },
+        {
+          "text": "walks",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.9
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.06
+        },
+        {
+          "text": "final",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.54
+        },
+        {
+          "text": "path.",
+          "type": "word",
+          "start": 1.62,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:42+00:00"
+    },
+    "MG2RINT1": {
+      "filename": "MG2RINT1.WAV",
+      "source_audio": "ref/mage2/MG2RINT1.WAV",
+      "duration_s": 2.444,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I spied the invader.",
+      "annotated_text": "I spied the invader.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "text": "spied",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.3
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.44
+        },
+        {
+          "text": "invader.",
+          "type": "word",
+          "start": 1.5,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:43+00:00"
+    },
+    "MG2RINT2": {
+      "filename": "MG2RINT2.WAV",
+      "source_audio": "ref/mage2/MG2RINT2.WAV",
+      "duration_s": 4.013,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Our unwelcome guest revealed himself to me.",
+      "annotated_text": "Our unwelcome guest revealed himself to me.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Our",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "text": "unwelcome",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.32
+        },
+        {
+          "text": "guest",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.86
+        },
+        {
+          "text": "revealed",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.6
+        },
+        {
+          "text": "himself",
+          "type": "word",
+          "start": 2.64,
+          "end": 3.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.26,
+          "end": 3.4
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.68
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:43+00:00"
+    },
+    "MG2RMIS1": {
+      "filename": "MG2RMIS1.WAV",
+      "source_audio": "ref/mage2/MG2RMIS1.WAV",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "A thief is in our home.",
+      "annotated_text": "A thief is in our home.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.14
+        },
+        {
+          "text": "thief",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.52
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.66
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.78
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.08
+        },
+        {
+          "text": "home.",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.54
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:44+00:00"
+    },
+    "MG2RMIS2": {
+      "filename": "MG2RMIS2.WAV",
+      "source_audio": "ref/mage2/MG2RMIS2.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Someone has stolen this.",
+      "annotated_text": "Someone has stolen this.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Someone",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.08
+        },
+        {
+          "text": "stolen",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.68
+        },
+        {
+          "text": "this.",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.1
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:45+00:00"
+    },
+    "MG2RMIS3": {
+      "filename": "MG2RMIS3.WAV",
+      "source_audio": "ref/mage2/MG2RMIS3.WAV",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "This is missing.",
+      "annotated_text": "This is missing.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "This",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.42
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "text": "missing.",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.42
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:45+00:00"
+    },
+    "MG2ROTH1": {
+      "filename": "MG2ROTH1.WAV",
+      "source_audio": "ref/mage2/MG2ROTH1.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "One walks among us who does not belong.",
+      "annotated_text": "One walks among us who does not belong.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "One",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.7
+        },
+        {
+          "text": "walks",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.06
+        },
+        {
+          "text": "among",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.42
+        },
+        {
+          "text": "us",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.68
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.86,
+          "end": 1.92
+        },
+        {
+          "text": "does",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.16
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.46
+        },
+        {
+          "text": "belong.",
+          "type": "word",
+          "start": 2.52,
+          "end": 3.12
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:46+00:00"
+    },
+    "MG2ROTH2": {
+      "filename": "MG2ROTH2.WAV",
+      "source_audio": "ref/mage2/MG2ROTH2.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "An intruder stalks our towers.",
+      "annotated_text": "An intruder stalks our towers.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "An",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.14
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 0.2,
+          "end": 1.18
+        },
+        {
+          "text": "stalks",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.68
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.96
+        },
+        {
+          "text": "towers.",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:47+00:00"
+    },
+    "MG2RUNA1": {
+      "filename": "MG2RUNA1.WAV",
+      "source_audio": "ref/mage2/MG2RUNA1.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I shall return with others, rogue.",
+      "annotated_text": "I shall return with others, rogue.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.48
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.72
+        },
+        {
+          "text": "return",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.34
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.54
+        },
+        {
+          "text": "others,",
+          "type": "word",
+          "start": 1.64,
+          "end": 2.0
+        },
+        {
+          "text": "rogue.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.56
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:48+00:00"
+    },
+    "MG2RUNA2": {
+      "filename": "MG2RUNA2.WAV",
+      "source_audio": "ref/mage2/MG2RUNA2.WAV",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "To me, to me, an intruder has come.",
+      "annotated_text": "To me, to me, [pause 0.72s] an intruder has come.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "me,",
+          "before_word": "an",
+          "start": 0.92,
+          "end": 1.64,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "To",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.16
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.4
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.62
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.92
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.72
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.26
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.52
+        },
+        {
+          "text": "come.",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:48+00:00"
+    },
+    "MG2SEC_1": {
+      "filename": "MG2SEC_1.WAV",
+      "source_audio": "ref/mage2/MG2SEC_1.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Our sanctum is invaded.",
+      "annotated_text": "Our sanctum is invaded.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Our",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.62
+        },
+        {
+          "text": "sanctum",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.16
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.34
+        },
+        {
+          "text": "invaded.",
+          "type": "word",
+          "start": 1.4,
+          "end": 2.1
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:49+00:00"
+    },
+    "MG2SEC_2": {
+      "filename": "MG2SEC_2.WAV",
+      "source_audio": "ref/mage2/MG2SEC_2.WAV",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "An outsider is here.",
+      "annotated_text": "An outsider is here.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "An",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.64
+        },
+        {
+          "text": "outsider",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.38
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.6
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.68,
+          "end": 2.06
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:50+00:00"
+    },
+    "MG2SMA_1": {
+      "filename": "MG2SMA_1.WAV",
+      "source_audio": "ref/mage2/MG2SMA_1.WAV",
+      "duration_s": 2.583,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The balance has been disturbed.",
+      "annotated_text": "The balance has been disturbed.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.32
+        },
+        {
+          "text": "balance",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.86
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.18
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.42
+        },
+        {
+          "text": "disturbed.",
+          "type": "word",
+          "start": 1.48,
+          "end": 2.2
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:50+00:00"
+    },
+    "MG2SMA_2": {
+      "filename": "MG2SMA_2.WAV",
+      "source_audio": "ref/mage2/MG2SMA_2.WAV",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "There is disharmony here.",
+      "annotated_text": "There is disharmony here.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "There",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.62
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.96
+        },
+        {
+          "text": "disharmony",
+          "type": "word",
+          "start": 1.12,
+          "end": 2.04
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:51+00:00"
+    },
+    "MG2TELC1": {
+      "filename": "MG2TELC1.WAV",
+      "source_audio": "ref/mage2/MG2TELC1.WAV",
+      "duration_s": 4.059,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Here he is. The intruder is revealed.",
+      "annotated_text": "Here he is. The intruder is revealed.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Here",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.76
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.94
+        },
+        {
+          "text": "is.",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.42
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 1.8,
+          "end": 1.9
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.5
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.76
+        },
+        {
+          "text": "revealed.",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:52+00:00"
+    },
+    "MG2TELC2": {
+      "filename": "MG2TELC2.WAV",
+      "source_audio": "ref/mage2/MG2TELC2.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The false one, he is here.",
+      "annotated_text": "The false one, he is here.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.32
+        },
+        {
+          "text": "false",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.8
+        },
+        {
+          "text": "one,",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.26
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.86
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.62
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:52+00:00"
+    },
+    "MG2TELC3": {
+      "filename": "MG2TELC3.WAV",
+      "source_audio": "ref/mage2/MG2TELC3.WAV",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I have found him.",
+      "annotated_text": "I have found him.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.34
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.58
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 0.64,
+          "end": 1.0
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:53+00:00"
+    },
+    "MG2TELC4": {
+      "filename": "MG2TELC4.WAV",
+      "source_audio": "ref/mage2/MG2TELC4.WAV",
+      "duration_s": 4.382,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Make haste, fellow mages. The thief is here.",
+      "annotated_text": "Make haste, fellow mages. [pause 0.46s] The thief is here.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "mages.",
+          "before_word": "The",
+          "start": 2.1,
+          "end": 2.56,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Make",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "text": "haste,",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.12
+        },
+        {
+          "text": "fellow",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.52
+        },
+        {
+          "text": "mages.",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.1
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "text": "thief",
+          "type": "word",
+          "start": 2.74,
+          "end": 3.08
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 3.18,
+          "end": 3.36
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:54+00:00"
+    },
+    "MG2TELR1": {
+      "filename": "MG2TELR1.WAV",
+      "source_audio": "ref/mage2/MG2TELR1.WAV",
+      "duration_s": 2.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "An intruder has come into the light.",
+      "annotated_text": "An intruder has come into the light.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "An",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.54
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 0.6,
+          "end": 1.08
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.62
+        },
+        {
+          "text": "into",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.88
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.02
+        },
+        {
+          "text": "light.",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:54+00:00"
+    },
+    "MG2TELR2": {
+      "filename": "MG2TELR2.WAV",
+      "source_audio": "ref/mage2/MG2TELR2.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Join me against this outsider.",
+      "annotated_text": "Join me against this outsider.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Join",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.82
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.0
+        },
+        {
+          "text": "against",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.52
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.58,
+          "end": 1.76
+        },
+        {
+          "text": "outsider.",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:55+00:00"
+    },
+    "MG2TELR3": {
+      "filename": "MG2TELR3.WAV",
+      "source_audio": "ref/mage2/MG2TELR3.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I see the source of the disharmony.",
+      "annotated_text": "I see the source of the disharmony.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.66
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.16
+        },
+        {
+          "text": "source",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.6
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.72
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.84
+        },
+        {
+          "text": "disharmony.",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.68
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:56+00:00"
+    }
+  }
+}

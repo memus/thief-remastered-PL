@@ -1,0 +1,250 @@
+{
+  "voice": "Cutty",
+  "generated_at": "2026-12-04T12:45:17+00:00",
+  "stt_cache": "stt/Cutty.json",
+  "summary": {
+    "total_files": 8,
+    "with_audio_events": 6,
+    "with_pauses": 6,
+    "with_discrepancies": 8
+  },
+  "items": {
+    "CUTC0102": {
+      "filename": "CUTC0102.WAV",
+      "duration_s": 4.133,
+      "stt_en": "[coughs] Afraid you're gonna be disappointed.",
+      "stt_en_annotated": "[cough] Afraid you're gonna be disappointed.",
+      "loc_en": "Heh heh heh. 'Fraid you're going to be disappointed.",
+      "loc_pl": "Heh heh heh. Obawiam się, że będziesz rozczarowany.",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=5,en=9)",
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [raspy] [cough] Obawiam się... że będziesz rozczarowany."
+    },
+    "CUTC0104": {
+      "filename": "CUTC0104.WAV",
+      "duration_s": 12.11,
+      "stt_en": "Snap, snap, puppy. [coughs] But I owe you, so [coughs] Felix went after the Horn of Quintus down at Bonehoard, left me his notes.",
+      "stt_en_annotated": "Snap, snap, puppy. [cough] But I owe you, [pause 0.54s] so [cough] Felix went after the Horn of Quintus [pause 0.48s] down at Bonehoard, [pause 0.60s] left me his notes.",
+      "loc_en": "Snap snap, puppy! (Coughing) But I owe ya, so... (Coughing)... Felix went after the Horn of Quintus, down the Bonehoard. Left me his notes.",
+      "loc_pl": "Ostrożnie, szczeniaku! (Kaszel) Ale jestem ci winien przysługę, więc... (Kaszel)... Felix poszedł po Róg Quintusa, w dół do Kościanego Skarbca. Zostawił mi swoje zapiski.",
+      "detected_audio_events": [
+        "[cough]",
+        "[cough]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "you,",
+          "before_word": "so",
+          "start": 4.0,
+          "end": 4.54,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Quintus",
+          "before_word": "down",
+          "start": 8.78,
+          "end": 9.26,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Bonehoard,",
+          "before_word": "left",
+          "start": 10.26,
+          "end": 10.86,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [raspy] Ostrożnie, szczeniaku... [cough] Ale jestem ci coś winien... [exhausted] więc — [cough] Felix poszedł po Róg Quintusa — w dół, do Kościanego Skarbca... zostawił mi swoje zapiski."
+    },
+    "CUTC0105": {
+      "filename": "CUTC0105.WAV",
+      "duration_s": 4.922,
+      "stt_en": "The hammer's got him. Put him in the evidence box.",
+      "stt_en_annotated": "The hammer's got him. Put him in the [pause 0.66s] evidence box.",
+      "loc_en": "The Hammers' got 'em and put 'em in their...'evidence box'.",
+      "loc_pl": "Młotowcy je zgarnęli i wsadzili do swojej... „skrzyni z dowodami”.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "the",
+          "before_word": "evidence",
+          "start": 2.92,
+          "end": 3.58,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [breathy] Młotowcy je zgarnęli... Wsadzili do... skrzyni z dowodami."
+    },
+    "CUTC0106": {
+      "filename": "CUTC0106.WAV",
+      "duration_s": 5.48,
+      "stt_en": "Loot collection, more like. Upstairs, officer's quarters.",
+      "stt_en_annotated": "Loot collection, more like. [pause 0.52s] Upstairs, [pause 1.20s] officer's quarters.",
+      "loc_en": "Loot collection more like. Upstairs... Officer's Quarters...",
+      "loc_pl": "Raczej do kolekcji łupów. Na górze... Kwatera Oficerska...",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "like.",
+          "before_word": "Upstairs,",
+          "start": 1.86,
+          "end": 2.38,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Upstairs,",
+          "before_word": "officer's",
+          "start": 2.96,
+          "end": 4.16,
+          "duration_s": 1.2,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.20s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [raspy] Raczej do kolekcji łupów... [exhausted] Na górze... Kwatera Oficerska."
+    },
+    "CUTC0107": {
+      "filename": "CUTC0107.WAV",
+      "duration_s": 9.251,
+      "stt_en": "Once you're up there, [coughing] hidden passage. If damp hadn't rotted my lungs. [coughing]",
+      "stt_en_annotated": "Once you're up there, [cough] hidden passage. [pause 0.98s] If damp hadn't rotted my lungs. [cough]",
+      "loc_en": "Once you're up there... hidden passage. If damp hadn't rotted my lungs... (Coughing)",
+      "loc_pl": "Jak już tam wejdziesz... ukryte przejście. Gdyby wilgoć nie zgniła mi płuc... (Kaszel)",
+      "detected_audio_events": [
+        "[cough]",
+        "[cough]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "passage.",
+          "before_word": "If",
+          "start": 3.28,
+          "end": 4.26,
+          "duration_s": 0.98,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.98s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [breathy] Jak już tam wejdziesz... [cough] ukryte przejście... [exhausted] Gdyby wilgoć nie zgniła mi płuc... [cough]"
+    },
+    "CUTC0108": {
+      "filename": "CUTC0108.WAV",
+      "duration_s": 3.301,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Uuuurrrgh...",
+      "loc_pl": "Uuuurrrgh...",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "CUTM0301": {
+      "filename": "CUTM0301.WAV",
+      "duration_s": 8.651,
+      "stt_en": "Garrett, [coughs] is that you? In here. Come on, puppy.",
+      "stt_en_annotated": "Garrett, [cough] is that you? [pause 2.12s] In here. [pause 0.84s] Come on, puppy.",
+      "loc_en": "Garrett! (Coughing) Is that you? In here! Come on, puppy.",
+      "loc_pl": "Garrett! (Kaszel) To ty? Tutaj! Chodź tu, szczeniaku.",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "you?",
+          "before_word": "In",
+          "start": 3.66,
+          "end": 5.78,
+          "duration_s": 2.12,
+          "severity": "long"
+        },
+        {
+          "after_word": "here.",
+          "before_word": "Come",
+          "start": 6.34,
+          "end": 7.18,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=2.12s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [raspy] Garrett... [cough] to ty?... [breathy] Tutaj... Chodź tu, szczeniaku."
+    },
+    "CUTM0302": {
+      "filename": "CUTM0302.WAV",
+      "duration_s": 8.467,
+      "stt_en": "Garrett, stop tapping around. [coughs] Your sneaksy tricks won't fool old Cutty.",
+      "stt_en_annotated": "Garrett, [pause 1.18s] stop tapping around. [cough] Your sneaksy tricks [pause 0.44s] won't fool old Cutty.",
+      "loc_en": "Garrett, stop taffing around. (Coughing) Your sneaksie tricks won't fool old Cutty.",
+      "loc_pl": "Garrett, przestań się wygłupiać. (Kaszel) Twoje sztuczki nie oszukają starego Cutty’ego.",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "Garrett,",
+          "before_word": "stop",
+          "start": 0.52,
+          "end": 1.7,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "tricks",
+          "before_word": "won't",
+          "start": 6.28,
+          "end": 6.72,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.18s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[weakly] [raspy] Garrett... przestań się skradać... [cough] Twoje podstępne sztuczki — nie oszukają starego Cutty’ego."
+    }
+  }
+}

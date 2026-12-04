@@ -1,0 +1,6526 @@
+{
+  "voice": "murus",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:51:20+00:00",
+  "items": {
+    "MURA0MU1": {
+      "filename": "MURA0MU1.WAV",
+      "source_audio": "ref/murus/MURA0MU1.WAV",
+      "duration_s": 5.176,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm. Why can I never remember where I have left things?",
+      "annotated_text": "Hmm. [pause 0.70s] Why can I never remember where I have left things?",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Why",
+          "start": 0.68,
+          "end": 1.38,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.68
+        },
+        {
+          "text": "Why",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.68
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.94
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.12
+        },
+        {
+          "text": "never",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "text": "remember",
+          "type": "word",
+          "start": 2.68,
+          "end": 3.16
+        },
+        {
+          "text": "where",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.34
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.46
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 3.5,
+          "end": 3.7
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.08
+        },
+        {
+          "text": "things?",
+          "type": "word",
+          "start": 4.16,
+          "end": 4.62
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:36+00:00"
+    },
+    "MURA0MU2": {
+      "filename": "MURA0MU2.WAV",
+      "source_audio": "ref/murus/MURA0MU2.WAV",
+      "duration_s": 6.962,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm. Oh, the- this place is a mess. Why have the initiates not been keeping it clean?",
+      "annotated_text": "Hmm. Oh, the- this place is a mess. Why have the initiates not been keeping it clean?",
+      "word_count": 17,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.54
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.1
+        },
+        {
+          "text": "the-",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.5
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.96
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.46
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.62
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.74
+        },
+        {
+          "text": "mess.",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.28
+        },
+        {
+          "text": "Why",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.64
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 3.68,
+          "end": 3.82
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.86,
+          "end": 3.92
+        },
+        {
+          "text": "initiates",
+          "type": "word",
+          "start": 3.98,
+          "end": 4.58
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 4.72,
+          "end": 4.88
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 4.98,
+          "end": 5.14
+        },
+        {
+          "text": "keeping",
+          "type": "word",
+          "start": 5.22,
+          "end": 5.52
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 5.56,
+          "end": 5.66
+        },
+        {
+          "text": "clean?",
+          "type": "word",
+          "start": 5.78,
+          "end": 6.32
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:37+00:00"
+    },
+    "MURA0MU3": {
+      "filename": "MURA0MU3.WAV",
+      "source_audio": "ref/murus/MURA0MU3.WAV",
+      "duration_s": 3.893,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm, I wonder what that Luther is up to.",
+      "annotated_text": "Hmm, [pause 0.46s] I wonder what that Luther is up to.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "I",
+          "start": 0.46,
+          "end": 0.92,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm,",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.46
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.0
+        },
+        {
+          "text": "wonder",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.5
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.72
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.8,
+          "end": 1.94
+        },
+        {
+          "text": "Luther",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.56
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.74
+        },
+        {
+          "text": "up",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.02
+        },
+        {
+          "text": "to.",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.32
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:38+00:00"
+    },
+    "MURA0MU4": {
+      "filename": "MURA0MU4.WAV",
+      "source_audio": "ref/murus/MURA0MU4.WAV",
+      "duration_s": 6.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sometimes I worry that I've been trapped here for so long, it makes it hard to think clearly.",
+      "annotated_text": "Sometimes I worry that I've been trapped here for so long, it makes it hard to think clearly.",
+      "word_count": 18,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sometimes",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.9
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.08
+        },
+        {
+          "text": "worry",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.54
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.74
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 1.86,
+          "end": 1.98
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.16
+        },
+        {
+          "text": "trapped",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.52
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.64
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.8
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.22
+        },
+        {
+          "text": "long,",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.74
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 3.82,
+          "end": 3.92
+        },
+        {
+          "text": "makes",
+          "type": "word",
+          "start": 4.059,
+          "end": 4.26
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.38
+        },
+        {
+          "text": "hard",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.66
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 4.7,
+          "end": 4.84
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.14
+        },
+        {
+          "text": "clearly.",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.76
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:40+00:00"
+    },
+    "MURA0MU5": {
+      "filename": "MURA0MU5.WAV",
+      "source_audio": "ref/murus/MURA0MU5.WAV",
+      "duration_s": 4.535,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The master builder must be proud of our glorious cathedral.",
+      "annotated_text": "The master builder must be proud of our glorious cathedral.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.26
+        },
+        {
+          "text": "master",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.8
+        },
+        {
+          "text": "builder",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.36
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.6
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.8
+        },
+        {
+          "text": "proud",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.18
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.34
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.5
+        },
+        {
+          "text": "glorious",
+          "type": "word",
+          "start": 2.6,
+          "end": 3.12
+        },
+        {
+          "text": "cathedral.",
+          "type": "word",
+          "start": 3.18,
+          "end": 3.92
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:41+00:00"
+    },
+    "MURA0MU6": {
+      "filename": "MURA0MU6.WAV",
+      "source_audio": "ref/murus/MURA0MU6.WAV",
+      "duration_s": 4.031,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "People all over this city respect the Order of the Hammer.",
+      "annotated_text": "People all over this city respect the Order of the Hammer.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "People",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.44
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.94
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.18
+        },
+        {
+          "text": "city",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.52
+        },
+        {
+          "text": "respect",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.06
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.2
+        },
+        {
+          "text": "Order",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.56
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.72
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.78,
+          "end": 2.88
+        },
+        {
+          "text": "Hammer.",
+          "type": "word",
+          "start": 2.92,
+          "end": 3.28
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:41+00:00"
+    },
+    "MURBAD": {
+      "filename": "MURBAD.WAV",
+      "source_audio": "ref/murus/MURBAD.WAV",
+      "duration_s": 11.405,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, no. The holy symbol thou hast has not been blessed. Thou must find a way to bestow the Builder's blessing on it. When thou hast done that, return here.",
+      "annotated_text": "Oh, no. The holy symbol thou hast has not been blessed. [pause 0.64s] Thou must find a way to bestow the Builder's blessing on it. [pause 0.68s] When thou hast done that, return here.",
+      "word_count": 30,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "blessed.",
+          "before_word": "Thou",
+          "start": 4.22,
+          "end": 4.86,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "When",
+          "start": 8.24,
+          "end": 8.92,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.34
+        },
+        {
+          "text": "no.",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.84
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.22
+        },
+        {
+          "text": "holy",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.68
+        },
+        {
+          "text": "symbol",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.06
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.34
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.7
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.92
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 3.12,
+          "end": 3.34
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.54
+        },
+        {
+          "text": "blessed.",
+          "type": "word",
+          "start": 3.62,
+          "end": 4.22
+        },
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 4.86,
+          "end": 5.0
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 5.04,
+          "end": 5.28
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 5.38,
+          "end": 5.64
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 5.68,
+          "end": 5.74
+        },
+        {
+          "text": "way",
+          "type": "word",
+          "start": 5.8,
+          "end": 5.96
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 6.0,
+          "end": 6.08
+        },
+        {
+          "text": "bestow",
+          "type": "word",
+          "start": 6.14,
+          "end": 6.62
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 6.68,
+          "end": 6.78
+        },
+        {
+          "text": "Builder's",
+          "type": "word",
+          "start": 6.86,
+          "end": 7.28
+        },
+        {
+          "text": "blessing",
+          "type": "word",
+          "start": 7.36,
+          "end": 7.82
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 7.9,
+          "end": 8.02
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 8.08,
+          "end": 8.24
+        },
+        {
+          "text": "When",
+          "type": "word",
+          "start": 8.92,
+          "end": 9.02
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 9.06,
+          "end": 9.18
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 9.22,
+          "end": 9.42
+        },
+        {
+          "text": "done",
+          "type": "word",
+          "start": 9.5,
+          "end": 9.68
+        },
+        {
+          "text": "that,",
+          "type": "word",
+          "start": 9.74,
+          "end": 9.9
+        },
+        {
+          "text": "return",
+          "type": "word",
+          "start": 10.2,
+          "end": 10.62
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 10.7,
+          "end": 11.0
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:43+00:00"
+    },
+    "MURBOOK1": {
+      "filename": "MURBOOK1.WAV",
+      "source_audio": "ref/murus/MURBOOK1.WAV",
+      "duration_s": 13.238,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Confound it, I seem to have misplaced my prayer book. Novice, please go get it for me. It's called the Prayer of Consecration. I don't have any idea where I was last reading it.",
+      "annotated_text": "Confound it, I seem to have misplaced my prayer book. [pause 0.76s] Novice, please go get it for me. [pause 0.80s] It's called the Prayer of Consecration. [pause 0.76s] I don't have any idea where I was last reading it.",
+      "word_count": 34,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "book.",
+          "before_word": "Novice,",
+          "start": 3.8,
+          "end": 4.56,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "It's",
+          "start": 6.52,
+          "end": 7.32,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "Consecration.",
+          "before_word": "I",
+          "start": 9.6,
+          "end": 10.36,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Confound",
+          "type": "word",
+          "start": 0.18,
+          "end": 1.0
+        },
+        {
+          "text": "it,",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.44
+        },
+        {
+          "text": "seem",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.82
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.88,
+          "end": 1.96
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "text": "misplaced",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.82
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.04
+        },
+        {
+          "text": "prayer",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "text": "book.",
+          "type": "word",
+          "start": 3.5,
+          "end": 3.8
+        },
+        {
+          "text": "Novice,",
+          "type": "word",
+          "start": 4.56,
+          "end": 5.0
+        },
+        {
+          "text": "please",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.6
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 5.66,
+          "end": 5.8
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 5.86,
+          "end": 5.98
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 6.02,
+          "end": 6.14
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 6.2,
+          "end": 6.36
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 6.42,
+          "end": 6.52
+        },
+        {
+          "text": "It's",
+          "type": "word",
+          "start": 7.32,
+          "end": 7.46
+        },
+        {
+          "text": "called",
+          "type": "word",
+          "start": 7.5,
+          "end": 7.7
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.74,
+          "end": 7.82
+        },
+        {
+          "text": "Prayer",
+          "type": "word",
+          "start": 7.96,
+          "end": 8.32
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 8.38,
+          "end": 8.48
+        },
+        {
+          "text": "Consecration.",
+          "type": "word",
+          "start": 8.6,
+          "end": 9.6
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 10.36,
+          "end": 10.4
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 10.44,
+          "end": 10.58
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 10.62,
+          "end": 10.88
+        },
+        {
+          "text": "any",
+          "type": "word",
+          "start": 10.96,
+          "end": 11.16
+        },
+        {
+          "text": "idea",
+          "type": "word",
+          "start": 11.24,
+          "end": 11.56
+        },
+        {
+          "text": "where",
+          "type": "word",
+          "start": 11.62,
+          "end": 11.74
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 11.8,
+          "end": 11.84
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 11.88,
+          "end": 11.98
+        },
+        {
+          "text": "last",
+          "type": "word",
+          "start": 12.08,
+          "end": 12.32
+        },
+        {
+          "text": "reading",
+          "type": "word",
+          "start": 12.4,
+          "end": 12.7
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 12.76,
+          "end": 12.94
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:45+00:00"
+    },
+    "MURBOOK2": {
+      "filename": "MURBOOK2.WAV",
+      "source_audio": "ref/murus/MURBOOK2.WAV",
+      "duration_s": 9.619,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hast thou found the prayer of consecration yet? I've been looking in this area, but I haven't found it. Try looking somewhere else.",
+      "annotated_text": "Hast thou found the prayer of consecration yet? [pause 0.80s] I've been looking in this area, but I haven't found it. [pause 0.84s] Try looking somewhere else.",
+      "word_count": 23,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "yet?",
+          "before_word": "I've",
+          "start": 3.04,
+          "end": 3.84,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "Try",
+          "start": 6.88,
+          "end": 7.72,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hast",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.88
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.22
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.36
+        },
+        {
+          "text": "prayer",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.74,
+          "end": 1.84
+        },
+        {
+          "text": "consecration",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.72
+        },
+        {
+          "text": "yet?",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.04
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 3.84,
+          "end": 3.98
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.18
+        },
+        {
+          "text": "looking",
+          "type": "word",
+          "start": 4.24,
+          "end": 4.52
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 4.56,
+          "end": 4.66
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 4.72,
+          "end": 4.88
+        },
+        {
+          "text": "area,",
+          "type": "word",
+          "start": 5.0,
+          "end": 5.3
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 5.42,
+          "end": 5.64
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 5.88,
+          "end": 5.96
+        },
+        {
+          "text": "haven't",
+          "type": "word",
+          "start": 6.02,
+          "end": 6.34
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 6.42,
+          "end": 6.66
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 6.7,
+          "end": 6.88
+        },
+        {
+          "text": "Try",
+          "type": "word",
+          "start": 7.72,
+          "end": 7.86
+        },
+        {
+          "text": "looking",
+          "type": "word",
+          "start": 7.94,
+          "end": 8.22
+        },
+        {
+          "text": "somewhere",
+          "type": "word",
+          "start": 8.3,
+          "end": 8.62
+        },
+        {
+          "text": "else.",
+          "type": "word",
+          "start": 8.68,
+          "end": 9.0
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:46+00:00"
+    },
+    "MURBOOK3": {
+      "filename": "MURBOOK3.WAV",
+      "source_audio": "ref/murus/MURBOOK3.WAV",
+      "duration_s": 10.81,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who would have thought back then that an unsavory character such as thyself could be my salvation? Thank thee for getting that book for me.",
+      "annotated_text": "Who would have thought back then that an unsavory character such as thyself could be my salvation? [pause 0.80s] Thank thee for getting that book for me.",
+      "word_count": 25,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "salvation?",
+          "before_word": "Thank",
+          "start": 7.7,
+          "end": 8.5,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.84
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.04
+        },
+        {
+          "text": "thought",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.54
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.96
+        },
+        {
+          "text": "then",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.46
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.66
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 2.72,
+          "end": 2.9
+        },
+        {
+          "text": "unsavory",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.82
+        },
+        {
+          "text": "character",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.36
+        },
+        {
+          "text": "such",
+          "type": "word",
+          "start": 4.46,
+          "end": 4.66
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 4.74,
+          "end": 4.86
+        },
+        {
+          "text": "thyself",
+          "type": "word",
+          "start": 5.02,
+          "end": 5.76
+        },
+        {
+          "text": "could",
+          "type": "word",
+          "start": 6.14,
+          "end": 6.3
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 6.34,
+          "end": 6.5
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 6.6,
+          "end": 6.86
+        },
+        {
+          "text": "salvation?",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.7
+        },
+        {
+          "text": "Thank",
+          "type": "word",
+          "start": 8.5,
+          "end": 8.76
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 8.82,
+          "end": 8.96
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 9.02,
+          "end": 9.14
+        },
+        {
+          "text": "getting",
+          "type": "word",
+          "start": 9.24,
+          "end": 9.5
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 9.56,
+          "end": 9.72
+        },
+        {
+          "text": "book",
+          "type": "word",
+          "start": 9.82,
+          "end": 10.0
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 10.06,
+          "end": 10.24
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 10.3,
+          "end": 10.46
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:47+00:00"
+    },
+    "MURBUR": {
+      "filename": "MURBUR.WAV",
+      "source_audio": "ref/murus/MURBUR.WAV",
+      "duration_s": 15.161,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Acolyte, thou has saved me from eternal unrest, but I need thee to help my friends from life as well. I've prepared their final resting places for them, but I need thee to place their bodies in their graves.",
+      "annotated_text": "Acolyte, [pause 0.50s] thou has saved me from eternal unrest, [pause 0.54s] but I need thee to help my friends from life as well. [pause 0.88s] I've prepared their final resting places for them, [pause 0.56s] but I need thee to place their bodies in their graves.",
+      "word_count": 39,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Acolyte,",
+          "before_word": "thou",
+          "start": 0.84,
+          "end": 1.34,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "unrest,",
+          "before_word": "but",
+          "start": 3.98,
+          "end": 4.52,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "well.",
+          "before_word": "I've",
+          "start": 7.42,
+          "end": 8.3,
+          "duration_s": 0.88,
+          "severity": "long"
+        },
+        {
+          "after_word": "them,",
+          "before_word": "but",
+          "start": 11.2,
+          "end": 11.76,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Acolyte,",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.84
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.48
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.72
+        },
+        {
+          "text": "saved",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.14
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.3
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.5
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 2.58,
+          "end": 3.24
+        },
+        {
+          "text": "unrest,",
+          "type": "word",
+          "start": 3.32,
+          "end": 3.98
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 4.52,
+          "end": 4.62
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 4.7,
+          "end": 4.76
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 4.84,
+          "end": 5.04
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 5.08,
+          "end": 5.22
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.26,
+          "end": 5.36
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 5.44,
+          "end": 5.66
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 5.7,
+          "end": 5.88
+        },
+        {
+          "text": "friends",
+          "type": "word",
+          "start": 5.98,
+          "end": 6.24
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 6.28,
+          "end": 6.44
+        },
+        {
+          "text": "life",
+          "type": "word",
+          "start": 6.56,
+          "end": 6.84
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 6.9,
+          "end": 7.06
+        },
+        {
+          "text": "well.",
+          "type": "word",
+          "start": 7.14,
+          "end": 7.42
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 8.3,
+          "end": 8.44
+        },
+        {
+          "text": "prepared",
+          "type": "word",
+          "start": 8.48,
+          "end": 8.98
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 9.04,
+          "end": 9.2
+        },
+        {
+          "text": "final",
+          "type": "word",
+          "start": 9.36,
+          "end": 9.7
+        },
+        {
+          "text": "resting",
+          "type": "word",
+          "start": 9.78,
+          "end": 10.18
+        },
+        {
+          "text": "places",
+          "type": "word",
+          "start": 10.26,
+          "end": 10.68
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 10.76,
+          "end": 10.92
+        },
+        {
+          "text": "them,",
+          "type": "word",
+          "start": 11.0,
+          "end": 11.2
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 11.76,
+          "end": 11.86
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 11.96,
+          "end": 12.0
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 12.08,
+          "end": 12.36
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 12.44,
+          "end": 12.64
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 12.72,
+          "end": 12.82
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 12.88,
+          "end": 13.14
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 13.18,
+          "end": 13.32
+        },
+        {
+          "text": "bodies",
+          "type": "word",
+          "start": 13.4,
+          "end": 13.76
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 13.8,
+          "end": 13.88
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 13.92,
+          "end": 14.08
+        },
+        {
+          "text": "graves.",
+          "type": "word",
+          "start": 14.16,
+          "end": 14.74
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:49+00:00"
+    },
+    "MURCAND1": {
+      "filename": "MURCAND1.WAV",
+      "source_audio": "ref/murus/MURCAND1.WAV",
+      "duration_s": 18.917,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I need to find a candle I used when I was still alive. The last time I remember using a candle is the night of my death. I was in the work yard where the well is. My personal possessions were hidden, but I think the candle is back there still.",
+      "annotated_text": "I need to find a candle I used when I was still alive. [pause 0.72s] The last time I remember using a candle is the night of my death. [pause 0.86s] I was in the work yard where the well is. [pause 0.80s] My personal possessions were hidden, but I think the candle is back there still.",
+      "word_count": 51,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "alive.",
+          "before_word": "The",
+          "start": 3.84,
+          "end": 4.56,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "death.",
+          "before_word": "I",
+          "start": 8.88,
+          "end": 9.74,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "is.",
+          "before_word": "My",
+          "start": 12.32,
+          "end": 13.12,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.24
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.7
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.98
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.12
+        },
+        {
+          "text": "candle",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.58
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "text": "used",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.36
+        },
+        {
+          "text": "when",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.58
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.72
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.86
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 2.96,
+          "end": 3.16
+        },
+        {
+          "text": "alive.",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.84
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 4.56,
+          "end": 4.64
+        },
+        {
+          "text": "last",
+          "type": "word",
+          "start": 4.74,
+          "end": 5.0
+        },
+        {
+          "text": "time",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.26
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 5.34,
+          "end": 5.4
+        },
+        {
+          "text": "remember",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.9
+        },
+        {
+          "text": "using",
+          "type": "word",
+          "start": 6.08,
+          "end": 6.36
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 6.42,
+          "end": 6.5
+        },
+        {
+          "text": "candle",
+          "type": "word",
+          "start": 6.58,
+          "end": 6.96
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 7.1,
+          "end": 7.36
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.7,
+          "end": 7.8
+        },
+        {
+          "text": "night",
+          "type": "word",
+          "start": 7.88,
+          "end": 8.08
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 8.119,
+          "end": 8.22
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 8.28,
+          "end": 8.44
+        },
+        {
+          "text": "death.",
+          "type": "word",
+          "start": 8.54,
+          "end": 8.88
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 9.74,
+          "end": 9.78
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 9.84,
+          "end": 9.98
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 10.04,
+          "end": 10.14
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 10.18,
+          "end": 10.32
+        },
+        {
+          "text": "work",
+          "type": "word",
+          "start": 10.4,
+          "end": 10.64
+        },
+        {
+          "text": "yard",
+          "type": "word",
+          "start": 10.7,
+          "end": 11.02
+        },
+        {
+          "text": "where",
+          "type": "word",
+          "start": 11.38,
+          "end": 11.54
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 11.58,
+          "end": 11.68
+        },
+        {
+          "text": "well",
+          "type": "word",
+          "start": 11.76,
+          "end": 11.94
+        },
+        {
+          "text": "is.",
+          "type": "word",
+          "start": 12.04,
+          "end": 12.32
+        },
+        {
+          "text": "My",
+          "type": "word",
+          "start": 13.12,
+          "end": 13.3
+        },
+        {
+          "text": "personal",
+          "type": "word",
+          "start": 13.38,
+          "end": 13.76
+        },
+        {
+          "text": "possessions",
+          "type": "word",
+          "start": 13.84,
+          "end": 14.4
+        },
+        {
+          "text": "were",
+          "type": "word",
+          "start": 14.46,
+          "end": 14.64
+        },
+        {
+          "text": "hidden,",
+          "type": "word",
+          "start": 14.72,
+          "end": 15.1
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 15.24,
+          "end": 15.54
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 15.9,
+          "end": 15.98
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 16.239,
+          "end": 16.5
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 16.54,
+          "end": 16.66
+        },
+        {
+          "text": "candle",
+          "type": "word",
+          "start": 16.76,
+          "end": 17.14
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 17.18,
+          "end": 17.32
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 17.4,
+          "end": 17.62
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 17.68,
+          "end": 17.9
+        },
+        {
+          "text": "still.",
+          "type": "word",
+          "start": 18.06,
+          "end": 18.42
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:50+00:00"
+    },
+    "MURCAND2": {
+      "filename": "MURCAND2.WAV",
+      "source_audio": "ref/murus/MURCAND2.WAV",
+      "duration_s": 4.81,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Please, go get my candle. It's somewhere near the well.",
+      "annotated_text": "Please, [pause 0.44s] go get my candle. [pause 0.72s] It's somewhere near the well.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Please,",
+          "before_word": "go",
+          "start": 0.62,
+          "end": 1.06,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "candle.",
+          "before_word": "It's",
+          "start": 2.08,
+          "end": 2.8,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Please,",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.62
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "candle.",
+          "type": "word",
+          "start": 1.7,
+          "end": 2.08
+        },
+        {
+          "text": "It's",
+          "type": "word",
+          "start": 2.8,
+          "end": 2.98
+        },
+        {
+          "text": "somewhere",
+          "type": "word",
+          "start": 3.04,
+          "end": 3.4
+        },
+        {
+          "text": "near",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.64
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.7,
+          "end": 3.8
+        },
+        {
+          "text": "well.",
+          "type": "word",
+          "start": 3.9,
+          "end": 4.24
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:51+00:00"
+    },
+    "MURCAND3": {
+      "filename": "MURCAND3.WAV",
+      "source_audio": "ref/murus/MURCAND3.WAV",
+      "duration_s": 6.825,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Yes, that is the candle I was using to see the night I died. It will do for our needs.",
+      "annotated_text": "Yes, that is the candle I was using to see the night I died. [pause 0.66s] It will do for our needs.",
+      "word_count": 20,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "died.",
+          "before_word": "It",
+          "start": 4.18,
+          "end": 4.84,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Yes,",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.68
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.18
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.32
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.52
+        },
+        {
+          "text": "candle",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.92
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.06
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.24
+        },
+        {
+          "text": "using",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.56
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.74
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "night",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.54
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.64,
+          "end": 3.72
+        },
+        {
+          "text": "died.",
+          "type": "word",
+          "start": 3.76,
+          "end": 4.18
+        },
+        {
+          "text": "It",
+          "type": "word",
+          "start": 4.84,
+          "end": 4.92
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 4.98,
+          "end": 5.1
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 5.16,
+          "end": 5.32
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 5.4,
+          "end": 5.56
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 5.64,
+          "end": 5.8
+        },
+        {
+          "text": "needs.",
+          "type": "word",
+          "start": 5.88,
+          "end": 6.36
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:52+00:00"
+    },
+    "MURDEAL": {
+      "filename": "MURDEAL.WAV",
+      "source_audio": "ref/murus/MURDEAL.WAV",
+      "duration_s": 19.192,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Aha, our newest acolyte. Thou seems to have gotten thyself into some trouble, hmm? And from the looks of thee, I'd say thou art used to trouble. Well, I can help thee escape this desolate place if thou wilt help me with something.",
+      "annotated_text": "Aha, our newest acolyte. [pause 0.74s] Thou seems to have gotten thyself into some trouble, hmm? [pause 0.80s] And from the looks of thee, I'd say thou art used to trouble. [pause 0.82s] Well, I can help thee escape this desolate place [pause 0.62s] if thou wilt help me with something.",
+      "word_count": 43,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "acolyte.",
+          "before_word": "Thou",
+          "start": 2.7,
+          "end": 3.44,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "hmm?",
+          "before_word": "And",
+          "start": 6.64,
+          "end": 7.44,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "trouble.",
+          "before_word": "Well,",
+          "start": 11.32,
+          "end": 12.14,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "place",
+          "before_word": "if",
+          "start": 15.82,
+          "end": 16.44,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Aha,",
+          "type": "word",
+          "start": 0.42,
+          "end": 1.08
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.46
+        },
+        {
+          "text": "newest",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.94
+        },
+        {
+          "text": "acolyte.",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.7
+        },
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.66
+        },
+        {
+          "text": "seems",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.16
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 4.2,
+          "end": 4.28
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 4.32,
+          "end": 4.46
+        },
+        {
+          "text": "gotten",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.76
+        },
+        {
+          "text": "thyself",
+          "type": "word",
+          "start": 4.8,
+          "end": 5.32
+        },
+        {
+          "text": "into",
+          "type": "word",
+          "start": 5.36,
+          "end": 5.56
+        },
+        {
+          "text": "some",
+          "type": "word",
+          "start": 5.6,
+          "end": 5.78
+        },
+        {
+          "text": "trouble,",
+          "type": "word",
+          "start": 5.86,
+          "end": 6.22
+        },
+        {
+          "text": "hmm?",
+          "type": "word",
+          "start": 6.34,
+          "end": 6.64
+        },
+        {
+          "text": "And",
+          "type": "word",
+          "start": 7.44,
+          "end": 7.76
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 7.94,
+          "end": 8.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.16,
+          "end": 8.24
+        },
+        {
+          "text": "looks",
+          "type": "word",
+          "start": 8.28,
+          "end": 8.56
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 8.64,
+          "end": 8.74
+        },
+        {
+          "text": "thee,",
+          "type": "word",
+          "start": 8.82,
+          "end": 9.02
+        },
+        {
+          "text": "I'd",
+          "type": "word",
+          "start": 9.26,
+          "end": 9.52
+        },
+        {
+          "text": "say",
+          "type": "word",
+          "start": 9.62,
+          "end": 9.84
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 9.92,
+          "end": 10.08
+        },
+        {
+          "text": "art",
+          "type": "word",
+          "start": 10.14,
+          "end": 10.34
+        },
+        {
+          "text": "used",
+          "type": "word",
+          "start": 10.46,
+          "end": 10.68
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 10.74,
+          "end": 10.82
+        },
+        {
+          "text": "trouble.",
+          "type": "word",
+          "start": 10.88,
+          "end": 11.32
+        },
+        {
+          "text": "Well,",
+          "type": "word",
+          "start": 12.14,
+          "end": 12.46
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 12.8,
+          "end": 12.86
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 12.92,
+          "end": 13.08
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 13.14,
+          "end": 13.44
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 13.52,
+          "end": 13.66
+        },
+        {
+          "text": "escape",
+          "type": "word",
+          "start": 13.72,
+          "end": 14.34
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 14.42,
+          "end": 14.62
+        },
+        {
+          "text": "desolate",
+          "type": "word",
+          "start": 14.78,
+          "end": 15.3
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 15.4,
+          "end": 15.82
+        },
+        {
+          "text": "if",
+          "type": "word",
+          "start": 16.44,
+          "end": 16.56
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 16.68,
+          "end": 16.82
+        },
+        {
+          "text": "wilt",
+          "type": "word",
+          "start": 16.86,
+          "end": 17.02
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 17.06,
+          "end": 17.36
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 17.46,
+          "end": 17.62
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 17.7,
+          "end": 17.88
+        },
+        {
+          "text": "something.",
+          "type": "word",
+          "start": 17.96,
+          "end": 18.42
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:53+00:00"
+    },
+    "MURFIN": {
+      "filename": "MURFIN.WAV",
+      "source_audio": "ref/murus/MURFIN.WAV",
+      "duration_s": 26.613,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Thou hast been a great help to me, friend, and I owe thee great thanks. I wish I could give thee the key to the cloister gate, but that is long lost. Take this key instead. It opens the armory in the attic. There is something up there that a crafty person like thee will find useful. I go now to my rest. Once again, I thank thee.",
+      "annotated_text": "Thou hast been a great help to me, friend, [pause 0.44s] and I owe thee great thanks. [pause 0.76s] I wish I could give thee the key to the cloister gate, but [pause 0.42s] that is long lost. [pause 0.70s] Take this key instead. [pause 0.70s] It opens the armory in the attic. [pause 0.76s] There is something up there that a crafty person like thee will find useful. [pause 0.94s] I go now to my rest. [pause 0.66s] Once again, [pause 0.46s] I thank thee.",
+      "word_count": 68,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "friend,",
+          "before_word": "and",
+          "start": 2.66,
+          "end": 3.1,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thanks.",
+          "before_word": "I",
+          "start": 5.0,
+          "end": 5.76,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "but",
+          "before_word": "that",
+          "start": 9.0,
+          "end": 9.42,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lost.",
+          "before_word": "Take",
+          "start": 10.82,
+          "end": 11.52,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "instead.",
+          "before_word": "It",
+          "start": 13.22,
+          "end": 13.92,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "attic.",
+          "before_word": "There",
+          "start": 15.96,
+          "end": 16.72,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "useful.",
+          "before_word": "I",
+          "start": 21.32,
+          "end": 22.26,
+          "duration_s": 0.94,
+          "severity": "long"
+        },
+        {
+          "after_word": "rest.",
+          "before_word": "Once",
+          "start": 23.92,
+          "end": 24.58,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "again,",
+          "before_word": "I",
+          "start": 25.18,
+          "end": 25.64,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.38
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.68
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.04
+        },
+        {
+          "text": "great",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.56
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.86
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.92,
+          "end": 1.98
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.14
+        },
+        {
+          "text": "friend,",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.66
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.2
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.4
+        },
+        {
+          "text": "owe",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.78
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 3.84,
+          "end": 3.96
+        },
+        {
+          "text": "great",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.4
+        },
+        {
+          "text": "thanks.",
+          "type": "word",
+          "start": 4.5,
+          "end": 5.0
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 5.76,
+          "end": 5.82
+        },
+        {
+          "text": "wish",
+          "type": "word",
+          "start": 5.88,
+          "end": 6.04
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 6.14,
+          "end": 6.2
+        },
+        {
+          "text": "could",
+          "type": "word",
+          "start": 6.24,
+          "end": 6.38
+        },
+        {
+          "text": "give",
+          "type": "word",
+          "start": 6.56,
+          "end": 6.72
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 6.76,
+          "end": 6.88
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.02
+        },
+        {
+          "text": "key",
+          "type": "word",
+          "start": 7.1,
+          "end": 7.24
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 7.3,
+          "end": 7.38
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.44,
+          "end": 7.52
+        },
+        {
+          "text": "cloister",
+          "type": "word",
+          "start": 7.6,
+          "end": 8.06
+        },
+        {
+          "text": "gate,",
+          "type": "word",
+          "start": 8.18,
+          "end": 8.5
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 8.72,
+          "end": 9.0
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 9.42,
+          "end": 9.56
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 9.64,
+          "end": 9.72
+        },
+        {
+          "text": "long",
+          "type": "word",
+          "start": 9.9,
+          "end": 10.18
+        },
+        {
+          "text": "lost.",
+          "type": "word",
+          "start": 10.34,
+          "end": 10.82
+        },
+        {
+          "text": "Take",
+          "type": "word",
+          "start": 11.52,
+          "end": 11.8
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 11.88,
+          "end": 12.1
+        },
+        {
+          "text": "key",
+          "type": "word",
+          "start": 12.2,
+          "end": 12.36
+        },
+        {
+          "text": "instead.",
+          "type": "word",
+          "start": 12.42,
+          "end": 13.22
+        },
+        {
+          "text": "It",
+          "type": "word",
+          "start": 13.92,
+          "end": 14.06
+        },
+        {
+          "text": "opens",
+          "type": "word",
+          "start": 14.18,
+          "end": 14.5
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 14.56,
+          "end": 14.7
+        },
+        {
+          "text": "armory",
+          "type": "word",
+          "start": 14.82,
+          "end": 15.22
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 15.28,
+          "end": 15.34
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 15.38,
+          "end": 15.46
+        },
+        {
+          "text": "attic.",
+          "type": "word",
+          "start": 15.58,
+          "end": 15.96
+        },
+        {
+          "text": "There",
+          "type": "word",
+          "start": 16.72,
+          "end": 16.86
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 16.9,
+          "end": 17.04
+        },
+        {
+          "text": "something",
+          "type": "word",
+          "start": 17.12,
+          "end": 17.54
+        },
+        {
+          "text": "up",
+          "type": "word",
+          "start": 17.64,
+          "end": 17.8
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 17.88,
+          "end": 18.1
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 18.18,
+          "end": 18.3
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 18.36,
+          "end": 18.4
+        },
+        {
+          "text": "crafty",
+          "type": "word",
+          "start": 18.58,
+          "end": 18.98
+        },
+        {
+          "text": "person",
+          "type": "word",
+          "start": 19.12,
+          "end": 19.5
+        },
+        {
+          "text": "like",
+          "type": "word",
+          "start": 19.58,
+          "end": 19.76
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 19.94,
+          "end": 20.16
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 20.24,
+          "end": 20.42
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 20.52,
+          "end": 20.74
+        },
+        {
+          "text": "useful.",
+          "type": "word",
+          "start": 20.84,
+          "end": 21.32
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 22.26,
+          "end": 22.32
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 22.42,
+          "end": 22.62
+        },
+        {
+          "text": "now",
+          "type": "word",
+          "start": 22.7,
+          "end": 22.92
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 23.0,
+          "end": 23.1
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 23.16,
+          "end": 23.36
+        },
+        {
+          "text": "rest.",
+          "type": "word",
+          "start": 23.46,
+          "end": 23.92
+        },
+        {
+          "text": "Once",
+          "type": "word",
+          "start": 24.58,
+          "end": 24.74
+        },
+        {
+          "text": "again,",
+          "type": "word",
+          "start": 24.82,
+          "end": 25.18
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 25.64,
+          "end": 25.7
+        },
+        {
+          "text": "thank",
+          "type": "word",
+          "start": 25.78,
+          "end": 26.04
+        },
+        {
+          "text": "thee.",
+          "type": "word",
+          "start": 26.08,
+          "end": 26.28
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:55+00:00"
+    },
+    "MURGRAV": {
+      "filename": "MURGRAV.WAV",
+      "source_audio": "ref/murus/MURGRAV.WAV",
+      "duration_s": 9.024,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I see that thou hast all of the items we need to perform the ritual of consecration. Meet me at my grave in the cemetery.",
+      "annotated_text": "I see that thou hast all of the items we need to perform the ritual of consecration. [pause 0.76s] Meet me at my grave in the cemetery.",
+      "word_count": 25,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "consecration.",
+          "before_word": "Meet",
+          "start": 5.76,
+          "end": 6.52,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.5
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.88
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.38
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.76
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 1.86,
+          "end": 1.98
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.26
+        },
+        {
+          "text": "items",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.74
+        },
+        {
+          "text": "we",
+          "type": "word",
+          "start": 2.82,
+          "end": 2.92
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.32
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.52,
+          "end": 3.58
+        },
+        {
+          "text": "perform",
+          "type": "word",
+          "start": 3.64,
+          "end": 4.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.14,
+          "end": 4.24
+        },
+        {
+          "text": "ritual",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.64
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 4.72,
+          "end": 4.84
+        },
+        {
+          "text": "consecration.",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.76
+        },
+        {
+          "text": "Meet",
+          "type": "word",
+          "start": 6.52,
+          "end": 6.68
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 6.74,
+          "end": 6.82
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 6.86,
+          "end": 6.96
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 7.02,
+          "end": 7.18
+        },
+        {
+          "text": "grave",
+          "type": "word",
+          "start": 7.28,
+          "end": 7.64
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 7.68,
+          "end": 7.76
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.8,
+          "end": 7.9
+        },
+        {
+          "text": "cemetery.",
+          "type": "word",
+          "start": 7.98,
+          "end": 8.62
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:56+00:00"
+    },
+    "MURHAU1": {
+      "filename": "MURHAU1.WAV",
+      "source_audio": "ref/murus/MURHAU1.WAV",
+      "duration_s": 9.527,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Now, I must ask thee for one last thing. These haunts who inhabit the bodies of my brethren, they must all be killed.",
+      "annotated_text": "Now, I must ask thee for one last thing. [pause 0.76s] These haunts who inhabit the bodies of my brethren, [pause 0.72s] they must all be killed.",
+      "word_count": 23,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "thing.",
+          "before_word": "These",
+          "start": 3.32,
+          "end": 4.08,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "brethren,",
+          "before_word": "they",
+          "start": 7.06,
+          "end": 7.78,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Now,",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.62
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.88,
+          "end": 0.94
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.22
+        },
+        {
+          "text": "ask",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.68
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.92
+        },
+        {
+          "text": "one",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.32
+        },
+        {
+          "text": "last",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.68
+        },
+        {
+          "text": "thing.",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.32
+        },
+        {
+          "text": "These",
+          "type": "word",
+          "start": 4.08,
+          "end": 4.28
+        },
+        {
+          "text": "haunts",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.74
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 4.88,
+          "end": 4.98
+        },
+        {
+          "text": "inhabit",
+          "type": "word",
+          "start": 5.02,
+          "end": 5.5
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.54,
+          "end": 5.64
+        },
+        {
+          "text": "bodies",
+          "type": "word",
+          "start": 5.78,
+          "end": 6.16
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 6.22,
+          "end": 6.3
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 6.36,
+          "end": 6.52
+        },
+        {
+          "text": "brethren,",
+          "type": "word",
+          "start": 6.58,
+          "end": 7.06
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 7.78,
+          "end": 8.0
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.26
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 8.34,
+          "end": 8.48
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 8.54,
+          "end": 8.66
+        },
+        {
+          "text": "killed.",
+          "type": "word",
+          "start": 8.74,
+          "end": 9.12
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:58+00:00"
+    },
+    "MURHAU2": {
+      "filename": "MURHAU2.WAV",
+      "source_audio": "ref/murus/MURHAU2.WAV",
+      "duration_s": 4.489,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Kill all of the Hammerhunts and return here for thy reward.",
+      "annotated_text": "Kill all of the Hammerhunts and return here for thy reward.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Kill",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.44
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.7
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.86
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.0
+        },
+        {
+          "text": "Hammerhunts",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.72
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.0
+        },
+        {
+          "text": "return",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.52
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.9
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.12
+        },
+        {
+          "text": "thy",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.36
+        },
+        {
+          "text": "reward.",
+          "type": "word",
+          "start": 3.42,
+          "end": 3.98
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:58+00:00"
+    },
+    "MURINT": {
+      "filename": "MURINT.WAV",
+      "source_audio": "ref/murus/MURINT.WAV",
+      "duration_s": 22.124,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Welcome to the majestic and splendid Hammer Cathedral. How pleasing to welcome new initiates into our fold. I am Brother Murus, and I will be thy spiritual guide. I see that thou art tired from your journey, so I'll leave thee be. But if thou needst my help, I can be found down in the cloister.",
+      "annotated_text": "Welcome to the majestic and splendid Hammer Cathedral. [pause 0.62s] How pleasing to welcome new initiates into our fold. [pause 0.74s] I am Brother Murus, and I will be thy spiritual guide. [pause 0.72s] I see that thou art tired from your journey, so I'll leave thee be. [pause 0.60s] But if thou needst my help, I can be found down in the cloister.",
+      "word_count": 56,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Cathedral.",
+          "before_word": "How",
+          "start": 3.68,
+          "end": 4.3,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "fold.",
+          "before_word": "I",
+          "start": 7.9,
+          "end": 8.64,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "guide.",
+          "before_word": "I",
+          "start": 12.38,
+          "end": 13.1,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "be.",
+          "before_word": "But",
+          "start": 16.94,
+          "end": 17.54,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Welcome",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.78
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.84,
+          "end": 0.92
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.02
+        },
+        {
+          "text": "majestic",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.68
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.84
+        },
+        {
+          "text": "splendid",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.52
+        },
+        {
+          "text": "Hammer",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.9
+        },
+        {
+          "text": "Cathedral.",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.68
+        },
+        {
+          "text": "How",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.48
+        },
+        {
+          "text": "pleasing",
+          "type": "word",
+          "start": 4.64,
+          "end": 5.24
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.32,
+          "end": 5.42
+        },
+        {
+          "text": "welcome",
+          "type": "word",
+          "start": 5.5,
+          "end": 5.86
+        },
+        {
+          "text": "new",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.1
+        },
+        {
+          "text": "initiates",
+          "type": "word",
+          "start": 6.16,
+          "end": 6.76
+        },
+        {
+          "text": "into",
+          "type": "word",
+          "start": 6.84,
+          "end": 7.08
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 7.12,
+          "end": 7.32
+        },
+        {
+          "text": "fold.",
+          "type": "word",
+          "start": 7.44,
+          "end": 7.9
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 8.64,
+          "end": 8.68
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 8.76,
+          "end": 8.86
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 8.92,
+          "end": 9.18
+        },
+        {
+          "text": "Murus,",
+          "type": "word",
+          "start": 9.28,
+          "end": 9.76
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 10.1,
+          "end": 10.22
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 10.34,
+          "end": 10.38
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 10.42,
+          "end": 10.6
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 10.68,
+          "end": 10.82
+        },
+        {
+          "text": "thy",
+          "type": "word",
+          "start": 10.9,
+          "end": 11.14
+        },
+        {
+          "text": "spiritual",
+          "type": "word",
+          "start": 11.24,
+          "end": 11.8
+        },
+        {
+          "text": "guide.",
+          "type": "word",
+          "start": 11.92,
+          "end": 12.38
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 13.1,
+          "end": 13.22
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 13.38,
+          "end": 13.52
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 13.58,
+          "end": 13.72
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 13.76,
+          "end": 13.94
+        },
+        {
+          "text": "art",
+          "type": "word",
+          "start": 13.98,
+          "end": 14.14
+        },
+        {
+          "text": "tired",
+          "type": "word",
+          "start": 14.22,
+          "end": 14.54
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 14.6,
+          "end": 14.74
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 14.8,
+          "end": 14.92
+        },
+        {
+          "text": "journey,",
+          "type": "word",
+          "start": 15.0,
+          "end": 15.32
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 15.54,
+          "end": 15.76
+        },
+        {
+          "text": "I'll",
+          "type": "word",
+          "start": 16.02,
+          "end": 16.14
+        },
+        {
+          "text": "leave",
+          "type": "word",
+          "start": 16.2,
+          "end": 16.42
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 16.46,
+          "end": 16.58
+        },
+        {
+          "text": "be.",
+          "type": "word",
+          "start": 16.68,
+          "end": 16.94
+        },
+        {
+          "text": "But",
+          "type": "word",
+          "start": 17.54,
+          "end": 17.8
+        },
+        {
+          "text": "if",
+          "type": "word",
+          "start": 18.1,
+          "end": 18.2
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 18.24,
+          "end": 18.42
+        },
+        {
+          "text": "needst",
+          "type": "word",
+          "start": 18.5,
+          "end": 18.88
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 18.94,
+          "end": 19.1
+        },
+        {
+          "text": "help,",
+          "type": "word",
+          "start": 19.18,
+          "end": 19.52
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 19.74,
+          "end": 19.8
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 19.84,
+          "end": 19.96
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 20.02,
+          "end": 20.14
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 20.24,
+          "end": 20.6
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 20.66,
+          "end": 20.86
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 20.9,
+          "end": 20.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 21.02,
+          "end": 21.1
+        },
+        {
+          "text": "cloister.",
+          "type": "word",
+          "start": 21.18,
+          "end": 21.76
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:00+00:00"
+    },
+    "MURMART": {
+      "filename": "MURMART.WAV",
+      "source_audio": "ref/murus/MURMART.WAV",
+      "duration_s": 4.81,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Please bury Brother Marcello. He died in the cathedral attic.",
+      "annotated_text": "Please bury Brother Marcello. [pause 0.68s] He died in the cathedral attic.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Marcello.",
+          "before_word": "He",
+          "start": 2.06,
+          "end": 2.74,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Please",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.42
+        },
+        {
+          "text": "bury",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.86
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.32
+        },
+        {
+          "text": "Marcello.",
+          "type": "word",
+          "start": 1.4,
+          "end": 2.06
+        },
+        {
+          "text": "He",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.88
+        },
+        {
+          "text": "died",
+          "type": "word",
+          "start": 2.92,
+          "end": 3.16
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 3.18,
+          "end": 3.28
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.38
+        },
+        {
+          "text": "cathedral",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.94
+        },
+        {
+          "text": "attic.",
+          "type": "word",
+          "start": 4.08,
+          "end": 4.46
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:01+00:00"
+    },
+    "MURREN": {
+      "filename": "MURREN.WAV",
+      "source_audio": "ref/murus/MURREN.WAV",
+      "duration_s": 22.994,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Acolyte, thou hast saved me from eternal unrest, but I need thee to help my friends from life as well. I have prepared their final resting places for them, but I need thee to place their bodies in their graves. The first is Brother Renault. He died in the cellar of the cathedral. Please go get his body and place it in his grave.",
+      "annotated_text": "Acolyte, [pause 0.56s] thou hast saved me from eternal unrest, [pause 0.64s] but I need thee to help my friends from life as well. [pause 0.90s] I have prepared their final resting places for them, [pause 0.46s] but I need thee to place their bodies in their graves. [pause 0.70s] The first is Brother Renault. [pause 0.80s] He died in the cellar of the cathedral. [pause 0.70s] Please go get his body and place it in his grave.",
+      "word_count": 64,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Acolyte,",
+          "before_word": "thou",
+          "start": 0.64,
+          "end": 1.2,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "unrest,",
+          "before_word": "but",
+          "start": 3.54,
+          "end": 4.18,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "well.",
+          "before_word": "I",
+          "start": 7.4,
+          "end": 8.3,
+          "duration_s": 0.9,
+          "severity": "long"
+        },
+        {
+          "after_word": "them,",
+          "before_word": "but",
+          "start": 10.72,
+          "end": 11.18,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "graves.",
+          "before_word": "The",
+          "start": 13.88,
+          "end": 14.58,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Renault.",
+          "before_word": "He",
+          "start": 15.96,
+          "end": 16.76,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "cathedral.",
+          "before_word": "Please",
+          "start": 18.8,
+          "end": 19.5,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Acolyte,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.64
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "text": "saved",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.94
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.1
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.3
+        },
+        {
+          "text": "eternal",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.94
+        },
+        {
+          "text": "unrest,",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.54
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 4.18,
+          "end": 4.28
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.42
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.72
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 4.8,
+          "end": 4.96
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.4
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.68
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 5.74,
+          "end": 5.88
+        },
+        {
+          "text": "friends",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.24
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 6.28,
+          "end": 6.44
+        },
+        {
+          "text": "life",
+          "type": "word",
+          "start": 6.52,
+          "end": 6.8
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 6.9,
+          "end": 7.04
+        },
+        {
+          "text": "well.",
+          "type": "word",
+          "start": 7.12,
+          "end": 7.4
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 8.3,
+          "end": 8.32
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 8.36,
+          "end": 8.42
+        },
+        {
+          "text": "prepared",
+          "type": "word",
+          "start": 8.48,
+          "end": 8.9
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 8.94,
+          "end": 9.1
+        },
+        {
+          "text": "final",
+          "type": "word",
+          "start": 9.2,
+          "end": 9.5
+        },
+        {
+          "text": "resting",
+          "type": "word",
+          "start": 9.56,
+          "end": 9.88
+        },
+        {
+          "text": "places",
+          "type": "word",
+          "start": 9.94,
+          "end": 10.3
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 10.34,
+          "end": 10.48
+        },
+        {
+          "text": "them,",
+          "type": "word",
+          "start": 10.54,
+          "end": 10.72
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 11.18,
+          "end": 11.28
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 11.36,
+          "end": 11.42
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 11.48,
+          "end": 11.72
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 11.78,
+          "end": 12.02
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 12.1,
+          "end": 12.2
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 12.26,
+          "end": 12.46
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 12.54,
+          "end": 12.66
+        },
+        {
+          "text": "bodies",
+          "type": "word",
+          "start": 12.72,
+          "end": 13.06
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 13.12,
+          "end": 13.18
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 13.2,
+          "end": 13.32
+        },
+        {
+          "text": "graves.",
+          "type": "word",
+          "start": 13.38,
+          "end": 13.88
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 14.58,
+          "end": 14.68
+        },
+        {
+          "text": "first",
+          "type": "word",
+          "start": 14.76,
+          "end": 14.98
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 15.04,
+          "end": 15.18
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 15.24,
+          "end": 15.48
+        },
+        {
+          "text": "Renault.",
+          "type": "word",
+          "start": 15.54,
+          "end": 15.96
+        },
+        {
+          "text": "He",
+          "type": "word",
+          "start": 16.76,
+          "end": 16.9
+        },
+        {
+          "text": "died",
+          "type": "word",
+          "start": 16.96,
+          "end": 17.2
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 17.24,
+          "end": 17.32
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 17.34,
+          "end": 17.44
+        },
+        {
+          "text": "cellar",
+          "type": "word",
+          "start": 17.54,
+          "end": 17.82
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 17.88,
+          "end": 17.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 18.02,
+          "end": 18.1
+        },
+        {
+          "text": "cathedral.",
+          "type": "word",
+          "start": 18.16,
+          "end": 18.8
+        },
+        {
+          "text": "Please",
+          "type": "word",
+          "start": 19.5,
+          "end": 19.72
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 19.78,
+          "end": 19.88
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 19.92,
+          "end": 20.02
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 20.06,
+          "end": 20.2
+        },
+        {
+          "text": "body",
+          "type": "word",
+          "start": 20.26,
+          "end": 20.58
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 20.7,
+          "end": 20.8
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 20.88,
+          "end": 21.12
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 21.16,
+          "end": 21.26
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 21.3,
+          "end": 21.36
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 21.4,
+          "end": 21.52
+        },
+        {
+          "text": "grave.",
+          "type": "word",
+          "start": 21.58,
+          "end": 21.92
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:04+00:00"
+    },
+    "MURREN1": {
+      "filename": "MURREN1.WAV",
+      "source_audio": "ref/murus/MURREN1.WAV",
+      "duration_s": 9.756,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The first is Brother Renault. He died in the cellar of the cathedral. Please go get his body and place it in his grave.",
+      "annotated_text": "The first is Brother Renault. [pause 0.94s] He died in the cellar of the cathedral. [pause 0.88s] Please [pause 0.44s] go get his body and place it in his grave.",
+      "word_count": 24,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Renault.",
+          "before_word": "He",
+          "start": 1.94,
+          "end": 2.88,
+          "duration_s": 0.94,
+          "severity": "long"
+        },
+        {
+          "after_word": "cathedral.",
+          "before_word": "Please",
+          "start": 5.18,
+          "end": 6.06,
+          "duration_s": 0.88,
+          "severity": "long"
+        },
+        {
+          "after_word": "Please",
+          "before_word": "go",
+          "start": 6.5,
+          "end": 6.94,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.2
+        },
+        {
+          "text": "first",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.7
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.94
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.32
+        },
+        {
+          "text": "Renault.",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.94
+        },
+        {
+          "text": "He",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.02
+        },
+        {
+          "text": "died",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.42
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.56
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.72
+        },
+        {
+          "text": "cellar",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.2
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 4.28,
+          "end": 4.36
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.4,
+          "end": 4.48
+        },
+        {
+          "text": "cathedral.",
+          "type": "word",
+          "start": 4.52,
+          "end": 5.18
+        },
+        {
+          "text": "Please",
+          "type": "word",
+          "start": 6.06,
+          "end": 6.5
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.06
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 7.12,
+          "end": 7.24
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 7.26,
+          "end": 7.42
+        },
+        {
+          "text": "body",
+          "type": "word",
+          "start": 7.5,
+          "end": 7.84
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 7.88,
+          "end": 8.039
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 8.1,
+          "end": 8.36
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 8.4,
+          "end": 8.5
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 8.56,
+          "end": 8.64
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 8.68,
+          "end": 8.8
+        },
+        {
+          "text": "grave.",
+          "type": "word",
+          "start": 8.88,
+          "end": 9.34
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:05+00:00"
+    },
+    "MURREN2": {
+      "filename": "MURREN2.WAV",
+      "source_audio": "ref/murus/MURREN2.WAV",
+      "duration_s": 4.764,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Please go get the body of Brother Renault and place it in his grave.",
+      "annotated_text": "Please go get the body of Brother Renault and place it in his grave.",
+      "word_count": 14,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Please",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.44
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.6
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.84
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "text": "body",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.46
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.66
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.14
+        },
+        {
+          "text": "Renault",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.72
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 2.88,
+          "end": 2.98
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.4
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.58
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.7
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 3.72,
+          "end": 3.88
+        },
+        {
+          "text": "grave.",
+          "type": "word",
+          "start": 3.94,
+          "end": 4.4
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:06+00:00"
+    },
+    "MURRIT1": {
+      "filename": "MURRIT1.WAV",
+      "source_audio": "ref/murus/MURRIT1.WAV",
+      "duration_s": 5.222,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Let us begin, my friend. Wave the rosary over my tombstone.",
+      "annotated_text": "Let us begin, my friend. [pause 0.66s] Wave the rosary over my tombstone.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "friend.",
+          "before_word": "Wave",
+          "start": 1.74,
+          "end": 2.4,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Let",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.34
+        },
+        {
+          "text": "us",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.52
+        },
+        {
+          "text": "begin,",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.98
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "text": "friend.",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.74
+        },
+        {
+          "text": "Wave",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.8
+        },
+        {
+          "text": "rosary",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.38
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 3.56,
+          "end": 3.78
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.0
+        },
+        {
+          "text": "tombstone.",
+          "type": "word",
+          "start": 4.059,
+          "end": 4.9
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:07+00:00"
+    },
+    "MURRIT2": {
+      "filename": "MURRIT2.WAV",
+      "source_audio": "ref/murus/MURRIT2.WAV",
+      "duration_s": 3.619,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Now, place the candle on my tombstone.",
+      "annotated_text": "Now, place the candle on my tombstone.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Now,",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.46
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.2
+        },
+        {
+          "text": "candle",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.72
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.3
+        },
+        {
+          "text": "tombstone.",
+          "type": "word",
+          "start": 2.36,
+          "end": 3.22
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:08+00:00"
+    },
+    "MURRIT3": {
+      "filename": "MURRIT3.WAV",
+      "source_audio": "ref/murus/MURRIT3.WAV",
+      "duration_s": 3.252,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Read the prayer of consecration.",
+      "annotated_text": "Read the prayer of consecration.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Read",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.68
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.0
+        },
+        {
+          "text": "prayer",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.46
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.68
+        },
+        {
+          "text": "consecration.",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.7
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:09+00:00"
+    },
+    "MURRIT4": {
+      "filename": "MURRIT4.WAV",
+      "source_audio": "ref/murus/MURRIT4.WAV",
+      "duration_s": 3.344,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Touch my tombstone with the holy symbol.",
+      "annotated_text": "Touch my tombstone with the holy symbol.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Touch",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.44
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.64
+        },
+        {
+          "text": "tombstone",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.4
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.6
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.76
+        },
+        {
+          "text": "holy",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.22
+        },
+        {
+          "text": "symbol.",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.76
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:09+00:00"
+    },
+    "MURRIT5": {
+      "filename": "MURRIT5.WAV",
+      "source_audio": "ref/murus/MURRIT5.WAV",
+      "duration_s": 7.146,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "At last, my prayers have been answered. My soul is finally free.",
+      "annotated_text": "At last, [pause 0.56s] my prayers have been answered. [pause 0.58s] My soul is finally free.",
+      "word_count": 12,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "last,",
+          "before_word": "my",
+          "start": 1.28,
+          "end": 1.84,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "answered.",
+          "before_word": "My",
+          "start": 3.76,
+          "end": 4.34,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "At",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.48
+        },
+        {
+          "text": "last,",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.28
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.84,
+          "end": 1.98
+        },
+        {
+          "text": "prayers",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.58
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 2.64,
+          "end": 2.76
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.04
+        },
+        {
+          "text": "answered.",
+          "type": "word",
+          "start": 3.18,
+          "end": 3.76
+        },
+        {
+          "text": "My",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.48
+        },
+        {
+          "text": "soul",
+          "type": "word",
+          "start": 4.7,
+          "end": 5.02
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.22
+        },
+        {
+          "text": "finally",
+          "type": "word",
+          "start": 5.46,
+          "end": 6.0
+        },
+        {
+          "text": "free.",
+          "type": "word",
+          "start": 6.18,
+          "end": 6.6
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:10+00:00"
+    },
+    "MURROS1": {
+      "filename": "MURROS1.WAV",
+      "source_audio": "ref/murus/MURROS1.WAV",
+      "duration_s": 27.758,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Since thou clearly camest here to collect things, thou can start by collecting some things for me. All brothers have rosary beads, so thou'lt need some too. Thou can borrow mine. I think I left them in my room. I remember that it was so nice to look out over the fountain in the garden. So be a good lad and bring me my rosary.",
+      "annotated_text": "Since thou clearly camest here to [pause 0.74s] collect [pause 0.40s] things, [pause 0.72s] thou can start by collecting some things for me. [pause 0.68s] All brothers have rosary beads, so thou'lt need some too. [pause 0.86s] Thou can borrow mine. [pause 0.78s] I think I left them in my room. [pause 0.96s] I remember that it was so nice to look out over the fountain in the garden. [pause 0.52s] So [pause 0.40s] be a good lad and bring me my rosary.",
+      "word_count": 65,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "to",
+          "before_word": "collect",
+          "start": 2.56,
+          "end": 3.3,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "collect",
+          "before_word": "things,",
+          "start": 3.9,
+          "end": 4.3,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "things,",
+          "before_word": "thou",
+          "start": 4.74,
+          "end": 5.46,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "All",
+          "start": 8.26,
+          "end": 8.94,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "too.",
+          "before_word": "Thou",
+          "start": 12.9,
+          "end": 13.76,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "mine.",
+          "before_word": "I",
+          "start": 15.48,
+          "end": 16.26,
+          "duration_s": 0.78,
+          "severity": "medium"
+        },
+        {
+          "after_word": "room.",
+          "before_word": "I",
+          "start": 18.28,
+          "end": 19.24,
+          "duration_s": 0.96,
+          "severity": "long"
+        },
+        {
+          "after_word": "garden.",
+          "before_word": "So",
+          "start": 23.7,
+          "end": 24.22,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "So",
+          "before_word": "be",
+          "start": 24.5,
+          "end": 24.9,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Since",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.48
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "text": "clearly",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.42
+        },
+        {
+          "text": "camest",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.98
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.24
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "text": "collect",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.9
+        },
+        {
+          "text": "things,",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.74
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.64
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 5.7,
+          "end": 5.86
+        },
+        {
+          "text": "start",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.22
+        },
+        {
+          "text": "by",
+          "type": "word",
+          "start": 6.28,
+          "end": 6.4
+        },
+        {
+          "text": "collecting",
+          "type": "word",
+          "start": 6.46,
+          "end": 7.0
+        },
+        {
+          "text": "some",
+          "type": "word",
+          "start": 7.08,
+          "end": 7.24
+        },
+        {
+          "text": "things",
+          "type": "word",
+          "start": 7.3,
+          "end": 7.6
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 7.66,
+          "end": 7.78
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 7.88,
+          "end": 8.26
+        },
+        {
+          "text": "All",
+          "type": "word",
+          "start": 8.94,
+          "end": 9.08
+        },
+        {
+          "text": "brothers",
+          "type": "word",
+          "start": 9.18,
+          "end": 9.58
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 9.62,
+          "end": 9.78
+        },
+        {
+          "text": "rosary",
+          "type": "word",
+          "start": 9.94,
+          "end": 10.38
+        },
+        {
+          "text": "beads,",
+          "type": "word",
+          "start": 10.48,
+          "end": 10.82
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 10.98,
+          "end": 11.24
+        },
+        {
+          "text": "thou'lt",
+          "type": "word",
+          "start": 11.5,
+          "end": 11.88
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 11.96,
+          "end": 12.16
+        },
+        {
+          "text": "some",
+          "type": "word",
+          "start": 12.22,
+          "end": 12.46
+        },
+        {
+          "text": "too.",
+          "type": "word",
+          "start": 12.54,
+          "end": 12.9
+        },
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 13.76,
+          "end": 14.0
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 14.06,
+          "end": 14.2
+        },
+        {
+          "text": "borrow",
+          "type": "word",
+          "start": 14.4,
+          "end": 14.78
+        },
+        {
+          "text": "mine.",
+          "type": "word",
+          "start": 14.9,
+          "end": 15.48
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 16.26,
+          "end": 16.3
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 16.44,
+          "end": 16.64
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 16.72,
+          "end": 16.8
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 16.88,
+          "end": 17.1
+        },
+        {
+          "text": "them",
+          "type": "word",
+          "start": 17.14,
+          "end": 17.3
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 17.36,
+          "end": 17.44
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 17.5,
+          "end": 17.7
+        },
+        {
+          "text": "room.",
+          "type": "word",
+          "start": 17.8,
+          "end": 18.28
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 19.24,
+          "end": 19.38
+        },
+        {
+          "text": "remember",
+          "type": "word",
+          "start": 19.44,
+          "end": 20.02
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 20.06,
+          "end": 20.18
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 20.24,
+          "end": 20.34
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 20.44,
+          "end": 20.6
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 20.72,
+          "end": 20.9
+        },
+        {
+          "text": "nice",
+          "type": "word",
+          "start": 21.08,
+          "end": 21.38
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 21.44,
+          "end": 21.56
+        },
+        {
+          "text": "look",
+          "type": "word",
+          "start": 21.6,
+          "end": 21.76
+        },
+        {
+          "text": "out",
+          "type": "word",
+          "start": 21.84,
+          "end": 22.0
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 22.06,
+          "end": 22.24
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 22.28,
+          "end": 22.4
+        },
+        {
+          "text": "fountain",
+          "type": "word",
+          "start": 22.5,
+          "end": 22.9
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 22.94,
+          "end": 23.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 23.08,
+          "end": 23.18
+        },
+        {
+          "text": "garden.",
+          "type": "word",
+          "start": 23.26,
+          "end": 23.7
+        },
+        {
+          "text": "So",
+          "type": "word",
+          "start": 24.22,
+          "end": 24.5
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 24.9,
+          "end": 24.98
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 25.04,
+          "end": 25.1
+        },
+        {
+          "text": "good",
+          "type": "word",
+          "start": 25.18,
+          "end": 25.38
+        },
+        {
+          "text": "lad",
+          "type": "word",
+          "start": 25.46,
+          "end": 25.72
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 25.76,
+          "end": 25.9
+        },
+        {
+          "text": "bring",
+          "type": "word",
+          "start": 26.12,
+          "end": 26.3
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 26.34,
+          "end": 26.46
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 26.52,
+          "end": 26.68
+        },
+        {
+          "text": "rosary.",
+          "type": "word",
+          "start": 26.76,
+          "end": 27.28
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:13+00:00"
+    },
+    "MURROS2": {
+      "filename": "MURROS2.WAV",
+      "source_audio": "ref/murus/MURROS2.WAV",
+      "duration_s": 10.947,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hast thou found my rosary beads yet, sneaky acolyte? They're not here. They must be someplace else in this beautiful, sacred compound.",
+      "annotated_text": "Hast thou found my rosary beads yet, sneaky acolyte? [pause 0.80s] They're not here. [pause 0.70s] They must be someplace else in this beautiful, sacred compound.",
+      "word_count": 22,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "acolyte?",
+          "before_word": "They're",
+          "start": 4.08,
+          "end": 4.88,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "here.",
+          "before_word": "They",
+          "start": 5.82,
+          "end": 6.52,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hast",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.36
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.68
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.12
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.38
+        },
+        {
+          "text": "rosary",
+          "type": "word",
+          "start": 1.54,
+          "end": 2.06
+        },
+        {
+          "text": "beads",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.42
+        },
+        {
+          "text": "yet,",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.7
+        },
+        {
+          "text": "sneaky",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.44
+        },
+        {
+          "text": "acolyte?",
+          "type": "word",
+          "start": 3.54,
+          "end": 4.08
+        },
+        {
+          "text": "They're",
+          "type": "word",
+          "start": 4.88,
+          "end": 5.08
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 5.12,
+          "end": 5.36
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.82
+        },
+        {
+          "text": "They",
+          "type": "word",
+          "start": 6.52,
+          "end": 6.62
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 6.68,
+          "end": 6.88
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 6.92,
+          "end": 7.04
+        },
+        {
+          "text": "someplace",
+          "type": "word",
+          "start": 7.1,
+          "end": 7.58
+        },
+        {
+          "text": "else",
+          "type": "word",
+          "start": 7.64,
+          "end": 7.86
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 7.92,
+          "end": 8.0
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.22
+        },
+        {
+          "text": "beautiful,",
+          "type": "word",
+          "start": 8.44,
+          "end": 8.92
+        },
+        {
+          "text": "sacred",
+          "type": "word",
+          "start": 9.16,
+          "end": 9.72
+        },
+        {
+          "text": "compound.",
+          "type": "word",
+          "start": 9.82,
+          "end": 10.54
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:14+00:00"
+    },
+    "MURROS3": {
+      "filename": "MURROS3.WAV",
+      "source_audio": "ref/murus/MURROS3.WAV",
+      "duration_s": 9.39,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Aha, what a wonderful looter thou art. Thou hast found my rosary. I have some other things for thee to do as well.",
+      "annotated_text": "Aha, what a wonderful looter thou art. [pause 0.56s] Thou hast found my rosary. [pause 0.76s] I have some other things for thee to do as well.",
+      "word_count": 23,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "art.",
+          "before_word": "Thou",
+          "start": 3.2,
+          "end": 3.76,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "rosary.",
+          "before_word": "I",
+          "start": 5.76,
+          "end": 6.52,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Aha,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.92
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.16
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.32
+        },
+        {
+          "text": "wonderful",
+          "type": "word",
+          "start": 1.5,
+          "end": 2.06
+        },
+        {
+          "text": "looter",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.56
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.8
+        },
+        {
+          "text": "art.",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.2
+        },
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 3.76,
+          "end": 3.98
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 4.059,
+          "end": 4.26
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.76
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 4.84,
+          "end": 5.02
+        },
+        {
+          "text": "rosary.",
+          "type": "word",
+          "start": 5.2,
+          "end": 5.76
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 6.52,
+          "end": 6.56
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 6.62,
+          "end": 6.76
+        },
+        {
+          "text": "some",
+          "type": "word",
+          "start": 6.82,
+          "end": 6.96
+        },
+        {
+          "text": "other",
+          "type": "word",
+          "start": 7.02,
+          "end": 7.2
+        },
+        {
+          "text": "things",
+          "type": "word",
+          "start": 7.26,
+          "end": 7.54
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 7.58,
+          "end": 7.68
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 7.72,
+          "end": 7.84
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 7.9,
+          "end": 8.0
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 8.06,
+          "end": 8.2
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 8.28,
+          "end": 8.4
+        },
+        {
+          "text": "well.",
+          "type": "word",
+          "start": 8.48,
+          "end": 8.76
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:16+00:00"
+    },
+    "MURSYM1": {
+      "filename": "MURSYM1.WAV",
+      "source_audio": "ref/murus/MURSYM1.WAV",
+      "duration_s": 19.971,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I needs for thou to get a holy symbol. This place is not as holy as it once was, I'm afraid, so thou might have a hard time finding one. Thou canst always make one for thyself in the Tanner Factory. We do it all the time and praise the Builder for his works.",
+      "annotated_text": "I needs for thou to get a holy symbol. [pause 0.80s] This place is not as holy as it once was, I'm afraid, [pause 0.60s] so thou might have a hard time finding one. [pause 0.98s] Thou canst always make one for thyself in the Tanner Factory. [pause 1.02s] We do it all the time and praise the Builder for his works.",
+      "word_count": 54,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "symbol.",
+          "before_word": "This",
+          "start": 2.72,
+          "end": 3.52,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "afraid,",
+          "before_word": "so",
+          "start": 6.94,
+          "end": 7.54,
+          "duration_s": 0.6,
+          "severity": "medium"
+        },
+        {
+          "after_word": "one.",
+          "before_word": "Thou",
+          "start": 10.1,
+          "end": 11.08,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "Factory.",
+          "before_word": "We",
+          "start": 14.52,
+          "end": 15.54,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.46
+        },
+        {
+          "text": "needs",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.92
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.06
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.6
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.76
+        },
+        {
+          "text": "holy",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.24
+        },
+        {
+          "text": "symbol.",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.72
+        },
+        {
+          "text": "This",
+          "type": "word",
+          "start": 3.52,
+          "end": 3.76
+        },
+        {
+          "text": "place",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.12
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 4.18,
+          "end": 4.32
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 4.4,
+          "end": 4.58
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 4.64,
+          "end": 4.74
+        },
+        {
+          "text": "holy",
+          "type": "word",
+          "start": 4.84,
+          "end": 5.18
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 5.24,
+          "end": 5.34
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 5.38,
+          "end": 5.5
+        },
+        {
+          "text": "once",
+          "type": "word",
+          "start": 5.6,
+          "end": 5.86
+        },
+        {
+          "text": "was,",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.22
+        },
+        {
+          "text": "I'm",
+          "type": "word",
+          "start": 6.3,
+          "end": 6.42
+        },
+        {
+          "text": "afraid,",
+          "type": "word",
+          "start": 6.48,
+          "end": 6.94
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 7.54,
+          "end": 7.76
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 7.96,
+          "end": 8.14
+        },
+        {
+          "text": "might",
+          "type": "word",
+          "start": 8.2,
+          "end": 8.36
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 8.4,
+          "end": 8.54
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 8.6,
+          "end": 8.64
+        },
+        {
+          "text": "hard",
+          "type": "word",
+          "start": 8.7,
+          "end": 8.96
+        },
+        {
+          "text": "time",
+          "type": "word",
+          "start": 9.02,
+          "end": 9.28
+        },
+        {
+          "text": "finding",
+          "type": "word",
+          "start": 9.42,
+          "end": 9.76
+        },
+        {
+          "text": "one.",
+          "type": "word",
+          "start": 9.84,
+          "end": 10.1
+        },
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 11.08,
+          "end": 11.22
+        },
+        {
+          "text": "canst",
+          "type": "word",
+          "start": 11.28,
+          "end": 11.54
+        },
+        {
+          "text": "always",
+          "type": "word",
+          "start": 11.62,
+          "end": 11.94
+        },
+        {
+          "text": "make",
+          "type": "word",
+          "start": 12.02,
+          "end": 12.22
+        },
+        {
+          "text": "one",
+          "type": "word",
+          "start": 12.28,
+          "end": 12.44
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 12.5,
+          "end": 12.62
+        },
+        {
+          "text": "thyself",
+          "type": "word",
+          "start": 12.7,
+          "end": 13.24
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 13.28,
+          "end": 13.34
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.38,
+          "end": 13.5
+        },
+        {
+          "text": "Tanner",
+          "type": "word",
+          "start": 13.58,
+          "end": 13.84
+        },
+        {
+          "text": "Factory.",
+          "type": "word",
+          "start": 13.98,
+          "end": 14.52
+        },
+        {
+          "text": "We",
+          "type": "word",
+          "start": 15.54,
+          "end": 15.62
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 15.66,
+          "end": 15.76
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 15.82,
+          "end": 16.0
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 16.12,
+          "end": 16.28
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 16.34,
+          "end": 16.44
+        },
+        {
+          "text": "time",
+          "type": "word",
+          "start": 16.64,
+          "end": 17.0
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 17.04,
+          "end": 17.18
+        },
+        {
+          "text": "praise",
+          "type": "word",
+          "start": 17.4,
+          "end": 17.86
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 17.92,
+          "end": 18.0
+        },
+        {
+          "text": "Builder",
+          "type": "word",
+          "start": 18.2,
+          "end": 18.58
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 18.7,
+          "end": 18.86
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 18.88,
+          "end": 19.06
+        },
+        {
+          "text": "works.",
+          "type": "word",
+          "start": 19.18,
+          "end": 19.64
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:17+00:00"
+    },
+    "MURSYM2": {
+      "filename": "MURSYM2.WAV",
+      "source_audio": "ref/murus/MURSYM2.WAV",
+      "duration_s": 11.039,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Aren't thou still poking around for a holy symbol? There might not be any to find any longer. Why dost thou not go to the factory and make one for thyself?",
+      "annotated_text": "Aren't thou still poking around for a holy symbol? [pause 0.74s] There might not be any to find any longer. [pause 0.82s] Why dost thou not go to the factory and make one for thyself?",
+      "word_count": 31,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "symbol?",
+          "before_word": "There",
+          "start": 3.18,
+          "end": 3.92,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "longer.",
+          "before_word": "Why",
+          "start": 6.28,
+          "end": 7.1,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Aren't",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.54
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.18
+        },
+        {
+          "text": "poking",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.64
+        },
+        {
+          "text": "around",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.1
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.28
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.38
+        },
+        {
+          "text": "holy",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.76
+        },
+        {
+          "text": "symbol?",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.18
+        },
+        {
+          "text": "There",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.04
+        },
+        {
+          "text": "might",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.3
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.58
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 4.68,
+          "end": 4.82
+        },
+        {
+          "text": "any",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.1
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.14,
+          "end": 5.26
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 5.34,
+          "end": 5.6
+        },
+        {
+          "text": "any",
+          "type": "word",
+          "start": 5.66,
+          "end": 5.84
+        },
+        {
+          "text": "longer.",
+          "type": "word",
+          "start": 5.92,
+          "end": 6.28
+        },
+        {
+          "text": "Why",
+          "type": "word",
+          "start": 7.1,
+          "end": 7.26
+        },
+        {
+          "text": "dost",
+          "type": "word",
+          "start": 7.3,
+          "end": 7.5
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 7.54,
+          "end": 7.66
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 7.78,
+          "end": 7.96
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 8.08,
+          "end": 8.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 8.26,
+          "end": 8.34
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.38,
+          "end": 8.46
+        },
+        {
+          "text": "factory",
+          "type": "word",
+          "start": 8.6,
+          "end": 9.12
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 9.22,
+          "end": 9.36
+        },
+        {
+          "text": "make",
+          "type": "word",
+          "start": 9.4,
+          "end": 9.58
+        },
+        {
+          "text": "one",
+          "type": "word",
+          "start": 9.64,
+          "end": 9.78
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 9.84,
+          "end": 9.96
+        },
+        {
+          "text": "thyself?",
+          "type": "word",
+          "start": 10.0,
+          "end": 10.68
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:19+00:00"
+    },
+    "MURSYM3": {
+      "filename": "MURSYM3.WAV",
+      "source_audio": "ref/murus/MURSYM3.WAV",
+      "duration_s": 5.13,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Excellent. With that holy symbol, thou art truly a novice of the order.",
+      "annotated_text": "Excellent. [pause 0.42s] With that holy symbol, thou art truly a novice of the order.",
+      "word_count": 13,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Excellent.",
+          "before_word": "With",
+          "start": 0.82,
+          "end": 1.24,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Excellent.",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.82
+        },
+        {
+          "text": "With",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.34
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.62
+        },
+        {
+          "text": "holy",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.96
+        },
+        {
+          "text": "symbol,",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.32
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "text": "art",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.76
+        },
+        {
+          "text": "truly",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.32
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.42
+        },
+        {
+          "text": "novice",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.96
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.18,
+          "end": 4.26
+        },
+        {
+          "text": "order.",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.7
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:20+00:00"
+    }
+  }
+}

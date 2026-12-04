@@ -1,0 +1,247 @@
+{
+  "voice": "Keeper2",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:49:41+00:00",
+  "items": {
+    "KE2M0101": {
+      "filename": "KE2M0101.WAV",
+      "source_audio": "ref/Keeper2/KE2M0101.WAV",
+      "duration_s": 1.863,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I see you there, lad.",
+      "annotated_text": "I see you there, lad.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.26
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.7
+        },
+        {
+          "text": "there,",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.94
+        },
+        {
+          "text": "lad.",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.38
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:39+00:00"
+    },
+    "KE2M0102": {
+      "filename": "KE2M0102.WAV",
+      "source_audio": "ref/Keeper2/KE2M0102.WAV",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Well done. I did not see you approach.",
+      "annotated_text": "Well done. [pause 0.58s] I did not see you approach.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "done.",
+          "before_word": "I",
+          "start": 0.8,
+          "end": 1.38,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Well",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "text": "done.",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.8
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.42
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.56
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.78
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 1.86,
+          "end": 1.98
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.08
+        },
+        {
+          "text": "approach.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.76
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:39+00:00"
+    },
+    "KE2M0103": {
+      "filename": "KE2M0103.WAV",
+      "source_audio": "ref/Keeper2/KE2M0103.WAV",
+      "duration_s": 1.291,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I could hear that.",
+      "annotated_text": "I could hear that.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.14
+        },
+        {
+          "text": "could",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.32
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.58
+        },
+        {
+          "text": "that.",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.92
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:40+00:00"
+    },
+    "KE2M0104": {
+      "filename": "KE2M0104.WAV",
+      "source_audio": "ref/Keeper2/KE2M0104.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Very good. I did not hear you traverse the room.",
+      "annotated_text": "Very good. [pause 0.74s] I did not hear you traverse the room.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "good.",
+          "before_word": "I",
+          "start": 0.7,
+          "end": 1.44,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Very",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.34
+        },
+        {
+          "text": "good.",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.7
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.5
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.66
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.02
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.18
+        },
+        {
+          "text": "traverse",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.62
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.66,
+          "end": 2.76
+        },
+        {
+          "text": "room.",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.14
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:41+00:00"
+    }
+  }
+}

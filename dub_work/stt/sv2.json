@@ -1,0 +1,6509 @@
+{
+  "voice": "sv2",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T19:50:48+00:00",
+  "items": {
+    "SV206301": {
+      "filename": "sv206301.wav",
+      "source_audio": "ref/sv2/sv206301.wav",
+      "duration_s": 8.487,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, how silly of me. Of course you'd want to hit on 20. 28? Aw, you lose. Boy, what are the odds of that happening?",
+      "annotated_text": "Oh, how silly of me. Of course you'd want to hit on 20. [pause 0.96s] 28? [pause 0.52s] Aw, you lose. [pause 0.44s] Boy, what are the odds of that happening?",
+      "word_count": 25,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "20.",
+          "before_word": "28?",
+          "start": 2.96,
+          "end": 3.92,
+          "duration_s": 0.96,
+          "severity": "long"
+        },
+        {
+          "after_word": "28?",
+          "before_word": "Aw,",
+          "start": 4.42,
+          "end": 4.94,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lose.",
+          "before_word": "Boy,",
+          "start": 5.96,
+          "end": 6.4,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.1
+        },
+        {
+          "text": "how",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "silly",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.72
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.9
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.1
+        },
+        {
+          "text": "Of",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.54
+        },
+        {
+          "text": "course",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.8
+        },
+        {
+          "text": "you'd",
+          "type": "word",
+          "start": 1.84,
+          "end": 1.94
+        },
+        {
+          "text": "want",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.08
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.18
+        },
+        {
+          "text": "hit",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.34
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.52
+        },
+        {
+          "text": "20.",
+          "type": "word",
+          "start": 2.58,
+          "end": 2.96
+        },
+        {
+          "text": "28?",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.42
+        },
+        {
+          "text": "Aw,",
+          "type": "word",
+          "start": 4.94,
+          "end": 5.14
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 5.32,
+          "end": 5.44
+        },
+        {
+          "text": "lose.",
+          "type": "word",
+          "start": 5.52,
+          "end": 5.96
+        },
+        {
+          "text": "Boy,",
+          "type": "word",
+          "start": 6.4,
+          "end": 6.66
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 6.84,
+          "end": 6.92
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.0
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.02,
+          "end": 7.1
+        },
+        {
+          "text": "odds",
+          "type": "word",
+          "start": 7.12,
+          "end": 7.28
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 7.34,
+          "end": 7.4
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 7.46,
+          "end": 7.62
+        },
+        {
+          "text": "happening?",
+          "type": "word",
+          "start": 7.68,
+          "end": 8.16
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:30+00:00"
+    },
+    "SV206303": {
+      "filename": "sv206303.wav",
+      "source_audio": "ref/sv2/sv206303.wav",
+      "duration_s": 3.182,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Of course. At this rate, I'll win all your tips for the night.",
+      "annotated_text": "Of course. At this rate, I'll win all your tips for the night.",
+      "word_count": 13,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Of",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "text": "course.",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.66
+        },
+        {
+          "text": "At",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.1
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.3
+        },
+        {
+          "text": "rate,",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.5
+        },
+        {
+          "text": "I'll",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.62
+        },
+        {
+          "text": "win",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.82
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.24
+        },
+        {
+          "text": "tips",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.52
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.76
+        },
+        {
+          "text": "night.",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:32+00:00"
+    },
+    "SV206305": {
+      "filename": "sv206305.wav",
+      "source_audio": "ref/sv2/sv206305.wav",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm? Didn't quite catch that.",
+      "annotated_text": "Hmm? [pause 0.46s] Didn't quite catch that.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm?",
+          "before_word": "Didn't",
+          "start": 0.24,
+          "end": 0.7,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm?",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.24
+        },
+        {
+          "text": "Didn't",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.9
+        },
+        {
+          "text": "quite",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "text": "catch",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.48
+        },
+        {
+          "text": "that.",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.84
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:33+00:00"
+    },
+    "SV2A0CO1": {
+      "filename": "SV2A0CO1.WAV",
+      "source_audio": "ref/sv2/SV2A0CO1.WAV",
+      "duration_s": 1.291,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.0,
+          "end": 1.24
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 1.24
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:33+00:00"
+    },
+    "SV2A0CO2": {
+      "filename": "SV2A0CO2.WAV",
+      "source_audio": "ref/sv2/SV2A0CO2.WAV",
+      "duration_s": 1.061,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.04,
+          "end": 1.04
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.04
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:34+00:00"
+    },
+    "SV2A0CO3": {
+      "filename": "SV2A0CO3.WAV",
+      "source_audio": "ref/sv2/SV2A0CO3.WAV",
+      "duration_s": 0.692,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughs]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 0.0,
+          "end": 0.48
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.48
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:34+00:00"
+    },
+    "SV2A0CO4": {
+      "filename": "Sv2a0co4.wav",
+      "source_audio": "ref/sv2/Sv2a0co4.wav",
+      "duration_s": 0.6,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.0,
+          "end": 0.5
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.5
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:35+00:00"
+    },
+    "SV2A0CO5": {
+      "filename": "Sv2a0co5.wav",
+      "source_audio": "ref/sv2/Sv2a0co5.wav",
+      "duration_s": 0.922,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.0,
+          "end": 0.88
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.88
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:35+00:00"
+    },
+    "SV2A0CO6": {
+      "filename": "Sv2a0co6.wav",
+      "source_audio": "ref/sv2/Sv2a0co6.wav",
+      "duration_s": 0.461,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.02,
+          "end": 0.24
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.02,
+          "end": 0.24
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:36+00:00"
+    },
+    "SV2A0HU1": {
+      "filename": "SV2A0HU1.WAV",
+      "source_audio": "ref/sv2/SV2A0HU1.WAV",
+      "duration_s": 2.306,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing]",
+      "annotated_text": "[event: singing]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.06,
+          "end": 0.62
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.62
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:36+00:00"
+    },
+    "SV2A0HU2": {
+      "filename": "SV2A0HU2.WAV",
+      "source_audio": "ref/sv2/SV2A0HU2.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.46,
+          "end": 0.72
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.46,
+          "end": 0.72
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:37+00:00"
+    },
+    "SV2A0HU3": {
+      "filename": "SV2A0HU3.WAV",
+      "source_audio": "ref/sv2/SV2A0HU3.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.06,
+          "end": 0.6
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.6
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:37+00:00"
+    },
+    "SV2A0HU4": {
+      "filename": "Sv2a0hu4.wav",
+      "source_audio": "ref/sv2/Sv2a0hu4.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.04,
+          "end": 0.72
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.72
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:38+00:00"
+    },
+    "SV2A0SN1": {
+      "filename": "SV2A0SN1.WAV",
+      "source_audio": "ref/sv2/SV2A0SN1.WAV",
+      "duration_s": 3.967,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[snoring]",
+      "annotated_text": "[event: snoring]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[snoring]",
+          "v3_tag": "[event: snoring]",
+          "start": 2.1,
+          "end": 3.92
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: snoring]",
+          "raw": "[snoring]",
+          "type": "audio_event",
+          "start": 2.1,
+          "end": 3.92
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:38+00:00"
+    },
+    "SV2A0SN2": {
+      "filename": "SV2A0SN2.WAV",
+      "source_audio": "ref/sv2/SV2A0SN2.WAV",
+      "duration_s": 3.644,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[snoring]",
+      "annotated_text": "[event: snoring]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[snoring]",
+          "v3_tag": "[event: snoring]",
+          "start": 1.64,
+          "end": 3.6
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: snoring]",
+          "raw": "[snoring]",
+          "type": "audio_event",
+          "start": 1.64,
+          "end": 3.6
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:39+00:00"
+    },
+    "SV2A1__1": {
+      "filename": "SV2A1__1.WAV",
+      "source_audio": "ref/sv2/SV2A1__1.WAV",
+      "duration_s": 0.784,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Huh?",
+      "annotated_text": "Huh?",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Huh?",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.46
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:40+00:00"
+    },
+    "SV2A1__2": {
+      "filename": "SV2A1__2.WAV",
+      "source_audio": "ref/sv2/SV2A1__2.WAV",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Someone there?",
+      "annotated_text": "Someone there?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Someone",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.86
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.24
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:40+00:00"
+    },
+    "SV2A1__3": {
+      "filename": "SV2A1__3.WAV",
+      "source_audio": "ref/sv2/SV2A1__3.WAV",
+      "duration_s": 1.015,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Is that you, Cavill?",
+      "annotated_text": "Is that you, Cavill?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Is",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.3
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.42
+        },
+        {
+          "text": "Cavill?",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.8
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:41+00:00"
+    },
+    "SV2A1__4": {
+      "filename": "SV2A1__4.WAV",
+      "source_audio": "ref/sv2/SV2A1__4.WAV",
+      "duration_s": 0.922,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What's that?",
+      "annotated_text": "What's that?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What's",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.44
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.74
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:41+00:00"
+    },
+    "SV2A1H_1": {
+      "filename": "SV2A1H_1.WAV",
+      "source_audio": "ref/sv2/SV2A1H_1.WAV",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, what's that sound?",
+      "annotated_text": "Hey, what's that sound?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "what's",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.78
+        },
+        {
+          "text": "sound?",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.26
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:42+00:00"
+    },
+    "SV2A1H_2": {
+      "filename": "SV2A1H_2.WAV",
+      "source_audio": "ref/sv2/SV2A1H_2.WAV",
+      "duration_s": 2.306,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's there? D-did you say something?",
+      "annotated_text": "Who's there? [pause 0.46s] D-did you say something?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "D-did",
+          "start": 0.6,
+          "end": 1.06,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.28
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.6
+        },
+        {
+          "text": "D-did",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.36
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.48
+        },
+        {
+          "text": "say",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.66
+        },
+        {
+          "text": "something?",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.06
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:42+00:00"
+    },
+    "SV2A1V_1": {
+      "filename": "SV2A1V_1.WAV",
+      "source_audio": "ref/sv2/SV2A1V_1.WAV",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who was that there? I saw something.",
+      "annotated_text": "Who was that there? [pause 0.50s] I saw something.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "I",
+          "start": 0.88,
+          "end": 1.38,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.1
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.34
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.56
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.88
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.44
+        },
+        {
+          "text": "saw",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.68
+        },
+        {
+          "text": "something.",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.26
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:43+00:00"
+    },
+    "SV2A1V_2": {
+      "filename": "SV2A1V_2.WAV",
+      "source_audio": "ref/sv2/SV2A1V_2.WAV",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah! Who... Is, is someone over there?",
+      "annotated_text": "Ah! [pause 0.48s] Who... [pause 0.42s] Is, is someone over there?",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Who...",
+          "start": 0.24,
+          "end": 0.72,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Who...",
+          "before_word": "Is,",
+          "start": 0.88,
+          "end": 1.3,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah!",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.24
+        },
+        {
+          "text": "Who...",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "text": "Is,",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.42
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.64
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.9
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.08
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:44+00:00"
+    },
+    "SV2A2__1": {
+      "filename": "SV2A2__1.WAV",
+      "source_audio": "ref/sv2/SV2A2__1.WAV",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I don't like this.",
+      "annotated_text": "I don't like this.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.24
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "text": "like",
+          "type": "word",
+          "start": 0.66,
+          "end": 1.0
+        },
+        {
+          "text": "this.",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.56
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:44+00:00"
+    },
+    "SV2A2__2": {
+      "filename": "SV2A2__2.WAV",
+      "source_audio": "ref/sv2/SV2A2__2.WAV",
+      "duration_s": 1.291,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stop taffing with me.",
+      "annotated_text": "Stop taffing with me.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Stop",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "taffing",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.74
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.9
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.1
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:45+00:00"
+    },
+    "SV2A2__3": {
+      "filename": "SV2A2__3.WAV",
+      "source_audio": "ref/sv2/SV2A2__3.WAV",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What's that? Hey, is someone in here?",
+      "annotated_text": "What's that? Hey, is someone in here?",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What's",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.34
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.78
+        },
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.64
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 1.7,
+          "end": 2.0
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.16
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.5
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:46+00:00"
+    },
+    "SV2A2__4": {
+      "filename": "SV2A2__4.WAV",
+      "source_audio": "ref/sv2/SV2A2__4.WAV",
+      "duration_s": 1.061,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's there?",
+      "annotated_text": "Who's there?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.38
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.86
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:46+00:00"
+    },
+    "SV2A3B_1": {
+      "filename": "SV2A3B_1.WAV",
+      "source_audio": "ref/sv2/SV2A3B_1.WAV",
+      "duration_s": 3.367,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, you, you killed him.",
+      "annotated_text": "Oh, [pause 0.48s] you, [pause 0.88s] you killed him.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "you,",
+          "start": 0.38,
+          "end": 0.86,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "you,",
+          "before_word": "you",
+          "start": 1.0,
+          "end": 1.88,
+          "duration_s": 0.88,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.38
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.0
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.88,
+          "end": 1.98
+        },
+        {
+          "text": "killed",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.48
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.96
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:47+00:00"
+    },
+    "SV2A3S_1": {
+      "filename": "SV2A3S_1.WAV",
+      "source_audio": "ref/sv2/SV2A3S_1.WAV",
+      "duration_s": 2.306,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Please don't hurt me.",
+      "annotated_text": "Please don't hurt me.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Please",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.72
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "text": "hurt",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.5
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.9
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:47+00:00"
+    },
+    "SV2A3S_2": {
+      "filename": "SV2A3S_2.WAV",
+      "source_audio": "ref/sv2/SV2A3S_2.WAV",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I surrender.",
+      "annotated_text": "I surrender.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.2
+        },
+        {
+          "text": "surrender.",
+          "type": "word",
+          "start": 0.3,
+          "end": 1.1
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:48+00:00"
+    },
+    "SV2A3S_3": {
+      "filename": "SV2A3S_3.WAV",
+      "source_audio": "ref/sv2/SV2A3S_3.WAV",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I, I don't have any money.",
+      "annotated_text": "I, I don't have any money.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.26
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.54
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.76
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "text": "any",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "text": "money.",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.64
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:48+00:00"
+    },
+    "SV2A3S_4": {
+      "filename": "SV2A3S_4.WAV",
+      "source_audio": "ref/sv2/SV2A3S_4.WAV",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Help! Help! There's someone in here.",
+      "annotated_text": "Help! [pause 0.44s] Help! [pause 0.42s] There's someone in here.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Help!",
+          "before_word": "Help!",
+          "start": 0.52,
+          "end": 0.96,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Help!",
+          "before_word": "There's",
+          "start": 1.24,
+          "end": 1.66,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.52
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.24
+        },
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.84
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.34
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.72
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:49+00:00"
+    },
+    "SV2ALMW1": {
+      "filename": "SV2ALMW1.WAV",
+      "source_audio": "ref/sv2/SV2ALMW1.WAV",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, ring the alarm. Get help.",
+      "annotated_text": "Oh, ring the alarm. Get help.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.62
+        },
+        {
+          "text": "ring",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.96
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.08
+        },
+        {
+          "text": "alarm.",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "text": "Get",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.04
+        },
+        {
+          "text": "help.",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:50+00:00"
+    },
+    "SV2BAK_1": {
+      "filename": "SV2BAK_1.WAV",
+      "source_audio": "ref/sv2/SV2BAK_1.WAV",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh well, [laughs] too many imaginings.",
+      "annotated_text": "Oh well, [laughs] too many imaginings.",
+      "word_count": 5,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.78,
+          "end": 1.02
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "well,",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.42
+        },
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.78,
+          "end": 1.02
+        },
+        {
+          "text": "too",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "text": "many",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "text": "imaginings.",
+          "type": "word",
+          "start": 1.48,
+          "end": 2.14
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:50+00:00"
+    },
+    "SV2BAK_2": {
+      "filename": "SV2BAK_2.WAV",
+      "source_audio": "ref/sv2/SV2BAK_2.WAV",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I don't know what that was.",
+      "annotated_text": "I don't know what that was.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.12
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.28
+        },
+        {
+          "text": "know",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.4
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.58
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.82
+        },
+        {
+          "text": "was.",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.22
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:51+00:00"
+    },
+    "SV2BAK_3": {
+      "filename": "SV2BAK_3.WAV",
+      "source_audio": "ref/sv2/SV2BAK_3.WAV",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who knows what it was?",
+      "annotated_text": "Who knows what it was?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "text": "knows",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.6
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.7
+        },
+        {
+          "text": "was?",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.06
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:51+00:00"
+    },
+    "SV2BAK_4": {
+      "filename": "SV2BAK_4.WAV",
+      "source_audio": "ref/sv2/SV2BAK_4.WAV",
+      "duration_s": 1.199,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Glad it was nothing.",
+      "annotated_text": "Glad it was nothing.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Glad",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.32
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.5
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.94
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:52+00:00"
+    },
+    "SV2BAK_5": {
+      "filename": "SV2BAK_5.WAV",
+      "source_audio": "ref/sv2/SV2BAK_5.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, well. Sorry. Guess it was nothing.",
+      "annotated_text": "Oh, well. [pause 0.42s] Sorry. Guess it was nothing.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "well.",
+          "before_word": "Sorry.",
+          "start": 0.44,
+          "end": 0.86,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.18
+        },
+        {
+          "text": "well.",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.44
+        },
+        {
+          "text": "Sorry.",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.24
+        },
+        {
+          "text": "Guess",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.64
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.72
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.86
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.26
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:52+00:00"
+    },
+    "SV2BAK_6": {
+      "filename": "SV2BAK_6.WAV",
+      "source_audio": "ref/sv2/SV2BAK_6.WAV",
+      "duration_s": 2.076,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Don't know what it was, and it's gone now.",
+      "annotated_text": "Don't know what it was, and it's gone now.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Don't",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.16
+        },
+        {
+          "text": "know",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.3
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.4
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.5
+        },
+        {
+          "text": "was,",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.0
+        },
+        {
+          "text": "it's",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.32
+        },
+        {
+          "text": "gone",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.54
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.82
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:53+00:00"
+    },
+    "SV2BAK_7": {
+      "filename": "SV2BAK_7.WAV",
+      "source_audio": "ref/sv2/SV2BAK_7.WAV",
+      "duration_s": 2.076,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sorry, nothing here now.",
+      "annotated_text": "Sorry, nothing here now.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sorry,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.6
+        },
+        {
+          "text": "nothing",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:53+00:00"
+    },
+    "SV2BOD_1": {
+      "filename": "SV2BOD_1.WAV",
+      "source_audio": "ref/sv2/SV2BOD_1.WAV",
+      "duration_s": 4.059,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, all that blood. Ugh.",
+      "annotated_text": "Oh, [pause 0.74s] all that blood. Ugh.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "all",
+          "start": 0.54,
+          "end": 1.28,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.54
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.48
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.82
+        },
+        {
+          "text": "blood.",
+          "type": "word",
+          "start": 2.12,
+          "end": 3.08
+        },
+        {
+          "text": "Ugh.",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.64
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:54+00:00"
+    },
+    "SV2BOD_2": {
+      "filename": "SV2BOD_2.WAV",
+      "source_audio": "ref/sv2/SV2BOD_2.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Murderers! Help! Over here!",
+      "annotated_text": "Murderers! Help! Over here!",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Murderers!",
+          "type": "word",
+          "start": 0.24,
+          "end": 1.14
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.84
+        },
+        {
+          "text": "Over",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.24
+        },
+        {
+          "text": "here!",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.76
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:55+00:00"
+    },
+    "SV2BOD_3": {
+      "filename": "SV2BOD_3.WAV",
+      "source_audio": "ref/sv2/SV2BOD_3.WAV",
+      "duration_s": 3.644,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Over here! Help! He's, he's killed someone!",
+      "annotated_text": "Over here! [pause 0.46s] Help! He's, he's killed someone!",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "here!",
+          "before_word": "Help!",
+          "start": 0.64,
+          "end": 1.1,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Over",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.26
+        },
+        {
+          "text": "here!",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.64
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.52
+        },
+        {
+          "text": "He's,",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.06
+        },
+        {
+          "text": "he's",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "text": "killed",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.8
+        },
+        {
+          "text": "someone!",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.4
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:56+00:00"
+    },
+    "SV2BOD_4": {
+      "filename": "SV2BOD_4.WAV",
+      "source_audio": "ref/sv2/SV2BOD_4.WAV",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, there's a dead guy over here. Look.",
+      "annotated_text": "Oh, there's a dead guy over here. Look.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.38
+        },
+        {
+          "text": "there's",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.86
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.92,
+          "end": 0.96
+        },
+        {
+          "text": "dead",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "text": "guy",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.56
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.82
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.06
+        },
+        {
+          "text": "Look.",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:56+00:00"
+    },
+    "SV2C0102": {
+      "filename": "SV2C0102.WAV",
+      "source_audio": "ref/sv2/SV2C0102.WAV",
+      "duration_s": 5.442,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Enjoy it while it lasts, friend. His fatness will be back soon to make our lives miserable again.",
+      "annotated_text": "Enjoy it while it lasts, friend. His fatness will be back soon to make our lives miserable again.",
+      "word_count": 18,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Enjoy",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.56
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.72
+        },
+        {
+          "text": "while",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.06
+        },
+        {
+          "text": "lasts,",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.46
+        },
+        {
+          "text": "friend.",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.88
+        },
+        {
+          "text": "His",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.34
+        },
+        {
+          "text": "fatness",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.8
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 2.84,
+          "end": 2.92
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 2.96,
+          "end": 3.06
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 3.12,
+          "end": 3.3
+        },
+        {
+          "text": "soon",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.52
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.6
+        },
+        {
+          "text": "make",
+          "type": "word",
+          "start": 3.64,
+          "end": 3.8
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 3.84,
+          "end": 3.98
+        },
+        {
+          "text": "lives",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.3
+        },
+        {
+          "text": "miserable",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.74
+        },
+        {
+          "text": "again.",
+          "type": "word",
+          "start": 4.8,
+          "end": 5.14
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:57+00:00"
+    },
+    "SV2C0104": {
+      "filename": "SV2C0104.WAV",
+      "source_audio": "ref/sv2/SV2C0104.WAV",
+      "duration_s": 4.52,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Down in the cellar again, counting his loot. I hope he stays down there all night.",
+      "annotated_text": "Down in the cellar again, counting his loot. [pause 0.46s] I hope he stays down there all night.",
+      "word_count": 16,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "loot.",
+          "before_word": "I",
+          "start": 2.16,
+          "end": 2.62,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Down",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.32
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.42
+        },
+        {
+          "text": "cellar",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.76
+        },
+        {
+          "text": "again,",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.12
+        },
+        {
+          "text": "counting",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.6
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.78
+        },
+        {
+          "text": "loot.",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.16
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.66
+        },
+        {
+          "text": "hope",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.84
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 2.86,
+          "end": 2.96
+        },
+        {
+          "text": "stays",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.36
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.54
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.7
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 3.76,
+          "end": 3.94
+        },
+        {
+          "text": "night.",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.34
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:58+00:00"
+    },
+    "SV2C0201": {
+      "filename": "SV2C0201.WAV",
+      "source_audio": "ref/sv2/SV2C0201.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I swear I've never seen the river this low.",
+      "annotated_text": "I swear I've never seen the river this low.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.3
+        },
+        {
+          "text": "swear",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.8
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.14
+        },
+        {
+          "text": "never",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.52
+        },
+        {
+          "text": "seen",
+          "type": "word",
+          "start": 1.58,
+          "end": 1.74
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.84
+        },
+        {
+          "text": "river",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.12
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.36
+        },
+        {
+          "text": "low.",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.78
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:58+00:00"
+    },
+    "SV2C0203": {
+      "filename": "SV2C0203.WAV",
+      "source_audio": "ref/sv2/SV2C0203.WAV",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You can nearly walk across Upper Shale Bridge.",
+      "annotated_text": "You can nearly walk across Upper Shale Bridge.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.14
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.36
+        },
+        {
+          "text": "nearly",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.8
+        },
+        {
+          "text": "walk",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.06
+        },
+        {
+          "text": "across",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "text": "Upper",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.82
+        },
+        {
+          "text": "Shale",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.08
+        },
+        {
+          "text": "Bridge.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.48
+        }
+      ],
+      "updated_at": "2026-12-04T19:43:59+00:00"
+    },
+    "SV2C0302": {
+      "filename": "SV2C0302.WAV",
+      "source_audio": "ref/sv2/SV2C0302.WAV",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The nerve.",
+      "annotated_text": "The nerve.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "text": "nerve.",
+          "type": "word",
+          "start": 0.34,
+          "end": 1.04
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:00+00:00"
+    },
+    "SV2C0304": {
+      "filename": "SV2C0304.WAV",
+      "source_audio": "ref/sv2/SV2C0304.WAV",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Just so.",
+      "annotated_text": "Just so.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Just",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.5
+        },
+        {
+          "text": "so.",
+          "type": "word",
+          "start": 0.64,
+          "end": 1.08
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:00+00:00"
+    },
+    "SV2C0401": {
+      "filename": "SV2C0401.WAV",
+      "source_audio": "ref/sv2/SV2C0401.WAV",
+      "duration_s": 3.598,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Cook says the sir's been yelling at him over the dinners not being posh enough.",
+      "annotated_text": "Cook says the sir's been yelling at him over the dinners not being posh enough.",
+      "word_count": 15,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Cook",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "says",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.46
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.6
+        },
+        {
+          "text": "sir's",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.92
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "text": "yelling",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.4
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.54
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.66
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.88
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.92,
+          "end": 1.98
+        },
+        {
+          "text": "dinners",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.34
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.52
+        },
+        {
+          "text": "being",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.8
+        },
+        {
+          "text": "posh",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.14
+        },
+        {
+          "text": "enough.",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.52
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:01+00:00"
+    },
+    "SV2C0403": {
+      "filename": "SV2C0403.WAV",
+      "source_audio": "ref/sv2/SV2C0403.WAV",
+      "duration_s": 6.042,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Exactly. The sir just thinks everything should be back like it was in the fat years and won't hear of anything else.",
+      "annotated_text": "Exactly. The sir just thinks everything should be back like it was in the fat years and won't hear of anything else.",
+      "word_count": 22,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Exactly.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.9
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.3
+        },
+        {
+          "text": "sir",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.76
+        },
+        {
+          "text": "just",
+          "type": "word",
+          "start": 1.82,
+          "end": 1.98
+        },
+        {
+          "text": "thinks",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.3
+        },
+        {
+          "text": "everything",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.8
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 2.84,
+          "end": 2.92
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 2.96,
+          "end": 3.04
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.26
+        },
+        {
+          "text": "like",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.4
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.5
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 3.56,
+          "end": 3.72
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 3.76,
+          "end": 3.8
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.84,
+          "end": 3.96
+        },
+        {
+          "text": "fat",
+          "type": "word",
+          "start": 4.04,
+          "end": 4.24
+        },
+        {
+          "text": "years",
+          "type": "word",
+          "start": 4.32,
+          "end": 4.58
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 4.6,
+          "end": 4.7
+        },
+        {
+          "text": "won't",
+          "type": "word",
+          "start": 4.76,
+          "end": 4.92
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 4.96,
+          "end": 5.06
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 5.1,
+          "end": 5.16
+        },
+        {
+          "text": "anything",
+          "type": "word",
+          "start": 5.22,
+          "end": 5.48
+        },
+        {
+          "text": "else.",
+          "type": "word",
+          "start": 5.56,
+          "end": 5.84
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:02+00:00"
+    },
+    "SV2C0502": {
+      "filename": "SV2C0502.WAV",
+      "source_audio": "ref/sv2/SV2C0502.WAV",
+      "duration_s": 4.428,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Well, better pull it out soon then. The sir won't like lots of brown plants hanging about.",
+      "annotated_text": "Well, better pull it out soon then. The sir won't like lots of brown plants hanging about.",
+      "word_count": 17,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Well,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.2
+        },
+        {
+          "text": "better",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.48
+        },
+        {
+          "text": "pull",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.62
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.74
+        },
+        {
+          "text": "out",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "text": "soon",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.26
+        },
+        {
+          "text": "then.",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 1.74,
+          "end": 1.84
+        },
+        {
+          "text": "sir",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "won't",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.32
+        },
+        {
+          "text": "like",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.54
+        },
+        {
+          "text": "lots",
+          "type": "word",
+          "start": 2.58,
+          "end": 2.78
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.82,
+          "end": 2.88
+        },
+        {
+          "text": "brown",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.2
+        },
+        {
+          "text": "plants",
+          "type": "word",
+          "start": 3.24,
+          "end": 3.54
+        },
+        {
+          "text": "hanging",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.82
+        },
+        {
+          "text": "about.",
+          "type": "word",
+          "start": 3.9,
+          "end": 4.28
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:03+00:00"
+    },
+    "SV2C0504": {
+      "filename": "SV2C0504.WAV",
+      "source_audio": "ref/sv2/SV2C0504.WAV",
+      "duration_s": 4.704,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "It can't last forever. And if it does, the Sir will move to Syrinq and be done with it.",
+      "annotated_text": "It can't last forever. [pause 0.46s] And if it does, the Sir will move to Syrinq and be done with it.",
+      "word_count": 19,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "forever.",
+          "before_word": "And",
+          "start": 1.32,
+          "end": 1.78,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "It",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "can't",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.5
+        },
+        {
+          "text": "last",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.82
+        },
+        {
+          "text": "forever.",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.32
+        },
+        {
+          "text": "And",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.86
+        },
+        {
+          "text": "if",
+          "type": "word",
+          "start": 1.92,
+          "end": 1.98
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.12
+        },
+        {
+          "text": "does,",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.56
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.76
+        },
+        {
+          "text": "Sir",
+          "type": "word",
+          "start": 2.82,
+          "end": 2.96
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.08
+        },
+        {
+          "text": "move",
+          "type": "word",
+          "start": 3.12,
+          "end": 3.28
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.32,
+          "end": 3.4
+        },
+        {
+          "text": "Syrinq",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.8
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 3.82,
+          "end": 3.88
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 3.92,
+          "end": 3.98
+        },
+        {
+          "text": "done",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.18
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 4.22,
+          "end": 4.32
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.48
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:03+00:00"
+    },
+    "SV2C0601": {
+      "filename": "SV2C0601.WAV",
+      "source_audio": "ref/sv2/SV2C0601.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Remember back when you were saying the baron would never marry?",
+      "annotated_text": "Remember back when you were saying the baron would never marry?",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Remember",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.36
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.62
+        },
+        {
+          "text": "when",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.82
+        },
+        {
+          "text": "were",
+          "type": "word",
+          "start": 0.84,
+          "end": 0.96
+        },
+        {
+          "text": "saying",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.22
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.34
+        },
+        {
+          "text": "baron",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.62
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.74
+        },
+        {
+          "text": "never",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.96
+        },
+        {
+          "text": "marry?",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.38
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:04+00:00"
+    },
+    "SV2C0603": {
+      "filename": "SV2C0603.WAV",
+      "source_audio": "ref/sv2/SV2C0603.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "This Felicia, he's serious about.",
+      "annotated_text": "This Felicia, he's serious about.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "This",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "Felicia,",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.8
+        },
+        {
+          "text": "he's",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "text": "serious",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.78
+        },
+        {
+          "text": "about.",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.26
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:05+00:00"
+    },
+    "SV2C0605": {
+      "filename": "SV2C0605.WAV",
+      "source_audio": "ref/sv2/SV2C0605.WAV",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "My sister, she works for a lady who does Felicia's dresses.",
+      "annotated_text": "My sister, she works for a lady who does Felicia's dresses.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "My",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.22
+        },
+        {
+          "text": "sister,",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.62
+        },
+        {
+          "text": "she",
+          "type": "word",
+          "start": 0.86,
+          "end": 0.96
+        },
+        {
+          "text": "works",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.22
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.32
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.4
+        },
+        {
+          "text": "lady",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.7
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.84
+        },
+        {
+          "text": "does",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.06
+        },
+        {
+          "text": "Felicia's",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.5
+        },
+        {
+          "text": "dresses.",
+          "type": "word",
+          "start": 2.56,
+          "end": 3.0
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:05+00:00"
+    },
+    "SV2C0702": {
+      "filename": "SV2C0702.WAV",
+      "source_audio": "ref/sv2/SV2C0702.WAV",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I saw you got back late.",
+      "annotated_text": "I saw you got back late.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.3
+        },
+        {
+          "text": "saw",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.84,
+          "end": 0.98
+        },
+        {
+          "text": "got",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.54
+        },
+        {
+          "text": "late.",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.94
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:06+00:00"
+    },
+    "SV2C0704": {
+      "filename": "SV2C0704.WAV",
+      "source_audio": "ref/sv2/SV2C0704.WAV",
+      "duration_s": 1.799,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "So you stayed and watched?",
+      "annotated_text": "So you stayed and watched?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "So",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.4
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.62
+        },
+        {
+          "text": "stayed",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.9
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.04
+        },
+        {
+          "text": "watched?",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.6
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:07+00:00"
+    },
+    "SV2C0801": {
+      "filename": "SV2C0801.WAV",
+      "source_audio": "ref/sv2/SV2C0801.WAV",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sighs]",
+      "annotated_text": "[sighs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sighs]",
+          "v3_tag": "[sighs]",
+          "start": 0.0,
+          "end": 0.5
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[sighs]",
+          "raw": "[sighs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.5
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:07+00:00"
+    },
+    "SV2C0803": {
+      "filename": "SV2C0803.WAV",
+      "source_audio": "ref/sv2/SV2C0803.WAV",
+      "duration_s": 8.948,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "No, I'm, I'm just worried my Joby's never coming back. He's off fighting Blackbrook. I thought it'd be good for him, teach him discipline, but now...",
+      "annotated_text": "No, I'm, I'm just worried my Joby's never coming back. [pause 0.42s] He's off fighting Blackbrook. [pause 0.44s] I thought it'd be good for him, teach him discipline, but now...",
+      "word_count": 26,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "back.",
+          "before_word": "He's",
+          "start": 3.14,
+          "end": 3.56,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Blackbrook.",
+          "before_word": "I",
+          "start": 5.02,
+          "end": 5.46,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "No,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "text": "I'm,",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.66
+        },
+        {
+          "text": "I'm",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.14
+        },
+        {
+          "text": "just",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.32
+        },
+        {
+          "text": "worried",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.64
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "text": "Joby's",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.22
+        },
+        {
+          "text": "never",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.48
+        },
+        {
+          "text": "coming",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.78
+        },
+        {
+          "text": "back.",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.14
+        },
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 3.56,
+          "end": 3.7
+        },
+        {
+          "text": "off",
+          "type": "word",
+          "start": 3.78,
+          "end": 4.0
+        },
+        {
+          "text": "fighting",
+          "type": "word",
+          "start": 4.08,
+          "end": 4.4
+        },
+        {
+          "text": "Blackbrook.",
+          "type": "word",
+          "start": 4.44,
+          "end": 5.02
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.54
+        },
+        {
+          "text": "thought",
+          "type": "word",
+          "start": 5.6,
+          "end": 5.86
+        },
+        {
+          "text": "it'd",
+          "type": "word",
+          "start": 5.9,
+          "end": 6.1
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 6.14,
+          "end": 6.24
+        },
+        {
+          "text": "good",
+          "type": "word",
+          "start": 6.3,
+          "end": 6.44
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 6.5,
+          "end": 6.6
+        },
+        {
+          "text": "him,",
+          "type": "word",
+          "start": 6.64,
+          "end": 6.78
+        },
+        {
+          "text": "teach",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.14
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 7.16,
+          "end": 7.26
+        },
+        {
+          "text": "discipline,",
+          "type": "word",
+          "start": 7.32,
+          "end": 7.84
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 7.92,
+          "end": 8.24
+        },
+        {
+          "text": "now...",
+          "type": "word",
+          "start": 8.34,
+          "end": 8.72
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:08+00:00"
+    },
+    "SV2C0805": {
+      "filename": "SV2C0805.WAV",
+      "source_audio": "ref/sv2/SV2C0805.WAV",
+      "duration_s": 5.765,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Being a mother, worst thing in the world, I tell you. Best you can hope for is to die before your babes.",
+      "annotated_text": "Being a mother, worst thing in the world, I tell you. [pause 0.66s] Best you can hope for is to die before your babes.",
+      "word_count": 22,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "you.",
+          "before_word": "Best",
+          "start": 2.66,
+          "end": 3.32,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Being",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.42
+        },
+        {
+          "text": "mother,",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.74
+        },
+        {
+          "text": "worst",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.3
+        },
+        {
+          "text": "thing",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.5
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.6
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.72
+        },
+        {
+          "text": "world,",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.96
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.18
+        },
+        {
+          "text": "tell",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.46
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.66
+        },
+        {
+          "text": "Best",
+          "type": "word",
+          "start": 3.32,
+          "end": 3.48
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.52,
+          "end": 3.56
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.72
+        },
+        {
+          "text": "hope",
+          "type": "word",
+          "start": 3.76,
+          "end": 3.94
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 3.98,
+          "end": 4.08
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 4.14,
+          "end": 4.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 4.24,
+          "end": 4.32
+        },
+        {
+          "text": "die",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.56
+        },
+        {
+          "text": "before",
+          "type": "word",
+          "start": 4.6,
+          "end": 4.86
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.0
+        },
+        {
+          "text": "babes.",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.52
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:09+00:00"
+    },
+    "SV2C0902": {
+      "filename": "SV2C0902.WAV",
+      "source_audio": "ref/sv2/SV2C0902.WAV",
+      "duration_s": 1.291,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The sir, you mean?",
+      "annotated_text": "The sir, you mean?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "sir,",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.52
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.7
+        },
+        {
+          "text": "mean?",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.04
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:09+00:00"
+    },
+    "SV2C0904": {
+      "filename": "SV2C0904.WAV",
+      "source_audio": "ref/sv2/SV2C0904.WAV",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I think it's just the house. All the shadows, they get to you.",
+      "annotated_text": "I think it's just the house. All the shadows, they get to you.",
+      "word_count": 13,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.14
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.34
+        },
+        {
+          "text": "it's",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.54
+        },
+        {
+          "text": "just",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.78
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.92
+        },
+        {
+          "text": "house.",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.38
+        },
+        {
+          "text": "All",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.64
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.82
+        },
+        {
+          "text": "shadows,",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.3
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.5
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.0
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.24
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.46
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:10+00:00"
+    },
+    "SV2C1001": {
+      "filename": "SV2C1001.WAV",
+      "source_audio": "ref/sv2/SV2C1001.WAV",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "\"You ever go down by, uh, you know, the barricades?\"",
+      "annotated_text": "\"You ever go down by, uh, you know, [pause 0.52s] the barricades?\"",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "know,",
+          "before_word": "the",
+          "start": 2.04,
+          "end": 2.56,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "\"You",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.4
+        },
+        {
+          "text": "ever",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.74
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.02
+        },
+        {
+          "text": "by,",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "text": "uh,",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.48
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.82
+        },
+        {
+          "text": "know,",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "text": "barricades?\"",
+          "type": "word",
+          "start": 2.68,
+          "end": 3.44
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:11+00:00"
+    },
+    "SV2C1003": {
+      "filename": "SV2C1003.WAV",
+      "source_audio": "ref/sv2/SV2C1003.WAV",
+      "duration_s": 4.566,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I heard the buildings were evil spirit stone. They gobbled up who lived there.",
+      "annotated_text": "I heard the buildings were evil spirit stone. They gobbled up who lived there.",
+      "word_count": 14,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.3
+        },
+        {
+          "text": "heard",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.58
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.7
+        },
+        {
+          "text": "buildings",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.08
+        },
+        {
+          "text": "were",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.3
+        },
+        {
+          "text": "evil",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.66
+        },
+        {
+          "text": "spirit",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.2
+        },
+        {
+          "text": "stone.",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.64
+        },
+        {
+          "text": "They",
+          "type": "word",
+          "start": 2.82,
+          "end": 2.96
+        },
+        {
+          "text": "gobbled",
+          "type": "word",
+          "start": 3.12,
+          "end": 3.42
+        },
+        {
+          "text": "up",
+          "type": "word",
+          "start": 3.5,
+          "end": 3.62
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 3.66,
+          "end": 3.78
+        },
+        {
+          "text": "lived",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.04
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.36
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:12+00:00"
+    },
+    "SV2C1005": {
+      "filename": "SV2C1005.WAV",
+      "source_audio": "ref/sv2/SV2C1005.WAV",
+      "duration_s": 1.614,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Won't catch me down that way.",
+      "annotated_text": "Won't catch me down that way.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Won't",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.3
+        },
+        {
+          "text": "catch",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.56
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.68
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "text": "way.",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.44
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:12+00:00"
+    },
+    "SV2C1102": {
+      "filename": "SV2C1102.WAV",
+      "source_audio": "ref/sv2/SV2C1102.WAV",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sure, for now.",
+      "annotated_text": "Sure, for now.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sure,",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.46
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.72
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.14
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:13+00:00"
+    },
+    "SV2C1202": {
+      "filename": "SV2C1202.WAV",
+      "source_audio": "ref/sv2/SV2C1202.WAV",
+      "duration_s": 1.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Can't complain.",
+      "annotated_text": "Can't complain.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Can't",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "complain.",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.92
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:13+00:00"
+    },
+    "SV2C1302": {
+      "filename": "SV2C1302.WAV",
+      "source_audio": "ref/sv2/SV2C1302.WAV",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Not for a while tonight.",
+      "annotated_text": "Not for a while tonight.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Not",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.3
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.42
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.5
+        },
+        {
+          "text": "while",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.76
+        },
+        {
+          "text": "tonight.",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.32
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:14+00:00"
+    },
+    "SV2C1402": {
+      "filename": "SV2C1402.WAV",
+      "source_audio": "ref/sv2/SV2C1402.WAV",
+      "duration_s": 2.076,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Yep, lots still to do.",
+      "annotated_text": "Yep, lots still to do.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Yep,",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.64
+        },
+        {
+          "text": "lots",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.02
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.3
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.4
+        },
+        {
+          "text": "do.",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:15+00:00"
+    },
+    "SV2C1501": {
+      "filename": "SV2C1501.WAV",
+      "source_audio": "ref/sv2/SV2C1501.WAV",
+      "duration_s": 0.784,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Long night?",
+      "annotated_text": "Long night?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Long",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.28
+        },
+        {
+          "text": "night?",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.62
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:15+00:00"
+    },
+    "SV2C1601": {
+      "filename": "SV2C1601.WAV",
+      "source_audio": "ref/sv2/SV2C1601.WAV",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I am so tired of muddy boots.",
+      "annotated_text": "I am so tired of muddy boots.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.18
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.4
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "text": "tired",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.58
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.72
+        },
+        {
+          "text": "muddy",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.04
+        },
+        {
+          "text": "boots.",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.56
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:16+00:00"
+    },
+    "SV2C1701": {
+      "filename": "SV2C1701.WAV",
+      "source_audio": "ref/sv2/SV2C1701.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You hear? The sir said I do good work.",
+      "annotated_text": "You hear? The sir said I do good work.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "text": "hear?",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.5
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.92
+        },
+        {
+          "text": "sir",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "text": "said",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.62
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.94
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "text": "good",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.42
+        },
+        {
+          "text": "work.",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.86
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:16+00:00"
+    },
+    "SV2C1801": {
+      "filename": "SV2C1801.WAV",
+      "source_audio": "ref/sv2/SV2C1801.WAV",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You lose a button, I found one in the hall.",
+      "annotated_text": "You lose a button, I found one in the hall.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.1
+        },
+        {
+          "text": "lose",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.3
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.38
+        },
+        {
+          "text": "button,",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.66
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.82
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.16
+        },
+        {
+          "text": "one",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.28
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.38
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.46
+        },
+        {
+          "text": "hall.",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:17+00:00"
+    },
+    "SV2C1902": {
+      "filename": "SV2C1902.WAV",
+      "source_audio": "ref/sv2/SV2C1902.WAV",
+      "duration_s": 4.935,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "One of the boss's beasties caught him in the cellar, tore off his arm. He's lucky to be alive.",
+      "annotated_text": "One of the boss's beasties caught him in the cellar, tore off his arm. He's lucky to be alive.",
+      "word_count": 19,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "One",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.24
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.32
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.4
+        },
+        {
+          "text": "boss's",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.78
+        },
+        {
+          "text": "beasties",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.14
+        },
+        {
+          "text": "caught",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.34
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.52
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.62
+        },
+        {
+          "text": "cellar,",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.94
+        },
+        {
+          "text": "tore",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.3
+        },
+        {
+          "text": "off",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.48
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.66
+        },
+        {
+          "text": "arm.",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.0
+        },
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.48
+        },
+        {
+          "text": "lucky",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.76
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.8,
+          "end": 3.88
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.019
+        },
+        {
+          "text": "alive.",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.78
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:18+00:00"
+    },
+    "SV2DIEA1": {
+      "filename": "SV2DIEA1.WAV",
+      "source_audio": "ref/sv2/SV2DIEA1.WAV",
+      "duration_s": 0.738,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.0,
+          "end": 0.66
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.66
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:18+00:00"
+    },
+    "SV2DIEA2": {
+      "filename": "SV2DIEA2.WAV",
+      "source_audio": "ref/sv2/SV2DIEA2.WAV",
+      "duration_s": 0.553,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.0,
+          "end": 0.5
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.5
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:19+00:00"
+    },
+    "SV2DIEA3": {
+      "filename": "Sv2diea3.wav",
+      "source_audio": "ref/sv2/Sv2diea3.wav",
+      "duration_s": 0.553,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ugh.",
+      "annotated_text": "Ugh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ugh.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.34
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:19+00:00"
+    },
+    "SV2DIEC1": {
+      "filename": "SV2DIEC1.WAV",
+      "source_audio": "ref/sv2/SV2DIEC1.WAV",
+      "duration_s": 1.983,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.14,
+          "end": 1.06
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:20+00:00"
+    },
+    "SV2DIEC2": {
+      "filename": "SV2DIEC2.WAV",
+      "source_audio": "ref/sv2/SV2DIEC2.WAV",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.82
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:21+00:00"
+    },
+    "SV2DIEC3": {
+      "filename": "SV2DIEC3.WAV",
+      "source_audio": "ref/sv2/SV2DIEC3.WAV",
+      "duration_s": 2.583,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.6
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:21+00:00"
+    },
+    "SV2HLO_1": {
+      "filename": "SV2HLO_1.WAV",
+      "source_audio": "ref/sv2/SV2HLO_1.WAV",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.58
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:22+00:00"
+    },
+    "SV2HLO_2": {
+      "filename": "SV2HLO_2.WAV",
+      "source_audio": "ref/sv2/SV2HLO_2.WAV",
+      "duration_s": 1.291,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Um.",
+      "annotated_text": "Um.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Um.",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.92
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:22+00:00"
+    },
+    "SV2HLO_3": {
+      "filename": "SV2HLO_3.WAV",
+      "source_audio": "ref/sv2/SV2HLO_3.WAV",
+      "duration_s": 1.015,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah.",
+      "annotated_text": "Ah.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ah.",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:23+00:00"
+    },
+    "SV2HLOW1": {
+      "filename": "SV2HLOW1.WAV",
+      "source_audio": "ref/sv2/SV2HLOW1.WAV",
+      "duration_s": 3.874,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, please, no. Help.",
+      "annotated_text": "Oh, [pause 0.72s] please, no. [pause 0.58s] Help.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "please,",
+          "start": 0.24,
+          "end": 0.96,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "no.",
+          "before_word": "Help.",
+          "start": 2.26,
+          "end": 2.84,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.24
+        },
+        {
+          "text": "please,",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.6
+        },
+        {
+          "text": "no.",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.26
+        },
+        {
+          "text": "Help.",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.7
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:23+00:00"
+    },
+    "SV2LAR_1": {
+      "filename": "SV2LAR_1.WAV",
+      "source_audio": "ref/sv2/SV2LAR_1.WAV",
+      "duration_s": 2.767,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah! Look at this! Help!",
+      "annotated_text": "Ah! [pause 0.42s] Look at this! [pause 0.60s] Help!",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Look",
+          "start": 0.3,
+          "end": 0.72,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "this!",
+          "before_word": "Help!",
+          "start": 1.4,
+          "end": 2.0,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah!",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.3
+        },
+        {
+          "text": "Look",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.84
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 0.88,
+          "end": 0.98
+        },
+        {
+          "text": "this!",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.4
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.68
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:24+00:00"
+    },
+    "SV2LAR_2": {
+      "filename": "SV2LAR_2.WAV",
+      "source_audio": "ref/sv2/SV2LAR_2.WAV",
+      "duration_s": 5.258,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, no. Who's done this? Help! Help!",
+      "annotated_text": "Oh, no. Who's done this? [pause 0.50s] Help! [pause 0.46s] Help!",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "this?",
+          "before_word": "Help!",
+          "start": 2.94,
+          "end": 3.44,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Help!",
+          "before_word": "Help!",
+          "start": 3.98,
+          "end": 4.44,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.44
+        },
+        {
+          "text": "no.",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.24
+        },
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.8
+        },
+        {
+          "text": "done",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.4
+        },
+        {
+          "text": "this?",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.94
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.98
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 4.44,
+          "end": 5.02
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:25+00:00"
+    },
+    "SV2M0201": {
+      "filename": "SV2M0201.WAV",
+      "source_audio": "ref/sv2/SV2M0201.WAV",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Cold again. I hate cold breakfast.",
+      "annotated_text": "Cold again. I hate cold breakfast.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Cold",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "again.",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.84
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "text": "hate",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.46
+        },
+        {
+          "text": "cold",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.76
+        },
+        {
+          "text": "breakfast.",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.4
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:25+00:00"
+    },
+    "SV2M0501": {
+      "filename": "SV2M0501.WAV",
+      "source_audio": "ref/sv2/SV2M0501.WAV",
+      "duration_s": 5.073,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "\"More wine,\" he says. \"More wine.\" I've had about enough of him and his wine.",
+      "annotated_text": "\"More wine,\" he says. \"More wine.\" [pause 0.66s] I've had about enough of him and his wine.",
+      "word_count": 15,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "wine.\"",
+          "before_word": "I've",
+          "start": 2.34,
+          "end": 3.0,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "\"More",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "text": "wine,\"",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.74
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.94
+        },
+        {
+          "text": "says.",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.3
+        },
+        {
+          "text": "\"More",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "text": "wine.\"",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.34
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.16
+        },
+        {
+          "text": "had",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.32
+        },
+        {
+          "text": "about",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.58
+        },
+        {
+          "text": "enough",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.94
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 4.0,
+          "end": 4.059
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.2
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 4.22,
+          "end": 4.28
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 4.32,
+          "end": 4.54
+        },
+        {
+          "text": "wine.",
+          "type": "word",
+          "start": 4.64,
+          "end": 5.02
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:26+00:00"
+    },
+    "SV2M0502": {
+      "filename": "SV2M0502.WAV",
+      "source_audio": "ref/sv2/SV2M0502.WAV",
+      "duration_s": 5.581,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Just sits down there and counts his money, he does. Wish he'd give me some, the fat, sweaty tightwad.",
+      "annotated_text": "Just sits down there and counts his money, he does. [pause 0.48s] Wish he'd give me some, the fat, sweaty tightwad.",
+      "word_count": 19,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "does.",
+          "before_word": "Wish",
+          "start": 2.44,
+          "end": 2.92,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Just",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "sits",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.48
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.9
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.04
+        },
+        {
+          "text": "counts",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.44
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.6
+        },
+        {
+          "text": "money,",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.9
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.08
+        },
+        {
+          "text": "does.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.44
+        },
+        {
+          "text": "Wish",
+          "type": "word",
+          "start": 2.92,
+          "end": 3.04
+        },
+        {
+          "text": "he'd",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.16
+        },
+        {
+          "text": "give",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.6
+        },
+        {
+          "text": "some,",
+          "type": "word",
+          "start": 3.68,
+          "end": 3.88
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.08,
+          "end": 4.18
+        },
+        {
+          "text": "fat,",
+          "type": "word",
+          "start": 4.26,
+          "end": 4.44
+        },
+        {
+          "text": "sweaty",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.78
+        },
+        {
+          "text": "tightwad.",
+          "type": "word",
+          "start": 4.94,
+          "end": 5.46
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:27+00:00"
+    },
+    "SV2M0503": {
+      "filename": "SV2M0503.WAV",
+      "source_audio": "ref/sv2/SV2M0503.WAV",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He should be here. That's strange.",
+      "annotated_text": "He should be here. That's strange.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.22
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.88
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.28
+        },
+        {
+          "text": "That's",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.72
+        },
+        {
+          "text": "strange.",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.74
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:28+00:00"
+    },
+    "SV2MIS_1": {
+      "filename": "SV2MIS_1.WAV",
+      "source_audio": "ref/sv2/SV2MIS_1.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey! Help! Thief!",
+      "annotated_text": "Hey! [pause 0.62s] Help! Thief!",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey!",
+          "before_word": "Help!",
+          "start": 0.74,
+          "end": 1.36,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey!",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.74
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.8
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.46
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:28+00:00"
+    },
+    "SV2MIS_2": {
+      "filename": "SV2MIS_2.WAV",
+      "source_audio": "ref/sv2/SV2MIS_2.WAV",
+      "duration_s": 1.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Where is it?",
+      "annotated_text": "Where is it?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Where",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.32
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.56
+        },
+        {
+          "text": "it?",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.84
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:29+00:00"
+    },
+    "SV2MIS_3": {
+      "filename": "SV2MIS_3.WAV",
+      "source_audio": "ref/sv2/SV2MIS_3.WAV",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Where'd the scepter go?",
+      "annotated_text": "Where'd the scepter go?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Where'd",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.26
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.38
+        },
+        {
+          "text": "scepter",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "text": "go?",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.18
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:30+00:00"
+    },
+    "SV2RBOD1": {
+      "filename": "SV2RBOD1.WAV",
+      "source_audio": "ref/sv2/SV2RBOD1.WAV",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "D-d-did you see the body?",
+      "annotated_text": "D-d-did you see the body?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "D-d-did",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.42
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.54
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.68
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.78
+        },
+        {
+          "text": "body?",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.12
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:30+00:00"
+    },
+    "SV2RINT1": {
+      "filename": "SV2RINT1.WAV",
+      "source_audio": "ref/sv2/SV2RINT1.WAV",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I just saw the intruder. He's around here somewhere.",
+      "annotated_text": "I just saw the intruder. He's around here somewhere.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.12
+        },
+        {
+          "text": "just",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.3
+        },
+        {
+          "text": "saw",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.6
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 0.64,
+          "end": 1.06
+        },
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.36
+        },
+        {
+          "text": "around",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.66
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.86
+        },
+        {
+          "text": "somewhere.",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.46
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:31+00:00"
+    },
+    "SV2RINT2": {
+      "filename": "SV2RINT2.WAV",
+      "source_audio": "ref/sv2/SV2RINT2.WAV",
+      "duration_s": 3.644,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "There's someone creeping about. I'm scared.",
+      "annotated_text": "There's someone creeping about. [pause 0.58s] I'm scared.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "about.",
+          "before_word": "I'm",
+          "start": 1.84,
+          "end": 2.42,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.8
+        },
+        {
+          "text": "creeping",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.3
+        },
+        {
+          "text": "about.",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.84
+        },
+        {
+          "text": "I'm",
+          "type": "word",
+          "start": 2.42,
+          "end": 2.62
+        },
+        {
+          "text": "scared.",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.5
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:31+00:00"
+    },
+    "SV2RMIS1": {
+      "filename": "SV2RMIS1.WAV",
+      "source_audio": "ref/sv2/SV2RMIS1.WAV",
+      "duration_s": 3.182,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "There's a thief around. All sorts of stuff is missing.",
+      "annotated_text": "There's a thief around. All sorts of stuff is missing.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.34
+        },
+        {
+          "text": "thief",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.72
+        },
+        {
+          "text": "around.",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.14
+        },
+        {
+          "text": "All",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.62
+        },
+        {
+          "text": "sorts",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.98
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.12
+        },
+        {
+          "text": "stuff",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.42
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.58
+        },
+        {
+          "text": "missing.",
+          "type": "word",
+          "start": 2.64,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:32+00:00"
+    },
+    "SV2RMIS2": {
+      "filename": "SV2RMIS2.WAV",
+      "source_audio": "ref/sv2/SV2RMIS2.WAV",
+      "duration_s": 1.614,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Somebody took the scepter.",
+      "annotated_text": "Somebody took the scepter.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Somebody",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.5
+        },
+        {
+          "text": "took",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.88
+        },
+        {
+          "text": "scepter.",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.5
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:33+00:00"
+    },
+    "SV2ROTH1": {
+      "filename": "SV2ROTH1.WAV",
+      "source_audio": "ref/sv2/SV2ROTH1.WAV",
+      "duration_s": 3.413,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Someone's searching for something, and we'll get the tab for it.",
+      "annotated_text": "Someone's searching for something, and we'll get the tab for it.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Someone's",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.56
+        },
+        {
+          "text": "searching",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.98
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.14
+        },
+        {
+          "text": "something,",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.52
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.76
+        },
+        {
+          "text": "we'll",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.06
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.26
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.4
+        },
+        {
+          "text": "tab",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.78
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.08
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.28
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:34+00:00"
+    },
+    "SV2ROTH2": {
+      "filename": "SV2ROTH2.WAV",
+      "source_audio": "ref/sv2/SV2ROTH2.WAV",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "A whole room's been trashed. Have you seen someone?",
+      "annotated_text": "A whole room's been trashed. Have you seen someone?",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.16
+        },
+        {
+          "text": "whole",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "text": "room's",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.04
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.3
+        },
+        {
+          "text": "trashed.",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.96
+        },
+        {
+          "text": "Have",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.34
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.48
+        },
+        {
+          "text": "seen",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.74
+        },
+        {
+          "text": "someone?",
+          "type": "word",
+          "start": 2.8,
+          "end": 3.26
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:34+00:00"
+    },
+    "SV2RUN_1": {
+      "filename": "SV2RUN_1.WAV",
+      "source_audio": "ref/sv2/SV2RUN_1.WAV",
+      "duration_s": 3.321,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Help! Thief! Thief!",
+      "annotated_text": "Help! [pause 0.48s] Thief! [pause 0.84s] Thief!",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Help!",
+          "before_word": "Thief!",
+          "start": 0.6,
+          "end": 1.08,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Thief!",
+          "before_word": "Thief!",
+          "start": 1.6,
+          "end": 2.44,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.6
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.6
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 2.44,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:35+00:00"
+    },
+    "SV2RUN_2": {
+      "filename": "SV2RUN_2.WAV",
+      "source_audio": "ref/sv2/SV2RUN_2.WAV",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He's right here. Help!",
+      "annotated_text": "He's right here. [pause 0.56s] Help!",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "here.",
+          "before_word": "Help!",
+          "start": 1.0,
+          "end": 1.56,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.5
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 0.56,
+          "end": 1.0
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 1.56,
+          "end": 2.06
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:36+00:00"
+    },
+    "SV2RUN_3": {
+      "filename": "SV2RUN_3.WAV",
+      "source_audio": "ref/sv2/SV2RUN_3.WAV",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I see him. Help, over here.",
+      "annotated_text": "I see him. [pause 0.56s] Help, over here.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "him.",
+          "before_word": "Help,",
+          "start": 0.88,
+          "end": 1.44,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.52
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.88
+        },
+        {
+          "text": "Help,",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.74
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.06
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.58
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:36+00:00"
+    },
+    "SV2RUN_4": {
+      "filename": "SV2RUN_4.WAV",
+      "source_audio": "ref/sv2/SV2RUN_4.WAV",
+      "duration_s": 2.352,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Over here. He has a sword.",
+      "annotated_text": "Over here. He has a sword.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Over",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.7
+        },
+        {
+          "text": "He",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.88
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.1
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.26
+        },
+        {
+          "text": "sword.",
+          "type": "word",
+          "start": 1.38,
+          "end": 2.1
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:37+00:00"
+    },
+    "SV2RUN_5": {
+      "filename": "SV2RUN_5.WAV",
+      "source_audio": "ref/sv2/SV2RUN_5.WAV",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Someone get him.",
+      "annotated_text": "Someone get him.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Someone",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.76
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.68
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:38+00:00"
+    },
+    "SV2RUN_6": {
+      "filename": "SV2RUN_6.WAV",
+      "source_audio": "ref/sv2/SV2RUN_6.WAV",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Help! Help! There's someone in here.",
+      "annotated_text": "Help! Help! There's someone in here.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.78
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.36
+        },
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.76
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.32
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.66,
+          "end": 3.12
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:38+00:00"
+    },
+    "SV2SEC_1": {
+      "filename": "SV2SEC_1.WAV",
+      "source_audio": "ref/sv2/SV2SEC_1.WAV",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Anyone? Anyone? There's a prowler through here.",
+      "annotated_text": "Anyone? Anyone? There's a prowler through here.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Anyone?",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.62
+        },
+        {
+          "text": "Anyone?",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.48
+        },
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.88
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.0
+        },
+        {
+          "text": "prowler",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.46
+        },
+        {
+          "text": "through",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.72
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.12
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:39+00:00"
+    },
+    "SV2SEC_2": {
+      "filename": "SV2SEC_2.WAV",
+      "source_audio": "ref/sv2/SV2SEC_2.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Help! Here! An intruder was here!",
+      "annotated_text": "Help! Here! An intruder was here!",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.5
+        },
+        {
+          "text": "Here!",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.08
+        },
+        {
+          "text": "An",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.38
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.86
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.08
+        },
+        {
+          "text": "here!",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.44
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:40+00:00"
+    },
+    "SV2SMA_1": {
+      "filename": "SV2SMA_1.WAV",
+      "source_audio": "ref/sv2/SV2SMA_1.WAV",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, what's been going on here?",
+      "annotated_text": "Hey, what's been going on here?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "what's",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.1
+        },
+        {
+          "text": "going",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.38
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.62
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.94
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:40+00:00"
+    },
+    "SV2SMA_2": {
+      "filename": "SV2SMA_2.WAV",
+      "source_audio": "ref/sv2/SV2SMA_2.WAV",
+      "duration_s": 1.199,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What happened here?",
+      "annotated_text": "What happened here?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.18
+        },
+        {
+          "text": "happened",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.58
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 0.66,
+          "end": 1.02
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:41+00:00"
+    },
+    "SV2TELC1": {
+      "filename": "SV2TELC1.WAV",
+      "source_audio": "ref/sv2/SV2TELC1.WAV",
+      "duration_s": 2.767,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He's right here. Help!",
+      "annotated_text": "He's right here. Help!",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.34
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.84
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.4
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:42+00:00"
+    },
+    "SV2TELC2": {
+      "filename": "SV2TELC2.WAV",
+      "source_audio": "ref/sv2/SV2TELC2.WAV",
+      "duration_s": 2.444,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Over here. He has a sword.",
+      "annotated_text": "Over here. He has a sword.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Over",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.36
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.76
+        },
+        {
+          "text": "He",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.12
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.36
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.5
+        },
+        {
+          "text": "sword.",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.24
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:42+00:00"
+    },
+    "SV2TELC3": {
+      "filename": "SV2TELC3.WAV",
+      "source_audio": "ref/sv2/SV2TELC3.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I see him. Help! Over here!",
+      "annotated_text": "I see him. Help! Over here!",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.46
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.76
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "text": "Over",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.86
+        },
+        {
+          "text": "here!",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.4
+        }
+      ],
+      "updated_at": "2026-12-04T19:44:43+00:00"
+    }
+  }
+}

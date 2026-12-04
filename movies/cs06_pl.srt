@@ -1,0 +1,159 @@
+﻿1
+00:00:20,400 --> 00:00:22,390
+???: Garrett, tu Viktoria.
+
+2
+00:00:23,580 --> 00:00:25,400
+Viktoria: Ufam, że wróciłeś żywy?
+
+3
+00:00:26,420 --> 00:00:31,320
+Dobrze się spisałeś, Garrett. Chodź ze mną i przynieś miecz.
+
+4
+00:00:31,320 --> 00:00:32,790
+Jest ktoś, kogo musisz poznać.
+
+5
+00:00:33,860 --> 00:00:36,070
+Nadszedł czas na obiecaną zapłatę.
+
+6
+00:00:37,180 --> 00:00:37,880
+Garrett: Tak...
+
+7
+00:00:46,930 --> 00:00:49,250
+???: Czegoś do picia, panie Garrett?
+
+8
+00:00:49,250 --> 00:00:55,760
+Jestem w posiadaniu wyśmienitej brandy o nader... pokrzepiającym działaniu.
+
+9
+00:00:55,760 --> 00:01:00,290
+Garrett: Wolę zapłatę w gotówce, nie w trunkach. Panie...?
+
+10
+00:01:00,290 --> 00:01:04,450
+???: Najmocniej przepraszam. Obserwowałem pana, panie Garrett.
+
+11
+00:01:04,450 --> 00:01:09,040
+Tak uważnie, że obawiam się, iż zapomniałem, że właściwie jeszcze się nie poznaliśmy.
+
+12
+00:01:09,550 --> 00:01:10,960
+Jestem...
+
+13
+00:01:10,960 --> 00:01:12,100
+Constantine.
+
+14
+00:01:12,100 --> 00:01:14,140
+Garrett: A ja cały czas myślałem, że mi zapłacisz.
+
+15
+00:01:14,990 --> 00:01:16,930
+Sprowadziłeś mnie tu, żeby mnie zabić?
+
+16
+00:01:16,930 --> 00:01:19,300
+Constantine: Ależ źle mnie pan zrozumiał, panie Garrett.
+
+17
+00:01:19,300 --> 00:01:23,530
+Czy zdziwiłoby pana, gdyby się okazało, że to ja wynająłem pana do kradzieży własnego miecza?
+
+18
+00:01:24,370 --> 00:01:28,110
+Tak. Widzi pan, Viktoria i ja jesteśmy...
+
+19
+00:01:28,110 --> 00:01:29,780
+Viktoria: Starymi wspólnikami.
+
+20
+00:01:29,780 --> 00:01:33,950
+Constantine: Owszem. Poddaliśmy pana próbie. Rozumie pan?
+
+21
+00:01:33,950 --> 00:01:37,570
+I muszę przyznać, że z nawiązką sprostał pan swojej reputacji.
+
+22
+00:01:37,570 --> 00:01:39,870
+Jest pan doprawdy niezwykłym złodziejem.
+
+23
+00:01:40,290 --> 00:01:44,740
+Garrett: Próbie? Czego właściwie ode mnie chcesz, Constantine?
+
+24
+00:01:44,740 --> 00:01:46,930
+Constantine: Jestem kolekcjonerem, panie Garrett.
+
+25
+00:01:46,930 --> 00:01:51,380
+Ale są pewne... przedmioty, których nie sposób kupić.
+
+26
+00:01:51,380 --> 00:01:54,020
+Trzeba je zdobyć innymi metodami.
+
+27
+00:01:54,020 --> 00:01:58,580
+W tym przypadku rzecz najłatwiej będzie zdobyć drogą kradzieży.
+
+28
+00:01:58,580 --> 00:02:04,020
+Nie zwykłej kradzieży, nie. Potrzebuję artysty takiego jak pan.
+
+29
+00:02:04,020 --> 00:02:07,070
+Garrett: Czym dokładnie jest ten... przedmiot?
+
+30
+00:02:07,070 --> 00:02:11,870
+To klejnot zwany „Okiem” ze względu na swój niezwykły...
+
+31
+00:02:11,870 --> 00:02:12,880
+Viktoria: Wygląd.
+
+32
+00:02:12,880 --> 00:02:19,520
+Constantine: Tak. Ukryty w zapieczętowanej katedrze, głęboko w salach plugawych Młotowców.
+
+33
+00:02:19,520 --> 00:02:24,500
+Och, ale proszę wybaczyć... być może jest pan w przyjaźni z Zakonem Młota?
+
+34
+00:02:24,500 --> 00:02:28,170
+Garrett: Nie. Z fanatyków marny przyjaciel.
+
+35
+00:02:28,170 --> 00:02:31,830
+Constantine: Znakomicie. Jestem gotów zaoferować panu niebagatelną sumę...
+
+36
+00:02:31,830 --> 00:02:35,480
+Sto tysięcy w chwili dostarczenia Oka.
+
+37
+00:02:35,480 --> 00:02:38,120
+Garrett: Nie widzę powodu, by odrzucać taką ofertę.
+
+38
+00:02:38,120 --> 00:02:42,650
+Constantine: Cudownie. Viktoria wtajemniczy pana we wszystkie szczegóły.
+
+39
+00:02:42,650 --> 00:02:48,290
+I jeszcze jedno, panie Garrett. Miecz? Proszę go zatrzymać. Zasłużył pan na niego, a poza tym...
+
+40
+00:02:48,290 --> 00:02:50,700
+wierzę, że przyda się panu w tej wyprawie.

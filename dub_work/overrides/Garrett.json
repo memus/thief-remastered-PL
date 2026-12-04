@@ -1,0 +1,5339 @@
+{
+  "voice": "Garrett",
+  "generated_at": "2026-12-04T12:53:58+00:00",
+  "stt_cache": "stt/Garrett.json",
+  "summary": {
+    "total_files": 296,
+    "with_audio_events": 66,
+    "with_pauses": 69,
+    "with_discrepancies": 142
+  },
+  "items": {
+    "GAR001": {
+      "filename": "Gar001.wav",
+      "duration_s": 2.662,
+      "stt_en": "This door is bolted. There's no way to open it.",
+      "stt_en_annotated": "This door is bolted. There's no way to open it.",
+      "loc_en": "This door is bolted, and there's no way to open it.",
+      "loc_pl": "Te drzwi są zaryglowane i nie da się ich otworzyć.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Te drzwi są zaryglowane i nie da się ich otworzyć."
+    },
+    "GAR002": {
+      "filename": "Gar002.wav",
+      "duration_s": 2.705,
+      "stt_en": "Locked. I'll need the key to open it.",
+      "stt_en_annotated": "Locked. [pause 0.64s] I'll need the key to open it.",
+      "loc_en": "Locked. I'll need the key to open it.",
+      "loc_pl": "Zamknięte. Będę potrzebował klucza.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Locked.",
+          "before_word": "I'll",
+          "start": 0.58,
+          "end": 1.22,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zamknięte... Będę potrzebował klucza, żeby to otworzyć."
+    },
+    "GAR003": {
+      "filename": "Gar003.wav",
+      "duration_s": 4.947,
+      "stt_en": "It's locked. I can try picking the lock or finding the right key.",
+      "stt_en_annotated": "It's locked. [pause 1.00s] I can try picking the lock or finding the right key.",
+      "loc_en": "It's locked. I can try picking the lock or finding the right key.",
+      "loc_pl": "Zamknięte. Mogę spróbować otworzyć wytrychem albo poszukać właściwego klucza.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "locked.",
+          "before_word": "I",
+          "start": 0.82,
+          "end": 1.82,
+          "duration_s": 1.0,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.00s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zamknięte... Mogę spróbować otworzyć wytrychem albo poszukać właściwego klucza."
+    },
+    "GAR004": {
+      "filename": "Gar004.wav",
+      "duration_s": 1.094,
+      "stt_en": "[sighs] Got it.",
+      "stt_en_annotated": "[sighs] Got it.",
+      "loc_en": "Ahh, got it!",
+      "loc_pl": "Ach, mam!",
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sighs] Mam."
+    },
+    "GAR005": {
+      "filename": "GAR005.WAV",
+      "duration_s": 2.927,
+      "stt_en": "A container like this might have something good inside it.",
+      "stt_en_annotated": "A container like this might have something good inside it.",
+      "loc_en": "A container like this might have something good inside it.",
+      "loc_pl": "W takim pojemniku może być coś niezłego.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "W takim pojemniku może być coś niezłego."
+    },
+    "GAR006": {
+      "filename": "Gar006.wav",
+      "duration_s": 1.1,
+      "stt_en": "That's too high.",
+      "stt_en_annotated": "That's too high.",
+      "loc_en": "That's too high.",
+      "loc_pl": "Za wysoko.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Za wysoko."
+    },
+    "GAR007": {
+      "filename": "Gar007.wav",
+      "duration_s": 2.312,
+      "stt_en": "Crystals are good for powering up arrows.",
+      "stt_en_annotated": "Crystals are good for powering up arrows.",
+      "loc_en": "Crystals are good for powering up arrows.",
+      "loc_pl": "Kryształy świetnie nadają się do wzmacniania strzał.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kryształy świetnie nadają się do wzmacniania strzał."
+    },
+    "GAR008": {
+      "filename": "Gar008.wav",
+      "duration_s": 1.518,
+      "stt_en": "This will be useful.",
+      "stt_en_annotated": "This will be useful.",
+      "loc_en": "This will be useful.",
+      "loc_pl": "To się przyda.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To się przyda."
+    },
+    "GAR009": {
+      "filename": "Gar009.wav",
+      "duration_s": 2.853,
+      "stt_en": "Rope arrows will only stick in wooden surfaces.",
+      "stt_en_annotated": "Rope arrows will only stick in wooden surfaces.",
+      "loc_en": "Rope arrows will only stick in wooden surfaces.",
+      "loc_pl": "Strzały z liną wbiją się tylko w drewniane powierzchnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Strzały z liną wbiją się tylko w drewniane powierzchnie."
+    },
+    "GAR010": {
+      "filename": "Gar010.wav",
+      "duration_s": 1.868,
+      "stt_en": "Always good to grab loot.",
+      "stt_en_annotated": "Always good to grab loot.",
+      "loc_en": "Always good to grab loot.",
+      "loc_pl": "Zawsze warto zgarnąć łup.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zawsze warto zgarnąć łup."
+    },
+    "GAR011": {
+      "filename": "Gar011.wav",
+      "duration_s": 2.844,
+      "stt_en": "Now, this is worth the price of admission.",
+      "stt_en_annotated": "Now, this is worth the price of admission.",
+      "loc_en": "Now this is worth the price of admission.",
+      "loc_pl": "To już jest warte ceny biletu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To już jest warte ceny biletu."
+    },
+    "GAR012": {
+      "filename": "Gar012.wav",
+      "duration_s": 2.438,
+      "stt_en": "Now the bow will shoot fire arrows.",
+      "stt_en_annotated": "Now the bow will shoot fire arrows.",
+      "loc_en": "Now the bow will shoot fire arrows.",
+      "loc_pl": "Teraz łuk będzie strzelał strzałami ognistymi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz łuk będzie strzelał strzałami ognistymi."
+    },
+    "GAR013": {
+      "filename": "Gar013.wav",
+      "duration_s": 2.383,
+      "stt_en": "Now the bow will shoot water arrows.",
+      "stt_en_annotated": "Now the bow will shoot water arrows.",
+      "loc_en": "Now the bow will shoot water arrows.",
+      "loc_pl": "Teraz łuk będzie strzelał strzałami wodnymi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz łuk będzie strzelał strzałami wodnymi."
+    },
+    "GAR014": {
+      "filename": "Gar014.wav",
+      "duration_s": 2.604,
+      "stt_en": "Now the bow will shoot moss arrows.",
+      "stt_en_annotated": "Now the bow will shoot moss arrows.",
+      "loc_en": "Now the bow will shoot moss arrows.",
+      "loc_pl": "Teraz łuk będzie strzelał strzałami mchowymi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz łuk będzie strzelał strzałami mchowymi."
+    },
+    "GAR015": {
+      "filename": "Gar015.wav",
+      "duration_s": 2.635,
+      "stt_en": "Now the bow will shoot gas arrows.",
+      "stt_en_annotated": "Now the bow will shoot gas arrows.",
+      "loc_en": "Now the bow will shoot gas arrows.",
+      "loc_pl": "Teraz łuk będzie strzelał strzałami gazowymi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz łuk będzie strzelał strzałami gazowymi."
+    },
+    "GAR016": {
+      "filename": "Gar016.wav",
+      "duration_s": 2.337,
+      "stt_en": "I'd rather not walk out there into the light.",
+      "stt_en_annotated": "I'd rather not walk out there into the light.",
+      "loc_en": "I'd rather not walk out there into the light.",
+      "loc_pl": "Wolałbym tam nie wychodzić w pełne światło.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wolałbym tam nie wychodzić w pełne światło."
+    },
+    "GAR017": {
+      "filename": "Gar017.wav",
+      "duration_s": 3.869,
+      "stt_en": "If I stick close to the walls, I have a chance of not being seen.",
+      "stt_en_annotated": "If I stick close to the walls, I have a chance of not being seen.",
+      "loc_en": "If I stick close to the walls, I have a chance of not being seen.",
+      "loc_pl": "Jeśli będę trzymać się blisko ścian, mam szansę pozostać niezauważony.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jeśli będę trzymać się blisko ścian, mam szansę pozostać niezauważony."
+    },
+    "GAR018": {
+      "filename": "Gar018.wav",
+      "duration_s": 2.615,
+      "stt_en": "I'd better wait till his back is turned.",
+      "stt_en_annotated": "I'd better wait till his back is turned.",
+      "loc_en": "I'd better wait 'til his back is turned.",
+      "loc_pl": "Lepiej poczekam, aż odwróci się plecami.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej poczekam, aż odwróci się plecami."
+    },
+    "GAR019": {
+      "filename": "Gar019.wav",
+      "duration_s": 2.064,
+      "stt_en": "Too many for me to take all at once.",
+      "stt_en_annotated": "Too many for me to take all at once.",
+      "loc_en": "Too many for me to take all at once.",
+      "loc_pl": "Za dużo ich, żebym poradził sobie ze wszystkimi naraz.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Za dużo ich, żebym poradził sobie ze wszystkimi naraz."
+    },
+    "GAR020": {
+      "filename": "Gar020.wav",
+      "duration_s": 2.807,
+      "stt_en": "I'd be better off looking for another way around.",
+      "stt_en_annotated": "I'd be better off looking for another way around.",
+      "loc_en": "I'd be better off looking for another way around.",
+      "loc_pl": "Lepiej poszukam innej drogi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej poszukam innej drogi."
+    },
+    "GAR021": {
+      "filename": "Gar021.wav",
+      "duration_s": 2.771,
+      "stt_en": "I shouldn't leave the body lying around.",
+      "stt_en_annotated": "I shouldn't leave the body lying around.",
+      "loc_en": "I shouldn't leave the body lying around.",
+      "loc_pl": "Nie powinienem zostawiać ciała na widoku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie powinienem zostawiać ciała na widoku."
+    },
+    "GAR022": {
+      "filename": "Gar022.wav",
+      "duration_s": 4.769,
+      "stt_en": "Perfect. Only one, and he's looking the other way.",
+      "stt_en_annotated": "Perfect. [pause 0.78s] Only one, [pause 0.90s] and he's looking the other way.",
+      "loc_en": "Perfect. Only one, and he's looking the other way.",
+      "loc_pl": "Idealnie. Tylko jeden, i to odwrócony w drugą stronę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Perfect.",
+          "before_word": "Only",
+          "start": 0.6,
+          "end": 1.38,
+          "duration_s": 0.78,
+          "severity": "medium"
+        },
+        {
+          "after_word": "one,",
+          "before_word": "and",
+          "start": 2.2,
+          "end": 3.1,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.90s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Idealnie... Tylko jeden... i to odwrócony w drugą stronę."
+    },
+    "GAR023": {
+      "filename": "Gar023.wav",
+      "duration_s": 3.387,
+      "stt_en": "Just keep looking the other way.",
+      "stt_en_annotated": "Just keep looking the other way.",
+      "loc_en": "Just keep looking the other way.",
+      "loc_pl": "Patrz sobie dalej w tamtą stronę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Patrz sobie dalej w tamtą stronę."
+    },
+    "GAR024": {
+      "filename": "Gar024.wav",
+      "duration_s": 1.376,
+      "stt_en": "I think I lost him.",
+      "stt_en_annotated": "I think I lost him.",
+      "loc_en": "I think I lost him.",
+      "loc_pl": "Chyba go zgubiłem.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chyba go zgubiłem."
+    },
+    "GAR025": {
+      "filename": "Gar025.wav",
+      "duration_s": 4.044,
+      "stt_en": "I hate blind corners. You never know what you're going to run into.",
+      "stt_en_annotated": "I hate blind corners. [pause 0.62s] You never know what you're going to run into.",
+      "loc_en": "I hate blind corners. You never know what you're gonna run into.",
+      "loc_pl": "Nienawidzę ślepych zakrętów. Nigdy nie wiesz, na co wpadniesz.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "corners.",
+          "before_word": "You",
+          "start": 1.38,
+          "end": 2.0,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nienawidzę ślepych zakrętów... Nigdy nie wiesz, na co wpadniesz."
+    },
+    "GAR026": {
+      "filename": "Gar026.wav",
+      "duration_s": 4.296,
+      "stt_en": "It almost always pays to listen at a door before opening it.",
+      "stt_en_annotated": "It almost always pays to listen at a door before opening it.",
+      "loc_en": "It almost always pays to listen at a door before opening it.",
+      "loc_pl": "Prawie zawsze warto posłuchać pod drzwiami, zanim się je otworzy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Prawie zawsze warto posłuchać pod drzwiami, zanim się je otworzy."
+    },
+    "GAR027": {
+      "filename": "Gar027.wav",
+      "duration_s": 4.4,
+      "stt_en": "If I can hit him with the blackjack without being spotted, he'll drop without a sound.",
+      "stt_en_annotated": "If I can hit him with the blackjack without being spotted, he'll drop without a sound.",
+      "loc_en": "If I can hit him with the blackjack without being spotted he'll drop without a sound.",
+      "loc_pl": "Jeśli trafię go blackjackiem niezauważony, padnie bez jednego dźwięku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jeśli trafię go blackjackiem niezauważony, padnie bez jednego dźwięku."
+    },
+    "GAR028": {
+      "filename": "GAR028.WAV",
+      "duration_s": 6.408,
+      "stt_en": "That was bloody. I should move the body, but if someone walks by here, they might figure out something's up.",
+      "stt_en_annotated": "That was bloody. [pause 1.12s] I should move the body, but if someone walks by here, they might figure out something's up.",
+      "loc_en": "That was bloody. I should move the body, but if someone walks by here, they might figure out something's up.",
+      "loc_pl": "To było krwawe. Powinienem przenieść ciało, ale jeśli ktoś tędy przejdzie, może się domyślić, że coś jest nie tak.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "bloody.",
+          "before_word": "I",
+          "start": 0.98,
+          "end": 2.1,
+          "duration_s": 1.12,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.12s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To było krwawe... Powinienem przenieść ciało, ale jeśli ktoś tędy przejdzie, może się domyślić, że coś jest nie tak."
+    },
+    "GAR029": {
+      "filename": "Gar029.wav",
+      "duration_s": 3.123,
+      "stt_en": "Oh, this is not good.",
+      "stt_en_annotated": "Oh, [pause 0.70s] this is not good.",
+      "loc_en": "Uh! This is not good.",
+      "loc_pl": "Ups! To nie wróży dobrze.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "this",
+          "start": 1.1,
+          "end": 1.8,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Och... to niedobrze."
+    },
+    "GAR030": {
+      "filename": "Gar030.wav",
+      "duration_s": 4.714,
+      "stt_en": "I could pick that guy off with an arrow, but if I miss, I'll give myself away.",
+      "stt_en_annotated": "I could pick that guy off with an arrow, [pause 0.78s] but if I miss, I'll give myself away.",
+      "loc_en": "I could pick that guy off with an arrow, but if I miss I'll give myself away.",
+      "loc_pl": "Mógłbym zdjąć gościa strzałą, ale jak spudłuję, to się zdradzę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "arrow,",
+          "before_word": "but",
+          "start": 1.74,
+          "end": 2.52,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Mógłbym zdjąć gościa strzałą... ale jak spudłuję, to się zdradzę."
+    },
+    "GAR031": {
+      "filename": "Gar031.wav",
+      "duration_s": 3.913,
+      "stt_en": "Lots of pyrotechnics, but not very stealthy. I've got to be careful with those.",
+      "stt_en_annotated": "Lots of pyrotechnics, but not very stealthy. I've got to be careful with those.",
+      "loc_en": "Lots of pyrotechnics, but not very stealthy. I've gotta be careful with those.",
+      "loc_pl": "Sporo fajerwerków, ale mało w tym dyskrecji. Muszę z nimi uważać.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Sporo fajerwerków, ale mało w tym dyskrecji. Muszę z nimi uważać."
+    },
+    "GAR032": {
+      "filename": "Gar032.wav",
+      "duration_s": 3.013,
+      "stt_en": "Water arrows are most useful for putting out torches.",
+      "stt_en_annotated": "Water arrows are most useful for putting out torches.",
+      "loc_en": "Water arrows are most useful for putting out torches.",
+      "loc_pl": "Strzały wodne najlepiej nadają się do gaszenia pochodni.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Strzały wodne najlepiej nadają się do gaszenia pochodni."
+    },
+    "GAR033": {
+      "filename": "Gar033.wav",
+      "duration_s": 5.625,
+      "stt_en": "Moss arrows are meant to be fired at noisy surfaces so that I can walk on them without making a racket.",
+      "stt_en_annotated": "Moss arrows are meant to be fired at noisy surfaces so that I can walk on them without making a racket.",
+      "loc_en": "Moss arrows are meant to be fired at noisy surfaces so that I can walk on them without making a racket.",
+      "loc_pl": "Strzały mchowe służą do strzelania w głośne podłoża, żebym mógł po nich chodzić bez hałasu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Strzały mchowe służą do strzelania w głośne podłoża, żebym mógł po nich chodzić bez hałasu."
+    },
+    "GAR034": {
+      "filename": "Gar034.wav",
+      "duration_s": 2.592,
+      "stt_en": "Not much point in firing those into the floor.",
+      "stt_en_annotated": "Not much point in firing those into the floor.",
+      "loc_en": "Not much point in firing those into the floor.",
+      "loc_pl": "Bez sensu strzelać tym w podłogę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Bez sensu strzelać tym w podłogę."
+    },
+    "GAR035": {
+      "filename": "Gar035.wav",
+      "duration_s": 3.495,
+      "stt_en": "I should remember that splashing around could make a lot of noise.",
+      "stt_en_annotated": "I should remember that splashing around could make a lot of noise.",
+      "loc_en": "I should remember that splashing around can make a lot of noise.",
+      "loc_pl": "Powinienem pamiętać, że chlapanie w wodzie robi sporo hałasu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Powinienem pamiętać, że chlapanie w wodzie robi sporo hałasu."
+    },
+    "GAR036": {
+      "filename": "Gar036.wav",
+      "duration_s": 3.349,
+      "stt_en": "I can't stay underwater too long, or I'll drown.",
+      "stt_en_annotated": "I can't stay underwater too long, [pause 0.60s] or I'll drown.",
+      "loc_en": "I can't stay underwater too long, or I'll drown!",
+      "loc_pl": "Nie mogę siedzieć pod wodą zbyt długo, bo się utopię!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "long,",
+          "before_word": "or",
+          "start": 1.74,
+          "end": 2.34,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie mogę siedzieć pod wodą zbyt długo... bo się utopię."
+    },
+    "GAR037": {
+      "filename": "Gar037.wav",
+      "duration_s": 2.177,
+      "stt_en": "I've only got a few seconds of air left.",
+      "stt_en_annotated": "I've only got a few seconds of air left.",
+      "loc_en": "I've only got a few seconds of air left!",
+      "loc_pl": "Zostało mi już tylko kilka sekund powietrza!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zostało mi już tylko kilka sekund powietrza!"
+    },
+    "GAR038": {
+      "filename": "Gar038.wav",
+      "duration_s": 2.569,
+      "stt_en": "I'll never make any headway against this current.",
+      "stt_en_annotated": "I'll never make any headway against this current.",
+      "loc_en": "I'll never make any headway against this current!",
+      "loc_pl": "Nie przebiję się pod ten prąd!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie przebiję się pod ten prąd!"
+    },
+    "GAR039": {
+      "filename": "Gar039.wav",
+      "duration_s": 2.984,
+      "stt_en": "Barrels like these can provide good cover in a pinch.",
+      "stt_en_annotated": "Barrels like these can provide good cover in a pinch.",
+      "loc_en": "Barrels like these can provide good cover in a pinch.",
+      "loc_pl": "Takie beczki potrafią dać niezłą osłonę w podbramkowej sytuacji.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Takie beczki potrafią dać niezłą osłonę w podbramkowej sytuacji."
+    },
+    "GAR040": {
+      "filename": "Gar040.wav",
+      "duration_s": 2.45,
+      "stt_en": "Crates like these are useful for concealment.",
+      "stt_en_annotated": "Crates like these are useful for concealment.",
+      "loc_en": "Crates like these are useful for concealment.",
+      "loc_pl": "Takie skrzynie świetnie nadają się do ukrycia.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Takie skrzynie świetnie nadają się do ukrycia."
+    },
+    "GAR041": {
+      "filename": "Gar041.wav",
+      "duration_s": 2.795,
+      "stt_en": "Every key opens something somewhere.",
+      "stt_en_annotated": "Every key opens something somewhere.",
+      "loc_en": "Every key opens something somewhere.",
+      "loc_pl": "Każdy klucz otwiera gdzieś jakieś drzwi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Każdy klucz otwiera gdzieś jakieś drzwi."
+    },
+    "GAR042": {
+      "filename": "Gar042.wav",
+      "duration_s": 3.303,
+      "stt_en": "[chuckles] Not so secret anymore, is it?",
+      "stt_en_annotated": "[chuckles] Not so secret anymore, is it?",
+      "loc_en": "Heh. Not so secret anymore, is it?",
+      "loc_pl": "Heh. Już nie taki sekretny, co?",
+      "detected_audio_events": [
+        "[chuckles]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([chuckles])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[chuckles] Już nie taki sekretny, co?"
+    },
+    "GAR043": {
+      "filename": "Gar043.wav",
+      "duration_s": 4.02,
+      "stt_en": "Ah, I'm making too much noise walking on this tile.",
+      "stt_en_annotated": "Ah, [pause 0.92s] I'm making too much noise walking on this tile.",
+      "loc_en": "Ahh! I'm making too much noise walking on this tile.",
+      "loc_pl": "Ach! Robię za dużo hałasu, chodząc po tych kafelkach.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "I'm",
+          "start": 0.44,
+          "end": 1.36,
+          "duration_s": 0.92,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.92s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach... robię za dużo hałasu, chodząc po tych kafelkach."
+    },
+    "GAR044": {
+      "filename": "Gar044.wav",
+      "duration_s": 3.18,
+      "stt_en": "Walking over metal is noisy. I have to be careful.",
+      "stt_en_annotated": "Walking over metal is noisy. [pause 0.42s] I have to be careful.",
+      "loc_en": "Walking over metal is noisy. I have to be careful.",
+      "loc_pl": "Chodzenie po metalu jest głośne. Muszę uważać.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "noisy.",
+          "before_word": "I",
+          "start": 1.68,
+          "end": 2.1,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chodzenie po metalu jest głośne... Muszę uważać."
+    },
+    "GAR045": {
+      "filename": "Gar045.wav",
+      "duration_s": 2.516,
+      "stt_en": "I have a bad feeling about this.",
+      "stt_en_annotated": "I have a bad feeling about this.",
+      "loc_en": "I have a bad feeling about this...",
+      "loc_pl": "Mam co do tego złe przeczucia...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Mam co do tego złe przeczucia..."
+    },
+    "GAR046": {
+      "filename": "Gar046.wav",
+      "duration_s": 2.577,
+      "stt_en": "Hmm, this looks interesting.",
+      "stt_en_annotated": "Hmm, [pause 0.84s] this looks interesting.",
+      "loc_en": "Hmm. This looks interesting.",
+      "loc_pl": "Hmm. To wygląda ciekawie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "this",
+          "start": 0.54,
+          "end": 1.38,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.84s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... to wygląda ciekawie."
+    },
+    "GAR047": {
+      "filename": "Gar047.wav",
+      "duration_s": 1.454,
+      "stt_en": "I wonder what happened here.",
+      "stt_en_annotated": "I wonder what happened here.",
+      "loc_en": "I wonder what happened here?",
+      "loc_pl": "Ciekawe, co tu się stało?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ciekawe, co tu się stało?"
+    },
+    "GAR048": {
+      "filename": "Gar048.wav",
+      "duration_s": 2.296,
+      "stt_en": "Looks like this hasn't worked in years.",
+      "stt_en_annotated": "Looks like this hasn't worked in years.",
+      "loc_en": "Looks like this hasn't worked in years.",
+      "loc_pl": "Wygląda na to, że to nie działa od lat.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że to nie działa od lat."
+    },
+    "GAR049": {
+      "filename": "Gar049.wav",
+      "duration_s": 2.035,
+      "stt_en": "I wonder how I can get up there.",
+      "stt_en_annotated": "I wonder how I can get up there.",
+      "loc_en": "I wonder how I can get up there?",
+      "loc_pl": "Ciekawe, jak tam wejść?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ciekawe, jak tam wejść?"
+    },
+    "GAR050": {
+      "filename": "Gar050.wav",
+      "duration_s": 2.589,
+      "stt_en": "Hmm. There must be a way down there.",
+      "stt_en_annotated": "Hmm. [pause 0.56s] There must be a way down there.",
+      "loc_en": "Hmm. There must be a way down there.",
+      "loc_pl": "Hmm. Musi być jakaś droga na dół.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "There",
+          "start": 0.48,
+          "end": 1.04,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.56s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... musi być jakaś droga na dół."
+    },
+    "GAR06100": {
+      "filename": "gar06100.wav",
+      "duration_s": 1.213,
+      "stt_en": "Nighty-night.",
+      "stt_en_annotated": "Nighty-night.",
+      "loc_en": "Nighty-night!",
+      "loc_pl": "Śpij słodko!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Śpij słodko!"
+    },
+    "GAR06101": {
+      "filename": "gar06101.wav",
+      "duration_s": 1.48,
+      "stt_en": "That pays the rent.",
+      "stt_en_annotated": "That pays the rent.",
+      "loc_en": "That pays the rent.",
+      "loc_pl": "To opłaci czynsz.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To opłaci czynsz."
+    },
+    "GAR06102": {
+      "filename": "gar06102.wav",
+      "duration_s": 2.061,
+      "stt_en": "Ah, a back door.",
+      "stt_en_annotated": "Ah, [pause 0.48s] a back door.",
+      "loc_en": "Ahh, a back door.",
+      "loc_pl": "Ach, tylne wejście.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "a",
+          "start": 0.34,
+          "end": 0.82,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach... tylne wejście."
+    },
+    "GAR06103": {
+      "filename": "gar06103.wav",
+      "duration_s": 5.053,
+      "stt_en": "Ugh, sewage is definitely not the glamorous part of the job.",
+      "stt_en_annotated": "Ugh, [pause 0.86s] sewage is [pause 0.40s] definitely not the glamorous part of the job.",
+      "loc_en": "Furgh... Sewage is definitely not the glamorous part of the job.",
+      "loc_pl": "Fuu... Kanały zdecydowanie nie należą do uroków tej roboty.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ugh,",
+          "before_word": "sewage",
+          "start": 0.64,
+          "end": 1.5,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "is",
+          "before_word": "definitely",
+          "start": 2.08,
+          "end": 2.48,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Fuu... kanały — zdecydowanie nie należą do uroków tej roboty."
+    },
+    "GAR06104": {
+      "filename": "gar06104.wav",
+      "duration_s": 2.421,
+      "stt_en": "Lord Randall's would have smelled better.",
+      "stt_en_annotated": "Lord Randall's would have smelled better.",
+      "loc_en": "Lord Randall's would've smelled better.",
+      "loc_pl": "U lorda Randalla pachniałoby lepiej.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "U lorda Randalla pachniałoby lepiej."
+    },
+    "GAR06105": {
+      "filename": "gar06105.wav",
+      "duration_s": 5.142,
+      "stt_en": "They're so busy gambling their money away, they won't notice if I take a bit.",
+      "stt_en_annotated": "They're so busy gambling their money away, [pause 0.40s] they won't notice if I take a bit.",
+      "loc_en": "They're so busy gambling their money away they won't notice if I take a bit.",
+      "loc_pl": "Są tak zajęci przegrywaniem pieniędzy, że nie zauważą, jak trochę podebiorę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "away,",
+          "before_word": "they",
+          "start": 2.66,
+          "end": 3.06,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Są tak zajęci przegrywaniem pieniędzy — że nie zauważą, jak trochę podebiorę."
+    },
+    "GAR06106": {
+      "filename": "gar06106.wav",
+      "duration_s": 2.128,
+      "stt_en": "Now I can get my vase.",
+      "stt_en_annotated": "Now I can get my vase.",
+      "loc_en": "Now I can get my vase.",
+      "loc_pl": "Teraz mogę zgarnąć mój wazon.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz mogę zgarnąć mój wazon."
+    },
+    "GAR06107": {
+      "filename": "gar06107.wav",
+      "duration_s": 1.773,
+      "stt_en": "That's what I needed to hear.",
+      "stt_en_annotated": "That's what I needed to hear.",
+      "loc_en": "That's what I needed to hear.",
+      "loc_pl": "Właśnie to musiałem usłyszeć.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Właśnie to musiałem usłyszeć."
+    },
+    "GAR06108": {
+      "filename": "gar06108.wav",
+      "duration_s": 2.525,
+      "stt_en": "I love it when money falls into my lap.",
+      "stt_en_annotated": "I love it when money falls into my lap.",
+      "loc_en": "I love it when money falls into my lap.",
+      "loc_pl": "Uwielbiam, kiedy kasa sama wpada mi w ręce.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Uwielbiam, kiedy kasa sama wpada mi w ręce."
+    },
+    "GAR100": {
+      "filename": "Gar100.wav",
+      "duration_s": 1.26,
+      "stt_en": "No luck here.",
+      "stt_en_annotated": "No luck here.",
+      "loc_en": "No luck here.",
+      "loc_pl": "Tu nie ma szczęścia.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tu nie ma szczęścia."
+    },
+    "GAR101": {
+      "filename": "gar101.wav",
+      "duration_s": 1.219,
+      "stt_en": "I'm not opening this.",
+      "stt_en_annotated": "I'm not opening this.",
+      "loc_en": "I'm not opening this.",
+      "loc_pl": "Tego nie otwieram.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tego nie otwieram."
+    },
+    "GAR10100": {
+      "filename": "gar10100.wav",
+      "duration_s": 5.251,
+      "stt_en": "Hmm, this looks like the way out. That'll come in useful later.",
+      "stt_en_annotated": "Hmm, [pause 1.00s] this looks like the way out. [pause 0.94s] That'll come in useful later.",
+      "loc_en": "Hmm... This looks like the way out. That'll come in useful later.",
+      "loc_pl": "Hmm... To wygląda na drogę wyjścia. Przyda się później.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "this",
+          "start": 0.42,
+          "end": 1.42,
+          "duration_s": 1.0,
+          "severity": "long"
+        },
+        {
+          "after_word": "out.",
+          "before_word": "That'll",
+          "start": 2.68,
+          "end": 3.62,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.00s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... to wygląda na drogę wyjścia... Przyda się później."
+    },
+    "GAR10101": {
+      "filename": "gar10101.wav",
+      "duration_s": 3.724,
+      "stt_en": "So this is where the mages hide their dirty little secrets.",
+      "stt_en_annotated": "So this is where the mages hide their dirty little secrets.",
+      "loc_en": "So this is where the mages hide their dirty little secrets.",
+      "loc_pl": "Więc tu magowie chowają swoje brudne sekreciki.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Więc tu magowie chowają swoje brudne sekreciki."
+    },
+    "GAR10102": {
+      "filename": "gar10102.wav",
+      "duration_s": 6.094,
+      "stt_en": "Looks like Captain Regalia has been holding out on the mages. Good thing he can't hold out on me.",
+      "stt_en_annotated": "Looks like Captain Regalia has been holding out on the mages. [pause 0.72s] Good thing he can't hold out on me.",
+      "loc_en": "Looks like Captain Regalio's been holding out on the mages. Good thing he can't hold out on me.",
+      "loc_pl": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami. Dobrze, że przede mną nie ukryje.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "mages.",
+          "before_word": "Good",
+          "start": 3.32,
+          "end": 4.04,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że kapitan Regalia coś ukrywał przed magami... Dobrze, że przede mną nie ukryje."
+    },
+    "GAR10103": {
+      "filename": "gar10103.wav",
+      "duration_s": 2.502,
+      "stt_en": "This will make any fence crack a smile.",
+      "stt_en_annotated": "This will make any fence crack a smile.",
+      "loc_en": "This'll make any fence crack a smile.",
+      "loc_pl": "Od tego każdy paser uśmiechnie się od ucha do ucha.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Od tego każdy paser uśmiechnie się od ucha do ucha."
+    },
+    "GAR10104": {
+      "filename": "gar10104.wav",
+      "duration_s": 1.718,
+      "stt_en": "Now for the talisman.",
+      "stt_en_annotated": "Now for the talisman.",
+      "loc_en": "Now for the talisman.",
+      "loc_pl": "A teraz po talizman.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "A teraz po talizman."
+    },
+    "GAR102": {
+      "filename": "gar102.wav",
+      "duration_s": 1.086,
+      "stt_en": "Can't get through here.",
+      "stt_en_annotated": "Can't get through here.",
+      "loc_en": "Can't get through here.",
+      "loc_pl": "Tędy nie przejdę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tędy nie przejdę."
+    },
+    "GAR103": {
+      "filename": "gar103.wav",
+      "duration_s": 1.17,
+      "stt_en": "Can't go this way.",
+      "stt_en_annotated": "Can't go this way.",
+      "loc_en": "Can't go this way.",
+      "loc_pl": "Tędy nie pójdę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tędy nie pójdę."
+    },
+    "GAR104": {
+      "filename": "gar104.wav",
+      "duration_s": 1.158,
+      "stt_en": "Not this way.",
+      "stt_en_annotated": "Not this way.",
+      "loc_en": "Not this way.",
+      "loc_pl": "Nie tędy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie tędy."
+    },
+    "GAR105": {
+      "filename": "gar105.wav",
+      "duration_s": 1.86,
+      "stt_en": "[sighs] No point in going here.",
+      "stt_en_annotated": "[sighs] No point in going here.",
+      "loc_en": "Ahh, no point in going here.",
+      "loc_pl": "Ach, nie ma sensu tu iść.",
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sighs] Nie ma sensu tu iść."
+    },
+    "GAR106": {
+      "filename": "gar106.wav",
+      "duration_s": 1.408,
+      "stt_en": "I needn't bother here.",
+      "stt_en_annotated": "I needn't bother here.",
+      "loc_en": "I needn't bother here.",
+      "loc_pl": "Nie muszę się tu fatygować.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie muszę się tu fatygować."
+    },
+    "GAR107": {
+      "filename": "gar107.wav",
+      "duration_s": 1.82,
+      "stt_en": "Nothing useful this way.",
+      "stt_en_annotated": "Nothing useful this way.",
+      "loc_en": "Nothing useful this way.",
+      "loc_pl": "Nic przydatnego w tę stronę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nic przydatnego w tę stronę."
+    },
+    "GAR108": {
+      "filename": "gar108.wav",
+      "duration_s": 1.759,
+      "stt_en": "Nothing back here I care about.",
+      "stt_en_annotated": "Nothing back here I care about.",
+      "loc_en": "Nothing back here I care about.",
+      "loc_pl": "Nie ma tu nic, co by mnie obchodziło.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie ma tu nic, co by mnie obchodziło."
+    },
+    "GAR110": {
+      "filename": "gar110.wav",
+      "duration_s": 1.756,
+      "stt_en": "Doesn't seem to do anything.",
+      "stt_en_annotated": "Doesn't seem to do anything.",
+      "loc_en": "Doesn't seem to do anything.",
+      "loc_pl": "Zdaje się, że to nic nie robi.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zdaje się, że to nic nie robi."
+    },
+    "GAR111": {
+      "filename": "gar111.wav",
+      "duration_s": 1.027,
+      "stt_en": "doesn't do much.",
+      "stt_en_annotated": "doesn't do much.",
+      "loc_en": "Doesn't do much.",
+      "loc_pl": "Niewiele to daje.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niewiele to daje."
+    },
+    "GAR120": {
+      "filename": "gar120.wav",
+      "duration_s": 2.089,
+      "stt_en": "Hmm, this can't be opened now.",
+      "stt_en_annotated": "Hmm, [pause 0.58s] this can't be opened now.",
+      "loc_en": "Hmm. This can't be opened now.",
+      "loc_pl": "Hmm. Tego nie da się teraz otworzyć.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "this",
+          "start": 0.2,
+          "end": 0.78,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... tego nie da się teraz otworzyć."
+    },
+    "GAR121": {
+      "filename": "gar121.wav",
+      "duration_s": 1.312,
+      "stt_en": "Looks like I can't open it.",
+      "stt_en_annotated": "Looks like I can't open it.",
+      "loc_en": "Looks like I can't open it.",
+      "loc_pl": "Wygląda na to, że nie dam rady tego otworzyć.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że nie dam rady tego otworzyć."
+    },
+    "GAR12100": {
+      "filename": "gar12100.wav",
+      "duration_s": 3.167,
+      "stt_en": "Guess I'm not getting any information from Geary after all.",
+      "stt_en_annotated": "Guess I'm not getting any information from Geary after all.",
+      "loc_en": "Guess I'm not getting any information from Giry after all.",
+      "loc_pl": "Chyba jednak nie wyciągnę żadnych informacji od Giry’ego.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chyba jednak nie wyciągnę żadnych informacji od Geary’ego."
+    },
+    "GAR12101": {
+      "filename": "gar12101.wav",
+      "duration_s": 2.429,
+      "stt_en": "Empty. Now what?",
+      "stt_en_annotated": "Empty. [pause 0.88s] Now what?",
+      "loc_en": "Empty. Now what?",
+      "loc_pl": "Pusto. I co teraz?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Empty.",
+          "before_word": "Now",
+          "start": 0.56,
+          "end": 1.44,
+          "duration_s": 0.88,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Pusto... I co teraz?"
+    },
+    "GAR12102": {
+      "filename": "gar12102.wav",
+      "duration_s": 5.459,
+      "stt_en": "The curtains went down on this guy a long time ago, but he's the best lead I have.",
+      "stt_en_annotated": "The curtains went down on this guy a long time ago, but he's the best lead I have.",
+      "loc_en": "The curtains went down on this guy a long time ago but... he's the best lead I have.",
+      "loc_pl": "Dla tego gościa kurtyna opadła już dawno temu, ale... to najlepszy trop, jaki mam.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dla tego gościa kurtyna opadła już dawno temu, ale... to najlepszy trop, jaki mam."
+    },
+    "GAR12103": {
+      "filename": "gar12103.wav",
+      "duration_s": 1.547,
+      "stt_en": "This looks like the way in.",
+      "stt_en_annotated": "This looks like the way in.",
+      "loc_en": "This looks like the way in.",
+      "loc_pl": "To wygląda na wejście.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To wygląda na wejście."
+    },
+    "GAR12104": {
+      "filename": "gar12104.wav",
+      "duration_s": 3.715,
+      "stt_en": "Huh. And people really pay money to see this stuff?",
+      "stt_en_annotated": "Huh. [pause 1.02s] And people really pay money to see this stuff?",
+      "loc_en": "Huh... do people really pay money to see this stuff?",
+      "loc_pl": "Hę... ludzie naprawdę płacą pieniądze, żeby to oglądać?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh.",
+          "before_word": "And",
+          "start": 0.38,
+          "end": 1.4,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę... i ludzie naprawdę płacą pieniądze, żeby to oglądać?"
+    },
+    "GAR12105": {
+      "filename": "gar12105.wav",
+      "duration_s": 3.309,
+      "stt_en": "Ah, a hidden entrance.",
+      "stt_en_annotated": "Ah, [pause 1.20s] a hidden entrance.",
+      "loc_en": "Ahh. A hidden entrance.",
+      "loc_pl": "Ach. Ukryte wejście.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "a",
+          "start": 0.44,
+          "end": 1.64,
+          "duration_s": 1.2,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.20s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach... ukryte wejście."
+    },
+    "GAR12106": {
+      "filename": "gar12106.wav",
+      "duration_s": 4.171,
+      "stt_en": "Well, I'd like to stay for the finale, but I've got a feeling it's time to move on.",
+      "stt_en_annotated": "Well, I'd like to stay for the finale, but I've got a feeling it's time to move on.",
+      "loc_en": "Well I'd like to stay for the finale, but I've got a feeling it's time to move on.",
+      "loc_pl": "Chętnie zostałbym na finał, ale coś mi mówi, że pora ruszać dalej.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chętnie zostałbym na finał, ale coś mi mówi, że pora ruszać dalej."
+    },
+    "GAR12107": {
+      "filename": "gar12107.wav",
+      "duration_s": 1.576,
+      "stt_en": "Well, that was a surprise.",
+      "stt_en_annotated": "Well, that was a surprise.",
+      "loc_en": "Well that was a surprise.",
+      "loc_pl": "No to była niespodzianka.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "No to była niespodzianka."
+    },
+    "GAR12108": {
+      "filename": "gar12108.wav",
+      "duration_s": 2.113,
+      "stt_en": "This will make a nice little bonus.",
+      "stt_en_annotated": "This will make a nice little bonus.",
+      "loc_en": "This will make a nice little bonus.",
+      "loc_pl": "To będzie miły mały bonus.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To będzie miły mały bonus."
+    },
+    "GAR99100": {
+      "filename": "gar99100.wav",
+      "duration_s": 2.284,
+      "stt_en": "I'll just sneak out through the windows.",
+      "stt_en_annotated": "I'll just sneak out through the windows.",
+      "loc_en": "I'll just sneak out through the windows.",
+      "loc_pl": "Po prostu wymknę się przez okna.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Po prostu wymknę się przez okna."
+    },
+    "GAR99102": {
+      "filename": "gar99102.wav",
+      "duration_s": 1.367,
+      "stt_en": "Better get to work.",
+      "stt_en_annotated": "Better get to work.",
+      "loc_en": "Better get to work.",
+      "loc_pl": "Lepiej brać się do roboty.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej brać się do roboty."
+    },
+    "GAR99103": {
+      "filename": "gar99103.wav",
+      "duration_s": 1.01,
+      "stt_en": "Taffer.",
+      "stt_en_annotated": "Taffer.",
+      "loc_en": "Taffer?",
+      "loc_pl": "Taffer?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Taffer."
+    },
+    "GAR99104": {
+      "filename": "gar99104.wav",
+      "duration_s": 2.258,
+      "stt_en": "Better get to the shadows before they see me.",
+      "stt_en_annotated": "Better get to the shadows before they see me.",
+      "loc_en": "Better get to the shadows before they see me.",
+      "loc_pl": "Lepiej skryć się w cieniu, zanim mnie zobaczą.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej skryć się w cieniu, zanim mnie zobaczą."
+    },
+    "GAR99105": {
+      "filename": "gar99105.wav",
+      "duration_s": 1.721,
+      "stt_en": "I can't hide here forever.",
+      "stt_en_annotated": "I can't hide here forever.",
+      "loc_en": "I can't hide here forever.",
+      "loc_pl": "Nie mogę się tu chować wiecznie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie mogę się tu chować wiecznie."
+    },
+    "GAR99106": {
+      "filename": "gar99106.wav",
+      "duration_s": 2.606,
+      "stt_en": "This guy needs to lose some weight.",
+      "stt_en_annotated": "This guy needs to lose some weight.",
+      "loc_en": "This guy needs to lose some weight!",
+      "loc_pl": "Ten gość powinien trochę schudnąć!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ten gość powinien trochę schudnąć!"
+    },
+    "GAR99107": {
+      "filename": "gar99107.wav",
+      "duration_s": 1.477,
+      "stt_en": "That shut him up.",
+      "stt_en_annotated": "That shut him up.",
+      "loc_en": "That shut him up!",
+      "loc_pl": "To go uciszyło!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To go uciszyło!"
+    },
+    "GAR99108": {
+      "filename": "gar99108.wav",
+      "duration_s": 2.734,
+      "stt_en": "These guys just have no sense of humor.",
+      "stt_en_annotated": "These guys just have no sense of humor.",
+      "loc_en": "These guys just have no sense of humor.",
+      "loc_pl": "Ci goście po prostu nie mają poczucia humoru.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ci goście po prostu nie mają poczucia humoru."
+    },
+    "GAR99109": {
+      "filename": "gar99109.wav",
+      "duration_s": 3.228,
+      "stt_en": "Ah, my favorite year.",
+      "stt_en_annotated": "Ah, [pause 1.04s] my favorite year.",
+      "loc_en": "Ahhh. My favorite year.",
+      "loc_pl": "Achhh. Mój ulubiony rocznik.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "my",
+          "start": 0.36,
+          "end": 1.4,
+          "duration_s": 1.04,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.04s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach... mój ulubiony rocznik."
+    },
+    "GAR99110": {
+      "filename": "gar99110.wav",
+      "duration_s": 2.119,
+      "stt_en": "Must be the maid's night off.",
+      "stt_en_annotated": "Must be the maid's night off.",
+      "loc_en": "Must be the maid's night off.",
+      "loc_pl": "Pewnie pokojówka ma dziś wolne.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Pewnie pokojówka ma dziś wolne."
+    },
+    "GARBREA1": {
+      "filename": "garbrea1.wav",
+      "duration_s": 0.561,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARBREA2": {
+      "filename": "GARBREA2.WAV",
+      "duration_s": 0.603,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARC0101": {
+      "filename": "GARC0101.WAV",
+      "duration_s": 4.223,
+      "stt_en": "All right, old man. Let's get you out of here and me my money.",
+      "stt_en_annotated": "All right, old man. [pause 0.52s] Let's get you out of here and me my money.",
+      "loc_en": "All right, old man. Let's get you out of here and me my money.",
+      "loc_pl": "Dobra, staruszku. Wyciągnijmy cię stąd, a dla mnie moją kasę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "man.",
+          "before_word": "Let's",
+          "start": 1.0,
+          "end": 1.52,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobra, staruszku... Wyciągnijmy cię stąd, a dla mnie moją kasę."
+    },
+    "GARC0103": {
+      "filename": "GARC0103.WAV",
+      "duration_s": 5.146,
+      "stt_en": "Good thing you're dying, Cutty, or I'd have to kill you for stiffing me again.",
+      "stt_en_annotated": "Good thing you're dying, Cutty, [pause 0.58s] or I'd have to kill you for stiffing me [pause 0.60s] again.",
+      "loc_en": "Good thing you're dying Cutty, or I'd have to kill you for stiffing me... again.",
+      "loc_pl": "Dobrze, że umierasz, Cutty, inaczej musiałbym cię zabić za to, że znów mnie wystawiłeś.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Cutty,",
+          "before_word": "or",
+          "start": 1.42,
+          "end": 2.0,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me",
+          "before_word": "again.",
+          "start": 3.8,
+          "end": 4.4,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobrze, że umierasz, Cutty... inaczej musiałbym cię zabić za to, że mnie wystawiłeś — znowu."
+    },
+    "GARCLIM1": {
+      "filename": "Garclim1.wav",
+      "duration_s": 0.389,
+      "stt_en": "[gasps]",
+      "stt_en_annotated": "[gasps]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[gasps]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([gasps])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARCLIM2": {
+      "filename": "Garclim2.wav",
+      "duration_s": 0.257,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARCLIM3": {
+      "filename": "Garclim3.wav",
+      "duration_s": 0.369,
+      "stt_en": "[sighs]",
+      "stt_en_annotated": "[sighs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARCOUG1": {
+      "filename": "garcoug1.wav",
+      "duration_s": 0.462,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARCOUG2": {
+      "filename": "garcoug2.wav",
+      "duration_s": 0.621,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDIE1": {
+      "filename": "Gardie1.wav",
+      "duration_s": 1.572,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDIE2": {
+      "filename": "Gardie2.wav",
+      "duration_s": 1.654,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDROP1": {
+      "filename": "gardrop1.wav",
+      "duration_s": 0.322,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDROW1": {
+      "filename": "GARDROW1.WAV",
+      "duration_s": 0.701,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "(Drowning)",
+      "loc_pl": "(Dusi się w wodzie)",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDROW2": {
+      "filename": "GARDROW2.WAV",
+      "duration_s": 0.662,
+      "stt_en": "Yeah.",
+      "stt_en_annotated": "Yeah.",
+      "loc_en": "(Drowning)",
+      "loc_pl": "(Dusi się w wodzie)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDROW3": {
+      "filename": "GARDROW3.WAV",
+      "duration_s": 0.491,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Drowning)",
+      "loc_pl": "(Dusi się w wodzie)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDROW4": {
+      "filename": "GARDROW4.WAV",
+      "duration_s": 0.712,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Drowning)",
+      "loc_pl": "(Dusi się w wodzie)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARDROW5": {
+      "filename": "GARDROW5.WAV",
+      "duration_s": 0.732,
+      "stt_en": "[moaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "(Drowning)",
+      "loc_pl": "(Dusi się w wodzie)",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARFIRE": {
+      "filename": "GARFIRE.WAV",
+      "duration_s": 1.195,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARFIRE1": {
+      "filename": "GARFIRE1.WAV",
+      "duration_s": 1.334,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARFIRE2": {
+      "filename": "GARFIRE2.WAV",
+      "duration_s": 1.123,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARFIRE3": {
+      "filename": "GARFIRE3.WAV",
+      "duration_s": 0.851,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARFIRE4": {
+      "filename": "GARFIRE4.WAV",
+      "duration_s": 0.94,
+      "stt_en": "[sighing]",
+      "stt_en_annotated": "[sighs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARFIRE5": {
+      "filename": "GARFIRE5.WAV",
+      "duration_s": 0.775,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARGAG1": {
+      "filename": "gargag1.wav",
+      "duration_s": 2.059,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Gagging)",
+      "loc_pl": "(Krztusi się)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARGAG2": {
+      "filename": "gargag2.wav",
+      "duration_s": 2.056,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Gagging)",
+      "loc_pl": "(Krztusi się)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARGAG3": {
+      "filename": "gargag3.wav",
+      "duration_s": 1.366,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Gagging)",
+      "loc_pl": "(Krztusi się)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARGRUN1": {
+      "filename": "gargrun1.wav",
+      "duration_s": 0.711,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "(Grunt)",
+      "loc_pl": "(Stęknięcie)",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARGRUN2": {
+      "filename": "gargrun2.wav",
+      "duration_s": 0.56,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Grunt)",
+      "loc_pl": "(Stęknięcie)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHACK1": {
+      "filename": "garhack1.wav",
+      "duration_s": 2.932,
+      "stt_en": "[gasping]",
+      "stt_en_annotated": "[gasps]",
+      "loc_en": "(Struggling to breathe)",
+      "loc_pl": "(Łapie z trudem oddech)",
+      "detected_audio_events": [
+        "[gasps]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([gasps])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHACK2": {
+      "filename": "GARHACK2.WAV",
+      "duration_s": 1.718,
+      "stt_en": "[panting]",
+      "stt_en_annotated": "[gasps]",
+      "loc_en": "(Struggling to breathe)",
+      "loc_pl": "(Łapie z trudem oddech)",
+      "detected_audio_events": [
+        "[gasps]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([gasps])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHACK3": {
+      "filename": "garhack3.wav",
+      "duration_s": 2.99,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Struggling to breathe)",
+      "loc_pl": "(Łapie z trudem oddech)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHHI_1": {
+      "filename": "GARHHI_1.WAV",
+      "duration_s": 0.662,
+      "stt_en": "Ugh.",
+      "stt_en_annotated": "Ugh.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHHI_2": {
+      "filename": "GARHHI_2.WAV",
+      "duration_s": 0.484,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHHI_3": {
+      "filename": "GARHHI_3.WAV",
+      "duration_s": 0.523,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHHI_4": {
+      "filename": "GARHHI_4.WAV",
+      "duration_s": 0.403,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([clears throat])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHLO_1": {
+      "filename": "garhlo_1.wav",
+      "duration_s": 0.865,
+      "stt_en": "Ah.",
+      "stt_en_annotated": "Ah.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHLO_2": {
+      "filename": "garhlo_2.wav",
+      "duration_s": 0.984,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHLO_3": {
+      "filename": "GARHLO_3.WAV",
+      "duration_s": 0.987,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARHMMM": {
+      "filename": "GARHMMM.WAV",
+      "duration_s": 0.5,
+      "stt_en": "Hmm.",
+      "stt_en_annotated": "Hmm.",
+      "loc_en": "Hmm...",
+      "loc_pl": "Hmm...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARM0101": {
+      "filename": "GARM0101.WAV",
+      "duration_s": 5.834,
+      "stt_en": "The Keepers were training me to be one of them, but I found other uses for those skills.",
+      "stt_en_annotated": "The Keepers were training me to be one of them, [pause 0.78s] but I found other uses for those skills.",
+      "loc_en": "The Keepers were training me to be one of them, but I found... other uses for those skills.",
+      "loc_pl": "Strażnicy szkolili mnie na jednego ze swoich, ale znalazłem... inne zastosowania dla tych umiejętności.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "them,",
+          "before_word": "but",
+          "start": 2.22,
+          "end": 3.0,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Strażnicy szkolili mnie na jednego ze swoich... ale znalazłem inne zastosowania dla tych umiejętności."
+    },
+    "GARM0201": {
+      "filename": "garm0201.wav",
+      "duration_s": 3.768,
+      "stt_en": "Hmm. It's a few too many to try to get by here.",
+      "stt_en_annotated": "Hmm. [pause 0.70s] It's a few too many to try to get by here.",
+      "loc_en": "Hmm.... A few too many to try to get by here.",
+      "loc_pl": "Hmm... Trochę ich za dużo, żeby próbować się tędy przekraść.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "It's",
+          "start": 0.44,
+          "end": 1.14,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... trochę ich za dużo, żeby próbować się tędy przekraść."
+    },
+    "GARM0202": {
+      "filename": "garm0202.wav",
+      "duration_s": 3.532,
+      "stt_en": "Only one guard. Still, it'd be nice to get the drop on him.",
+      "stt_en_annotated": "Only one guard. [pause 0.72s] Still, it'd be nice to get the drop on him.",
+      "loc_en": "Only one guard. Still it'd be nice to get the drop on him.",
+      "loc_pl": "Tylko jeden strażnik. Mimo to miło byłoby go zaskoczyć.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "guard.",
+          "before_word": "Still,",
+          "start": 0.96,
+          "end": 1.68,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tylko jeden strażnik... Mimo to miło byłoby go zaskoczyć."
+    },
+    "GARM0203": {
+      "filename": "garm0203.wav",
+      "duration_s": 1.675,
+      "stt_en": "Inside at last.",
+      "stt_en_annotated": "Inside at last.",
+      "loc_en": "Inside at last.",
+      "loc_pl": "Wreszcie w środku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wreszcie w środku."
+    },
+    "GARM0204": {
+      "filename": "garm0204.wav",
+      "duration_s": 3.402,
+      "stt_en": "[laughs] Could you possibly be any more helpful?",
+      "stt_en_annotated": "[laughs] Could you possibly be any more helpful?",
+      "loc_en": "Heh. Could you possible be any more helpful?",
+      "loc_pl": "Heh. Czy mogłeś być jeszcze bardziej pomocny?",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[laughs] Czy mogłeś być jeszcze bardziej pomocny?"
+    },
+    "GARM0205": {
+      "filename": "garm0205.wav",
+      "duration_s": 2.586,
+      "stt_en": "Better not leave too many bodies lying around.",
+      "stt_en_annotated": "Better not leave too many bodies lying around.",
+      "loc_en": "Better not leave too many bodies lying around.",
+      "loc_pl": "Lepiej nie zostawiać zbyt wielu ciał na widoku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej nie zostawiać zbyt wielu ciał na widoku."
+    },
+    "GARM0206": {
+      "filename": "garm0206.wav",
+      "duration_s": 2.704,
+      "stt_en": "I wonder if he reads them or if it's just for show.",
+      "stt_en_annotated": "I wonder if he reads them or if it's just for show.",
+      "loc_en": "I wonder if he reads them or if it's just for show.",
+      "loc_pl": "Ciekawe, czy on je czyta, czy to tylko na pokaz.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ciekawe, czy on je czyta, czy to tylko na pokaz."
+    },
+    "GARM0207": {
+      "filename": "garm0207.wav",
+      "duration_s": 3.053,
+      "stt_en": "Since I'm in here, I might as well pick up something for myself.",
+      "stt_en_annotated": "Since I'm in here, I might as well pick up something for myself.",
+      "loc_en": "Since I'm in here, I might as well pick up something for myself.",
+      "loc_pl": "Skoro już tu jestem, równie dobrze mogę zgarnąć coś dla siebie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Skoro już tu jestem, równie dobrze mogę zgarnąć coś dla siebie."
+    },
+    "GARM0208": {
+      "filename": "garm0208.wav",
+      "duration_s": 4.717,
+      "stt_en": "[laughs] It's a throne room. How pretentious can you get?",
+      "stt_en_annotated": "[laughs] It's a throne room. [pause 0.72s] How pretentious can you get?",
+      "loc_en": "Heh. It's a throne room. How pretentious can you get?",
+      "loc_pl": "Heh. Sala tronowa. Jak bardzo pretensjonalnym można być?",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "room.",
+          "before_word": "How",
+          "start": 2.34,
+          "end": 3.06,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])",
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[laughs] Sala tronowa... Jak bardzo pretensjonalnym można być?"
+    },
+    "GARM0209": {
+      "filename": "garm0209.wav",
+      "duration_s": 1.518,
+      "stt_en": "Here we go.",
+      "stt_en_annotated": "Here we go.",
+      "loc_en": "Here we go.",
+      "loc_pl": "No to zaczynamy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "No to zaczynamy."
+    },
+    "GARM0301": {
+      "filename": "GARM0301.WAV",
+      "duration_s": 2.255,
+      "stt_en": "I should be near the prison entrance by now.",
+      "stt_en_annotated": "I should be near the prison entrance by now.",
+      "loc_en": "I should be near the prison entrance by now.",
+      "loc_pl": "Powinienem być już blisko wejścia do więzienia.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Powinienem być już blisko wejścia do więzienia."
+    },
+    "GARM0302": {
+      "filename": "GARM0302.WAV",
+      "duration_s": 6.774,
+      "stt_en": "He can't see me while I stick to the shadows, but I'll have to cross into the light in order to get to the stairs.",
+      "stt_en_annotated": "He can't see me while I stick to the shadows, [pause 0.98s] but I'll have to cross into the light in order to get to the stairs.",
+      "loc_en": "He can't see me while I stick to the shadows, but I'll have to cross into the light in order to get to the stairs.",
+      "loc_pl": "Nie widzi mnie, dopóki trzymam się cieni, ale będę musiał wyjść na światło, żeby dostać się na schody.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "shadows,",
+          "before_word": "but",
+          "start": 2.68,
+          "end": 3.66,
+          "duration_s": 0.98,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.98s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie widzi mnie, dopóki trzymam się cieni... ale będę musiał wyjść na światło, żeby dostać się na schody."
+    },
+    "GARM0303": {
+      "filename": "GARM0303.WAV",
+      "duration_s": 4.842,
+      "stt_en": "Ah, clanky metal grating. I better tread softly.",
+      "stt_en_annotated": "Ah, [pause 0.86s] clanky metal grating. [pause 1.28s] I better tread softly.",
+      "loc_en": "Ahh! Clanky metal grating. I better tread softly.",
+      "loc_pl": "Ach! Brzęcząca metalowa krata. Lepiej stąpać miękko.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "clanky",
+          "start": 0.26,
+          "end": 1.12,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "grating.",
+          "before_word": "I",
+          "start": 2.26,
+          "end": 3.54,
+          "duration_s": 1.28,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.28s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach... brzęcząca metalowa krata... Lepiej stąpać miękko."
+    },
+    "GARM0304": {
+      "filename": "GARM0304.WAV",
+      "duration_s": 1.666,
+      "stt_en": "Locked from the other side.",
+      "stt_en_annotated": "Locked from the other side.",
+      "loc_en": "Locked from the other side.",
+      "loc_pl": "Zamknięte z drugiej strony.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zamknięte z drugiej strony."
+    },
+    "GARM0305": {
+      "filename": "GARM0305.WAV",
+      "duration_s": 4.307,
+      "stt_en": "Better not let anyone bang that gong, or I'll have more company than I can handle.",
+      "stt_en_annotated": "Better not let anyone bang that gong, or I'll have more company than I can handle.",
+      "loc_en": "I better not let anyone bang that gong or I'll have more company than I can handle.",
+      "loc_pl": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo będę miał więcej towarzystwa, niż zdołam obsłużyć.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo będę miał więcej towarzystwa, niż zdołam obsłużyć."
+    },
+    "GARM0306": {
+      "filename": "GARM0306.WAV",
+      "duration_s": 2.659,
+      "stt_en": "Huh, just what the world needs, more hammers.",
+      "stt_en_annotated": "Huh, [pause 0.60s] just what the world needs, more hammers.",
+      "loc_en": "Heh. Just what the world needs... more Hammers.",
+      "loc_pl": "Heh. Dokładnie tego świat potrzebuje... więcej Młotowców.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh,",
+          "before_word": "just",
+          "start": 0.18,
+          "end": 0.78,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę... dokładnie tego świat potrzebuje, więcej Młotowców."
+    },
+    "GARM0307": {
+      "filename": "GARM0307.WAV",
+      "duration_s": 2.998,
+      "stt_en": "More than one guy. That'll make things trickier.",
+      "stt_en_annotated": "More than one guy. [pause 0.68s] That'll make things trickier.",
+      "loc_en": "More than one guy. That'll make things trickier.",
+      "loc_pl": "Więcej niż jeden gość. To trochę skomplikuje sprawę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "guy.",
+          "before_word": "That'll",
+          "start": 1.08,
+          "end": 1.76,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Więcej niż jeden gość... To trochę skomplikuje sprawę."
+    },
+    "GARM0308": {
+      "filename": "GARM0308.WAV",
+      "duration_s": 1.994,
+      "stt_en": "Looks like I'm on the right track.",
+      "stt_en_annotated": "Looks like I'm on the right track.",
+      "loc_en": "It looks like I'm on the right track.",
+      "loc_pl": "Wygląda na to, że jestem na dobrym tropie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że jestem na dobrym tropie."
+    },
+    "GARM0309": {
+      "filename": "GARM0309.WAV",
+      "duration_s": 4.586,
+      "stt_en": "I hate blind corners. You never know what you're going to run into.",
+      "stt_en_annotated": "I hate blind corners. [pause 0.94s] You never know what you're going to run into.",
+      "loc_en": "I hate blind corners. You never know what you're gonna run into.",
+      "loc_pl": "Nienawidzę ślepych zakrętów. Nigdy nie wiesz, na co wpadniesz.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "corners.",
+          "before_word": "You",
+          "start": 1.78,
+          "end": 2.72,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nienawidzę ślepych zakrętów... Nigdy nie wiesz, na co wpadniesz."
+    },
+    "GARM0310": {
+      "filename": "GARM0310.WAV",
+      "duration_s": 2.157,
+      "stt_en": "I have a bad feeling about this.",
+      "stt_en_annotated": "I have a bad feeling about this.",
+      "loc_en": "I have a bad feeling about this...",
+      "loc_pl": "Mam co do tego złe przeczucia...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Mam co do tego złe przeczucia..."
+    },
+    "GARM0311": {
+      "filename": "GARM0311.WAV",
+      "duration_s": 3.119,
+      "stt_en": "Better stick to the shadows here. If they see me, I'm in trouble.",
+      "stt_en_annotated": "Better stick to the shadows here. [pause 0.42s] If they see me, I'm in trouble.",
+      "loc_en": "Better stick to the shadows here. If they see me I'm in trouble.",
+      "loc_pl": "Lepiej trzymać się tu cieni. Jeśli mnie zobaczą, mam kłopoty.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "here.",
+          "before_word": "If",
+          "start": 1.36,
+          "end": 1.78,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Lepiej trzymać się tu cieni... Jeśli mnie zobaczą, mam kłopoty."
+    },
+    "GARM0312": {
+      "filename": "GARM0312.WAV",
+      "duration_s": 5.173,
+      "stt_en": "Right, cell block 4. Cutty better appreciate this.",
+      "stt_en_annotated": "Right, [pause 0.66s] cell block 4. [pause 1.22s] Cutty better appreciate this.",
+      "loc_en": "Right... Cell block four. Cutty better appreciate this.",
+      "loc_pl": "Dobra... Blok czwarty. Cutty lepiej niech to doceni.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Right,",
+          "before_word": "cell",
+          "start": 0.66,
+          "end": 1.32,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "4.",
+          "before_word": "Cutty",
+          "start": 2.24,
+          "end": 3.46,
+          "duration_s": 1.22,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.22s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobra... blok czwarty... Cutty lepiej niech to doceni."
+    },
+    "GARM0313": {
+      "filename": "GARM0313.WAV",
+      "duration_s": 1.48,
+      "stt_en": "This seems too easy.",
+      "stt_en_annotated": "This seems too easy.",
+      "loc_en": "This seems too easy.",
+      "loc_pl": "To wydaje się zbyt proste.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To wydaje się zbyt proste."
+    },
+    "GARM0314": {
+      "filename": "GARM0314.WAV",
+      "duration_s": 2.226,
+      "stt_en": "How many guards do they have in here anyway?",
+      "stt_en_annotated": "How many guards do they have in here anyway?",
+      "loc_en": "How many guards do they have in here anyway?",
+      "loc_pl": "Ilu strażników oni tu w ogóle mają?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ilu strażników oni tu w ogóle mają?"
+    },
+    "GARM0315": {
+      "filename": "GARM0315.WAV",
+      "duration_s": 3.46,
+      "stt_en": "But which one is Cutty? And how am I gonna get the door open?",
+      "stt_en_annotated": "But which one is Cutty? [pause 0.88s] And how am I gonna get the door open?",
+      "loc_en": "But which one is Cutty? And how am I gonna get the door open?",
+      "loc_pl": "Ale która to cela Cutty’ego? I jak mam otworzyć te drzwi?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Cutty?",
+          "before_word": "And",
+          "start": 1.02,
+          "end": 1.9,
+          "duration_s": 0.88,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ale który to Cutty?... I jak mam otworzyć te drzwi?"
+    },
+    "GARM0316": {
+      "filename": "GARM0316.WAV",
+      "duration_s": 3.181,
+      "stt_en": "Just keep looking the other way.",
+      "stt_en_annotated": "Just keep looking the other way.",
+      "loc_en": "Just keep looking the other way.",
+      "loc_pl": "Patrz sobie dalej w tamtą stronę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Patrz sobie dalej w tamtą stronę."
+    },
+    "GARM0317": {
+      "filename": "GARM0317.WAV",
+      "duration_s": 2.084,
+      "stt_en": "I bet the door controls are in there.",
+      "stt_en_annotated": "I bet the door controls are in there.",
+      "loc_en": "I bet the door controls are in there.",
+      "loc_pl": "Założę się, że sterowanie drzwiami jest tam w środku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Założę się, że sterowanie drzwiami jest tam w środku."
+    },
+    "GARM0318": {
+      "filename": "GARM0318.WAV",
+      "duration_s": 4.862,
+      "stt_en": "Well, this was a lost cause. Time to get out before I end up in the cell next door.",
+      "stt_en_annotated": "Well, this was a lost cause. [pause 0.88s] Time to get out before I end up in the cell next door.",
+      "loc_en": "Well this was a lost cause. Time to get out before I end up in the cell next door.",
+      "loc_pl": "Cóż, to była stracona sprawa. Czas się wynosić, zanim wyląduję w celi obok.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "cause.",
+          "before_word": "Time",
+          "start": 1.52,
+          "end": 2.4,
+          "duration_s": 0.88,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż, to była stracona sprawa... Czas się wynosić, zanim wyląduję w celi obok."
+    },
+    "GARM0319": {
+      "filename": "GARM0319.WAV",
+      "duration_s": 3.051,
+      "stt_en": "Huh. This must be how they spend all those tithes.",
+      "stt_en_annotated": "Huh. [pause 0.80s] This must be how they spend all those tithes.",
+      "loc_en": "Heh. This must be how they spend all those tithes.",
+      "loc_pl": "Heh. Pewnie na to idą wszystkie te dziesięciny.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh.",
+          "before_word": "This",
+          "start": 0.2,
+          "end": 1.0,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę... pewnie na to idą wszystkie te dziesięciny."
+    },
+    "GARM0320": {
+      "filename": "GARM0320.WAV",
+      "duration_s": 2.038,
+      "stt_en": "Wonder if I have time to stop for a snack.",
+      "stt_en_annotated": "Wonder if I have time to stop for a snack.",
+      "loc_en": "I wonder if I have time to stop for a snack.",
+      "loc_pl": "Ciekawe, czy mam czas zatrzymać się na przekąskę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ciekawe, czy mam czas zatrzymać się na przekąskę."
+    },
+    "GARM0321": {
+      "filename": "GARM0321.WAV",
+      "duration_s": 2.679,
+      "stt_en": "No point going that way. It'll be crawling with hammers.",
+      "stt_en_annotated": "No point going that way. It'll be crawling with hammers.",
+      "loc_en": "No point going that way. It'll be crawling with Hammers.",
+      "loc_pl": "Nie ma sensu iść w tamtą stronę. Będzie się tam roiło od Młotowców.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie ma sensu iść w tamtą stronę. Będzie się tam roiło od Młotowców."
+    },
+    "GARM0322": {
+      "filename": "GARM0322.WAV",
+      "duration_s": 2.955,
+      "stt_en": "They take all this stuff way too seriously.",
+      "stt_en_annotated": "They take all this stuff way too seriously.",
+      "loc_en": "They take all this stuff way too seriously.",
+      "loc_pl": "Traktują to wszystko stanowczo zbyt poważnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Traktują to wszystko stanowczo zbyt poważnie."
+    },
+    "GARM0323": {
+      "filename": "GARM0323.WAV",
+      "duration_s": 2.415,
+      "stt_en": "If I keep going up, I'm going to run out of building.",
+      "stt_en_annotated": "If I keep going up, I'm going to run out of building.",
+      "loc_en": "If I keep going up I'm gonna run out of building.",
+      "loc_pl": "Jeśli będę szedł dalej w górę, to skończy mi się budynek.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jeśli będę szedł dalej w górę, to skończy mi się budynek."
+    },
+    "GARM0324": {
+      "filename": "GARM0324.WAV",
+      "duration_s": 2.45,
+      "stt_en": "No good going this way. Nowhere to hide.",
+      "stt_en_annotated": "No good going this way. Nowhere to hide.",
+      "loc_en": "No good going this way. Nowhere to hide.",
+      "loc_pl": "Tędy nie warto iść. Nie ma się gdzie schować.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tędy nie warto iść. Nie ma się gdzie schować."
+    },
+    "GARM0325": {
+      "filename": "GARM0325.WAV",
+      "duration_s": 2.31,
+      "stt_en": "Cutty won't be needing this anymore.",
+      "stt_en_annotated": "Cutty won't be needing this anymore.",
+      "loc_en": "Cutty won't be needing this anymore.",
+      "loc_pl": "Cutty nie będzie już tego potrzebował.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cutty nie będzie już tego potrzebował."
+    },
+    "GARM0326": {
+      "filename": "GARM0326.WAV",
+      "duration_s": 3.103,
+      "stt_en": "Ah, this is what I'm looking for.",
+      "stt_en_annotated": "Ah, [pause 0.94s] this is what I'm looking for.",
+      "loc_en": "Ahh, this is what I'm looking for.",
+      "loc_pl": "Ach, właśnie tego szukam.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "this",
+          "start": 0.38,
+          "end": 1.32,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach... właśnie tego szukam."
+    },
+    "GARM0327": {
+      "filename": "GARM0327.WAV",
+      "duration_s": 2.956,
+      "stt_en": "At least I can swim better than anyone carrying a sledgehammer.",
+      "stt_en_annotated": "At least I can swim better than anyone carrying a sledgehammer.",
+      "loc_en": "At least I can swim better than anyone carrying a sledgehammer.",
+      "loc_pl": "Przynajmniej pływam lepiej niż ktokolwiek noszący kowalski młot.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Przynajmniej pływam lepiej niż ktokolwiek noszący kowalski młot."
+    },
+    "GARM0328": {
+      "filename": "GARM0328.WAV",
+      "duration_s": 1.515,
+      "stt_en": "So long, hammers.",
+      "stt_en_annotated": "So long, hammers.",
+      "loc_en": "So long, Hammers.",
+      "loc_pl": "Żegnajcie, Młotowcy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Żegnajcie, Młotowcy."
+    },
+    "GARM0329": {
+      "filename": "GARM0329.WAV",
+      "duration_s": 3.988,
+      "stt_en": "Interesting ride. Wonder if any of the hammers take it.",
+      "stt_en_annotated": "Interesting ride. [pause 1.28s] Wonder if any of the hammers take it.",
+      "loc_en": "Interesting ride. I wonder if any of the Hammers take it.",
+      "loc_pl": "Ciekawa przejażdżka. Ciekawe, czy któryś z Młotowców z niej korzysta.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "ride.",
+          "before_word": "Wonder",
+          "start": 1.04,
+          "end": 2.32,
+          "duration_s": 1.28,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.28s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ciekawa przejażdżka... Ciekawe, czy któryś z Młotowców z niej korzysta."
+    },
+    "GARM0330": {
+      "filename": "GARM0330.WAV",
+      "duration_s": 5.499,
+      "stt_en": "Well, there's Basso. If he weren't unconscious, it'd be simpler, but now I'll have to carry him out.",
+      "stt_en_annotated": "Well, there's Basso. [pause 0.62s] If he weren't unconscious, it'd be simpler, but now I'll have to carry him out.",
+      "loc_en": "Well there's Basso. If he weren't unconscious it'd be simpler, but now I'll have to carry him out.",
+      "loc_pl": "No proszę, oto Basso. Gdyby nie był nieprzytomny, byłoby prościej, a tak będę musiał go stąd wynieść.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Basso.",
+          "before_word": "If",
+          "start": 1.46,
+          "end": 2.08,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "No proszę, oto Basso... Gdyby nie był nieprzytomny, byłoby prościej, a tak będę musiał go stąd wynieść."
+    },
+    "GARM0401": {
+      "filename": "GARM0401.WAV",
+      "duration_s": 3.57,
+      "stt_en": "Not my most elegant entrance, but it worked.",
+      "stt_en_annotated": "Not my most elegant entrance, [pause 1.04s] but it worked.",
+      "loc_en": "Not my most elegant entrance... but it worked.",
+      "loc_pl": "Nie było to moje najelegantsze wejście... ale zadziałało.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "entrance,",
+          "before_word": "but",
+          "start": 1.74,
+          "end": 2.78,
+          "duration_s": 1.04,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.04s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie było to moje najelegantsze wejście... ale zadziałało."
+    },
+    "GARM0402": {
+      "filename": "GARM0402.WAV",
+      "duration_s": 2.92,
+      "stt_en": "Felix, you don't look so good.",
+      "stt_en_annotated": "Felix, [pause 1.02s] you don't look so good.",
+      "loc_en": "Felix, you don't look so good.",
+      "loc_pl": "Felix, nie wyglądasz najlepiej.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Felix,",
+          "before_word": "you",
+          "start": 0.64,
+          "end": 1.66,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Felix... nie wyglądasz najlepiej."
+    },
+    "GARM0403": {
+      "filename": "GARM0403.WAV",
+      "duration_s": 2.241,
+      "stt_en": "Damn, there has to be another way in.",
+      "stt_en_annotated": "Damn, there has to be another way in.",
+      "loc_en": "Damn, there has to be another way in.",
+      "loc_pl": "Cholera, musi być jakaś inna droga do środka.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cholera, musi być jakaś inna droga do środka."
+    },
+    "GARM0404": {
+      "filename": "GARM0404.WAV",
+      "duration_s": 1.35,
+      "stt_en": "What's that sound?",
+      "stt_en_annotated": "What's that sound?",
+      "loc_en": "What's that sound?",
+      "loc_pl": "Co to za dźwięk?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to za dźwięk?"
+    },
+    "GARM0405": {
+      "filename": "GARM0405.WAV",
+      "duration_s": 5.455,
+      "stt_en": "Whoa. You know you can't take it with you, but I can.",
+      "stt_en_annotated": "Whoa. [pause 1.20s] You know you can't take it with you, [pause 1.12s] but I can.",
+      "loc_en": "Whoa! You know you can't take it with you... but I can.",
+      "loc_pl": "Oho! Wiesz, że nie zabierzesz tego ze sobą na tamten świat... ale ja mogę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Whoa.",
+          "before_word": "You",
+          "start": 0.6,
+          "end": 1.8,
+          "duration_s": 1.2,
+          "severity": "long"
+        },
+        {
+          "after_word": "you,",
+          "before_word": "but",
+          "start": 3.34,
+          "end": 4.46,
+          "duration_s": 1.12,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.20s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Oho... Wiesz, że nie zabierzesz tego ze sobą... ale ja mogę."
+    },
+    "GARM0406": {
+      "filename": "GARM0406.WAV",
+      "duration_s": 2.682,
+      "stt_en": "The Horn of Quintus, I presume.",
+      "stt_en_annotated": "The Horn of Quintus, I presume.",
+      "loc_en": "The Horn of Quintus, I presume.",
+      "loc_pl": "Róg Quintusa, jak mniemam.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Róg Quintusa, jak mniemam."
+    },
+    "GARM0407": {
+      "filename": "GARM0407.WAV",
+      "duration_s": 7.605,
+      "stt_en": "So this is the fabled Horn of Quintus. Hope no one minds if I just take it with me.",
+      "stt_en_annotated": "So this is the fabled Horn of Quintus. [pause 1.46s] Hope no one minds if I just take it with me.",
+      "loc_en": "So this is the fabled Horn of Quintus. Hope no one minds if I just take it with me.",
+      "loc_pl": "Więc to jest ten słynny Róg Quintusa. Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Quintus.",
+          "before_word": "Hope",
+          "start": 3.6,
+          "end": 5.06,
+          "duration_s": 1.46,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Więc to jest ten słynny Róg Quintusa... Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą."
+    },
+    "GARM0408": {
+      "filename": "GARM0408.WAV",
+      "duration_s": 1.544,
+      "stt_en": "So much for Felix then.",
+      "stt_en_annotated": "So much for Felix then.",
+      "loc_en": "So much for Felix, then.",
+      "loc_pl": "No i tyle z Felixa.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "No i tyle z Felixa."
+    },
+    "GARM0409": {
+      "filename": "garm0409.wav",
+      "duration_s": 1.428,
+      "stt_en": "That's a long way down.",
+      "stt_en_annotated": "That's a long way down.",
+      "loc_en": "It's a long way down.",
+      "loc_pl": "Kawał drogi w dół.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kawał drogi w dół."
+    },
+    "GARM0410": {
+      "filename": "garm0410.wav",
+      "duration_s": 1.797,
+      "stt_en": "[chuckles] How rude.",
+      "stt_en_annotated": "[chuckles] How rude.",
+      "loc_en": "Heh... How rude!",
+      "loc_pl": "Heh... Ależ niegrzecznie!",
+      "detected_audio_events": [
+        "[chuckles]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([chuckles])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[chuckles] Ależ niegrzecznie."
+    },
+    "GARM0411": {
+      "filename": "garm0411.wav",
+      "duration_s": 3.744,
+      "stt_en": "[laughs] Tombs with piped-in music. How classy.",
+      "stt_en_annotated": "[laughs] Tombs with piped-in music. How classy.",
+      "loc_en": "Heh. Tombs with piped in music. How classy!",
+      "loc_pl": "Heh. Grobowce z muzyką w tle. Jakże szykownie!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[laughs] Grobowce z muzyką w tle. Jakże szykownie."
+    },
+    "GARM0412": {
+      "filename": "garm0412.wav",
+      "duration_s": 2.914,
+      "stt_en": "Nice view. I wonder if the dead appreciate it.",
+      "stt_en_annotated": "Nice view. [pause 0.44s] I wonder if the dead appreciate it.",
+      "loc_en": "Nice view. I wonder if the dead appreciate it.",
+      "loc_pl": "Niezły widok. Ciekawe, czy umarli go doceniają.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "view.",
+          "before_word": "I",
+          "start": 0.72,
+          "end": 1.16,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niezły widok... Ciekawe, czy umarli go doceniają."
+    },
+    "GARM0413": {
+      "filename": "garm0413.wav",
+      "duration_s": 1.863,
+      "stt_en": "Good thing I'm not afraid of heights.",
+      "stt_en_annotated": "Good thing I'm not afraid of heights.",
+      "loc_en": "Good thing I'm not afraid of heights.",
+      "loc_pl": "Dobrze, że nie mam lęku wysokości.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobrze, że nie mam lęku wysokości."
+    },
+    "GARM0414": {
+      "filename": "garm0414.wav",
+      "duration_s": 1.559,
+      "stt_en": "Sounds like I'm getting close.",
+      "stt_en_annotated": "Sounds like I'm getting close.",
+      "loc_en": "Sounds like I'm getting close.",
+      "loc_pl": "Brzmi to tak, jakbym był już blisko.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Brzmi to tak, jakbym był już blisko."
+    },
+    "GARM0415": {
+      "filename": "garm0415.wav",
+      "duration_s": 2.125,
+      "stt_en": "Huh, these guys don't look too mean.",
+      "stt_en_annotated": "Huh, [pause 0.48s] these guys don't look too mean.",
+      "loc_en": "Huh. These guys don't look too mean.",
+      "loc_pl": "Hę. Ci goście nie wyglądają na zbyt groźnych.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh,",
+          "before_word": "these",
+          "start": 0.16,
+          "end": 0.64,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę... ci goście nie wyglądają na zbyt groźnych."
+    },
+    "GARM0501": {
+      "filename": "GARM0501.WAV",
+      "duration_s": 7.044,
+      "stt_en": "So, these are Ramirez's boys. I think it's time I dealt with Mr. Ramirez once and for all.",
+      "stt_en_annotated": "So, these are Ramirez's boys. [pause 0.98s] I think it's time I dealt with Mr. Ramirez once and for all.",
+      "loc_en": "So, these are Ramirez' boys. I think it's time I dealt with Mr. Ramirez once and for all.",
+      "loc_pl": "Więc to są chłopcy Ramireza. Chyba najwyższy czas, żebym raz na zawsze załatwił sprawę z panem Ramirezem.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "boys.",
+          "before_word": "I",
+          "start": 2.54,
+          "end": 3.52,
+          "duration_s": 0.98,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.98s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Więc to są chłopcy Ramireza... Chyba najwyższy czas, żebym raz na zawsze załatwił sprawę z panem Ramirezem."
+    },
+    "GARM0502": {
+      "filename": "GARm0502.wav",
+      "duration_s": 4.945,
+      "stt_en": "It may be time for me to move along now. Don't want to wear out my welcome.",
+      "stt_en_annotated": "It may be time for me to move along now. [pause 1.12s] Don't want to wear out my welcome.",
+      "loc_en": "It may be time for me to move along now. Don't want to wear out my welcome.",
+      "loc_pl": "Może pora już się stąd zmywać. Nie chcę nadużywać gościnności.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "now.",
+          "before_word": "Don't",
+          "start": 2.22,
+          "end": 3.34,
+          "duration_s": 1.12,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.12s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Może pora już się stąd zmywać... Nie chcę nadużywać gościnności."
+    },
+    "GARM0503": {
+      "filename": "Garm0503.wav",
+      "duration_s": 5.366,
+      "stt_en": "Maybe I should head back to my own neighborhood. Those fellas don't seem too friendly.",
+      "stt_en_annotated": "Maybe I should head back to my own neighborhood. [pause 1.14s] Those fellas don't seem too friendly.",
+      "loc_en": "Maybe I should head back to my own neighborhood. Those fellas don't seem too friendly.",
+      "loc_pl": "Może powinienem wrócić do własnej dzielnicy. Ci goście nie wyglądają na zbyt przyjaznych.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "neighborhood.",
+          "before_word": "Those",
+          "start": 2.32,
+          "end": 3.46,
+          "duration_s": 1.14,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.14s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Może powinienem wrócić do własnej dzielnicy... Ci goście nie wyglądają na zbyt przyjaznych."
+    },
+    "GARM0504": {
+      "filename": "GARM0504.WAV",
+      "duration_s": 2.757,
+      "stt_en": "What sort of a lunatic keeps these things as pets?",
+      "stt_en_annotated": "What sort of a lunatic keeps these things as pets?",
+      "loc_en": "What sort of a lunatic keeps these things as pets?",
+      "loc_pl": "Jaki szaleniec trzyma takie coś jako zwierzaki?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jaki szaleniec trzyma takie coś jako zwierzaki?"
+    },
+    "GARM0505": {
+      "filename": "GARM0505.WAV",
+      "duration_s": 2.556,
+      "stt_en": "Damn. I guess I lost their trail.",
+      "stt_en_annotated": "Damn. [pause 0.76s] I guess I lost their trail.",
+      "loc_en": "Damn! I guess I lost their trail.",
+      "loc_pl": "Cholera! Chyba zgubiłem ich trop.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Damn.",
+          "before_word": "I",
+          "start": 0.46,
+          "end": 1.22,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cholera... Chyba zgubiłem ich trop."
+    },
+    "GARM0506": {
+      "filename": "GARM0506.WAV",
+      "duration_s": 1.829,
+      "stt_en": "That shot was meant for me.",
+      "stt_en_annotated": "That shot was meant for me.",
+      "loc_en": "That shot was meant for me.",
+      "loc_pl": "Ten strzał był przeznaczony dla mnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ten strzał był przeznaczony dla mnie."
+    },
+    "GARM0507": {
+      "filename": "GARM0507.WAV",
+      "duration_s": 6.617,
+      "stt_en": "These creeps are going to lead me right back to whoever sent them to kill me, but only if I can tail them without them noticing me.",
+      "stt_en_annotated": "These creeps are going to lead me right back to whoever sent them to kill me, [pause 0.54s] but only if I can tail them without them noticing me.",
+      "loc_en": "These creeps are gonna lead me right back to whoever sent them to kill me, but only if I can tail them without them noticing me.",
+      "loc_pl": "Ci dranie zaprowadzą mnie prosto do tego, kto wysłał ich, żeby mnie zabili — ale tylko jeśli zdołam ich śledzić niezauważony.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me,",
+          "before_word": "but",
+          "start": 3.58,
+          "end": 4.12,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ci dranie zaprowadzą mnie prosto do tego, kto wysłał ich, żeby mnie zabili — ale tylko jeśli zdołam ich śledzić niezauważony."
+    },
+    "GARM0601": {
+      "filename": "Garm0601.wav",
+      "duration_s": 4.769,
+      "stt_en": "A glass gem? This sword was just a waste of time.",
+      "stt_en_annotated": "A glass gem? [pause 0.80s] This sword was just a waste of time.",
+      "loc_en": "A glass gem? This sword was just a waste of time!",
+      "loc_pl": "Szklany klejnot? Ten miecz to była zwykła strata czasu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "gem?",
+          "before_word": "This",
+          "start": 1.6,
+          "end": 2.4,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Szklany klejnot?... Ten miecz to była zwykła strata czasu."
+    },
+    "GARM0602": {
+      "filename": "GARM0602.WAV",
+      "duration_s": 1.515,
+      "stt_en": "Damn, it's a fake.",
+      "stt_en_annotated": "Damn, it's a fake.",
+      "loc_en": "Damn! It's a fake!",
+      "loc_pl": "Cholera! To podróbka!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cholera! To podróbka!"
+    },
+    "GARM0603": {
+      "filename": "Garm0603.wav",
+      "duration_s": 4.38,
+      "stt_en": "Information on Constantine, almost as good as gold.",
+      "stt_en_annotated": "Information on Constantine, [pause 0.58s] almost as good as gold.",
+      "loc_en": "Information on Constantine! Almost as good as gold.",
+      "loc_pl": "Informacje o Constantine’ie! Prawie tak samo cenne jak złoto.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Constantine,",
+          "before_word": "almost",
+          "start": 2.1,
+          "end": 2.68,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Informacje o Constantine’ie... prawie tak samo cenne jak złoto."
+    },
+    "GARM0604": {
+      "filename": "Garm0604.wav",
+      "duration_s": 3.41,
+      "stt_en": "Time to take my new sword and get out of this crazy place.",
+      "stt_en_annotated": "Time to take my new sword and get out of this crazy place.",
+      "loc_en": "Time to take my new sword and get out of this crazy place.",
+      "loc_pl": "Czas zabrać mój nowy miecz i wynosić się z tego wariackiego miejsca.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czas zabrać mój nowy miecz i wynosić się z tego wariackiego miejsca."
+    },
+    "GARM0605": {
+      "filename": "Garm0605.wav",
+      "duration_s": 4.203,
+      "stt_en": "Magical traps. Guess he's serious about his privacy.",
+      "stt_en_annotated": "Magical traps. [pause 1.22s] Guess he's serious about his privacy.",
+      "loc_en": "Magical traps. Guess he's serious about his privacy.",
+      "loc_pl": "Magiczne pułapki. Najwyraźniej poważnie traktuje swoją prywatność.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "traps.",
+          "before_word": "Guess",
+          "start": 1.1,
+          "end": 2.32,
+          "duration_s": 1.22,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.22s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Magiczne pułapki... Najwyraźniej poważnie traktuje swoją prywatność."
+    },
+    "GARM0701": {
+      "filename": "GARM0701.WAV",
+      "duration_s": 5.81,
+      "stt_en": "Looks like this place was built by my old pals, the Keepers. I wonder what they're hiding in here.",
+      "stt_en_annotated": "Looks like this place was built by my old pals, the Keepers. [pause 1.02s] I wonder what they're hiding in here.",
+      "loc_en": "Looks like this place was built by my old pals, the Keepers. I wonder what they're hiding in here.",
+      "loc_pl": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Strażnicy. Ciekawe, co tu ukrywają.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Keepers.",
+          "before_word": "I",
+          "start": 2.94,
+          "end": 3.96,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Strażnicy... Ciekawe, co tu ukrywają."
+    },
+    "GARM0901": {
+      "filename": "GARM0901.WAV",
+      "duration_s": 1.739,
+      "stt_en": "What have we here?",
+      "stt_en_annotated": "What have we here?",
+      "loc_en": "What have we here?",
+      "loc_pl": "Cóż my tu mamy?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż my tu mamy?"
+    },
+    "GARM0902": {
+      "filename": "GARM0902.WAV",
+      "duration_s": 1.921,
+      "stt_en": "I'm not swimming across there.",
+      "stt_en_annotated": "I'm not swimming across there.",
+      "loc_en": "I'm not swimming across there.",
+      "loc_pl": "Nie będę tamtędy płynąć.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie będę tamtędy płynąć."
+    },
+    "GARM0903": {
+      "filename": "garm0903.wav",
+      "duration_s": 0.789,
+      "stt_en": "Creepy.",
+      "stt_en_annotated": "Creepy.",
+      "loc_en": "Creepy...",
+      "loc_pl": "Paskudnie...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Paskudnie..."
+    },
+    "GARM0904": {
+      "filename": "garm0904.wav",
+      "duration_s": 1.834,
+      "stt_en": "Anybody home?",
+      "stt_en_annotated": "Anybody [pause 0.52s] home?",
+      "loc_en": "Anybody... home?",
+      "loc_pl": "Jest tu... kto?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Anybody",
+          "before_word": "home?",
+          "start": 0.68,
+          "end": 1.2,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jest tu... kto?"
+    },
+    "GARM0905": {
+      "filename": "garm0905.wav",
+      "duration_s": 2.328,
+      "stt_en": "I wonder if the keepers have seen this.",
+      "stt_en_annotated": "I wonder if the keepers have seen this.",
+      "loc_en": "I wonder if the Keepers have seen this?",
+      "loc_pl": "Ciekawe, czy Strażnicy to widzieli?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ciekawe, czy Strażnicy to widzieli?"
+    },
+    "GARM0906": {
+      "filename": "garm0906.wav",
+      "duration_s": 2.003,
+      "stt_en": "One down, one to go.",
+      "stt_en_annotated": "One down, [pause 0.48s] one to go.",
+      "loc_en": "One down, one to go.",
+      "loc_pl": "Jeden z głowy, został jeszcze jeden.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "down,",
+          "before_word": "one",
+          "start": 0.78,
+          "end": 1.26,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jeden z głowy... został jeszcze jeden."
+    },
+    "GARM0907": {
+      "filename": "garm0907.wav",
+      "duration_s": 2.708,
+      "stt_en": "How can the Keepers keep this place a secret?",
+      "stt_en_annotated": "How can the Keepers keep this place a secret?",
+      "loc_en": "How can the Keepers keep this place a secret?",
+      "loc_pl": "Jak Strażnicy zdołali utrzymać to miejsce w tajemnicy?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jak Strażnicy zdołali utrzymać to miejsce w tajemnicy?"
+    },
+    "GARM0908": {
+      "filename": "garm0908.wav",
+      "duration_s": 2.74,
+      "stt_en": "Looks like this must have been some sort of library.",
+      "stt_en_annotated": "Looks like this must have been some sort of library.",
+      "loc_en": "Looks like this must've been some sort of library.",
+      "loc_pl": "Wygląda na to, że to musiała być jakaś biblioteka.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że to musiała być jakaś biblioteka."
+    },
+    "GARM0909": {
+      "filename": "garm0909.wav",
+      "duration_s": 2.926,
+      "stt_en": "According to the map, this was probably a marketplace.",
+      "stt_en_annotated": "According to the map, this was probably a marketplace.",
+      "loc_en": "According to the map, this was probably a marketplace.",
+      "loc_pl": "Według mapy prawdopodobnie był tu targ.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Według mapy prawdopodobnie był tu targ."
+    },
+    "GARM0910": {
+      "filename": "garm0910.wav",
+      "duration_s": 3.015,
+      "stt_en": "Time to raid some tombs.",
+      "stt_en_annotated": "Time to [pause 0.54s] raid some tombs.",
+      "loc_en": "Time to... raid some tombs.",
+      "loc_pl": "Czas... splądrować parę grobowców.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "to",
+          "before_word": "raid",
+          "start": 1.06,
+          "end": 1.6,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czas... splądrować parę grobowców."
+    },
+    "GARM0911": {
+      "filename": "garm0911.wav",
+      "duration_s": 2.3,
+      "stt_en": "I'm not too crazy about the neighborhood.",
+      "stt_en_annotated": "I'm not too crazy about the neighborhood.",
+      "loc_en": "I'm not too crazy about the neighborhood.",
+      "loc_pl": "Niezbyt przypada mi do gustu ta okolica.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niezbyt przypada mi do gustu ta okolica."
+    },
+    "GARM0912": {
+      "filename": "garm0912.wav",
+      "duration_s": 5.256,
+      "stt_en": "For me to make use of my map, I'm going to have to find some sort of landmark to go by.",
+      "stt_en_annotated": "For me to make use of my map, I'm going to have to find some sort of landmark to go by.",
+      "loc_en": "For me to make use of my map, I'm gonna have to find some sort of landmark to go by.",
+      "loc_pl": "Żebym mógł skorzystać z mojej mapy, muszę znaleźć jakiś punkt orientacyjny.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Żebym mógł skorzystać z mojej mapy, muszę znaleźć jakiś punkt orientacyjny."
+    },
+    "GARM0913": {
+      "filename": "garm0913.wav",
+      "duration_s": 5.863,
+      "stt_en": "So, this is the lost city. [laughs] It's not lost no more.",
+      "stt_en_annotated": "So, this is the lost city. [laughs] It's not lost no more.",
+      "loc_en": "So this is the Lost City. It's not lost no more!",
+      "loc_pl": "Więc to jest Zaginione Miasto. Już nie takie zaginione!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Więc to jest Zaginione Miasto. [laughs] Już nie takie zaginione."
+    },
+    "GARM1001": {
+      "filename": "GARM1001.WAV",
+      "duration_s": 1.982,
+      "stt_en": "Damn, I took too much time.",
+      "stt_en_annotated": "Damn, I took too much time.",
+      "loc_en": "Damn! I took too much time.",
+      "loc_pl": "Cholera! Zajęło mi to za dużo czasu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cholera! Zajęło mi to za dużo czasu."
+    },
+    "GARM1002": {
+      "filename": "GARM1002.WAV",
+      "duration_s": 5.968,
+      "stt_en": "I am a wall builder. This isn't the place to be reading poetry.",
+      "stt_en_annotated": "I am a wall builder. [pause 1.66s] This isn't the place to be reading poetry.",
+      "loc_en": "I am a Wallbuilder'... This isn't the place to be reading poetry.",
+      "loc_pl": "„Jam jest Budowniczy Murów”... To nie jest miejsce na czytanie poezji.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "builder.",
+          "before_word": "This",
+          "start": 1.98,
+          "end": 3.64,
+          "duration_s": 1.66,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jam jest Budowniczy Murów... To nie jest miejsce na czytanie poezji."
+    },
+    "GARM1003": {
+      "filename": "GARM1003.WAV",
+      "duration_s": 27.816,
+      "stt_en": "I am a wall builder. Let my walls endure from season to season, year to year, and age to age. Let my walls stand while families toil, armies march, and empires fall. I am a wall builder, and my walls will stand always as a shield against evil. This I pray, that will the master builder grant.",
+      "stt_en_annotated": "I am a wall builder. [pause 0.76s] Let my walls endure from season to season, [pause 0.42s] year to year, and age to age. [pause 0.76s] Let my walls stand while families toil, armies march, and empires fall. [pause 1.06s] I am a wall builder, [pause 0.46s] and my walls will stand always as a shield against evil. [pause 0.98s] This I pray, [pause 0.66s] that will the master builder grant.",
+      "loc_en": "I am a Wallbuilder. Let my walls endure from season to season, year to year, and age to age. Let my walls stand while families toil, armies march, and empires fall. I am a Wallbuilder and my walls will stand always as a shield against evil. This I pray, that will the Master Builder grant.'",
+      "loc_pl": "„Jam jest Budowniczy Murów. Niech me mury trwają z pory na porę, z roku na rok i z wieku na wiek. Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają. Jam jest Budowniczy Murów i me mury będą zawsze stać jako tarcza przeciw złu. O to proszę, niechaj Wielki Budowniczy to sprawi.”",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "builder.",
+          "before_word": "Let",
+          "start": 1.6,
+          "end": 2.36,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "season,",
+          "before_word": "year",
+          "start": 5.48,
+          "end": 5.9,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "age.",
+          "before_word": "Let",
+          "start": 8.56,
+          "end": 9.32,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "fall.",
+          "before_word": "I",
+          "start": 15.62,
+          "end": 16.68,
+          "duration_s": 1.06,
+          "severity": "long"
+        },
+        {
+          "after_word": "builder,",
+          "before_word": "and",
+          "start": 18.08,
+          "end": 18.54,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "evil.",
+          "before_word": "This",
+          "start": 22.72,
+          "end": 23.7,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "pray,",
+          "before_word": "that",
+          "start": 24.76,
+          "end": 25.42,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=7,max=1.06s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Wielki Budowniczy to sprawi."
+    },
+    "GARM1101": {
+      "filename": "GARm1101.wav",
+      "duration_s": 1.411,
+      "stt_en": "I don't like the looks of this.",
+      "stt_en_annotated": "I don't like the looks of this.",
+      "loc_en": "I don't like the looks of this.",
+      "loc_pl": "Nie podoba mi się to, jak to wygląda.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie podoba mi się to, jak to wygląda."
+    },
+    "GARM1102": {
+      "filename": "GARm1102.wav",
+      "duration_s": 0.775,
+      "stt_en": "Uh-oh.",
+      "stt_en_annotated": "Uh-oh.",
+      "loc_en": "Uh-oh.",
+      "loc_pl": "Oho.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Oho."
+    },
+    "GARM1103": {
+      "filename": "GARm1103.wav",
+      "duration_s": 0.813,
+      "stt_en": "Hmm.",
+      "stt_en_annotated": "Hmm.",
+      "loc_en": "Hmm...",
+      "loc_pl": "Hmm...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARM1104": {
+      "filename": "GARm1104.wav",
+      "duration_s": 2.235,
+      "stt_en": "What do we have here?",
+      "stt_en_annotated": "What do we have here?",
+      "loc_en": "What do we have here?",
+      "loc_pl": "Co my tu mamy?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co my tu mamy?"
+    },
+    "GARM1105": {
+      "filename": "GARm1105.wav",
+      "duration_s": 2.249,
+      "stt_en": "These stairs have seen better days.",
+      "stt_en_annotated": "These stairs have seen better days.",
+      "loc_en": "These stairs have seen better days.",
+      "loc_pl": "Te schody widziały lepsze czasy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Te schody widziały lepsze czasy."
+    },
+    "GARM1106": {
+      "filename": "GARm1106.wav",
+      "duration_s": 2.023,
+      "stt_en": "Looks like this doesn't work anymore.",
+      "stt_en_annotated": "Looks like this doesn't work anymore.",
+      "loc_en": "Looks like this doesn't work anymore.",
+      "loc_pl": "Wygląda na to, że to już nie działa.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że to już nie działa."
+    },
+    "GARM1107": {
+      "filename": "GARm1107.wav",
+      "duration_s": 3.071,
+      "stt_en": "If I don't get this thing to work, I'm not going to get very far.",
+      "stt_en_annotated": "If I don't get this thing to work, I'm not going to get very far.",
+      "loc_en": "If I don't get this thing to work, I'm not going to get very far.",
+      "loc_pl": "Jeśli nie uda mi się uruchomić tego ustrojstwa, daleko nie zajdę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jeśli nie uda mi się uruchomić tego ustrojstwa, daleko nie zajdę."
+    },
+    "GARM1108": {
+      "filename": "GARm1108.wav",
+      "duration_s": 1.562,
+      "stt_en": "What was that?",
+      "stt_en_annotated": "What was that?",
+      "loc_en": "What was that?",
+      "loc_pl": "Co to było?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to było?"
+    },
+    "GARM1109": {
+      "filename": "GARm1109.wav",
+      "duration_s": 2.534,
+      "stt_en": "Now, how am I going to get out of here?",
+      "stt_en_annotated": "Now, how am I going to get out of here?",
+      "loc_en": "Now how am I going to get out of here?",
+      "loc_pl": "I jak ja się teraz stąd wydostanę?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "I jak ja się teraz stąd wydostanę?"
+    },
+    "GARM1110": {
+      "filename": "GARM1110.WAV",
+      "duration_s": 21.838,
+      "stt_en": "Oh, Master Builder, we ask thee to bless our brother who hath died in thy service. Forgive him the transgressions of his living days and look with favor on his works in thy name. Plumb and plane, fire and forge, purify his spirit and draw from him all which does not meet thy plan. Take him to serve with thee in thy home, where he may rest in peace eternal.",
+      "stt_en_annotated": "Oh, Master Builder, [pause 0.76s] we ask thee to bless our brother who hath died in thy service. [pause 0.58s] Forgive him the transgressions of his living days and look with favor on his works in thy name. [pause 0.70s] Plumb and plane, fire and forge, purify his spirit and draw from him all which does not meet thy plan. [pause 0.76s] Take him to serve with thee in thy home, where he may rest in peace eternal.",
+      "loc_en": "Oh Master Builder, we ask Thee to bless our Brother who hath died in Thy service. Forgive him the transgressions of his living days and look with favour on his works in Thy Name. Plumb and plane, fire and forge, purify his spirit and draw from him all which does not meet Thy plan. Take him to serve with Thee in the Thy home where he may rest in peace eternal.",
+      "loc_pl": "„O Wielki Budowniczy, prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie. Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje. Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi. Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.”",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Builder,",
+          "before_word": "we",
+          "start": 1.18,
+          "end": 1.94,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "service.",
+          "before_word": "Forgive",
+          "start": 5.1,
+          "end": 5.68,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "name.",
+          "before_word": "Plumb",
+          "start": 10.32,
+          "end": 11.02,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "plan.",
+          "before_word": "Take",
+          "start": 17.04,
+          "end": 17.8,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "O Wielki Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju."
+    },
+    "GARM1202": {
+      "filename": "garm1202.wav",
+      "duration_s": 4.786,
+      "stt_en": "Well, this is interesting, but it doesn't say anything about the eye.",
+      "stt_en_annotated": "Well, this is [pause 0.52s] interesting, [pause 0.76s] but it doesn't say anything about the eye.",
+      "loc_en": "Well, this is... interesting, but it doesn't say anything about The Eye.",
+      "loc_pl": "Cóż, to jest... ciekawe, ale nic nie mówi o Oku.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "is",
+          "before_word": "interesting,",
+          "start": 1.02,
+          "end": 1.54,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "interesting,",
+          "before_word": "but",
+          "start": 2.12,
+          "end": 2.88,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż, to jest... ciekawe... ale nic nie mówi o Oku."
+    },
+    "GARM1203": {
+      "filename": "garm1203.wav",
+      "duration_s": 5.859,
+      "stt_en": "Wow. Not even the Hammers could make heads or tails of this, but it doesn't look good.",
+      "stt_en_annotated": "Wow. [pause 1.32s] Not even the Hammers could make heads or tails of this, [pause 0.56s] but it doesn't look good.",
+      "loc_en": "Wow. Not even the Hammers could make heads or tails of this, but it doesn't look good.",
+      "loc_pl": "Rany. Nawet Młotowcy nie potrafili połapać się w tym wszystkim, ale nie wygląda to dobrze.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Wow.",
+          "before_word": "Not",
+          "start": 0.44,
+          "end": 1.76,
+          "duration_s": 1.32,
+          "severity": "long"
+        },
+        {
+          "after_word": "this,",
+          "before_word": "but",
+          "start": 4.12,
+          "end": 4.68,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.32s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Rany... Nawet Młotowcy nie potrafili połapać się w tym wszystkim... ale nie wygląda to dobrze."
+    },
+    "GARM1301": {
+      "filename": "GARM1301.WAV",
+      "duration_s": 3.776,
+      "stt_en": "What happened here? And where are all the Hammerites?",
+      "stt_en_annotated": "What happened here? [pause 1.16s] And where are all the Hammerites?",
+      "loc_en": "What happened here... and where are all the Hammerites?!",
+      "loc_pl": "Co tu się stało... i gdzie się podziali wszyscy Młotowcy?!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "here?",
+          "before_word": "And",
+          "start": 1.12,
+          "end": 2.28,
+          "duration_s": 1.16,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.16s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co tu się stało... i gdzie się podziali wszyscy Młotowcy?"
+    },
+    "GARM1302": {
+      "filename": "GARM1302.WAV",
+      "duration_s": 5.078,
+      "stt_en": "Damn. Looks like Constantine got here before me.",
+      "stt_en_annotated": "Damn. [pause 1.26s] Looks like Constantine got here before me.",
+      "loc_en": "Damn! Looks like Constantine got here before me.",
+      "loc_pl": "Cholera! Wygląda na to, że Constantine dotarł tu przede mną.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Damn.",
+          "before_word": "Looks",
+          "start": 0.52,
+          "end": 1.78,
+          "duration_s": 1.26,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.26s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cholera... Wygląda na to, że Constantine dotarł tu przede mną."
+    },
+    "GARM1303": {
+      "filename": "garm1303.wav",
+      "duration_s": 3.617,
+      "stt_en": "This looks like it'd make a good escape route for me and the high priest.",
+      "stt_en_annotated": "This looks like it'd make a good escape route for me and the high priest.",
+      "loc_en": "This looks like it'd make a good escape route for me and the High Priest.",
+      "loc_pl": "To wygląda na niezłą drogę ucieczki dla mnie i Arcykapłana.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To wygląda na niezłą drogę ucieczki dla mnie i Arcykapłana."
+    },
+    "GARM1401": {
+      "filename": "garm1401.wav",
+      "duration_s": 3.027,
+      "stt_en": "Well, this is my way out. Better not mess with it.",
+      "stt_en_annotated": "Well, this is my way out. [pause 0.48s] Better not mess with it.",
+      "loc_en": "Well this is my way out. Better not mess with it.",
+      "loc_pl": "Cóż, to moja droga wyjścia. Lepiej przy niej nie majstrować.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "out.",
+          "before_word": "Better",
+          "start": 1.6,
+          "end": 2.08,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż, to moja droga wyjścia... Lepiej przy niej nie majstrować."
+    },
+    "GARM1402": {
+      "filename": "garm1402.wav",
+      "duration_s": 1.887,
+      "stt_en": "That can't go anywhere pleasant.",
+      "stt_en_annotated": "That can't go anywhere pleasant.",
+      "loc_en": "That can't go anywhere pleasant.",
+      "loc_pl": "To nie może prowadzić w żadne przyjemne miejsce.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To nie może prowadzić w żadne przyjemne miejsce."
+    },
+    "GARM1403": {
+      "filename": "garm1403.wav",
+      "duration_s": 3.968,
+      "stt_en": "All you other demon things, you can just stay home now.",
+      "stt_en_annotated": "All you other demon things, you can just stay home now.",
+      "loc_en": "All you other demon things. You can just stay home now.",
+      "loc_pl": "Wy wszystkie inne demoniczne stwory... możecie już sobie zostać w domu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wy wszystkie inne demoniczne stwory... możecie już sobie zostać w domu."
+    },
+    "GARM1404": {
+      "filename": "garm1404.wav",
+      "duration_s": 2.046,
+      "stt_en": "Let's not try that again.",
+      "stt_en_annotated": "Let's not try that again.",
+      "loc_en": "Now let's not try that again.",
+      "loc_pl": "A teraz nie próbujmy tego powtarzać.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "A teraz nie próbujmy tego powtarzać."
+    },
+    "GARM1405": {
+      "filename": "garm1405.wav",
+      "duration_s": 1.625,
+      "stt_en": "You've got to be kidding me.",
+      "stt_en_annotated": "You've got to be kidding me.",
+      "loc_en": "You've gotta be kidding me.",
+      "loc_pl": "Chyba sobie ze mnie żartujesz.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chyba sobie ze mnie żartujesz."
+    },
+    "GARM1406": {
+      "filename": "garm1406.wav",
+      "duration_s": 2.545,
+      "stt_en": "Huh. Now that's big.",
+      "stt_en_annotated": "Huh. [pause 0.80s] Now that's big.",
+      "loc_en": "Huh. Now that's big!",
+      "loc_pl": "Hę. No to jest wielkie!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh.",
+          "before_word": "Now",
+          "start": 0.3,
+          "end": 1.1,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę... no to jest wielkie."
+    },
+    "GARM1407": {
+      "filename": "garm1407.wav",
+      "duration_s": 1.721,
+      "stt_en": "[sighs] Interesting.",
+      "stt_en_annotated": "[sighs] Interesting.",
+      "loc_en": "Oh, interesting.",
+      "loc_pl": "Och, ciekawe.",
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sighs] Ciekawe."
+    },
+    "GARM1408": {
+      "filename": "GARM1408.WAV",
+      "duration_s": 1.253,
+      "stt_en": "I've had enough of this.",
+      "stt_en_annotated": "I've had enough of this.",
+      "loc_en": "I've had enough of this.",
+      "loc_pl": "Mam już tego dość.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Mam już tego dość."
+    },
+    "GARM1409": {
+      "filename": "garm1409.wav",
+      "duration_s": 4.153,
+      "stt_en": "Let's just disable that portal and give the Hammers a fighting chance.",
+      "stt_en_annotated": "Let's just disable that portal and give the Hammers a fighting chance.",
+      "loc_en": "Let's just disable that portal and give the Hammers a fighting chance.",
+      "loc_pl": "Wyłączmy ten portal i dajmy Młotowcom równe szanse.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wyłączmy ten portal i dajmy Młotowcom równe szanse."
+    },
+    "GAROOF_1": {
+      "filename": "GAROOF_1.WAV",
+      "duration_s": 0.174,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GAROOF_2": {
+      "filename": "GAROOF_2.WAV",
+      "duration_s": 0.274,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GAROOF_3": {
+      "filename": "GAROOF_3.WAV",
+      "duration_s": 0.23,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GAROOF_4": {
+      "filename": "GAROOF_4.WAV",
+      "duration_s": 0.361,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([clears throat])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GAROT01": {
+      "filename": "garOT01.wav",
+      "duration_s": 2.315,
+      "stt_en": "I'm not even gonna comment.",
+      "stt_en_annotated": "I'm not even gonna comment.",
+      "loc_en": "I'm not even gonna comment.",
+      "loc_pl": "Nawet nie będę tego komentować.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nawet nie będę tego komentować."
+    },
+    "GAROT02": {
+      "filename": "garOT02.wav",
+      "duration_s": 1.562,
+      "stt_en": "I'd call that a bug.",
+      "stt_en_annotated": "I'd call that a bug.",
+      "loc_en": "I'd call that a bug.",
+      "loc_pl": "Nazwałbym to błędem.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nazwałbym to błędem."
+    },
+    "GAROT03": {
+      "filename": "garOT03.wav",
+      "duration_s": 1.196,
+      "stt_en": "Hey, get back here.",
+      "stt_en_annotated": "Hey, get back here.",
+      "loc_en": "Hey, get back here!",
+      "loc_pl": "Hej, wracaj tu!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hej, wracaj tu!"
+    },
+    "GAROT04": {
+      "filename": "garOT04.wav",
+      "duration_s": 3.277,
+      "stt_en": "Oh, yeah. He's gone.",
+      "stt_en_annotated": "Oh, yeah. [pause 0.80s] He's gone.",
+      "loc_en": "Ohhh yeah... he's gone.",
+      "loc_pl": "Oooo tak... zniknął.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "yeah.",
+          "before_word": "He's",
+          "start": 1.22,
+          "end": 2.02,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "O tak... zniknął."
+    },
+    "GAROT05": {
+      "filename": "garOT05.wav",
+      "duration_s": 1.593,
+      "stt_en": "Somebody light a match.",
+      "stt_en_annotated": "Somebody light a match.",
+      "loc_en": "Somebody light a match.",
+      "loc_pl": "Niech ktoś zapali zapałkę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niech ktoś zapali zapałkę."
+    },
+    "GAROT06": {
+      "filename": "garOT06.wav",
+      "duration_s": 2.432,
+      "stt_en": "What the hell is a taffer anyway?",
+      "stt_en_annotated": "What the hell is a taffer anyway?",
+      "loc_en": "What the hell is a 'Taffer' anyway?",
+      "loc_pl": "Co to do diabła w ogóle jest „taffer”?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to do diabła w ogóle jest „taffer”?"
+    },
+    "GAROT07": {
+      "filename": "garOT07.wav",
+      "duration_s": 1.771,
+      "stt_en": "I hate modern trends.",
+      "stt_en_annotated": "I hate modern trends.",
+      "loc_en": "I hate modern trends.",
+      "loc_pl": "Nienawidzę współczesnych mód.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nienawidzę współczesnych mód."
+    },
+    "GAROT08": {
+      "filename": "garOT08.wav",
+      "duration_s": 3.585,
+      "stt_en": "I think Bafford's got too many bats in his belfry.",
+      "stt_en_annotated": "I think Bafford's got too many bats in his belfry.",
+      "loc_en": "I think Bafford's got too many bats in his belfry.",
+      "loc_pl": "Myślę, że Bafford ma za dużo nietoperzy pod sufitem.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Myślę, że Bafford ma za dużo nietoperzy pod sufitem."
+    },
+    "GARPICK1": {
+      "filename": "Garpick1.wav",
+      "duration_s": 0.232,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARPICK2": {
+      "filename": "Garpick2.wav",
+      "duration_s": 0.191,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARSIGH": {
+      "filename": "garsigh.wav",
+      "duration_s": 0.589,
+      "stt_en": "[sighs]",
+      "stt_en_annotated": "[sighs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARSTRN1": {
+      "filename": "garstrn1.wav",
+      "duration_s": 2.812,
+      "stt_en": "[choking]",
+      "stt_en_annotated": "[event: choking]",
+      "loc_en": "(Straining)",
+      "loc_pl": "(Stęka z wysiłkiem)",
+      "detected_audio_events": [
+        "[event: choking]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARSTRN2": {
+      "filename": "garstrn2.wav",
+      "duration_s": 2.839,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Straining)",
+      "loc_pl": "(Stęka z wysiłkiem)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([clears throat])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARSWRD1": {
+      "filename": "Garswrd1.wav",
+      "duration_s": 0.267,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARSWRD2": {
+      "filename": "Garswrd2.wav",
+      "duration_s": 0.322,
+      "stt_en": "Hmm.",
+      "stt_en_annotated": "Hmm.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARSWRD3": {
+      "filename": "Garswrd3.wav",
+      "duration_s": 0.258,
+      "stt_en": "",
+      "stt_en_annotated": "",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHARROW1": {
+      "filename": "GHARROW1.WAV",
+      "duration_s": 0.505,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Arrow hitting Garrett)",
+      "loc_pl": "(Strzała trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHARROW2": {
+      "filename": "gharrow2.wav",
+      "duration_s": 0.381,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Arrow hitting Garrett)",
+      "loc_pl": "(Strzała trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHARROW3": {
+      "filename": "gharrow3.wav",
+      "duration_s": 0.59,
+      "stt_en": "Ah.",
+      "stt_en_annotated": "Ah.",
+      "loc_en": "(Arrow hitting Garrett)",
+      "loc_pl": "(Strzała trafia Garretta)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHBUGPK1": {
+      "filename": "ghbugpk1.wav",
+      "duration_s": 0.651,
+      "stt_en": "Sit up.",
+      "stt_en_annotated": "Sit up.",
+      "loc_en": "(Bug stinging Garrett)",
+      "loc_pl": "(Owad żądli Garretta)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHBUGPK2": {
+      "filename": "ghbugpk2.wav",
+      "duration_s": 1.048,
+      "stt_en": "[smacks lips] Ah.",
+      "stt_en_annotated": "[event: smacks lips] Ah.",
+      "loc_en": "(Bug stinging Garrett)",
+      "loc_pl": "(Owad żądli Garretta)",
+      "detected_audio_events": [
+        "[event: smacks lips]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHBUGPK3": {
+      "filename": "GHBUGPK3.WAV",
+      "duration_s": 0.805,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "(Bug stinging Garrett)",
+      "loc_pl": "(Owad żądli Garretta)",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR1": {
+      "filename": "ghhammr1.wav",
+      "duration_s": 0.546,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR2": {
+      "filename": "ghhammr2.wav",
+      "duration_s": 0.425,
+      "stt_en": "[whoosh]",
+      "stt_en_annotated": "[event: whoosh]",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [
+        "[event: whoosh]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR3": {
+      "filename": "ghhammr3.wav",
+      "duration_s": 0.383,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR4": {
+      "filename": "ghhammr4.wav",
+      "duration_s": 0.638,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR5": {
+      "filename": "ghhammr5.wav",
+      "duration_s": 0.567,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR6": {
+      "filename": "ghhammr6.wav",
+      "duration_s": 0.881,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR7": {
+      "filename": "GHHAMMR7.WAV",
+      "duration_s": 0.531,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHHAMMR8": {
+      "filename": "ghhammr8.wav",
+      "duration_s": 0.775,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "(Hammer hitting Garrett)",
+      "loc_pl": "(Młot trafia Garretta)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMAGIC1": {
+      "filename": "ghmagic1.wav",
+      "duration_s": 0.466,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Magic hitting Garrett)",
+      "loc_pl": "(Magia trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMAGIC2": {
+      "filename": "ghmagic2.wav",
+      "duration_s": 0.79,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Magic hitting Garrett)",
+      "loc_pl": "(Magia trafia Garretta)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMAGIC3": {
+      "filename": "ghmagic3.wav",
+      "duration_s": 0.702,
+      "stt_en": "Ah.",
+      "stt_en_annotated": "Ah.",
+      "loc_en": "(Magic hitting Garrett)",
+      "loc_pl": "(Magia trafia Garretta)",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR1": {
+      "filename": "ghmgear1.wav",
+      "duration_s": 0.74,
+      "stt_en": "Hmm.",
+      "stt_en_annotated": "Hmm.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR2": {
+      "filename": "ghmgear2.wav",
+      "duration_s": 0.7,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR3": {
+      "filename": "ghmgear3.wav",
+      "duration_s": 0.549,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR4": {
+      "filename": "ghmgear4.wav",
+      "duration_s": 0.54,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR5": {
+      "filename": "ghmgear5.wav",
+      "duration_s": 0.569,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR6": {
+      "filename": "ghmgear6.wav",
+      "duration_s": 0.311,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR7": {
+      "filename": "ghmgear7.wav",
+      "duration_s": 0.541,
+      "stt_en": "[clapping]",
+      "stt_en_annotated": "[event: clapping]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: clapping]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHMGEAR8": {
+      "filename": "ghmgear8.wav",
+      "duration_s": 0.807,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD1": {
+      "filename": "ghsword1.wav",
+      "duration_s": 0.575,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD2": {
+      "filename": "ghsword2.wav",
+      "duration_s": 0.442,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD3": {
+      "filename": "ghsword3.wav",
+      "duration_s": 0.401,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD4": {
+      "filename": "ghsword4.wav",
+      "duration_s": 0.724,
+      "stt_en": "[sighs]",
+      "stt_en_annotated": "[sighs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD5": {
+      "filename": "ghsword5.wav",
+      "duration_s": 0.578,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD6": {
+      "filename": "ghsword6.wav",
+      "duration_s": 0.883,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD7": {
+      "filename": "ghsword7.wav",
+      "duration_s": 0.555,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GHSWORD8": {
+      "filename": "ghsword8.wav",
+      "duration_s": 0.648,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    }
+  }
+}

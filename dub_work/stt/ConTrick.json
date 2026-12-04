@@ -1,0 +1,1943 @@
+{
+  "voice": "ConTrick",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:50:30+00:00",
+  "items": {
+    "CONDONE": {
+      "filename": "CONDONE.WAV",
+      "source_audio": "ref/ConTrick/CONDONE.WAV",
+      "duration_s": 9.64,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "It is done. The rule of the Mansi stone line falls, falls to me.",
+      "annotated_text": "It is done. [pause 2.98s] The rule of the Mansi stone line falls, [pause 0.40s] falls to me.",
+      "word_count": 14,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "done.",
+          "before_word": "The",
+          "start": 1.5,
+          "end": 4.48,
+          "duration_s": 2.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "falls,",
+          "before_word": "falls",
+          "start": 7.22,
+          "end": 7.62,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "It",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.34
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.7
+        },
+        {
+          "text": "done.",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.5
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 4.48,
+          "end": 4.68
+        },
+        {
+          "text": "rule",
+          "type": "word",
+          "start": 4.76,
+          "end": 5.06
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.24,
+          "end": 5.32
+        },
+        {
+          "text": "Mansi",
+          "type": "word",
+          "start": 5.38,
+          "end": 5.82
+        },
+        {
+          "text": "stone",
+          "type": "word",
+          "start": 5.92,
+          "end": 6.2
+        },
+        {
+          "text": "line",
+          "type": "word",
+          "start": 6.28,
+          "end": 6.6
+        },
+        {
+          "text": "falls,",
+          "type": "word",
+          "start": 6.7,
+          "end": 7.22
+        },
+        {
+          "text": "falls",
+          "type": "word",
+          "start": 7.62,
+          "end": 8.06
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 8.14,
+          "end": 8.3
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 8.48,
+          "end": 8.96
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:10+00:00"
+    },
+    "CONFAIL": {
+      "filename": "CONFAIL.WAV",
+      "source_audio": "ref/ConTrick/CONFAIL.WAV",
+      "duration_s": 2.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "It betrays me.",
+      "annotated_text": "It betrays me.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "It",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.36
+        },
+        {
+          "text": "betrays",
+          "type": "word",
+          "start": 0.46,
+          "end": 1.5
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.58,
+          "end": 2.04
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:11+00:00"
+    },
+    "CONFIN": {
+      "filename": "CONFIN.WAV",
+      "source_audio": "ref/ConTrick/CONFIN.WAV",
+      "duration_s": 12.038,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Open for me. Open to me. Open my way. Open the path. Open for me. Open.",
+      "annotated_text": "Open for me. [pause 0.52s] Open to me. [pause 0.44s] Open my way. [pause 0.54s] Open the path. [pause 0.40s] Open for me. [pause 0.72s] Open.",
+      "word_count": 16,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "me.",
+          "before_word": "Open",
+          "start": 1.44,
+          "end": 1.96,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "Open",
+          "start": 3.38,
+          "end": 3.82,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "way.",
+          "before_word": "Open",
+          "start": 5.72,
+          "end": 6.26,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "path.",
+          "before_word": "Open",
+          "start": 7.7,
+          "end": 8.1,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "Open.",
+          "start": 9.38,
+          "end": 10.1,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Open",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.6
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.92
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.44
+        },
+        {
+          "text": "Open",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.62
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.72,
+          "end": 3.0
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.38
+        },
+        {
+          "text": "Open",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.42
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 4.52,
+          "end": 4.9
+        },
+        {
+          "text": "way.",
+          "type": "word",
+          "start": 5.02,
+          "end": 5.72
+        },
+        {
+          "text": "Open",
+          "type": "word",
+          "start": 6.26,
+          "end": 6.72
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 6.76,
+          "end": 6.88
+        },
+        {
+          "text": "path.",
+          "type": "word",
+          "start": 6.98,
+          "end": 7.7
+        },
+        {
+          "text": "Open",
+          "type": "word",
+          "start": 8.1,
+          "end": 8.6
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 8.7,
+          "end": 8.94
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 9.04,
+          "end": 9.38
+        },
+        {
+          "text": "Open.",
+          "type": "word",
+          "start": 10.1,
+          "end": 11.18
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:12+00:00"
+    },
+    "CONPOM1": {
+      "filename": "CONPOM1.WAV",
+      "source_audio": "ref/ConTrick/CONPOM1.WAV",
+      "duration_s": 17.573,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Vine grow and twine, green and curl, Chokes and bind, leaves unfurl, Thorns ye spine, tumble wall, Wreath and vine cover all, Leafy mind, call the vine, Call the green, Bring ye forth, World is seen.",
+      "annotated_text": "Vine grow and twine, green and curl, Chokes and bind, leaves unfurl, Thorns ye spine, tumble wall, Wreath and vine cover all, Leafy mind, call the vine, Call the green, Bring ye forth, World is seen.",
+      "word_count": 36,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Vine",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.62
+        },
+        {
+          "text": "grow",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.14
+        },
+        {
+          "text": "twine,",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.72
+        },
+        {
+          "text": "green",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.26
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.46
+        },
+        {
+          "text": "curl,",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.96
+        },
+        {
+          "text": "Chokes",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.6
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 3.66,
+          "end": 3.84
+        },
+        {
+          "text": "bind,",
+          "type": "word",
+          "start": 3.98,
+          "end": 4.46
+        },
+        {
+          "text": "leaves",
+          "type": "word",
+          "start": 4.58,
+          "end": 5.1
+        },
+        {
+          "text": "unfurl,",
+          "type": "word",
+          "start": 5.18,
+          "end": 5.78
+        },
+        {
+          "text": "Thorns",
+          "type": "word",
+          "start": 6.04,
+          "end": 6.46
+        },
+        {
+          "text": "ye",
+          "type": "word",
+          "start": 6.5,
+          "end": 6.62
+        },
+        {
+          "text": "spine,",
+          "type": "word",
+          "start": 6.74,
+          "end": 7.2
+        },
+        {
+          "text": "tumble",
+          "type": "word",
+          "start": 7.32,
+          "end": 7.74
+        },
+        {
+          "text": "wall,",
+          "type": "word",
+          "start": 7.82,
+          "end": 8.16
+        },
+        {
+          "text": "Wreath",
+          "type": "word",
+          "start": 8.24,
+          "end": 8.56
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 8.64,
+          "end": 8.82
+        },
+        {
+          "text": "vine",
+          "type": "word",
+          "start": 8.9,
+          "end": 9.36
+        },
+        {
+          "text": "cover",
+          "type": "word",
+          "start": 9.44,
+          "end": 9.72
+        },
+        {
+          "text": "all,",
+          "type": "word",
+          "start": 9.84,
+          "end": 10.2
+        },
+        {
+          "text": "Leafy",
+          "type": "word",
+          "start": 10.54,
+          "end": 10.88
+        },
+        {
+          "text": "mind,",
+          "type": "word",
+          "start": 11.1,
+          "end": 11.44
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 11.56,
+          "end": 11.88
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 11.96,
+          "end": 12.04
+        },
+        {
+          "text": "vine,",
+          "type": "word",
+          "start": 12.12,
+          "end": 12.48
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 12.58,
+          "end": 12.92
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.02,
+          "end": 13.12
+        },
+        {
+          "text": "green,",
+          "type": "word",
+          "start": 13.2,
+          "end": 13.58
+        },
+        {
+          "text": "Bring",
+          "type": "word",
+          "start": 13.86,
+          "end": 14.16
+        },
+        {
+          "text": "ye",
+          "type": "word",
+          "start": 14.28,
+          "end": 14.44
+        },
+        {
+          "text": "forth,",
+          "type": "word",
+          "start": 14.54,
+          "end": 15.0
+        },
+        {
+          "text": "World",
+          "type": "word",
+          "start": 15.14,
+          "end": 15.72
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 15.82,
+          "end": 16.0
+        },
+        {
+          "text": "seen.",
+          "type": "word",
+          "start": 16.12,
+          "end": 16.82
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:15+00:00"
+    },
+    "CONPOM2": {
+      "filename": "CONPOM2.WAV",
+      "source_audio": "ref/ConTrick/CONPOM2.WAV",
+      "duration_s": 19.095,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Storm black and blow, swirly gust, rain winds flow, pushing dust, storm clouds grow, darksy clouds, lightning throw, misty shrouds, freezy snow. Call the storm, call the gray, bringsy forth world's old way.",
+      "annotated_text": "Storm black and blow, swirly gust, rain winds flow, pushing dust, storm clouds grow, darksy clouds, lightning throw, misty shrouds, freezy snow. [pause 0.48s] Call the storm, call the gray, [pause 0.48s] bringsy forth world's old way.",
+      "word_count": 33,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "snow.",
+          "before_word": "Call",
+          "start": 12.34,
+          "end": 12.82,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "gray,",
+          "before_word": "bringsy",
+          "start": 14.78,
+          "end": 15.26,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Storm",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.74
+        },
+        {
+          "text": "black",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.08
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.28
+        },
+        {
+          "text": "blow,",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.8
+        },
+        {
+          "text": "swirly",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.48
+        },
+        {
+          "text": "gust,",
+          "type": "word",
+          "start": 2.66,
+          "end": 2.92
+        },
+        {
+          "text": "rain",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.46
+        },
+        {
+          "text": "winds",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.86
+        },
+        {
+          "text": "flow,",
+          "type": "word",
+          "start": 3.94,
+          "end": 4.34
+        },
+        {
+          "text": "pushing",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.92
+        },
+        {
+          "text": "dust,",
+          "type": "word",
+          "start": 5.02,
+          "end": 5.24
+        },
+        {
+          "text": "storm",
+          "type": "word",
+          "start": 5.38,
+          "end": 5.76
+        },
+        {
+          "text": "clouds",
+          "type": "word",
+          "start": 5.82,
+          "end": 6.18
+        },
+        {
+          "text": "grow,",
+          "type": "word",
+          "start": 6.28,
+          "end": 6.66
+        },
+        {
+          "text": "darksy",
+          "type": "word",
+          "start": 6.82,
+          "end": 7.32
+        },
+        {
+          "text": "clouds,",
+          "type": "word",
+          "start": 7.4,
+          "end": 7.86
+        },
+        {
+          "text": "lightning",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.6
+        },
+        {
+          "text": "throw,",
+          "type": "word",
+          "start": 8.66,
+          "end": 9.16
+        },
+        {
+          "text": "misty",
+          "type": "word",
+          "start": 9.34,
+          "end": 9.82
+        },
+        {
+          "text": "shrouds,",
+          "type": "word",
+          "start": 9.96,
+          "end": 10.64
+        },
+        {
+          "text": "freezy",
+          "type": "word",
+          "start": 10.74,
+          "end": 11.36
+        },
+        {
+          "text": "snow.",
+          "type": "word",
+          "start": 11.56,
+          "end": 12.34
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 12.82,
+          "end": 13.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.16,
+          "end": 13.28
+        },
+        {
+          "text": "storm,",
+          "type": "word",
+          "start": 13.4,
+          "end": 13.78
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 13.92,
+          "end": 14.14
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 14.18,
+          "end": 14.3
+        },
+        {
+          "text": "gray,",
+          "type": "word",
+          "start": 14.36,
+          "end": 14.78
+        },
+        {
+          "text": "bringsy",
+          "type": "word",
+          "start": 15.26,
+          "end": 15.94
+        },
+        {
+          "text": "forth",
+          "type": "word",
+          "start": 16.079,
+          "end": 16.58
+        },
+        {
+          "text": "world's",
+          "type": "word",
+          "start": 16.66,
+          "end": 17.16
+        },
+        {
+          "text": "old",
+          "type": "word",
+          "start": 17.28,
+          "end": 17.72
+        },
+        {
+          "text": "way.",
+          "type": "word",
+          "start": 17.8,
+          "end": 18.56
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:17+00:00"
+    },
+    "CONPOM3": {
+      "filename": "CONPOM3.WAV",
+      "source_audio": "ref/ConTrick/CONPOM3.WAV",
+      "duration_s": 17.573,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Flame burning heat, fences char, blazy sheet, black and tar, man flesh meat, melting gears, dance and leap, man fools fear, come to reap. Call the fire, call the red, bring thee forth, past not dead.",
+      "annotated_text": "Flame burning heat, fences char, blazy sheet, black and tar, man flesh meat, melting gears, dance and leap, [pause 0.42s] man fools fear, come to reap. Call the fire, call the red, bring thee forth, past not dead.",
+      "word_count": 36,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "leap,",
+          "before_word": "man",
+          "start": 8.48,
+          "end": 8.9,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Flame",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.62
+        },
+        {
+          "text": "burning",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.12
+        },
+        {
+          "text": "heat,",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.54
+        },
+        {
+          "text": "fences",
+          "type": "word",
+          "start": 1.68,
+          "end": 2.2
+        },
+        {
+          "text": "char,",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.66
+        },
+        {
+          "text": "blazy",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.26
+        },
+        {
+          "text": "sheet,",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.62
+        },
+        {
+          "text": "black",
+          "type": "word",
+          "start": 3.78,
+          "end": 4.1
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 4.16,
+          "end": 4.32
+        },
+        {
+          "text": "tar,",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.76
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 4.96,
+          "end": 5.26
+        },
+        {
+          "text": "flesh",
+          "type": "word",
+          "start": 5.36,
+          "end": 5.74
+        },
+        {
+          "text": "meat,",
+          "type": "word",
+          "start": 5.82,
+          "end": 6.08
+        },
+        {
+          "text": "melting",
+          "type": "word",
+          "start": 6.3,
+          "end": 6.8
+        },
+        {
+          "text": "gears,",
+          "type": "word",
+          "start": 6.9,
+          "end": 7.34
+        },
+        {
+          "text": "dance",
+          "type": "word",
+          "start": 7.46,
+          "end": 7.88
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 7.94,
+          "end": 8.14
+        },
+        {
+          "text": "leap,",
+          "type": "word",
+          "start": 8.22,
+          "end": 8.48
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 8.9,
+          "end": 9.22
+        },
+        {
+          "text": "fools",
+          "type": "word",
+          "start": 9.32,
+          "end": 9.66
+        },
+        {
+          "text": "fear,",
+          "type": "word",
+          "start": 9.74,
+          "end": 10.04
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 10.18,
+          "end": 10.44
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 10.52,
+          "end": 10.66
+        },
+        {
+          "text": "reap.",
+          "type": "word",
+          "start": 10.74,
+          "end": 10.98
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 11.36,
+          "end": 11.64
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 11.72,
+          "end": 11.82
+        },
+        {
+          "text": "fire,",
+          "type": "word",
+          "start": 11.9,
+          "end": 12.32
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 12.48,
+          "end": 12.9
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 12.98,
+          "end": 13.12
+        },
+        {
+          "text": "red,",
+          "type": "word",
+          "start": 13.24,
+          "end": 13.54
+        },
+        {
+          "text": "bring",
+          "type": "word",
+          "start": 13.92,
+          "end": 14.28
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 14.4,
+          "end": 14.58
+        },
+        {
+          "text": "forth,",
+          "type": "word",
+          "start": 14.7,
+          "end": 15.2
+        },
+        {
+          "text": "past",
+          "type": "word",
+          "start": 15.5,
+          "end": 15.92
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 16.1,
+          "end": 16.46
+        },
+        {
+          "text": "dead.",
+          "type": "word",
+          "start": 16.56,
+          "end": 17.12
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:19+00:00"
+    },
+    "CONPOM4": {
+      "filename": "CONPOM4.WAV",
+      "source_audio": "ref/ConTrick/CONPOM4.WAV",
+      "duration_s": 17.665,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Tide rise and fall, river flood, rain and squall, churning mud, dam break all, sea waves wash, swampy squall, sewer slosh, drain pipes stall. Call the wave, call the blue, brings ye forth world anew.",
+      "annotated_text": "Tide rise and fall, river flood, rain and squall, churning mud, [pause 0.40s] dam break all, sea waves wash, swampy squall, [pause 0.54s] sewer slosh, drain pipes stall. Call the wave, call the blue, brings ye forth world anew.",
+      "word_count": 35,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "mud,",
+          "before_word": "dam",
+          "start": 4.88,
+          "end": 5.28,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "squall,",
+          "before_word": "sewer",
+          "start": 8.88,
+          "end": 9.42,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Tide",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.58
+        },
+        {
+          "text": "rise",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.06
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "text": "fall,",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.64
+        },
+        {
+          "text": "river",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.18
+        },
+        {
+          "text": "flood,",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "text": "rain",
+          "type": "word",
+          "start": 2.7,
+          "end": 3.0
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 3.04,
+          "end": 3.16
+        },
+        {
+          "text": "squall,",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.74
+        },
+        {
+          "text": "churning",
+          "type": "word",
+          "start": 3.88,
+          "end": 4.56
+        },
+        {
+          "text": "mud,",
+          "type": "word",
+          "start": 4.66,
+          "end": 4.88
+        },
+        {
+          "text": "dam",
+          "type": "word",
+          "start": 5.28,
+          "end": 5.58
+        },
+        {
+          "text": "break",
+          "type": "word",
+          "start": 5.64,
+          "end": 5.94
+        },
+        {
+          "text": "all,",
+          "type": "word",
+          "start": 6.06,
+          "end": 6.26
+        },
+        {
+          "text": "sea",
+          "type": "word",
+          "start": 6.42,
+          "end": 6.64
+        },
+        {
+          "text": "waves",
+          "type": "word",
+          "start": 6.72,
+          "end": 7.04
+        },
+        {
+          "text": "wash,",
+          "type": "word",
+          "start": 7.14,
+          "end": 7.46
+        },
+        {
+          "text": "swampy",
+          "type": "word",
+          "start": 7.58,
+          "end": 8.08
+        },
+        {
+          "text": "squall,",
+          "type": "word",
+          "start": 8.18,
+          "end": 8.88
+        },
+        {
+          "text": "sewer",
+          "type": "word",
+          "start": 9.42,
+          "end": 9.84
+        },
+        {
+          "text": "slosh,",
+          "type": "word",
+          "start": 9.96,
+          "end": 10.4
+        },
+        {
+          "text": "drain",
+          "type": "word",
+          "start": 10.76,
+          "end": 11.08
+        },
+        {
+          "text": "pipes",
+          "type": "word",
+          "start": 11.16,
+          "end": 11.42
+        },
+        {
+          "text": "stall.",
+          "type": "word",
+          "start": 11.54,
+          "end": 12.08
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 12.44,
+          "end": 12.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 12.72,
+          "end": 12.8
+        },
+        {
+          "text": "wave,",
+          "type": "word",
+          "start": 12.86,
+          "end": 13.16
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 13.26,
+          "end": 13.56
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.64,
+          "end": 13.74
+        },
+        {
+          "text": "blue,",
+          "type": "word",
+          "start": 13.8,
+          "end": 14.1
+        },
+        {
+          "text": "brings",
+          "type": "word",
+          "start": 14.46,
+          "end": 14.78
+        },
+        {
+          "text": "ye",
+          "type": "word",
+          "start": 14.82,
+          "end": 14.94
+        },
+        {
+          "text": "forth",
+          "type": "word",
+          "start": 15.04,
+          "end": 15.52
+        },
+        {
+          "text": "world",
+          "type": "word",
+          "start": 15.62,
+          "end": 16.1
+        },
+        {
+          "text": "anew.",
+          "type": "word",
+          "start": 16.2,
+          "end": 16.96
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:21+00:00"
+    },
+    "CONPOM5": {
+      "filename": "CONPOM5.WAV",
+      "source_audio": "ref/ConTrick/CONPOM5.WAV",
+      "duration_s": 16.373,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stone grind and quake, shatter tile, column shake. Brick, a pile, chip and flake. Darky soil, windows break. Earthy toil, wall unmake. Call earth, call the brown. Bringsy back world thrown down.",
+      "annotated_text": "Stone grind and quake, shatter tile, column shake. Brick, a pile, chip and flake. Darky soil, windows break. Earthy toil, wall unmake. Call earth, call the brown. Bringsy back world thrown down.",
+      "word_count": 32,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Stone",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.72
+        },
+        {
+          "text": "grind",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.26
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "text": "quake,",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.8
+        },
+        {
+          "text": "shatter",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.34
+        },
+        {
+          "text": "tile,",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.88
+        },
+        {
+          "text": "column",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.48
+        },
+        {
+          "text": "shake.",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.96
+        },
+        {
+          "text": "Brick,",
+          "type": "word",
+          "start": 4.24,
+          "end": 4.68
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 4.84,
+          "end": 4.9
+        },
+        {
+          "text": "pile,",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.52
+        },
+        {
+          "text": "chip",
+          "type": "word",
+          "start": 5.68,
+          "end": 5.98
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 6.02,
+          "end": 6.18
+        },
+        {
+          "text": "flake.",
+          "type": "word",
+          "start": 6.26,
+          "end": 6.58
+        },
+        {
+          "text": "Darky",
+          "type": "word",
+          "start": 6.76,
+          "end": 7.26
+        },
+        {
+          "text": "soil,",
+          "type": "word",
+          "start": 7.36,
+          "end": 7.74
+        },
+        {
+          "text": "windows",
+          "type": "word",
+          "start": 7.86,
+          "end": 8.34
+        },
+        {
+          "text": "break.",
+          "type": "word",
+          "start": 8.4,
+          "end": 8.74
+        },
+        {
+          "text": "Earthy",
+          "type": "word",
+          "start": 9.0,
+          "end": 9.42
+        },
+        {
+          "text": "toil,",
+          "type": "word",
+          "start": 9.5,
+          "end": 9.88
+        },
+        {
+          "text": "wall",
+          "type": "word",
+          "start": 10.04,
+          "end": 10.4
+        },
+        {
+          "text": "unmake.",
+          "type": "word",
+          "start": 10.48,
+          "end": 11.08
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 11.36,
+          "end": 11.7
+        },
+        {
+          "text": "earth,",
+          "type": "word",
+          "start": 11.78,
+          "end": 12.12
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 12.26,
+          "end": 12.58
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 12.62,
+          "end": 12.7
+        },
+        {
+          "text": "brown.",
+          "type": "word",
+          "start": 12.76,
+          "end": 13.22
+        },
+        {
+          "text": "Bringsy",
+          "type": "word",
+          "start": 13.54,
+          "end": 14.02
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 14.1,
+          "end": 14.42
+        },
+        {
+          "text": "world",
+          "type": "word",
+          "start": 14.48,
+          "end": 14.84
+        },
+        {
+          "text": "thrown",
+          "type": "word",
+          "start": 14.88,
+          "end": 15.3
+        },
+        {
+          "text": "down.",
+          "type": "word",
+          "start": 15.38,
+          "end": 15.96
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:24+00:00"
+    },
+    "CONPOM6": {
+      "filename": "CONPOM6.WAV",
+      "source_audio": "ref/ConTrick/CONPOM6.WAV",
+      "duration_s": 15.22,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Night smother light. Black break lamp. Done with bright. Dew and damp smother tight. Dark and high fools the sight. Stay inside. Fear the night. Call the dark. Call the black. Bring thee forth. I call it back.",
+      "annotated_text": "Night smother light. Black break lamp. Done with bright. Dew and damp smother tight. Dark and high fools the sight. Stay inside. Fear the night. Call the dark. Call the black. Bring thee forth. I call it back.",
+      "word_count": 38,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Night",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.46
+        },
+        {
+          "text": "smother",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.92
+        },
+        {
+          "text": "light.",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "text": "Black",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.86
+        },
+        {
+          "text": "break",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.2
+        },
+        {
+          "text": "lamp.",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.6
+        },
+        {
+          "text": "Done",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.92
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.16
+        },
+        {
+          "text": "bright.",
+          "type": "word",
+          "start": 3.24,
+          "end": 3.56
+        },
+        {
+          "text": "Dew",
+          "type": "word",
+          "start": 3.88,
+          "end": 4.14
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 4.2,
+          "end": 4.36
+        },
+        {
+          "text": "damp",
+          "type": "word",
+          "start": 4.46,
+          "end": 4.8
+        },
+        {
+          "text": "smother",
+          "type": "word",
+          "start": 4.92,
+          "end": 5.34
+        },
+        {
+          "text": "tight.",
+          "type": "word",
+          "start": 5.42,
+          "end": 5.72
+        },
+        {
+          "text": "Dark",
+          "type": "word",
+          "start": 5.84,
+          "end": 6.2
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 6.26,
+          "end": 6.4
+        },
+        {
+          "text": "high",
+          "type": "word",
+          "start": 6.5,
+          "end": 6.9
+        },
+        {
+          "text": "fools",
+          "type": "word",
+          "start": 7.02,
+          "end": 7.44
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.48,
+          "end": 7.64
+        },
+        {
+          "text": "sight.",
+          "type": "word",
+          "start": 7.74,
+          "end": 8.02
+        },
+        {
+          "text": "Stay",
+          "type": "word",
+          "start": 8.38,
+          "end": 8.58
+        },
+        {
+          "text": "inside.",
+          "type": "word",
+          "start": 8.64,
+          "end": 9.18
+        },
+        {
+          "text": "Fear",
+          "type": "word",
+          "start": 9.26,
+          "end": 9.5
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 9.58,
+          "end": 9.66
+        },
+        {
+          "text": "night.",
+          "type": "word",
+          "start": 9.76,
+          "end": 10.0
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 10.1,
+          "end": 10.38
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 10.44,
+          "end": 10.54
+        },
+        {
+          "text": "dark.",
+          "type": "word",
+          "start": 10.62,
+          "end": 10.98
+        },
+        {
+          "text": "Call",
+          "type": "word",
+          "start": 11.32,
+          "end": 11.6
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 11.66,
+          "end": 11.78
+        },
+        {
+          "text": "black.",
+          "type": "word",
+          "start": 11.84,
+          "end": 12.2
+        },
+        {
+          "text": "Bring",
+          "type": "word",
+          "start": 12.32,
+          "end": 12.6
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 12.68,
+          "end": 12.82
+        },
+        {
+          "text": "forth.",
+          "type": "word",
+          "start": 12.9,
+          "end": 13.22
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 13.44,
+          "end": 13.54
+        },
+        {
+          "text": "call",
+          "type": "word",
+          "start": 13.7,
+          "end": 13.98
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 14.04,
+          "end": 14.22
+        },
+        {
+          "text": "back.",
+          "type": "word",
+          "start": 14.3,
+          "end": 14.78
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:26+00:00"
+    },
+    "CONSEE1": {
+      "filename": "CONSEE1.WAV",
+      "source_audio": "ref/ConTrick/CONSEE1.WAV",
+      "duration_s": 5.304,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Garrett, my thiefy fool, lives you still?",
+      "annotated_text": "Garrett, [pause 0.58s] my thiefy fool, [pause 0.54s] lives you still?",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Garrett,",
+          "before_word": "my",
+          "start": 0.56,
+          "end": 1.14,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "fool,",
+          "before_word": "lives",
+          "start": 2.44,
+          "end": 2.98,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Garrett,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.56
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "text": "thiefy",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.92
+        },
+        {
+          "text": "fool,",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "text": "lives",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.38
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.66
+        },
+        {
+          "text": "still?",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.3
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:27+00:00"
+    },
+    "CONSEE2": {
+      "filename": "CONSEE2.WAV",
+      "source_audio": "ref/ConTrick/CONSEE2.WAV",
+      "duration_s": 5.027,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Come chasing your death, cat. Better for you stays above.",
+      "annotated_text": "Come chasing your death, cat. [pause 0.44s] Better for you stays above.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "cat.",
+          "before_word": "Better",
+          "start": 1.84,
+          "end": 2.28,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "text": "chasing",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.8
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.02
+        },
+        {
+          "text": "death,",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.32
+        },
+        {
+          "text": "cat.",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.84
+        },
+        {
+          "text": "Better",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.6
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.88
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.26
+        },
+        {
+          "text": "stays",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.72
+        },
+        {
+          "text": "above.",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.5
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:28+00:00"
+    },
+    "CONSEE3": {
+      "filename": "CONSEE3.WAV",
+      "source_audio": "ref/ConTrick/CONSEE3.WAV",
+      "duration_s": 2.444,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Come cause your death now.",
+      "annotated_text": "Come cause your death now.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.3
+        },
+        {
+          "text": "cause",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.76
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.02
+        },
+        {
+          "text": "death",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.36
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.94
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:29+00:00"
+    },
+    "CONSEE4": {
+      "filename": "CONSEE4.WAV",
+      "source_audio": "ref/ConTrick/CONSEE4.WAV",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Your part is done.",
+      "annotated_text": "Your part is done.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.58
+        },
+        {
+          "text": "part",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.08
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.42
+        },
+        {
+          "text": "done.",
+          "type": "word",
+          "start": 1.48,
+          "end": 2.06
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:30+00:00"
+    }
+  }
+}

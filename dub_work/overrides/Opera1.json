@@ -1,0 +1,1761 @@
+{
+  "voice": "Opera1",
+  "generated_at": "2026-12-04T18:59:29+00:00",
+  "stt_cache": "stt/Opera1.json",
+  "summary": {
+    "total_files": 82,
+    "with_audio_events": 24,
+    "with_pauses": 34,
+    "with_discrepancies": 57
+  },
+  "items": {
+    "KUNGFUB1": {
+      "filename": "kungfuB1.wav",
+      "duration_s": 1.199,
+      "stt_en": "Yum.",
+      "stt_en_annotated": "Yum.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "KUNGFUB2": {
+      "filename": "kungfuB2.wav",
+      "duration_s": 0.876,
+      "stt_en": "Hoi!",
+      "stt_en_annotated": "Hoi!",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "KUNGFUB3": {
+      "filename": "kungfuB3.wav",
+      "duration_s": 1.614,
+      "stt_en": "Oh, yes.",
+      "stt_en_annotated": "Oh, [pause 0.62s] yes.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "yes.",
+          "start": 0.24,
+          "end": 0.86,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "KUNGFUB4": {
+      "filename": "kungfuB4.wav",
+      "duration_s": 1.476,
+      "stt_en": "Oh, yeah.",
+      "stt_en_annotated": "Oh, yeah.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "KUNGFUB5": {
+      "filename": "kungfuB5.wav",
+      "duration_s": 1.614,
+      "stt_en": "Yo.",
+      "stt_en_annotated": "Yo.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "KUNGFUB6": {
+      "filename": "kungfuB6.wav",
+      "duration_s": 1.845,
+      "stt_en": "Mm, so.",
+      "stt_en_annotated": "Mm, [pause 0.52s] so.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Mm,",
+          "before_word": "so.",
+          "start": 0.44,
+          "end": 0.96,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "KUNGFUB7": {
+      "filename": "kungfuB7.wav",
+      "duration_s": 0.876,
+      "stt_en": "You.",
+      "stt_en_annotated": "You.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "OP112401": {
+      "filename": "OP112401.WAV",
+      "duration_s": 12.269,
+      "stt_en": "That's good, but let's try it a little more angry, like this. \"But wait, who is this I spy? Who dares fell wood from my domain?\"",
+      "stt_en_annotated": "That's good, [pause 0.58s] but let's try it a little more angry, like this. \"But wait, who is this I spy? [pause 0.50s] Who dares fell wood from my domain?\"",
+      "loc_en": "That's good, but let's try it a little more angry, like this, 'But waaait! Who is this I spyyyy? Who daaares fell wood from my domaaain?'",
+      "loc_pl": "Dobrze, ale spróbujmy nieco bardziej gniewnie, tak: „Lecz stój! Kogóż to widzę? Któż śmieeee ścinać drewno w mych włościach?”",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "good,",
+          "before_word": "but",
+          "start": 1.18,
+          "end": 1.76,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "spy?",
+          "before_word": "Who",
+          "start": 8.7,
+          "end": 9.2,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobrze, ale spróbujmy nieco bardziej gniewnie, tak: „Lecz stój! Kogóż to widzę? Któż śmieeee ścinać drewno w mych włościach?”"
+    },
+    "OP112403": {
+      "filename": "OP112403.WAV",
+      "duration_s": 9.501,
+      "stt_en": "No, no. With gusto. And emphasize the word dares, like this. Who dares fell wood for my domain?",
+      "stt_en_annotated": "No, no. [pause 0.44s] With gusto. And emphasize the word dares, [pause 0.44s] like this. [pause 0.94s] Who dares fell wood for my domain?",
+      "loc_en": "No, no! With gusto! And emphasize the word 'dares', like this! 'Who daaaares fell wood from my domaaaain?'",
+      "loc_pl": "Nie, nie! Z werwą! I podkreśl słowo „śmie”, o tak! „Któż śmieeee ścinać drewno w mych włościach?”",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "no.",
+          "before_word": "With",
+          "start": 1.4,
+          "end": 1.84,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "dares,",
+          "before_word": "like",
+          "start": 4.36,
+          "end": 4.8,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "this.",
+          "before_word": "Who",
+          "start": 5.42,
+          "end": 6.36,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie, nie! Z werwą! I podkreśl słowo „śmie”, o tak! „Któż śmieeee ścinać drewno w mych włościach?”"
+    },
+    "OP112405": {
+      "filename": "OP112405.WAV",
+      "duration_s": 1.983,
+      "stt_en": "Huh. Maybe I will.",
+      "stt_en_annotated": "Huh. [pause 0.62s] Maybe I will.",
+      "loc_en": "Huh! Maybe I will!",
+      "loc_pl": "Ha! Może tak zrobię!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh.",
+          "before_word": "Maybe",
+          "start": 0.28,
+          "end": 0.9,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ha! Może tak zrobię!"
+    },
+    "OP112500": {
+      "filename": "OP112500.WAV",
+      "duration_s": 5.35,
+      "stt_en": "[laughs] So, did you read Crib's latest? That gibberish is a waste of my art.",
+      "stt_en_annotated": "[laughs] [pause 0.52s] So, did you read Crib's latest? [pause 0.48s] That gibberish is a waste of my art.",
+      "loc_en": "Tsch! So, did you read Cribs' latest? That gibberish is a waste of my art!",
+      "loc_pl": "Tsz! Czytałaś najnowsze dzieło Cribsa? Ten bełkot to marnotrawstwo mojej sztuki!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "[laughs]",
+          "before_word": "So,",
+          "start": 0.3,
+          "end": 0.82,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "latest?",
+          "before_word": "That",
+          "start": 2.5,
+          "end": 2.98,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])",
+        "pauses_detected(count=2,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[scoffs] Tsz! Czytałaś najnowsze dzieło Cribsa? Ten bełkot to marnotrawstwo mojej sztuki!"
+    },
+    "OP112502": {
+      "filename": "OP112502.WAV",
+      "duration_s": 5.304,
+      "stt_en": "And to add injury to insult, I'm forced to wear costumes from years past.",
+      "stt_en_annotated": "And [pause 0.46s] to add injury to insult, I'm forced to wear costumes from years past.",
+      "loc_en": "And, to add injury to insult, I'm forced to wear costumes from years past!",
+      "loc_pl": "A na domiar złego zmuszają mnie do noszenia kostiumów sprzed lat!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "And",
+          "before_word": "to",
+          "start": 0.4,
+          "end": 0.86,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "A na domiar złego zmuszają mnie do noszenia kostiumów sprzed lat!"
+    },
+    "OP112504": {
+      "filename": "OP112504.WAV",
+      "duration_s": 13.053,
+      "stt_en": "For once, I agree with you, Christine. Scrapping the lower class would certainly clean things up around here. [laughs] But what will you do for food and shelter when they kick you out? [laughs]",
+      "stt_en_annotated": "For once, I agree with you, Christine. [pause 0.58s] Scrapping the lower class would certainly clean things up around here. [laughs] But what will you do for food and shelter when they kick you out? [laughs]",
+      "loc_en": "For once, I agree with you, Christine. Scrapping the lower-class would certainly clean things up around here. Hah, but what will you do for food and shelter when they kick you out? Ha ha ha ha!",
+      "loc_pl": "Raz jeden zgadzam się z tobą, Christine. Pozbycie się niższej klasy z pewnością oczyściłoby tu atmosferę. Ha, ale skąd weźmiesz jedzenie i dach nad głową, gdy cię wyrzucą? Ha ha ha ha!",
+      "detected_audio_events": [
+        "[laughs]",
+        "[laughs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "Christine.",
+          "before_word": "Scrapping",
+          "start": 2.7,
+          "end": 3.28,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])",
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Raz jeden zgadzam się z tobą, Christine. Pozbycie się niższej klasy z pewnością oczyściłoby tu atmosferę. [laughs] Ale skąd weźmiesz jedzenie i dach nad głową, gdy cię wyrzucą? [laughs] Ha ha ha ha!"
+    },
+    "OP112600": {
+      "filename": "OP112600.WAV",
+      "duration_s": 12.638,
+      "stt_en": "This latest opera from Valerius and Krebs is a testament to the superiority of human intellect. Man overcomes nature. Oh, my absolute favorite theme.",
+      "stt_en_annotated": "This latest opera from Valerius and Krebs is a testament to the superiority of human intellect. [pause 0.74s] Man overcomes nature. [pause 0.90s] Oh, my absolute favorite theme.",
+      "loc_en": "This latest opera from Valerius and Cribs is a testament to the superiority of human intellect. Man overcomes nature! Ah, my absolute favourite theme!",
+      "loc_pl": "Ta najnowsza opera Valerius i Cribsa jest świadectwem wyższości ludzkiego intelektu. Człowiek pokonuje naturę! Ach, mój absolutnie ulubiony temat!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "intellect.",
+          "before_word": "Man",
+          "start": 6.26,
+          "end": 7.0,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "nature.",
+          "before_word": "Oh,",
+          "start": 9.08,
+          "end": 9.98,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.90s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ta najnowsza opera Valerius i Cribsa jest świadectwem wyższości ludzkiego intelektu. Człowiek pokonuje naturę! Ach, mój absolutnie ulubiony temat!"
+    },
+    "OP112602": {
+      "filename": "OP112602.WAV",
+      "duration_s": 3.736,
+      "stt_en": "[laughs] You're just miffed because Cribs is fond of tragic endings.",
+      "stt_en_annotated": "[laughs] [pause 0.54s] You're just miffed because Cribs is fond of tragic endings.",
+      "loc_en": "Tsch! You're just miffed because Cribs is fond of tragic endings.",
+      "loc_pl": "Tsz! Po prostu jesteś poirytowana, bo Cribs lubuje się w tragicznych zakończeniach.",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "[laughs]",
+          "before_word": "You're",
+          "start": 0.3,
+          "end": 0.84,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])",
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[scoffs] Tsz! Po prostu jesteś poirytowana, bo Cribs lubuje się w tragicznych zakończeniach."
+    },
+    "OP112604": {
+      "filename": "OP112604.WAV",
+      "duration_s": 4.474,
+      "stt_en": "Hmm. Well, I say in with the new. That's what I say.",
+      "stt_en_annotated": "Hmm. [pause 0.54s] Well, [pause 0.56s] I say in with the new. [pause 0.72s] That's what I say.",
+      "loc_en": "Hmm. Well, I say 'in with the new.' That's what I say!",
+      "loc_pl": "Hmm. Cóż, ja mówię: „nowe niech nastanie”. Ot co!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Well,",
+          "start": 0.18,
+          "end": 0.72,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Well,",
+          "before_word": "I",
+          "start": 0.9,
+          "end": 1.46,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "new.",
+          "before_word": "That's",
+          "start": 2.7,
+          "end": 3.42,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm. Cóż, ja mówię: „nowe niech nastanie”. Ot co!"
+    },
+    "OP1A0CO1": {
+      "filename": "OP1A0CO1.WAV",
+      "duration_s": 1.891,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "OP1A0CO2": {
+      "filename": "OP1A0CO2.WAV",
+      "duration_s": 1.845,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "OP1A0CO3": {
+      "filename": "OP1A0CO3.WAV",
+      "duration_s": 1.568,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Throat Clearing)",
+      "loc_pl": "(Odchrząkuje)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "OP1A0CO4": {
+      "filename": "OP1A0CO4.WAV",
+      "duration_s": 0.738,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "OP1A0HU1": {
+      "filename": "op1a0hu1.wav",
+      "duration_s": 4.889,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "OP1A0HU2": {
+      "filename": "op1a0hu2.wav",
+      "duration_s": 7.287,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "OP1A0HU3": {
+      "filename": "op1a0hu3.wav",
+      "duration_s": 2.122,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "OP1A0HU4": {
+      "filename": "op1a0hu4.wav",
+      "duration_s": 6.042,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "OP1A0S10": {
+      "filename": "op1a0s10.wav",
+      "duration_s": 3.598,
+      "stt_en": "Do, re, mi, fa, sol, la, ti, do.",
+      "stt_en_annotated": "Do, re, mi, fa, sol, la, ti, do.",
+      "loc_en": "(Ascending scale) Doe ray me far sew la tea doe!",
+      "loc_pl": "(Gama w górę) Do re mi fa sol la si do!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Do re mi fa sol la si do!"
+    },
+    "OP1A0S11": {
+      "filename": "op1a0s11.wav",
+      "duration_s": 3.09,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "Me me me me me me!",
+      "loc_pl": "Mi mi mi mi mi mi!",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=6)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Mi mi mi mi mi mi!"
+    },
+    "OP1A0S12": {
+      "filename": "op1a0s12.wav",
+      "duration_s": 2.952,
+      "stt_en": "Do, re, mi, fa, so, la, ti, do.",
+      "stt_en_annotated": "Do, re, mi, fa, so, la, ti, do.",
+      "loc_en": "(Descending scale) Doe ray me far sew la tea doe!",
+      "loc_pl": "(Gama w dół) Do re mi fa sol la si do!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Do re mi fa sol la si do!"
+    },
+    "OP1A0S13": {
+      "filename": "op1a0s13.wav",
+      "duration_s": 2.813,
+      "stt_en": "Me, me, me, me, me, me.",
+      "stt_en_annotated": "Me, me, me, me, me, me.",
+      "loc_en": "Me me me me me me!",
+      "loc_pl": "Mi mi mi mi mi mi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Mi mi mi mi mi mi!"
+    },
+    "OP1A0SI1": {
+      "filename": "op1a0si1.wav",
+      "duration_s": 3.136,
+      "stt_en": "La, la, la, la, la, la, la, la, la.",
+      "stt_en_annotated": "La, la, la, la, la, [pause 0.80s] la, la, la, la.",
+      "loc_en": "La la la la la! La la la la!",
+      "loc_pl": "La la la la la! La la la la!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "la,",
+          "before_word": "la,",
+          "start": 0.76,
+          "end": 1.56,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "untranslated_pl",
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "La la la la la! La la la la!"
+    },
+    "OP1A0SI2": {
+      "filename": "op1a0si2.wav",
+      "duration_s": 5.258,
+      "stt_en": "[singing]",
+      "stt_en_annotated": "[event: singing]",
+      "loc_en": "La la la! La la la! La la la!",
+      "loc_pl": "La la la! La la la! La la la!",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=9)",
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "La la la! La la la! La la la!"
+    },
+    "OP1A0SI3": {
+      "filename": "op1a0si3.wav",
+      "duration_s": 3.736,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "Hmmhmmmhmmmmm la la la la la!",
+      "loc_pl": "Hmmhmmmhmmmmm la la la la la!",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=6)",
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Hmmhmmmhmmmmm la la la la la!"
+    },
+    "OP1A0SI4": {
+      "filename": "op1a0si4.wav",
+      "duration_s": 3.275,
+      "stt_en": "No, no, no, no, no, no, no, no.",
+      "stt_en_annotated": "No, no, no, no, no, no, no, no.",
+      "loc_en": "La la la la! La la la laaa!",
+      "loc_pl": "La la la la! La la la laaa!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "La la la la! La la la laaa!"
+    },
+    "OP1A0SI5": {
+      "filename": "op1a0si5.wav",
+      "duration_s": 7.472,
+      "stt_en": "12 tricky taffers took their tea at 2 today. 12 ticky tacky... Impossible.",
+      "stt_en_annotated": "12 tricky taffers took their tea at 2 today. [pause 0.68s] 12 ticky tacky... [pause 1.10s] Impossible.",
+      "loc_en": "Twelve tricky taffers took their tea at two today. Twelve ticky tacky-- Ugh! Impossible!",
+      "loc_pl": "Dwunastu podstępnych tafferów piło herbatę o drugiej dzisiaj. Dwunastu podstępnych... Ech! Niemożliwe!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "today.",
+          "before_word": "12",
+          "start": 3.26,
+          "end": 3.94,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "tacky...",
+          "before_word": "Impossible.",
+          "start": 5.1,
+          "end": 6.2,
+          "duration_s": 1.1,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.10s)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Dwunastu podstępnych tafferów piło herbatę o drugiej dzisiaj. Dwunastu podstępnych... Ech! Niemożliwe!"
+    },
+    "OP1A0SI6": {
+      "filename": "op1a0si6.wav",
+      "duration_s": 5.95,
+      "stt_en": "[singing]",
+      "stt_en_annotated": "[event: singing]",
+      "loc_en": "Laaa la la la laaaa me me meee la la laaa!",
+      "loc_pl": "Laaa la la la laaaa mi mi miii la la laaa!",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=11)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Laaa la la la laaaa mi mi miii la la laaa!"
+    },
+    "OP1A0SI7": {
+      "filename": "op1a0si7.wav",
+      "duration_s": 4.105,
+      "stt_en": "La, la, la, la, la, la, la, la, la.",
+      "stt_en_annotated": "La, la, la, la, la, la, la, la, la.",
+      "loc_en": "Llllla la la la la! La la la laaa!",
+      "loc_pl": "Llllla la la la la! La la la laaa!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Llllla la la la la! La la la laaa!"
+    },
+    "OP1A0SI8": {
+      "filename": "op1a0si8.wav",
+      "duration_s": 2.168,
+      "stt_en": "La, la, la.",
+      "stt_en_annotated": "La, la, la.",
+      "loc_en": "La la laaaaa!",
+      "loc_pl": "La la laaaaa!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "La la laaaaa!"
+    },
+    "OP1A0SI9": {
+      "filename": "op1a0si9.wav",
+      "duration_s": 3.736,
+      "stt_en": "Me, me, me, me, me, me, me, me, me.",
+      "stt_en_annotated": "Me, me, me, me, me, me, me, me, me.",
+      "loc_en": "Me me mmmme me me me me me meeeeee!",
+      "loc_pl": "Mi mi mmmmmi mi mi mi mi mi miiiiiii!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Mi mi mmmmmi mi mi mi mi mi miiiiiii!"
+    },
+    "OP1A1__1": {
+      "filename": "OP1A1__1.WAV",
+      "duration_s": 1.061,
+      "stt_en": "Is someone there?",
+      "stt_en_annotated": "Is someone there?",
+      "loc_en": "Is someone there?",
+      "loc_pl": "Jest tam kto?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jest tam kto?"
+    },
+    "OP1A1__2": {
+      "filename": "OP1A1__2.WAV",
+      "duration_s": 0.922,
+      "stt_en": "Who's that?",
+      "stt_en_annotated": "Who's that?",
+      "loc_en": "Who's that?",
+      "loc_pl": "Kto to?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto to?"
+    },
+    "OP1A1__3": {
+      "filename": "OP1A1__3.WAV",
+      "duration_s": 0.83,
+      "stt_en": "What's up?",
+      "stt_en_annotated": "What's up?",
+      "loc_en": "What's up?",
+      "loc_pl": "Co jest?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co jest?"
+    },
+    "OP1A1__4": {
+      "filename": "OP1A1__4.WAV",
+      "duration_s": 0.553,
+      "stt_en": "Huh?",
+      "stt_en_annotated": "Huh?",
+      "loc_en": "Huh?",
+      "loc_pl": "Hę?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę?"
+    },
+    "OP1A1H_1": {
+      "filename": "OP1A1H_1.WAV",
+      "duration_s": 1.891,
+      "stt_en": "Who made that noise?",
+      "stt_en_annotated": "Who made that noise?",
+      "loc_en": "(Gasps) Who made that noise?",
+      "loc_pl": "(Łapie oddech) Kto narobił tego hałasu?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto narobił tego hałasu?"
+    },
+    "OP1A1V_1": {
+      "filename": "OP1A1V_1.WAV",
+      "duration_s": 1.799,
+      "stt_en": "Hmm, thought I saw something.",
+      "stt_en_annotated": "Hmm, thought I saw something.",
+      "loc_en": "Hmm... thought I saw something.",
+      "loc_pl": "Hmm... zdało mi się, że coś widziałem.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... zdało mi się, że coś widziałem."
+    },
+    "OP1A2__1": {
+      "filename": "OP1A2__1.WAV",
+      "duration_s": 1.015,
+      "stt_en": "What was that?",
+      "stt_en_annotated": "What was that?",
+      "loc_en": "What was that?",
+      "loc_pl": "Co to było?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to było?"
+    },
+    "OP1A2__2": {
+      "filename": "OP1A2__2.WAV",
+      "duration_s": 0.83,
+      "stt_en": "Who's there?",
+      "stt_en_annotated": "Who's there?",
+      "loc_en": "Who's there?",
+      "loc_pl": "Kto tam?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto tam?"
+    },
+    "OP1A3B_1": {
+      "filename": "OP1A3B_1.WAV",
+      "duration_s": 2.86,
+      "stt_en": "Ah! Murderer! Guards!",
+      "stt_en_annotated": "Ah! [pause 0.68s] Murderer! [pause 0.58s] Guards!",
+      "loc_en": "Ahh! Murderer! Guards!",
+      "loc_pl": "Ach! Morderca! Straże!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Murderer!",
+          "start": 0.32,
+          "end": 1.0,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Murderer!",
+          "before_word": "Guards!",
+          "start": 1.48,
+          "end": 2.06,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Ach! Morderca! Straże!"
+    },
+    "OP1A3S_1": {
+      "filename": "OP1A3S_1.WAV",
+      "duration_s": 1.707,
+      "stt_en": "[gasps] Who are you?",
+      "stt_en_annotated": "[gasps] Who are you?",
+      "loc_en": "(Gasps) Who are you?!",
+      "loc_pl": "(Łapie oddech) Kim jesteś?!",
+      "detected_audio_events": [
+        "[gasps]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([gasps])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[gasps] Kim jesteś?!"
+    },
+    "OP1A3S_2": {
+      "filename": "OP1A3S_2.WAV",
+      "duration_s": 3.275,
+      "stt_en": "Is this a thief I see before me? Guards!",
+      "stt_en_annotated": "Is this a thief I see before me? [pause 0.74s] Guards!",
+      "loc_en": "Is this a thief I see before me? Guards!",
+      "loc_pl": "Czy to złodzieja widzę przed sobą? Straże!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me?",
+          "before_word": "Guards!",
+          "start": 1.82,
+          "end": 2.56,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.74s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Czy to złodzieja widzę przed sobą? Straże!"
+    },
+    "OP1A3S_3": {
+      "filename": "op1a3s_3.wav",
+      "duration_s": 1.015,
+      "stt_en": "Guards!",
+      "stt_en_annotated": "Guards!",
+      "loc_en": "Guards!",
+      "loc_pl": "Straże!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Straże!"
+    },
+    "OP1ALMA1": {
+      "filename": "OP1ALMA1.WAV",
+      "duration_s": 1.476,
+      "stt_en": "The alarm. Hurry.",
+      "stt_en_annotated": "The alarm. Hurry.",
+      "loc_en": "The alarm! Hurry!",
+      "loc_pl": "Alarm! Szybko!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Alarm! Szybko!"
+    },
+    "OP1BAK_1": {
+      "filename": "OP1BAK_1.WAV",
+      "duration_s": 4.52,
+      "stt_en": "Hmm, I'm starting to see things. I better get some rest.",
+      "stt_en_annotated": "Hmm, [pause 0.44s] I'm starting to see things. [pause 0.86s] I better get some rest.",
+      "loc_en": "Hmm, I'm starting to see things. I'd better get some rest.",
+      "loc_pl": "Hmm, zaczynam mieć przywidzenia. Lepiej odpocznę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "I'm",
+          "start": 0.4,
+          "end": 0.84,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "things.",
+          "before_word": "I",
+          "start": 2.08,
+          "end": 2.94,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm, zaczynam mieć przywidzenia. Lepiej odpocznę."
+    },
+    "OP1BAK_2": {
+      "filename": "OP1BAK_2.WAV",
+      "duration_s": 3.736,
+      "stt_en": "Hmm. Must have been rats. How repulsive.",
+      "stt_en_annotated": "Hmm. [pause 0.68s] Must have been rats. [pause 0.68s] How repulsive.",
+      "loc_en": "Hmm... Must have been rats... How repulsive!",
+      "loc_pl": "Hmm... To pewnie szczury... Jakie obrzydliwe!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Must",
+          "start": 0.22,
+          "end": 0.9,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "rats.",
+          "before_word": "How",
+          "start": 1.76,
+          "end": 2.44,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... To pewnie szczury... Jakie obrzydliwe!"
+    },
+    "OP1BAK_3": {
+      "filename": "OP1BAK_3.WAV",
+      "duration_s": 1.707,
+      "stt_en": "Hmm, guess it was nothing.",
+      "stt_en_annotated": "Hmm, [pause 0.48s] guess it was nothing.",
+      "loc_en": "Hmm... Guess it was nothing.",
+      "loc_pl": "Hmm... Pewnie nic takiego.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "guess",
+          "start": 0.24,
+          "end": 0.72,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Pewnie nic takiego."
+    },
+    "OP1BAK_4": {
+      "filename": "OP1BAK_4.WAV",
+      "duration_s": 3.828,
+      "stt_en": "Ugh, these old buildings make too much noise.",
+      "stt_en_annotated": "Ugh, [pause 0.86s] these old buildings make too much noise.",
+      "loc_en": "Ugh! These old buildings make too much noise!",
+      "loc_pl": "Ech! Te stare budynki robią za dużo hałasu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ugh,",
+          "before_word": "these",
+          "start": 0.32,
+          "end": 1.18,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ech! Te stare budynki robią za dużo hałasu!"
+    },
+    "OP1BOD_1": {
+      "filename": "OP1BOD_1.WAV",
+      "duration_s": 3.551,
+      "stt_en": "[gasps] A body. Help! Help!",
+      "stt_en_annotated": "[gasps] A body. [pause 0.46s] Help! [pause 0.48s] Help!",
+      "loc_en": "(Gasps) A body! Help! Help!",
+      "loc_pl": "(Łapie oddech) Ciało! Pomocy! Pomocy!",
+      "detected_audio_events": [
+        "[gasps]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "body.",
+          "before_word": "Help!",
+          "start": 1.56,
+          "end": 2.02,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Help!",
+          "before_word": "Help!",
+          "start": 2.34,
+          "end": 2.82,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([gasps])",
+        "pauses_detected(count=2,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[gasps] Ciało! [shouts] Pomocy! Pomocy!"
+    },
+    "OP1BOD_2": {
+      "filename": "OP1BOD_2.WAV",
+      "duration_s": 3.044,
+      "stt_en": "Guards, there is a dead person here.",
+      "stt_en_annotated": "Guards, [pause 0.60s] there is a dead person here.",
+      "loc_en": "Guards! There is a dead person, here!",
+      "loc_pl": "Straże! Tu jest trup!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Guards,",
+          "before_word": "there",
+          "start": 0.74,
+          "end": 1.34,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Straże! Tu jest trup!"
+    },
+    "OP1DIEA1": {
+      "filename": "OP1DIEA1.WAV",
+      "duration_s": 0.553,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Ugh...",
+      "loc_pl": "Ech...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ech..."
+    },
+    "OP1DIEA2": {
+      "filename": "OP1DIEA2.WAV",
+      "duration_s": 0.646,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Ugh...",
+      "loc_pl": "Ech...",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ech..."
+    },
+    "OP1DIEA3": {
+      "filename": "OP1DIEA3.WAV",
+      "duration_s": 0.692,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "Mmf...",
+      "loc_pl": "Mmf...",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([clears throat])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Mmf..."
+    },
+    "OP1DIEC1": {
+      "filename": "OP1DIEC1.WAV",
+      "duration_s": 3.367,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "A-Aaaaaaooo-aah!",
+      "loc_pl": "A-Aaaaaaooo-aach!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=3)",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "A-Aaaaaaooo-aach!"
+    },
+    "OP1DIEC2": {
+      "filename": "OP1DIEC2.WAV",
+      "duration_s": 2.906,
+      "stt_en": "[screaming]",
+      "stt_en_annotated": "[event: screaming]",
+      "loc_en": "Aaaaaaooow-ooh!",
+      "loc_pl": "Aaaaaaooow-ooh!",
+      "detected_audio_events": [
+        "[event: screaming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaaaooow-ooh!"
+    },
+    "OP1DIEC3": {
+      "filename": "OP1DIEC3.WAV",
+      "duration_s": 3.459,
+      "stt_en": "[crying]",
+      "stt_en_annotated": "[event: crying]",
+      "loc_en": "Oooh-ohohohohohoo!",
+      "loc_pl": "Oooh-ohohohohohoo!",
+      "detected_audio_events": [
+        "[event: crying]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Oooh-ohohohohohoo!"
+    },
+    "OP1HLO_1": {
+      "filename": "OP1HLO_1.WAV",
+      "duration_s": 0.692,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Oooh!",
+      "loc_pl": "Oooh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Oooh!"
+    },
+    "OP1HLO_2": {
+      "filename": "OP1HLO_2.WAV",
+      "duration_s": 0.738,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Aaah!",
+      "loc_pl": "Aaah!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaah!"
+    },
+    "OP1HLO_3": {
+      "filename": "OP1HLO_3.WAV",
+      "duration_s": 0.784,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Aargh!",
+      "loc_pl": "Aargh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aargh!"
+    },
+    "OP1HLOW1": {
+      "filename": "OP1HLOW1.WAV",
+      "duration_s": 2.076,
+      "stt_en": "Ah! Help me!",
+      "stt_en_annotated": "Ah! [pause 0.66s] Help me!",
+      "loc_en": "Ugh! Help me!",
+      "loc_pl": "Uch! Pomóżcie mi!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Help",
+          "start": 0.3,
+          "end": 0.96,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Uch! Pomóżcie mi!"
+    },
+    "OP1LAR_1": {
+      "filename": "OP1LAR_1.WAV",
+      "duration_s": 2.444,
+      "stt_en": "What's all this? Guards!",
+      "stt_en_annotated": "What's all this? [pause 0.44s] Guards!",
+      "loc_en": "What's all this? Guards!",
+      "loc_pl": "Cóż to wszystko znaczy? Straże!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "this?",
+          "before_word": "Guards!",
+          "start": 1.12,
+          "end": 1.56,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cóż to wszystko znaczy? Straże!"
+    },
+    "OP1MIS_1": {
+      "filename": "OP1MIS_1.WAV",
+      "duration_s": 4.382,
+      "stt_en": "Hey, someone must have stolen it. Guards!",
+      "stt_en_annotated": "Hey, [pause 0.88s] someone must have stolen it. [pause 0.76s] Guards!",
+      "loc_en": "Hey! Someone must've stolen it! Guards!",
+      "loc_pl": "Hej! Ktoś musiał to ukraść! Straże!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "someone",
+          "start": 0.48,
+          "end": 1.36,
+          "duration_s": 0.88,
+          "severity": "long"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "Guards!",
+          "start": 2.78,
+          "end": 3.54,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Hej! Ktoś musiał to ukraść! Straże!"
+    },
+    "OP1RBOD1": {
+      "filename": "OP1RBOD1.WAV",
+      "duration_s": 2.537,
+      "stt_en": "I saw him lying there, dead as night.",
+      "stt_en_annotated": "I saw him lying there, dead as night.",
+      "loc_en": "I saw him lying there, dead as night!",
+      "loc_pl": "Widziałem, jak tam leży, martwy jak kamień!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widziałem, jak tam leży, martwy jak kamień!"
+    },
+    "OP1RINT1": {
+      "filename": "OP1RINT1.WAV",
+      "duration_s": 2.813,
+      "stt_en": "I've seen the intruder. I'm getting out of here.",
+      "stt_en_annotated": "I've seen the intruder. [pause 0.80s] I'm getting out of here.",
+      "loc_en": "I've seen the intruder! I'm getting out of here.",
+      "loc_pl": "Widziałem intruza! Wynoszę się stąd.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "intruder.",
+          "before_word": "I'm",
+          "start": 0.96,
+          "end": 1.76,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widziałem intruza! Wynoszę się stąd."
+    },
+    "OP1RINT2": {
+      "filename": "OP1RINT2.WAV",
+      "duration_s": 3.505,
+      "stt_en": "I saw him, the thief. I saw him.",
+      "stt_en_annotated": "I saw him, [pause 0.56s] the thief. [pause 0.64s] I saw him.",
+      "loc_en": "I saw him! The thief! I saw him!",
+      "loc_pl": "Widziałem go! Złodzieja! Widziałem go!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "him,",
+          "before_word": "the",
+          "start": 0.78,
+          "end": 1.34,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thief.",
+          "before_word": "I",
+          "start": 1.88,
+          "end": 2.52,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widziałem go! Złodzieja! Widziałem go!"
+    },
+    "OP1RMIS1": {
+      "filename": "OP1RMIS1.WAV",
+      "duration_s": 3.459,
+      "stt_en": "It's been stolen, I tell you. There is a thief about.",
+      "stt_en_annotated": "It's been stolen, I tell you. [pause 0.46s] There is a thief about.",
+      "loc_en": "It's been stolen, I tell you! There is a thief about!",
+      "loc_pl": "Zostało skradzione, mówię wam! Kręci się tu złodziej!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "you.",
+          "before_word": "There",
+          "start": 1.6,
+          "end": 2.06,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zostało skradzione, mówię wam! Kręci się tu złodziej!"
+    },
+    "OP1ROTH1": {
+      "filename": "OP1ROTH1.WAV",
+      "duration_s": 3.598,
+      "stt_en": "[sighs] I'm worried. Strange things are afoot.",
+      "stt_en_annotated": "[sighs] I'm worried. [pause 0.70s] Strange things are afoot.",
+      "loc_en": "(Sighs) I'm worried. Strange things are afoot.",
+      "loc_pl": "(Wzdycha) Martwię się. Dzieją się dziwne rzeczy.",
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "worried.",
+          "before_word": "Strange",
+          "start": 1.6,
+          "end": 2.3,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sighs] Martwię się. Dzieją się dziwne rzeczy."
+    },
+    "OP1RUNA1": {
+      "filename": "OP1RUNA1.WAV",
+      "duration_s": 2.352,
+      "stt_en": "Guards, there's an intruder here.",
+      "stt_en_annotated": "Guards, there's an intruder here.",
+      "loc_en": "Guards, there's an intruder here!",
+      "loc_pl": "Straże, jest tu intruz!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Straże, jest tu intruz!"
+    },
+    "OP1RUNA2": {
+      "filename": "OP1RUNA2.WAV",
+      "duration_s": 1.983,
+      "stt_en": "He's armed. Somebody get him.",
+      "stt_en_annotated": "He's armed. Somebody get him.",
+      "loc_en": "He's armed! Somebody get him!",
+      "loc_pl": "Jest uzbrojony! Niech ktoś go złapie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Jest uzbrojony! Niech ktoś go złapie!"
+    },
+    "OP1RUNA3": {
+      "filename": "OP1RUNA3.WAV",
+      "duration_s": 3.229,
+      "stt_en": "Guards! Thief! Don't let him get away!",
+      "stt_en_annotated": "Guards! [pause 0.54s] Thief! [pause 0.56s] Don't let him get away!",
+      "loc_en": "Guards! Thief! Don't let him get away!",
+      "loc_pl": "Straże! Złodziej! Nie pozwólcie mu uciec!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Guards!",
+          "before_word": "Thief!",
+          "start": 0.62,
+          "end": 1.16,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Thief!",
+          "before_word": "Don't",
+          "start": 1.54,
+          "end": 2.1,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.56s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Straże! Złodziej! Nie pozwólcie mu uciec!"
+    },
+    "OP1RUNA4": {
+      "filename": "OP1RUNA4.WAV",
+      "duration_s": 1.799,
+      "stt_en": "Thief! Stop him!",
+      "stt_en_annotated": "Thief! [pause 0.54s] Stop him!",
+      "loc_en": "Thief! Stop him!",
+      "loc_pl": "Złodziej! Zatrzymać go!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Thief!",
+          "before_word": "Stop",
+          "start": 0.5,
+          "end": 1.04,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Złodziej! Zatrzymać go!"
+    },
+    "OP1RUNA5": {
+      "filename": "OP1RUNA5.WAV",
+      "duration_s": 3.044,
+      "stt_en": "I thought I spied an overzealous fan, or worse.",
+      "stt_en_annotated": "I thought I spied an overzealous fan, [pause 0.48s] or worse.",
+      "loc_en": "I thought I spied an over-zealous fan... Or worse!",
+      "loc_pl": "Zdawało mi się, że widzę nadgorliwego wielbiciela... Albo coś gorszego!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "fan,",
+          "before_word": "or",
+          "start": 1.74,
+          "end": 2.22,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zdawało mi się, że widzę nadgorliwego wielbiciela... Albo coś gorszego!"
+    },
+    "OP1SEC_1": {
+      "filename": "OP1SEC_1.WAV",
+      "duration_s": 2.352,
+      "stt_en": "Help! Thieves!",
+      "stt_en_annotated": "Help! [pause 0.64s] Thieves!",
+      "loc_en": "Help! Thieves!",
+      "loc_pl": "Pomocy! Złodzieje!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Help!",
+          "before_word": "Thieves!",
+          "start": 0.64,
+          "end": 1.28,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Pomocy! Złodzieje!"
+    },
+    "OP1SMA_1": {
+      "filename": "OP1SMA_1.WAV",
+      "duration_s": 1.66,
+      "stt_en": "Hmm. Odd.",
+      "stt_en_annotated": "Hmm. [pause 0.66s] Odd.",
+      "loc_en": "Hmm... Odd.",
+      "loc_pl": "Hmm... Dziwne.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Odd.",
+          "start": 0.52,
+          "end": 1.18,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Dziwne."
+    },
+    "OP1TELC1": {
+      "filename": "OP1TELC1.WAV",
+      "duration_s": 1.891,
+      "stt_en": "I found him. Get him.",
+      "stt_en_annotated": "I found him. [pause 0.58s] Get him.",
+      "loc_en": "I've found him! Get him!",
+      "loc_pl": "Znalazłem go! Brać go!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "him.",
+          "before_word": "Get",
+          "start": 0.76,
+          "end": 1.34,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Znalazłem go! Brać go!"
+    },
+    "OP1TELC2": {
+      "filename": "OP1TELC2.WAV",
+      "duration_s": 1.937,
+      "stt_en": "Guards, he's over here.",
+      "stt_en_annotated": "Guards, he's over here.",
+      "loc_en": "Guards! He's over here!",
+      "loc_pl": "Straże! Jest tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Straże! Jest tutaj!"
+    }
+  }
+}

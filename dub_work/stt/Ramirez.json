@@ -1,0 +1,2039 @@
+{
+  "voice": "Ramirez",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:51:01+00:00",
+  "items": {
+    "RMZA0MU1": {
+      "filename": "RMZA0MU1.WAV",
+      "source_audio": "ref/Ramirez/RMZA0MU1.WAV",
+      "duration_s": 10.793,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Maybe I should send some muscle after the Stone Group. Think the taxes will get covered from the fund. Need to get Geoff's leg broken. Can't defy me like that.",
+      "annotated_text": "Maybe I should send some muscle after the Stone Group. [pause 1.18s] Think the taxes will get covered from the fund. [pause 1.72s] Need to get Geoff's leg broken. Can't defy me like that.",
+      "word_count": 30,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Group.",
+          "before_word": "Think",
+          "start": 2.2,
+          "end": 3.38,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "fund.",
+          "before_word": "Need",
+          "start": 5.44,
+          "end": 7.16,
+          "duration_s": 1.72,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Maybe",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.32
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "text": "send",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.74
+        },
+        {
+          "text": "some",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.92
+        },
+        {
+          "text": "muscle",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.22
+        },
+        {
+          "text": "after",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.58
+        },
+        {
+          "text": "Stone",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.9
+        },
+        {
+          "text": "Group.",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "Think",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.52
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.56,
+          "end": 3.66
+        },
+        {
+          "text": "taxes",
+          "type": "word",
+          "start": 3.74,
+          "end": 4.1
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.24
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 4.26,
+          "end": 4.4
+        },
+        {
+          "text": "covered",
+          "type": "word",
+          "start": 4.48,
+          "end": 4.72
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 4.74,
+          "end": 4.86
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.9,
+          "end": 4.98
+        },
+        {
+          "text": "fund.",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.44
+        },
+        {
+          "text": "Need",
+          "type": "word",
+          "start": 7.16,
+          "end": 7.26
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 7.3,
+          "end": 7.36
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 7.38,
+          "end": 7.56
+        },
+        {
+          "text": "Geoff's",
+          "type": "word",
+          "start": 7.62,
+          "end": 7.92
+        },
+        {
+          "text": "leg",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.28
+        },
+        {
+          "text": "broken.",
+          "type": "word",
+          "start": 8.34,
+          "end": 8.72
+        },
+        {
+          "text": "Can't",
+          "type": "word",
+          "start": 9.1,
+          "end": 9.26
+        },
+        {
+          "text": "defy",
+          "type": "word",
+          "start": 9.3,
+          "end": 9.64
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 9.7,
+          "end": 9.82
+        },
+        {
+          "text": "like",
+          "type": "word",
+          "start": 9.9,
+          "end": 10.1
+        },
+        {
+          "text": "that.",
+          "type": "word",
+          "start": 10.16,
+          "end": 10.4
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:36+00:00"
+    },
+    "RMZA0WH1": {
+      "filename": "RMZA0WH1.WAV",
+      "source_audio": "ref/Ramirez/RMZA0WH1.WAV",
+      "duration_s": 5.858,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[whistling]",
+      "annotated_text": "[event: whistling]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[whistling]",
+          "v3_tag": "[event: whistling]",
+          "start": 1.98,
+          "end": 5.78
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: whistling]",
+          "raw": "[whistling]",
+          "type": "audio_event",
+          "start": 1.98,
+          "end": 5.78
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:36+00:00"
+    },
+    "RMZA0WH2": {
+      "filename": "RMZA0WH2.WAV",
+      "source_audio": "ref/Ramirez/RMZA0WH2.WAV",
+      "duration_s": 7.149,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[whistling]",
+      "annotated_text": "[event: whistling]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[whistling]",
+          "v3_tag": "[event: whistling]",
+          "start": 2.42,
+          "end": 7.08
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: whistling]",
+          "raw": "[whistling]",
+          "type": "audio_event",
+          "start": 2.42,
+          "end": 7.08
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:37+00:00"
+    },
+    "RMZA1__1": {
+      "filename": "rmza1__1.wav",
+      "source_audio": "ref/Ramirez/rmza1__1.wav",
+      "duration_s": 1.015,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What was that?",
+      "annotated_text": "What was that?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.02,
+          "end": 0.1
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.26
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.56
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:38+00:00"
+    },
+    "RMZA1_W1": {
+      "filename": "RMZA1_W1.WAV",
+      "source_audio": "ref/Ramirez/RMZA1_W1.WAV",
+      "duration_s": 1.199,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What was that there?",
+      "annotated_text": "What was that there?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.26
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.44
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.7
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:39+00:00"
+    },
+    "RMZA1H_1": {
+      "filename": "RMZA1H_1.WAV",
+      "source_audio": "ref/Ramirez/RMZA1H_1.WAV",
+      "duration_s": 1.476,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Odd noise there.",
+      "annotated_text": "Odd noise there.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Odd",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.34
+        },
+        {
+          "text": "noise",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.72
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.04
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:39+00:00"
+    },
+    "RMZA1HW1": {
+      "filename": "rmza1hw1.wav",
+      "source_audio": "ref/Ramirez/rmza1hw1.wav",
+      "duration_s": 1.153,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What did you say?",
+      "annotated_text": "What did you say?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.2
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.36
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.46
+        },
+        {
+          "text": "say?",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.66
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:40+00:00"
+    },
+    "RMZA1V_1": {
+      "filename": "rmza1v_1.wav",
+      "source_audio": "ref/Ramirez/rmza1v_1.wav",
+      "duration_s": 3.367,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm. Would have sworn I saw something.",
+      "annotated_text": "Hmm. [pause 1.10s] Would have sworn I saw something.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Would",
+          "start": 0.38,
+          "end": 1.48,
+          "duration_s": 1.1,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.38
+        },
+        {
+          "text": "Would",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.58
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.7
+        },
+        {
+          "text": "sworn",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.1
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.24
+        },
+        {
+          "text": "saw",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.5
+        },
+        {
+          "text": "something.",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:40+00:00"
+    },
+    "RMZA1VW1": {
+      "filename": "rmza1vw1.wav",
+      "source_audio": "ref/Ramirez/rmza1vw1.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Did you see that there?",
+      "annotated_text": "Did you see that there?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Did",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.28
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.74
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.0
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:41+00:00"
+    },
+    "RMZA2__1": {
+      "filename": "rmza2__1.wav",
+      "source_audio": "ref/Ramirez/rmza2__1.wav",
+      "duration_s": 2.076,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, show yourself.",
+      "annotated_text": "Hey, [pause 0.64s] show yourself.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "show",
+          "start": 0.28,
+          "end": 0.92,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.28
+        },
+        {
+          "text": "show",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "yourself.",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.58
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:42+00:00"
+    },
+    "RMZA2H_1": {
+      "filename": "rmza2h_1.wav",
+      "source_audio": "ref/Ramirez/rmza2h_1.wav",
+      "duration_s": 5.12,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Look, you, stop lurking back there. I won't have any servants lurking.",
+      "annotated_text": "Look, you, [pause 0.58s] stop lurking back there. [pause 0.90s] I won't have any servants lurking.",
+      "word_count": 12,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "you,",
+          "before_word": "stop",
+          "start": 0.54,
+          "end": 1.12,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "there.",
+          "before_word": "I",
+          "start": 2.24,
+          "end": 3.14,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Look,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.28
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.54
+        },
+        {
+          "text": "stop",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.34
+        },
+        {
+          "text": "lurking",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.7
+        },
+        {
+          "text": "back",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.94
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.18
+        },
+        {
+          "text": "won't",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.34
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.46
+        },
+        {
+          "text": "any",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.66
+        },
+        {
+          "text": "servants",
+          "type": "word",
+          "start": 3.74,
+          "end": 4.16
+        },
+        {
+          "text": "lurking.",
+          "type": "word",
+          "start": 4.28,
+          "end": 4.64
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:43+00:00"
+    },
+    "RMZA2V_1": {
+      "filename": "rmza2v_1.wav",
+      "source_audio": "ref/Ramirez/rmza2v_1.wav",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's that there? Come out of the shadows, you.",
+      "annotated_text": "Who's that there? [pause 1.50s] Come out of the shadows, you.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "Come",
+          "start": 0.68,
+          "end": 2.18,
+          "duration_s": 1.5,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.42
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.68
+        },
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.28
+        },
+        {
+          "text": "out",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.4
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.48
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.58
+        },
+        {
+          "text": "shadows,",
+          "type": "word",
+          "start": 2.64,
+          "end": 2.98
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.22
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:43+00:00"
+    },
+    "RMZA3NA1": {
+      "filename": "rmza3na1.wav",
+      "source_audio": "ref/Ramirez/rmza3na1.wav",
+      "duration_s": 6.688,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah! Look, who- whoever you are, I, I can make it well worth your while to cause no trouble.",
+      "annotated_text": "Ah! [pause 0.86s] Look, who- whoever you are, [pause 0.68s] I, [pause 0.44s] I can make it well worth your while to cause no trouble.",
+      "word_count": 19,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Look,",
+          "start": 0.38,
+          "end": 1.24,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "are,",
+          "before_word": "I,",
+          "start": 2.7,
+          "end": 3.38,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "I,",
+          "before_word": "I",
+          "start": 3.44,
+          "end": 3.88,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah!",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.38
+        },
+        {
+          "text": "Look,",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "who-",
+          "type": "word",
+          "start": 1.74,
+          "end": 1.88
+        },
+        {
+          "text": "whoever",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.36
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.46
+        },
+        {
+          "text": "are,",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.7
+        },
+        {
+          "text": "I,",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.44
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.88,
+          "end": 3.92
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 3.96,
+          "end": 4.04
+        },
+        {
+          "text": "make",
+          "type": "word",
+          "start": 4.08,
+          "end": 4.18
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 4.22,
+          "end": 4.28
+        },
+        {
+          "text": "well",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.48
+        },
+        {
+          "text": "worth",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.7
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 4.74,
+          "end": 4.84
+        },
+        {
+          "text": "while",
+          "type": "word",
+          "start": 4.88,
+          "end": 5.08
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.12,
+          "end": 5.22
+        },
+        {
+          "text": "cause",
+          "type": "word",
+          "start": 5.26,
+          "end": 5.64
+        },
+        {
+          "text": "no",
+          "type": "word",
+          "start": 5.7,
+          "end": 5.82
+        },
+        {
+          "text": "trouble.",
+          "type": "word",
+          "start": 5.88,
+          "end": 6.16
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:45+00:00"
+    },
+    "RMZA3S_1": {
+      "filename": "rmza3s_1.wav",
+      "source_audio": "ref/Ramirez/rmza3s_1.wav",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah! Who are you and how did you get in here?",
+      "annotated_text": "Ah! [pause 0.78s] Who are you and how did you get in here?",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Who",
+          "start": 0.38,
+          "end": 1.16,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah!",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.38
+        },
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.26
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.44
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.54
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.58,
+          "end": 1.64
+        },
+        {
+          "text": "how",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.76
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 1.8,
+          "end": 1.88
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.92,
+          "end": 1.98
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.1
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.24
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.5
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:45+00:00"
+    },
+    "RMZALMA1": {
+      "filename": "rmzalma1.wav",
+      "source_audio": "ref/Ramirez/rmzalma1.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You won't look so smug when my guards get here.",
+      "annotated_text": "You won't look so smug when my guards get here.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "text": "won't",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.32
+        },
+        {
+          "text": "look",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.68
+        },
+        {
+          "text": "smug",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.96
+        },
+        {
+          "text": "when",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.08
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "text": "guards",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.6
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.78
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.06
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:46+00:00"
+    },
+    "RMZBAK_1": {
+      "filename": "rmzbak_1.wav",
+      "source_audio": "ref/Ramirez/rmzbak_1.wav",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Should have known. Nothing could get in here.",
+      "annotated_text": "Should have known. [pause 0.86s] Nothing could get in here.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "known.",
+          "before_word": "Nothing",
+          "start": 0.82,
+          "end": 1.68,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Should",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.28
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.44
+        },
+        {
+          "text": "known.",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "text": "Nothing",
+          "type": "word",
+          "start": 1.68,
+          "end": 1.92
+        },
+        {
+          "text": "could",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.16
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.34
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.46
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.78
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:47+00:00"
+    },
+    "RMZBOD_1": {
+      "filename": "rmzbod_1.wav",
+      "source_audio": "ref/Ramirez/rmzbod_1.wav",
+      "duration_s": 4.751,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Builder's gold. An assassin. Guards! Guards!",
+      "annotated_text": "Builder's gold. [pause 0.64s] An assassin. [pause 0.56s] Guards! [pause 0.42s] Guards!",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "gold.",
+          "before_word": "An",
+          "start": 0.92,
+          "end": 1.56,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "assassin.",
+          "before_word": "Guards!",
+          "start": 2.22,
+          "end": 2.78,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Guards!",
+          "before_word": "Guards!",
+          "start": 3.28,
+          "end": 3.7,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Builder's",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.48
+        },
+        {
+          "text": "gold.",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.92
+        },
+        {
+          "text": "An",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.64
+        },
+        {
+          "text": "assassin.",
+          "type": "word",
+          "start": 1.7,
+          "end": 2.22
+        },
+        {
+          "text": "Guards!",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.28
+        },
+        {
+          "text": "Guards!",
+          "type": "word",
+          "start": 3.7,
+          "end": 4.3
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:48+00:00"
+    },
+    "RMZCHG_1": {
+      "filename": "RMZCHG_1.WAV",
+      "source_audio": "ref/Ramirez/RMZCHG_1.WAV",
+      "duration_s": 4.336,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "So it's you, is it then? I'll finish you myself, you thieving jackal.",
+      "annotated_text": "So it's you, is it then? [pause 0.76s] I'll finish you myself, you thieving jackal.",
+      "word_count": 13,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "then?",
+          "before_word": "I'll",
+          "start": 1.16,
+          "end": 1.92,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "So",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "text": "it's",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.38
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.58
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.72
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.86
+        },
+        {
+          "text": "then?",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "I'll",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.06
+        },
+        {
+          "text": "finish",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.32
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.44
+        },
+        {
+          "text": "myself,",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.94
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.12
+        },
+        {
+          "text": "thieving",
+          "type": "word",
+          "start": 3.18,
+          "end": 3.52
+        },
+        {
+          "text": "jackal.",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.9
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:49+00:00"
+    },
+    "RMZDIEA1": {
+      "filename": "RMZDIEA1.WAV",
+      "source_audio": "ref/Ramirez/RMZDIEA1.WAV",
+      "duration_s": 0.876,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.06,
+          "end": 0.32
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:50+00:00"
+    },
+    "RMZDIEC1": {
+      "filename": "rmzdiec1.wav",
+      "source_audio": "ref/Ramirez/rmzdiec1.wav",
+      "duration_s": 4.428,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.78,
+          "end": 4.36
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.78,
+          "end": 4.36
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:51+00:00"
+    },
+    "RMZHHI_1": {
+      "filename": "RMZHHI_1.WAV",
+      "source_audio": "ref/Ramirez/RMZHHI_1.WAV",
+      "duration_s": 0.6,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 0.18
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.18
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:51+00:00"
+    },
+    "RMZHHI_2": {
+      "filename": "RMZHHI_2.WAV",
+      "source_audio": "ref/Ramirez/RMZHHI_2.WAV",
+      "duration_s": 0.738,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.0,
+          "end": 0.18
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.18
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:52+00:00"
+    },
+    "RMZHHI_3": {
+      "filename": "RMZHHI_3.WAV",
+      "source_audio": "ref/Ramirez/RMZHHI_3.WAV",
+      "duration_s": 0.646,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.04,
+          "end": 0.6
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.6
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:53+00:00"
+    },
+    "RMZHLO_1": {
+      "filename": "rmzhlo_1.wav",
+      "source_audio": "ref/Ramirez/rmzhlo_1.wav",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Duh.",
+      "annotated_text": "Duh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Duh.",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:53+00:00"
+    },
+    "RMZHLO_2": {
+      "filename": "rmzhlo_2.wav",
+      "source_audio": "ref/Ramirez/rmzhlo_2.wav",
+      "duration_s": 1.199,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.04,
+          "end": 1.14
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.14
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:54+00:00"
+    },
+    "RMZHLO_3": {
+      "filename": "rmzhlo_3.wav",
+      "source_audio": "ref/Ramirez/rmzhlo_3.wav",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groans]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groans]",
+          "v3_tag": "[groans]",
+          "start": 0.0,
+          "end": 0.42
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groans]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.42
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:55+00:00"
+    },
+    "RMZHLOW1": {
+      "filename": "rmzhlow1.wav",
+      "source_audio": "ref/Ramirez/rmzhlow1.wav",
+      "duration_s": 3.321,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, oh, help me, you idiot.",
+      "annotated_text": "Oh, [pause 0.72s] oh, help me, you idiot.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "oh,",
+          "start": 0.44,
+          "end": 1.16,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.44
+        },
+        {
+          "text": "oh,",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.3
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.84
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 1.88,
+          "end": 1.98
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.16
+        },
+        {
+          "text": "idiot.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.62
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:55+00:00"
+    },
+    "RMZLAR_1": {
+      "filename": "rmzlar_1.wav",
+      "source_audio": "ref/Ramirez/rmzlar_1.wav",
+      "duration_s": 4.059,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guards, seat him at once. Search for an intruder.",
+      "annotated_text": "Guards, seat him at once. [pause 0.72s] Search for an intruder.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "once.",
+          "before_word": "Search",
+          "start": 1.64,
+          "end": 2.36,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Guards,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.4
+        },
+        {
+          "text": "seat",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.9
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.28
+        },
+        {
+          "text": "once.",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.64
+        },
+        {
+          "text": "Search",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.58
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.7
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.8
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.38
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:56+00:00"
+    },
+    "RMZLOS_1": {
+      "filename": "rmzlos_1.wav",
+      "source_audio": "ref/Ramirez/rmzlos_1.wav",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Damn. Where did he go?",
+      "annotated_text": "Damn. [pause 1.02s] Where did he go?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Damn.",
+          "before_word": "Where",
+          "start": 0.4,
+          "end": 1.42,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Damn.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.4
+        },
+        {
+          "text": "Where",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.56
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.7
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.8
+        },
+        {
+          "text": "go?",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.12
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:57+00:00"
+    },
+    "RMZMIS_1": {
+      "filename": "rmzmis_1.wav",
+      "source_audio": "ref/Ramirez/rmzmis_1.wav",
+      "duration_s": 3.598,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who took this? I'll see him buried alive.",
+      "annotated_text": "Who took this? [pause 0.82s] I'll see him buried alive.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "this?",
+          "before_word": "I'll",
+          "start": 0.8,
+          "end": 1.62,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.18
+        },
+        {
+          "text": "took",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.48
+        },
+        {
+          "text": "this?",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "text": "I'll",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.74
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 1.82,
+          "end": 1.94
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.12
+        },
+        {
+          "text": "buried",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "text": "alive.",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:58+00:00"
+    },
+    "RMZRUNA1": {
+      "filename": "rmzruna1.wav",
+      "source_audio": "ref/Ramirez/rmzruna1.wav",
+      "duration_s": 4.889,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guards, guards, over here. I want this man dead.",
+      "annotated_text": "Guards, guards, [pause 0.46s] over here. [pause 0.54s] I want this man dead.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "guards,",
+          "before_word": "over",
+          "start": 1.4,
+          "end": 1.86,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "here.",
+          "before_word": "I",
+          "start": 2.4,
+          "end": 2.94,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Guards,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.52
+        },
+        {
+          "text": "guards,",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.4
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.02
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.4
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.94,
+          "end": 2.98
+        },
+        {
+          "text": "want",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.2
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 3.26,
+          "end": 3.44
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 3.5,
+          "end": 3.74
+        },
+        {
+          "text": "dead.",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.16
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:59+00:00"
+    },
+    "RMZSEC_1": {
+      "filename": "rmzsec_1.wav",
+      "source_audio": "ref/Ramirez/rmzsec_1.wav",
+      "duration_s": 3.92,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guards, there's an intruder in the house. Look here.",
+      "annotated_text": "Guards, [pause 0.62s] there's an intruder in the house. [pause 0.42s] Look here.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Guards,",
+          "before_word": "there's",
+          "start": 0.46,
+          "end": 1.08,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "house.",
+          "before_word": "Look",
+          "start": 2.32,
+          "end": 2.74,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Guards,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.46
+        },
+        {
+          "text": "there's",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.32
+        },
+        {
+          "text": "intruder",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.76
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.8,
+          "end": 1.86
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.9,
+          "end": 1.96
+        },
+        {
+          "text": "house.",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.32
+        },
+        {
+          "text": "Look",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.88
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.26
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:00+00:00"
+    },
+    "RMZSMA_1": {
+      "filename": "rmzsma_1.wav",
+      "source_audio": "ref/Ramirez/rmzsma_1.wav",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, what's going on here?",
+      "annotated_text": "Hey, [pause 0.90s] what's going on here?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "what's",
+          "start": 0.36,
+          "end": 1.26,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "text": "what's",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.42
+        },
+        {
+          "text": "going",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.64
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.88
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.18
+        }
+      ],
+      "updated_at": "2026-12-04T12:51:01+00:00"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+<rml>
+
+    <head>
+        <link type="text/template" href="tpl_options.rml" />
+        <style>
+            options_tbutton.game {
+                color: var(--button-active-color);
+            }
+        </style>
+    </head>
+
+    <body template="options" data-model="thief_options">
+        <label for="g_language">
+            <kex_label>$options:language</kex_label>
+            <kex_select data-value="g_language" id="g_language" defer="true">
+                <option data-for="languages" data-attr-value="it.id">
+                    {{ it.name }}
+                </option>
+            </kex_select>
+        </label>
+        <label for="snd_voice_language">
+            <kex_label>$options:voiceLanguage</kex_label>
+            <kex_carousel data-value="snd_voice_language" id="snd_voice_language">
+                <option value="english">$options:voiceLanguageEnglish</option>
+                <option value="french">$options:voiceLanguageFrench</option>
+                <option value="german">$options:voiceLanguageGerman</option>
+                <option value="polish">$options:voiceLanguagePolish</option>
+            </kex_carousel>
+        </label>
+        <label for="thiefee" class="not_sim">
+            <kex_label>$options:remasteredGraphics</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="thiefee" id="thiefee">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="t1rsfx" class="not_sim">
+            <kex_label>$options:remasteredSound</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="t1rsfx" id="t1rsfx">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="fov">
+            <kex_label>$options:fov</kex_label>
+            <kex_range data-value="fov" id="fov" min="60.0" max="120.0" step="5">
+                <kex_range_value>{{ fov }}</kex_range_value>
+            </kex_range>
+        </label>
+        <label for="bob_factor">
+            <kex_label>$options:bobFactor</kex_label>
+            <kex_range data-value="bob_factor" id="bob_factor" min="0.0" max="1.0" step="0.1">
+                <kex_range_value>{{ bob_factor * 100 | format(0) }}%</kex_range_value>
+            </kex_range>
+        </label>
+        <label for="reticule_enabled">
+            <kex_label>$options:reticule</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="reticule_enabled" id="reticule_enabled">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="climb_touch">
+            <kex_label>$options:attachLadders</kex_label>
+            <kex_carousel data-value="climb_touch" id="climb_touch">
+                <option value="0">$options:attachLaddersJump</option>
+                <option value="1">$options:attachLaddersTouch</option>
+            </kex_carousel>
+        </label>
+        <label for="auto_search">
+            <kex_label>$options:autoSearch</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="auto_search" id="auto_search">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="bow_zoom">
+            <kex_label>$options:bowZoom</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="bow_zoom" id="bow_zoom">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="goal_notify">
+            <kex_label>$options:goalNotify</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="goal_notify" id="goal_notify">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="auto_equip">
+            <kex_label>$options:autoEquip</kex_label>
+            <kex_checkbox unchecked="0" checked="1" data-value="auto_equip" id="auto_equip">
+                <div class="unchecked"></div>
+                <div class="checked"></div>
+            </kex_checkbox>
+        </label>
+        <label for="inv_item_timeout">
+            <kex_label>$options:itemTimeOut</kex_label>
+            <kex_carousel data-value="inv_item_timeout" id="inv_item_timeout">
+                <option value="15000">$options:itemTimeOut15</option>
+                <option value="30000">$options:itemTimeOut30</option>
+                <option value="45000">$options:itemTimeOut45</option>
+                <option value="60000">$options:itemTimeOut60</option>
+                <option value="0">$options:itemTimeOutNone</option>
+            </kex_carousel>
+        </label>
+    </body>
+</rml>

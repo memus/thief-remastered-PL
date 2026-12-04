@@ -1,0 +1,404 @@
+{
+  "Cutty": {
+    "voice_id": "R4tQDJzlF2CvLjXtPg9q",
+    "cloned_from": [
+      "CUTC0104.WAV",
+      "CUTC0107.WAV",
+      "CUTM0301.WAV",
+      "CUTM0302.WAV",
+      "CUTC0106.WAV"
+    ],
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0
+    },
+    "updated_at": "2026-12-04T10:52:50+00:00"
+  },
+  "EYE": {
+    "voice_id": "Blqn723jmCNPOF3hfxiB",
+    "cloned_from": [
+      "EYE01.WAV",
+      "EYE03.WAV",
+      "EYE05.WAV",
+      "EYE02.WAV",
+      "EYE04.WAV"
+    ],
+    "updated_at": "2026-12-04T10:53:13+00:00"
+  },
+  "MISC_VOS": {
+    "voice_id": "IK4C8gbgdmHnQK4N1YXO",
+    "cloned_from": [
+      "Renthank.wav",
+      "STATUEMW.WAV",
+      "STATUEME.WAV",
+      "STATUEMF.WAV",
+      "STATUEMA.WAV"
+    ],
+    "updated_at": "2026-12-04T10:53:35+00:00"
+  },
+  "ConTrick": {
+    "voice_id": "PHQoy255WJ40HqT6jR6s",
+    "cloned_from": [
+      "CONPOM2.WAV",
+      "CONPOM4.WAV",
+      "CONPOM1.WAV",
+      "CONPOM3.WAV",
+      "CONPOM5.WAV"
+    ],
+    "updated_at": "2026-12-04T10:54:05+00:00"
+  },
+  "Ramirez": {
+    "voice_id": "7miPOGjpCWJre8N1LD0u",
+    "cloned_from": [
+      "RMZA0MU1.WAV",
+      "RMZA0WH2.WAV",
+      "rmza3na1.wav",
+      "RMZA0WH1.WAV",
+      "rmza2h_1.wav"
+    ],
+    "updated_at": "2026-12-04T10:55:03+00:00"
+  },
+  "murus": {
+    "voice_id": "ltTJBhEYNUz2s15Y00LL",
+    "cloned_from": [
+      "MURROS1.WAV",
+      "MURFIN.WAV",
+      "MURREN.WAV",
+      "MURINT.WAV",
+      "MURSYM1.WAV"
+    ],
+    "updated_at": "2026-12-04T14:38:00+00:00",
+    "sound_profile": {
+      "preset_name": "v2_cathedral_balanced",
+      "ticket": "d04c",
+      "description": "Duch Brata Murusa (Młotowiec): uroczysty, posępny głos z wyraźnym długim pogłosem kamiennej katedry, subtelnym widmowym pływaniem (flanger/chorus) i krótkim echem sylab wypełniającym pauzy między zdaniami.",
+      "tts": {
+        "model_id": "eleven_v4",
+        "language_code": "pl",
+        "output_format": "mp3_44100_192",
+        "notes": "Dla emocjonalnych kwestii jak MURBAD stosować tagi ekspresji i stability=0.0 (np. '[shocked] O nie! [sighs] ...')."
+      },
+      "fx_chain": {
+        "engine": "ffmpeg + numpy convolution IR",
+        "script": "dub_work/prototypes/d04c_murus/apply_fx.py",
+        "reverb": {
+          "type": "convolution_cathedral",
+          "rt60_s": 2.8,
+          "predelay_ms": 26.0,
+          "ir_length_s": 3.4,
+          "hf_damp_hz": 3100.0,
+          "ir_seed": 202,
+          "dry_gain": 0.8,
+          "wet_gain": 0.72
+        },
+        "dry_mod_filter": "flanger=delay=3.5:depth=0.9:regen=8:width=28:speed=0.30:shape=sinusoidal:interp=quadratic",
+        "echo_filter": "aecho=0.82:0.86:105|185:0.22|0.12",
+        "wet_mod_filter": "flanger=delay=4.2:depth=1.8:regen=18:width=58:speed=0.35:shape=sinusoidal:interp=quadratic,chorus=0.78:0.85:32|46:0.28|0.20:0.30|0.48:1.2|1.6",
+        "eq_filter": "highpass=f=85,equalizer=f=400:t=q:w=1.0:g=1.8,equalizer=f=2800:t=q:w=1.2:g=-2.8",
+        "loudness_target": "match_ref_mean_volume (default -14.5 dB), peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
+  },
+  "KEEPER1": {
+    "voice_id": "SY8NgGkh3dpztOOEqSX4",
+    "cloned_from": [
+      "KE1M0120.WAV",
+      "KE1M0111.WAV",
+      "KE1M0117.WAV",
+      "KE1M0127.WAV",
+      "KE1M0104.WAV"
+    ],
+    "updated_at": "2026-12-04T10:57:03+00:00"
+  },
+  "Garrett": {
+    "voice_id": "0j76wlto6UEapss65VZB",
+    "cloned_from": [
+      "GARM1003.WAV",
+      "GARM1110.WAV",
+      "GARM0407.WAV",
+      "GARM0501.WAV",
+      "GARM0302.WAV"
+    ],
+    "updated_at": "2026-12-04T14:49:00+00:00",
+    "sound_profile": {
+      "preset_name": "clone_v3_lowkey_gravelly",
+      "ticket": "d04j",
+      "description": "Dojrzały mężczyzna (35-45 lat), kinowy niski baryton z naturalną chrypką i lekko szorstkim, dymnym zabarwieniem. Cyniczny, opanowany, pragmatyczny i lekko znużony; mówi chłodno, półgłosem, z dystansem i ironią, bez teatralnej przesady. Nagranie 100% suche, bardzo blisko mikrofonu (intymny efekt close-mic, zero pogłosu/modulacji/pitch-shiftu).",
+      "tts": {
+        "model_id": "eleven_v4",
+        "language_code": "pl",
+        "output_format": "mp3_44100_192",
+        "tts_prefix": "[low gravelly husky voice, weary, half-voiced] ",
+        "voice_settings": {
+          "stability": 0.0,
+          "similarity_boost": 0.85,
+          "style": 0.0
+        }
+      },
+      "fx_chain": {
+        "engine": "pedalboard + scipy (44100 Hz float32 -> polyphase 2:1 downsample)",
+        "script": "dub_work/prototypes/d04j_garrett/batch_regenerate_garrett.py",
+        "reverb": null,
+        "modulation": null,
+        "pitch_shift": null,
+        "steps": [
+          "HighpassFilter(cutoff_frequency_hz=70.0)",
+          "LowShelfFilter(cutoff_frequency_hz=125.0, gain_db=1.5)",
+          "PeakFilter(cutoff_frequency_hz=2800.0, gain_db=1.5, q=1.0)",
+          "Compressor(threshold_db=-20.0, ratio=2.2, attack_ms=10.0, release_ms=120.0)",
+          "trim_dead_silence",
+          "rms_loudness_match_to_src (fallback -15.5 dB)",
+          "Limiter(threshold_db=-0.6)"
+        ],
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
+  },
+  "Keeper2": {
+    "voice_id": "I2TT4stVRei80eiEEOxb",
+    "cloned_from": [
+      "KE2M0104.WAV",
+      "KE2M0102.WAV",
+      "KE2M0101.WAV",
+      "KE2M0103.WAV"
+    ],
+    "updated_at": "2026-12-04T12:50:55+00:00"
+  },
+  "GUARD1": {
+    "voice_id": "05k0zXdPxeihe8Wictfp",
+    "cloned_from": [
+      "sg110504.wav",
+      "sg110502.wav",
+      "SG112304.WAV",
+      "SG107102.WAV",
+      "sg1c1203.wav"
+    ],
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0
+    },
+    "updated_at": "2026-12-04T14:57:01+00:00"
+  },
+  "GUARD2": {
+    "voice_id": "fJNRegJH6bdfHmDu0pCF",
+    "cloned_from": [
+      "SG2C0106.WAV",
+      "Sg2m0201.wav",
+      "SG2C0108.WAV",
+      "Sg2c2003.wav",
+      "SG2C0110.WAV"
+    ],
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0
+    },
+    "updated_at": "2026-12-04T14:57:29+00:00"
+  },
+  "GUARD3": {
+    "voice_id": "9jpN9llWwH2b9DV6VrCA",
+    "cloned_from": [
+      "SG310200.WAV",
+      "SG3C0103.WAV",
+      "SG306403.WAV",
+      "SG3MUTT1.WAV",
+      "sg312303.wav"
+    ],
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0
+    },
+    "updated_at": "2026-12-04T14:58:06+00:00"
+  },
+  "Hammer1": {
+    "voice_id": "Nkr8WZTn4HXMBTtMtwL5",
+    "cloned_from": [
+      "hm1m1301.wav",
+      "HM1C0325.WAV",
+      "HM1C0314.WAV",
+      "HM1C0352.WAV",
+      "HM1C0313.WAV"
+    ],
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0
+    },
+    "updated_at": "2026-12-04T14:58:41+00:00"
+  },
+  "Hammer2": {
+    "voice_id": "pqHfZKP75CvOlQylNhV4",
+    "source": "premade: Bill - Wise, Mature, Balanced",
+    "tts_prefix": "[gruff, slow, dim-witted, slurred, heavy medieval guard voice]",
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0,
+      "similarity_boost": 0.8
+    },
+    "updated_at": "2026-12-04T16:21:53+00:00"
+  },
+  "Hammer3": {
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "source": "premade: Callum - Husky Trickster",
+    "tts_prefix": "[gruff, slow, dim-witted, rough medieval zealot]",
+    "voice_settings": {
+      "model_id": "eleven_v4",
+      "stability": 0.0,
+      "similarity_boost": 0.8
+    },
+    "updated_at": "2026-12-04T16:21:53+00:00"
+  },
+  "Hermit": {
+    "voice_id": "9qMf13Oe4TKNTpI06DFA",
+    "cloned_from": [
+      "HMT12205.WAV",
+      "HMT12202.WAV",
+      "HMT12201.WAV",
+      "HMT12204.WAV",
+      "hmAa0hu2.wav"
+    ],
+    "updated_at": "2026-12-04T16:45:31+00:00"
+  },
+  "Shrimp": {
+    "voice_id": "IRjiNdV0CavDWwGpfIQV",
+    "cloned_from": [
+      "ss1a0dr1.wav",
+      "ss1a3na3.wav",
+      "ss1a0hu1.wav",
+      "ss1a0dr2.wav",
+      "ss1a0hu2.wav"
+    ],
+    "updated_at": "2026-12-04T16:45:48+00:00"
+  },
+  "ape1": {
+    "voice_id": "hnw0RXhYbyruRjn3H7Ts",
+    "cloned_from": [
+      "ab1a0mu1.wav",
+      "AB1A0HU3.WAV",
+      "ab1rint2.wav",
+      "ab1a0mu3.wav",
+      "ab1rint3.wav"
+    ],
+    "updated_at": "2026-12-04T16:46:20+00:00"
+  },
+  "ape2": {
+    "voice_id": "nXDgpwxIK8Y9F9uTdBxu",
+    "cloned_from": [
+      "ab2a0hu3.wav",
+      "ab2a0hu2.wav",
+      "ab2a2h_1.wav",
+      "ab2a0hu1.wav",
+      "ab2a0mu2.wav"
+    ],
+    "updated_at": "2026-12-04T16:46:49+00:00"
+  },
+  "Opera1": {
+    "voice_id": "I8W7N23HIKZBYhikCz3C",
+    "cloned_from": [
+      "OP112504.WAV",
+      "OP112600.WAV",
+      "OP112401.WAV",
+      "OP112403.WAV",
+      "op1a0si5.wav"
+    ],
+    "updated_at": "2026-12-04T19:00:51+00:00"
+  },
+  "mage2": {
+    "voice_id": "nZVBzX7fkm07zVZYMFYi",
+    "cloned_from": [
+      "MG210605.WAV",
+      "MG2A0CH3.WAV",
+      "MG210403.WAV",
+      "mg2a0ch1.wav",
+      "MG2A3B_1.WAV"
+    ],
+    "updated_at": "2026-12-04T19:01:13+00:00"
+  },
+  "Opera2": {
+    "voice_id": "r0Z8yMvpk95LGsw9WYws",
+    "cloned_from": [
+      "op212603.wav",
+      "op212503.wav",
+      "op212601.wav",
+      "op212404.wav",
+      "op2roth1.wav"
+    ],
+    "updated_at": "2026-12-04T19:01:20+00:00"
+  },
+  "Pris1": {
+    "voice_id": "QWRdc2U1cpFlsJv3aG4z",
+    "cloned_from": [
+      "PR1A3__2.WAV",
+      "PR1A3__1.WAV",
+      "PR1BAK_2.WAV",
+      "PR1A1__2.WAV",
+      "PR1A3__3.WAV"
+    ],
+    "updated_at": "2026-12-04T19:01:27+00:00"
+  },
+  "Pris2": {
+    "voice_id": "Lqha9OZst1HLBDoMTTZF",
+    "cloned_from": [
+      "pr2a0mu1.wav",
+      "pr2a0mu3.wav",
+      "pr2a0mu2.wav",
+      "pr2a2__2.wav",
+      "pr2bak_2.wav"
+    ],
+    "updated_at": "2026-12-04T19:01:35+00:00"
+  },
+  "mage1": {
+    "voice_id": "ZMUYH0oXjjJDlNOKNvrt",
+    "cloned_from": [
+      "mg110402.wav",
+      "MG1A0CH3.WAV",
+      "mg110604.wav",
+      "mg110404.wav",
+      "MG1A3B_1.WAV"
+    ],
+    "updated_at": "2026-12-04T19:08:41+00:00"
+  },
+  "sv2": {
+    "voice_id": "Ub7ipXOxLoLTtg8uNaOl",
+    "cloned_from": [
+      "SV2C0803.WAV",
+      "sv206301.wav",
+      "SV2C0403.WAV",
+      "SV2C0805.WAV",
+      "SV2M0502.WAV"
+    ],
+    "updated_at": "2026-12-04T19:44:58+00:00"
+  },
+  "sv1": {
+    "voice_id": "8qU2yeYRZj9Z8ek3hhbn",
+    "cloned_from": [
+      "SV1C0301.WAV",
+      "Sv1a0mu2.wav",
+      "SV1C0903.WAV",
+      "SV1M0501.WAV",
+      "SV1C0503.WAV"
+    ],
+    "updated_at": "2026-12-04T19:45:30+00:00"
+  },
+  "thief2": {
+    "voice_id": "IGPCD1tQrvTuRA2wSAHv",
+    "cloned_from": [
+      "TH206601.WAV",
+      "TH206807.WAV",
+      "TH207107.WAV",
+      "TH206101.WAV",
+      "TH2A0__1.WAV"
+    ],
+    "updated_at": "2026-12-04T19:45:57+00:00"
+  },
+  "THIEF1": {
+    "voice_id": "kcfVW0p4AZpTiQE9DUPB",
+    "cloned_from": [
+      "TH106102.WAV",
+      "TH106907.WAV",
+      "TH1A0TK2.WAV",
+      "TH106905.WAV",
+      "TH106902.WAV"
+    ],
+    "updated_at": "2026-12-04T19:47:46+00:00"
+  }
+}

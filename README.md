@@ -1,0 +1,118 @@
+# Thief: The Dark Project Remastered — Polskie Spolszczenie i Dubbing
+
+Nieoficjalne polskie tłumaczenie oraz dubbing do gry **Thief: The Dark Project Remastered** (silnik KEX).
+
+Mod działa całkowicie bezinwazyjnie za pomocą parametru uruchomieniowego `-local` — **nie modyfikuje oryginalnych plików gry** (`base.kpf`, `thief.kpf`).
+
+---
+
+## Pobieranie (Paczki v1.0)
+
+Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz zainstalować samo spolszczenie tekstowe albo połączyć je z polskim dubbingiem:
+
+1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.0.zip`)**
+   - Link do pobrania: *(wkrótce)*
+   - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
+
+2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.0.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
+   - Link do pobrania: *(wkrótce)*
+   - Zawiera: polskie kwestie mówione w formacie WAV (PCM 16-bit, 22050 Hz, mono).
+
+> [!NOTE]
+> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych).
+
+> [!IMPORTANT]
+> **Stan prac nad dodatkiem *The Tarnished Mirror* (`thief-ttm`):**
+> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej v1.0.
+> **Brakuje jeszcze dubbingu audio dla *The Tarnished Mirror*** — kwestie mówione do tego dodatku są planowane w aktualizacji v1.1.
+
+---
+
+## Co zostało przetłumaczone?
+
+### Paczka 1: Tekst i napisy
+- **Interfejs, księgi, cele misji i napisy dialogowe (`.SUB`)** — `local/localization/loc_polish.txt` dla kampanii głównej oraz dodatku *The Tarnished Mirror*.
+- **Czcionki ksiąg i zwojów** — `local/books/*/pl/TEXTFONT.FON` (7 zestawów czcionek z pełną obsługą polskich znaków diakrytycznych).
+- **Napisy do przerywników filmowych (`.srt`)**:
+  - `movies/*_pl.srt` — 21 plików dla kampanii głównej,
+  - `movies/thief-ttm/*_pl.srt` — 6 plików dla dodatku *The Tarnished Mirror*.
+
+### Paczka 2: Polski dubbing (v1.0)
+- **27 zestawów głosów** (`local/snd/<Głos>/Polish/*.wav`) z podstawowej kampanii *Thief: The Dark Project* oraz misji *Thief Gold* (m.in. Garrett, postacie fabularne, Straż, Młotowcy, Poganie, Złodzieje, Służba, Magowie, Goście Opery, Pustelnik).
+- Dźwięki niewerbalne, śpiew operowy oraz głosy istot nieludzkich pozostają w oryginalnej angielskiej wersji językowej.
+- **Brak dubbingu dla dodatku *The Tarnished Mirror*** (planowane w v1.1).
+
+---
+
+## Instalacja (Steam / Windows / Linux)
+
+1. **Rozpakuj wybraną paczkę** (lub obie) bezpośrednio do głównego katalogu gry — tam, gdzie znajdują się pliki `base.kpf` oraz `thief.kpf` (np. `.../steamapps/common/Thief The Dark Project Remastered/`).
+   - Po rozpakowaniu paczki tekstowej w katalogu gry powinny znaleźć się `local/localization/`, `local/books/` oraz pliki `*_pl.srt` w `movies/` i `movies/thief-ttm/`.
+   - Po rozpakowaniu paczki dubbingu pojawi się dodatkowo katalog `local/snd/`.
+2. **Dodaj parametr uruchomieniowy `-local`**:
+   - **Steam:** kliknij grę prawym przyciskiem myszy → *Właściwości* → *Ogólne* → *Opcje uruchamiania* i wpisz:
+     ```text
+     %command% -local
+     ```
+   - **Poza Steam (skrót na pulpicie):** dopisz `-local` na końcu pola *Element docelowy*.
+3. **Uruchom grę**, wejdź w `Options -> Game -> Language` i wybierz **Polski**.
+   - Aby widzieć polskie napisy w dialogach i filmach, upewnij się, że w opcjach gry włączone są napisy (*Subtitles*).
+
+### Odinstalowanie
+- Usuń z katalogu gry folder `local/`, pliki `movies/*_pl.srt`, `movies/thief-ttm/*_pl.srt` oraz pliki `README_PL.txt` / `README_DUBBING_PL.txt`.
+- Usuń `%command% -local` z opcji uruchamiania gry.
+
+---
+
+## Struktura repozytorium
+
+Repozytorium zawiera źródła tłumaczenia oraz narzędzia używane do budowy i weryfikacji modyfikacji (same gotowe archiwa `.zip` dystrybuowane są osobno w wydaniach):
+
+- `local/` — pliki lokalizacyjne (`localization/`), czcionki (`books/`), grafiki menu (`menu/`) oraz struktura docelowa dubbingu (`snd/`).
+- `movies/` — polskie napisy `.srt` do przerywników filmowych (kampania główna oraz `thief-ttm/`).
+- `scripts/` — skrypty narzędziowe:
+  - `sync_loc.py` — synchronizacja i weryfikacja tłumaczenia tekstowego względem plików gry,
+  - `dub_voices.py` — generowanie kwestii dubbingowych (ElevenLabs) i konwersja do formatu KEX WAV,
+  - `apply_atempo.py` — dopasowanie długości wygenerowanego audio do czasu trwania oryginału (FFmpeg `atempo`).
+- `dub_work/` — metadane i konfiguracje dla poszczególnych głosów (manifesty, mapowania, nadpisania).
+- `roadmap/` — mapa projektu (`map.md`) i zadania (`tickets/`) opisujące architekturę, decyzje oraz plan prac dla kolejnych wydań.
+- `GLOSSARY.md` — słownik pojęć, nazw własnych, zasad fonetycznych oraz stylu frakcji w świecie *Thief*.
+- `AGENTS.md` — przewodnik dla agentów AI ze wskazówkami, gdzie szukać dokumentacji, słownika, skryptów i otwartych zadań.
+
+---
+
+## Proces tłumaczenia i dubbingu AI
+
+Repozytorium jest przygotowane do pracy wspomaganej przez modele AI (zarówno przy tłumaczeniu tekstu, jak i przy generowaniu dubbingu). Cały proces przebiega etapowo:
+
+1. **Tłumaczenie tekstu i napisów (`GLOSSARY.md` + `reference/` + `scripts/sync_loc.py`)**
+   - Punktem odniesienia jest oryginalny plik `reference/loc_english.txt`.
+   - Tłumaczenie do `local/localization/loc_polish.txt` oraz napisów `.srt` w `movies/` odbywa się z zachowaniem spójności terminologicznej zdefiniowanej w `GLOSSARY.md`.
+   - Po aktualizacjach gry skrypt `scripts/sync_loc.py` porównuje zmiany względem wersji bazowej i wskazuje nowe lub zmienione wpisy do przetłumaczenia.
+
+2. **Pipeline dubbingu AI (`scripts/dub_voices.py` + `scripts/apply_atempo.py` + `dub_work/`)**
+   - **Analiza oryginału (STT):** oryginalne pliki `.wav` są transkrybowane przez ElevenLabs (`scribe_v1`) z oznaczeniem zdarzeń dźwiękowych (np. kaszel, śmiech, westchnienie) oraz pauz między słowami.
+   - **Przygotowanie kwestii (Merge):** transkrypcja angielska jest łączona z polskimi napisami z `loc_polish.txt` i regułami fonetycznymi z `GLOSSARY.md`, tworząc edytowalne skrypty kwestii.
+   - **Klonowanie i synteza (TTS):** głosy oryginalnych aktorów są klonowane w ElevenLabs, a następnie syntezowane po polsku.
+   - **Post-processing audio:** wygenerowane nagrania są normalizowane pod kątem głośności, konwertowane do formatu wymaganego przez silnik KEX (`PCM 16-bit, 22050 Hz, mono`) oraz w razie potrzeby przyspieszane (`apply_atempo.py`), aby czas trwania każdej polskiej kwestii nie przekraczał oryginału (`duration_pl <= duration_en`).
+
+### Rola kluczowych plików i katalogów AI
+
+- **`GLOSSARY.md`** — kanoniczny słownik pojęć, nazw własnych, lokacji, artefaktów oraz stylu wypowiedzi poszczególnych frakcji (np. Młotowcy, Poganie, Strażnicy). Zawiera również listę form zakazanych (*Avoid*) oraz zasady zapisu fonetycznego dla syntezatora TTS (np. zapis *„Garecie”* w wołaczu zamiast *„Garrettcie”*, aby uniknąć nienaturalnej wymowy).
+- **`dub_work/`** — katalog roboczy i stanowy całego pipeline'u dubbingowego:
+  - `voice_profiles.json` — mapa głosów powiązanych z `voice_id` w ElevenLabs, próbkami użytymi do klonowania i ustawieniami modelu;
+  - `stt/` — pamięć podręczna (cache) wyników rozpoznawania mowy z oryginalnych nagrań EN;
+  - `overrides/` — wygenerowane zestawy kwestii łączące STT i `loc_polish.txt`, w których można nanosić ręczne lub wspomagane przez AI poprawki tekstu, fonetyki i emocji przed ponowną syntezą;
+  - `manifest.json` — rejestr postępu prac śledzący status każdego pojedynczego pliku `.wav` (idempotentne wznawianie generowania);
+  - tymczasowe katalogi robocze (`raw/`, `src/`, `ref/`) są ignorowane przez Git (`.gitignore`).
+- **`roadmap/`** — katalog z dokumentacją planistyczną dla dalszego rozwoju projektu (w tym dla agentów AI):
+  - `map.md` — główna mapa projektu opisująca cel końcowy, podjęte decyzje architektoniczne, ograniczenia techniczne (np. limit długości WAV) oraz zakres prac;
+  - `tickets/` — otwarte zadania dla kolejnych wersji (np. `v1.1-dubbing-thief-ttm.md` — planowany dubbing dodatku *The Tarnished Mirror* w v1.1).
+- **`AGENTS.md`** — punkt wejścia dla agentów AI wskazujący kluczowe pliki, skrypty oraz niezmienniki techniczne projektu.
+
+---
+
+## Licencja
+
+Projekt udostępniany jest na licencji [MIT](LICENSE).
+

@@ -1,0 +1,301 @@
+{
+  "voice": "MISC_VOS",
+  "generated_at": "2026-12-04T12:50:11+00:00",
+  "stt_cache": "stt/MISC_VOS.json",
+  "summary": {
+    "total_files": 11,
+    "with_audio_events": 4,
+    "with_pauses": 4,
+    "with_discrepancies": 7
+  },
+  "items": {
+    "FAC001": {
+      "filename": "Fac001.wav",
+      "duration_s": 7.38,
+      "stt_en": "Stay away from my face, thief, or you'll be sorry.",
+      "stt_en_annotated": "Stay away from my face, [pause 0.40s] thief, [pause 0.82s] or you'll be sorry.",
+      "loc_en": "Stay away from my face, thief, or you'll be sorry.",
+      "loc_pl": "Trzymaj się z dala od mojej twarzy, złodzieju, bo pożałujesz.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "face,",
+          "before_word": "thief,",
+          "start": 3.3,
+          "end": 3.7,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thief,",
+          "before_word": "or",
+          "start": 4.18,
+          "end": 5.0,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.82s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Trzymaj się z dala od mojej twarzy — złodzieju... bo pożałujesz."
+    },
+    "FAC002": {
+      "filename": "Fac002.wav",
+      "duration_s": 5.073,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Ha-ha ha ha ha ha ha ha ha haaa!",
+      "loc_pl": "Ha-ha ha ha ha ha ha ha ha haaa!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=10)",
+        "untranslated_pl",
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GH1GOLD": {
+      "filename": "Gh1gold.wav",
+      "duration_s": 2.26,
+      "stt_en": "My thanks, stranger.",
+      "stt_en_annotated": "My thanks, stranger.",
+      "loc_en": "My thanks, stranger.",
+      "loc_pl": "Moje podziękowania, nieznajomy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously, eerie, slowly] Moje podziękowania... nieznajomy."
+    },
+    "HH1M0401": {
+      "filename": "Hh1m0401.wav",
+      "duration_s": 5.581,
+      "stt_en": "He who would steal my heart must first defeat my minions.",
+      "stt_en_annotated": "He who would steal my heart must first defeat my minions.",
+      "loc_en": "He who would steal my heart must first defeat my wounds.",
+      "loc_pl": "Ten, kto chce skraść me serce, musi wpierw pokonać moje kości.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[ominously, commanding] Ten, kto chce skraść me serce, musi wpierw pokonać moje kości."
+    },
+    "LEFT": {
+      "filename": "LEFT.WAV",
+      "duration_s": 0.823,
+      "stt_en": "Left.",
+      "stt_en_annotated": "Left.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Lewo."
+    },
+    "RENTHANK": {
+      "filename": "Renthank.wav",
+      "duration_s": 35.191,
+      "stt_en": "I do not know who thou art, but by thy hand, I can finally depart this earth and go to the Builder's home. It is only fitting that I reward thee. In the winter tunnels beneath the cloister, seek thee a room with a mural on one of the walls. In the upper right-hand corner of this mural, spy out a hidden button. Press that button. Thou hast what thou will find there and my full thanks. Farewell.",
+      "stt_en_annotated": "I do not know who thou art, [pause 1.04s] but by thy hand, I can finally depart this earth and go to the Builder's home. [pause 0.94s] It is only fitting that I reward thee. [pause 1.58s] In the winter tunnels beneath the cloister, seek thee a room with a mural on one of the walls. [pause 1.12s] In the upper right-hand corner of this mural, [pause 0.62s] spy out a hidden button. [pause 1.62s] Press that button. [pause 1.98s] Thou hast what thou will find there [pause 0.64s] and my full thanks. [pause 1.88s] Farewell.",
+      "loc_en": "I do not know who thou art, but by thy hand I can finally depart this earth and go to The Builder's Home. It is only fitting that I reward thee. In the winter tunnels beneath the cloister seek thee a room with a mural on one of the walls. In the upper right-hand corner of this mural, spy out a hidden button. Press that button. Thou hast what thy will find there and my full thanks. Farewell.",
+      "loc_pl": "Nie wiem, kim jesteś, lecz dzięki twej ręce mogę wreszcie opuścić tę ziemię i udać się do Domu Budowniczego. Godzi się więc, bym cię wynagrodził. W zimowych tunelach pod krużgankiem poszukaj komnaty z malowidłem na jednej ze ścian. W prawym górnym rogu tego malowidła wypatrz ukryty przycisk. Naciśnij go. Wszystko, co tam znajdziesz, należy do ciebie wraz z mą pełną wdzięcznością. Żegnaj.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "art,",
+          "before_word": "but",
+          "start": 2.08,
+          "end": 3.12,
+          "duration_s": 1.04,
+          "severity": "long"
+        },
+        {
+          "after_word": "home.",
+          "before_word": "It",
+          "start": 7.76,
+          "end": 8.7,
+          "duration_s": 0.94,
+          "severity": "long"
+        },
+        {
+          "after_word": "thee.",
+          "before_word": "In",
+          "start": 10.8,
+          "end": 12.38,
+          "duration_s": 1.58,
+          "severity": "long"
+        },
+        {
+          "after_word": "walls.",
+          "before_word": "In",
+          "start": 17.92,
+          "end": 19.04,
+          "duration_s": 1.12,
+          "severity": "long"
+        },
+        {
+          "after_word": "mural,",
+          "before_word": "spy",
+          "start": 21.32,
+          "end": 21.94,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "button.",
+          "before_word": "Press",
+          "start": 23.44,
+          "end": 25.06,
+          "duration_s": 1.62,
+          "severity": "long"
+        },
+        {
+          "after_word": "button.",
+          "before_word": "Thou",
+          "start": 26.04,
+          "end": 28.02,
+          "duration_s": 1.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "there",
+          "before_word": "and",
+          "start": 30.38,
+          "end": 31.02,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thanks.",
+          "before_word": "Farewell.",
+          "start": 32.42,
+          "end": 34.3,
+          "duration_s": 1.88,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=9,max=1.98s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie wiem, kim jesteś... lecz dzięki twej ręce mogę wreszcie opuścić tę ziemię i udać się do Domu Budowniczego... Godzi się więc, bym cię wynagrodził... W zimowych tunelach pod krużgankiem poszukaj komnaty z malowidłem na jednej ze ścian... W prawym górnym rogu tego malowidła — wypatrz ukryty przycisk... Naciśnij go... Wszystko, co tam znajdziesz, należy do ciebie — wraz z mą pełną wdzięcznością... Żegnaj."
+    },
+    "RIGHT": {
+      "filename": "RIGHT.WAV",
+      "duration_s": 0.8,
+      "stt_en": "Right.",
+      "stt_en_annotated": "Right.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Prawo."
+    },
+    "STATUEMA": {
+      "filename": "STATUEMA.WAV",
+      "duration_s": 9.178,
+      "stt_en": "Betrayal will force you to see, Garrett.",
+      "stt_en_annotated": "Betrayal will force you to see, [pause 0.54s] Garrett.",
+      "loc_en": "Betrayal will force you to see, Garrett.",
+      "loc_pl": "Zdrada zmusi cię, byś przejrzał na oczy, Garrettcie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "see,",
+          "before_word": "Garrett.",
+          "start": 3.68,
+          "end": 4.22,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zdrada zmusi cię, byś przejrzał na oczy... Garecie."
+    },
+    "STATUEME": {
+      "filename": "STATUEME.WAV",
+      "duration_s": 10.47,
+      "stt_en": "[ominous music] Greed shall be your undoing, poor Garrett.",
+      "stt_en_annotated": "[event: ominous music] Greed shall be your undoing, poor Garrett.",
+      "loc_en": "Greed shall be your undoing, poor Garrett.",
+      "loc_pl": "Chciwość będzie twą zgubą, biedny Garrettcie.",
+      "detected_audio_events": [
+        "[event: ominous music]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chciwość będzie twą zgubą, biedny Garecie."
+    },
+    "STATUEMF": {
+      "filename": "STATUEMF.WAV",
+      "duration_s": 10.378,
+      "stt_en": "[fire crackling] Deception. Deception is your power, Garrett. [fire crackling]",
+      "stt_en_annotated": "[event: fire crackling] Deception. Deception is your power, [pause 0.50s] Garrett. [event: fire crackling]",
+      "loc_en": "Deception is your power, Garrett.",
+      "loc_pl": "Podstęp jest twą siłą, Garrettcie.",
+      "detected_audio_events": [
+        "[event: fire crackling]",
+        "[event: fire crackling]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "power,",
+          "before_word": "Garrett.",
+          "start": 3.84,
+          "end": 4.34,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Podstęp. Podstęp jest twą siłą... Garecie."
+    },
+    "STATUEMW": {
+      "filename": "STATUEMW.WAV",
+      "duration_s": 10.562,
+      "stt_en": "[waves crashing] Do not let fear control your path, Garrett. [waves crashing]",
+      "stt_en_annotated": "[event: waves crashing] Do not let fear control your path, Garrett. [event: waves crashing]",
+      "loc_en": "Do not let fear control your path, Garrett.",
+      "loc_pl": "Nie pozwól, by strach kierował twą ścieżką, Garrettcie.",
+      "detected_audio_events": [
+        "[event: waves crashing]",
+        "[event: waves crashing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie pozwól, by strach kierował twą ścieżką, Garecie."
+    }
+  }
+}

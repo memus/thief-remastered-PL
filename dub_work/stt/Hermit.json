@@ -1,0 +1,5485 @@
+{
+  "voice": "Hermit",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T16:41:04+00:00",
+  "items": {
+    "HMA12100": {
+      "filename": "hmA12100.wav",
+      "source_audio": "ref/Hermit/hmA12100.wav",
+      "duration_s": 9.894,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] I go away into the opera house. Must be as quiet as a weed in the mouse.",
+      "annotated_text": "[event: singing] I go away into the opera house. Must be as quiet as a [pause 0.50s] weed in the mouse.",
+      "word_count": 17,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.06,
+          "end": 0.12
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "a",
+          "before_word": "weed",
+          "start": 5.58,
+          "end": 6.08,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.12
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.68
+        },
+        {
+          "text": "away",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.32
+        },
+        {
+          "text": "into",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.38
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 2.58,
+          "end": 2.92
+        },
+        {
+          "text": "house.",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.28
+        },
+        {
+          "text": "Must",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.64
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.04
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.22
+        },
+        {
+          "text": "quiet",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.94
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 5.16,
+          "end": 5.5
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 5.54,
+          "end": 5.58
+        },
+        {
+          "text": "weed",
+          "type": "word",
+          "start": 6.08,
+          "end": 6.52
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 6.56,
+          "end": 6.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 6.7,
+          "end": 6.82
+        },
+        {
+          "text": "mouse.",
+          "type": "word",
+          "start": 6.96,
+          "end": 7.34
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:18+00:00"
+    },
+    "HMA12101": {
+      "filename": "hmA12101.wav",
+      "source_audio": "ref/Hermit/hmA12101.wav",
+      "duration_s": 11.176,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] Oh, lady, don't answer yet. Foolish, don't ever fret. Who you think you have been to me?",
+      "annotated_text": "[event: singing] Oh, lady, don't answer yet. Foolish, don't ever fret. Who you think you have been [pause 0.40s] to me?",
+      "word_count": 17,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.0,
+          "end": 0.06
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "been",
+          "before_word": "to",
+          "start": 5.92,
+          "end": 6.32,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.3
+        },
+        {
+          "text": "lady,",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.8
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "text": "answer",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.64
+        },
+        {
+          "text": "yet.",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.92
+        },
+        {
+          "text": "Foolish,",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.82
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.14
+        },
+        {
+          "text": "ever",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.44
+        },
+        {
+          "text": "fret.",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.76
+        },
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 3.94,
+          "end": 4.22
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.5
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 4.8,
+          "end": 5.0
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 5.1,
+          "end": 5.34
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 5.4,
+          "end": 5.6
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 5.68,
+          "end": 5.92
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 6.32,
+          "end": 6.44
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 6.6,
+          "end": 6.76
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:19+00:00"
+    },
+    "HMA12102": {
+      "filename": "hmA12102.wav",
+      "source_audio": "ref/Hermit/hmA12102.wav",
+      "duration_s": 13.009,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Take a left at the sewer, go the right by the pier. Take a left at the sewer and you're in. Yes, you're in.",
+      "annotated_text": "Take a left at the sewer, go the right by the pier. Take a left at the sewer and you're in. [pause 0.48s] Yes, you're in.",
+      "word_count": 24,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "in.",
+          "before_word": "Yes,",
+          "start": 6.32,
+          "end": 6.8,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Take",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.34
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.44
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.04
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.24
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.38
+        },
+        {
+          "text": "sewer,",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.86
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.28
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.66
+        },
+        {
+          "text": "by",
+          "type": "word",
+          "start": 2.84,
+          "end": 2.96
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.04,
+          "end": 3.14
+        },
+        {
+          "text": "pier.",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.56
+        },
+        {
+          "text": "Take",
+          "type": "word",
+          "start": 3.72,
+          "end": 3.86
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 3.92,
+          "end": 3.96
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.54
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 4.6,
+          "end": 4.74
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.78,
+          "end": 4.88
+        },
+        {
+          "text": "sewer",
+          "type": "word",
+          "start": 5.04,
+          "end": 5.32
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 5.5,
+          "end": 5.66
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 5.72,
+          "end": 5.92
+        },
+        {
+          "text": "in.",
+          "type": "word",
+          "start": 6.16,
+          "end": 6.32
+        },
+        {
+          "text": "Yes,",
+          "type": "word",
+          "start": 6.8,
+          "end": 7.36
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 7.64,
+          "end": 8.14
+        },
+        {
+          "text": "in.",
+          "type": "word",
+          "start": 8.2,
+          "end": 9.24
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:20+00:00"
+    },
+    "HMA12103": {
+      "filename": "hmA12103.wav",
+      "source_audio": "ref/Hermit/hmA12103.wav",
+      "duration_s": 7.466,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing]",
+      "annotated_text": "[event: singing]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.14,
+          "end": 7.42
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.14,
+          "end": 7.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:21+00:00"
+    },
+    "HMA12104": {
+      "filename": "hmA12104.wav",
+      "source_audio": "ref/Hermit/hmA12104.wav",
+      "duration_s": 17.085,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, cruelest lady, you can take the treasure from the old shepherd's shrine. But evil, evil lady, why, oh, why did you take everything that was mine?",
+      "annotated_text": "Oh, [pause 0.52s] cruelest lady, [pause 0.82s] you can take the treasure from the old shepherd's shrine. But evil, evil lady, why, oh, why did you take everything that was mine?",
+      "word_count": 27,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "cruelest",
+          "start": 0.7,
+          "end": 1.22,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lady,",
+          "before_word": "you",
+          "start": 2.58,
+          "end": 3.4,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.7
+        },
+        {
+          "text": "cruelest",
+          "type": "word",
+          "start": 1.22,
+          "end": 2.06
+        },
+        {
+          "text": "lady,",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.58
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.48
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 3.52,
+          "end": 3.68
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "start": 3.74,
+          "end": 3.92
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.96,
+          "end": 4.059
+        },
+        {
+          "text": "treasure",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.46
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.72,
+          "end": 4.84
+        },
+        {
+          "text": "old",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.18
+        },
+        {
+          "text": "shepherd's",
+          "type": "word",
+          "start": 5.26,
+          "end": 5.76
+        },
+        {
+          "text": "shrine.",
+          "type": "word",
+          "start": 5.84,
+          "end": 6.56
+        },
+        {
+          "text": "But",
+          "type": "word",
+          "start": 6.64,
+          "end": 6.84
+        },
+        {
+          "text": "evil,",
+          "type": "word",
+          "start": 7.04,
+          "end": 7.82
+        },
+        {
+          "text": "evil",
+          "type": "word",
+          "start": 7.92,
+          "end": 8.46
+        },
+        {
+          "text": "lady,",
+          "type": "word",
+          "start": 8.64,
+          "end": 9.18
+        },
+        {
+          "text": "why,",
+          "type": "word",
+          "start": 9.56,
+          "end": 9.88
+        },
+        {
+          "text": "oh,",
+          "type": "word",
+          "start": 9.98,
+          "end": 10.1
+        },
+        {
+          "text": "why",
+          "type": "word",
+          "start": 10.24,
+          "end": 10.6
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 10.64,
+          "end": 10.72
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 10.8,
+          "end": 10.92
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "start": 11.0,
+          "end": 11.26
+        },
+        {
+          "text": "everything",
+          "type": "word",
+          "start": 11.32,
+          "end": 12.04
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 12.12,
+          "end": 12.42
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 12.48,
+          "end": 12.7
+        },
+        {
+          "text": "mine?",
+          "type": "word",
+          "start": 12.98,
+          "end": 14.34
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:22+00:00"
+    },
+    "HMAA0CO1": {
+      "filename": "hmAa0co1.wav",
+      "source_audio": "ref/Hermit/hmAa0co1.wav",
+      "duration_s": 4.855,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing] [heartbeat]",
+      "annotated_text": "[cough] [pause 0.68s] [event: heartbeat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.34,
+          "end": 0.52
+        },
+        {
+          "raw": "[heartbeat]",
+          "v3_tag": "[event: heartbeat]",
+          "start": 1.2,
+          "end": 4.8
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "[cough]",
+          "before_word": "[heartbeat]",
+          "start": 0.52,
+          "end": 1.2,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.34,
+          "end": 0.52
+        },
+        {
+          "text": "[event: heartbeat]",
+          "raw": "[heartbeat]",
+          "type": "audio_event",
+          "start": 1.2,
+          "end": 4.8
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:23+00:00"
+    },
+    "HMAA0CO2": {
+      "filename": "hmAa0co2.wav",
+      "source_audio": "ref/Hermit/hmAa0co2.wav",
+      "duration_s": 5.451,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 2.74,
+          "end": 2.94
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 2.74,
+          "end": 2.94
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:24+00:00"
+    },
+    "HMAA0CO3": {
+      "filename": "hmAa0co3.wav",
+      "source_audio": "ref/Hermit/hmAa0co3.wav",
+      "duration_s": 4.031,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.08,
+          "end": 3.98
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.08,
+          "end": 3.98
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:25+00:00"
+    },
+    "HMAA0CO4": {
+      "filename": "hmAa0co4.wav",
+      "source_audio": "ref/Hermit/hmAa0co4.wav",
+      "duration_s": 4.855,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 1.66,
+          "end": 4.82
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 1.66,
+          "end": 4.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:26+00:00"
+    },
+    "HMAA0CO5": {
+      "filename": "hmAa0co5.wav",
+      "source_audio": "ref/Hermit/hmAa0co5.wav",
+      "duration_s": 4.855,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.06,
+          "end": 4.82
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 4.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:27+00:00"
+    },
+    "HMAA0HU1": {
+      "filename": "HmAa0hu1.wav",
+      "source_audio": "ref/Hermit/HmAa0hu1.wav",
+      "duration_s": 12.642,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming] Oh, yes. These are good. Yes. Ah, yes. [humming]",
+      "annotated_text": "[event: humming] Oh, yes. These are good. [pause 0.42s] Yes. Ah, [pause 0.56s] yes. [event: humming]",
+      "word_count": 8,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.14,
+          "end": 2.22
+        },
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 5.24,
+          "end": 12.58
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "good.",
+          "before_word": "Yes.",
+          "start": 3.48,
+          "end": 3.9,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Ah,",
+          "before_word": "yes.",
+          "start": 4.4,
+          "end": 4.96,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.14,
+          "end": 2.22
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.36
+        },
+        {
+          "text": "yes.",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.66
+        },
+        {
+          "text": "These",
+          "type": "word",
+          "start": 2.8,
+          "end": 3.0
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.2
+        },
+        {
+          "text": "good.",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.48
+        },
+        {
+          "text": "Yes.",
+          "type": "word",
+          "start": 3.9,
+          "end": 4.14
+        },
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 4.22,
+          "end": 4.4
+        },
+        {
+          "text": "yes.",
+          "type": "word",
+          "start": 4.96,
+          "end": 5.24
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 5.24,
+          "end": 12.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:28+00:00"
+    },
+    "HMAA0HU2": {
+      "filename": "hmAa0hu2.wav",
+      "source_audio": "ref/Hermit/hmAa0hu2.wav",
+      "duration_s": 20.337,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming] [mumbling] [humming]",
+      "annotated_text": "[event: humming] [pause 1.18s] [event: mumbling] [event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.06,
+          "end": 1.64
+        },
+        {
+          "raw": "[mumbling]",
+          "v3_tag": "[event: mumbling]",
+          "start": 2.82,
+          "end": 4.92
+        },
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 4.92,
+          "end": 20.28
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "[event: humming]",
+          "before_word": "[mumbling]",
+          "start": 1.64,
+          "end": 2.82,
+          "duration_s": 1.18,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.64
+        },
+        {
+          "text": "[event: mumbling]",
+          "raw": "[mumbling]",
+          "type": "audio_event",
+          "start": 2.82,
+          "end": 4.92
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 4.92,
+          "end": 20.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:29+00:00"
+    },
+    "HMAA0HU3": {
+      "filename": "HmAa0hu3.wav",
+      "source_audio": "ref/Hermit/HmAa0hu3.wav",
+      "duration_s": 14.062,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs] Oh, you didn't hear that bingo picture that I had. I was saying, \"Oh, the money.\" I was talking. [laughs]",
+      "annotated_text": "[laughs] Oh, you didn't hear that bingo picture that I had. I was saying, \"Oh, the money.\" I was talking. [laughs]",
+      "word_count": 19,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.62,
+          "end": 2.42
+        },
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 7.66,
+          "end": 14.02
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.62,
+          "end": 2.42
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 2.48,
+          "end": 3.16
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.36
+        },
+        {
+          "text": "didn't",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.6
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 3.64,
+          "end": 3.78
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 3.82,
+          "end": 3.96
+        },
+        {
+          "text": "bingo",
+          "type": "word",
+          "start": 4.059,
+          "end": 4.3
+        },
+        {
+          "text": "picture",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.64
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 4.7,
+          "end": 4.96
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 4.98,
+          "end": 5.06
+        },
+        {
+          "text": "had.",
+          "type": "word",
+          "start": 5.08,
+          "end": 5.16
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 5.16,
+          "end": 5.16
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 5.2,
+          "end": 5.28
+        },
+        {
+          "text": "saying,",
+          "type": "word",
+          "start": 5.36,
+          "end": 5.64
+        },
+        {
+          "text": "\"Oh,",
+          "type": "word",
+          "start": 5.66,
+          "end": 6.18
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 6.24,
+          "end": 6.3
+        },
+        {
+          "text": "money.\"",
+          "type": "word",
+          "start": 6.36,
+          "end": 6.62
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 6.76,
+          "end": 6.86
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 6.92,
+          "end": 7.02
+        },
+        {
+          "text": "talking.",
+          "type": "word",
+          "start": 7.1,
+          "end": 7.44
+        },
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 7.66,
+          "end": 14.02
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:31+00:00"
+    },
+    "HMAA0SI1": {
+      "filename": "hmAa0si1.wav",
+      "source_audio": "ref/Hermit/hmAa0si1.wav",
+      "duration_s": 16.856,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I am singing a terrible story, but it doesn't mean my glory. For they were just singing my song. [humming] I got nothing to say. Words just don't flow at all. And I've got nothing, I have nothing, glory, nothing.",
+      "annotated_text": "I am singing a terrible story, but it doesn't mean my glory. For they were just singing my song. [pause 0.84s] [event: humming] I got nothing to say. [pause 0.66s] Words just don't flow at all. And I've got nothing, I have nothing, glory, [pause 0.64s] nothing.",
+      "word_count": 39,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 7.0,
+          "end": 7.28
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "song.",
+          "before_word": "[humming]",
+          "start": 6.16,
+          "end": 7.0,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "say.",
+          "before_word": "Words",
+          "start": 8.26,
+          "end": 8.92,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "glory,",
+          "before_word": "nothing.",
+          "start": 12.84,
+          "end": 13.48,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.42
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.58
+        },
+        {
+          "text": "singing",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.12
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.22
+        },
+        {
+          "text": "terrible",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.68
+        },
+        {
+          "text": "story,",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.54
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.7
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.8
+        },
+        {
+          "text": "doesn't",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.08
+        },
+        {
+          "text": "mean",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.38
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.72
+        },
+        {
+          "text": "glory.",
+          "type": "word",
+          "start": 3.78,
+          "end": 4.5
+        },
+        {
+          "text": "For",
+          "type": "word",
+          "start": 4.7,
+          "end": 4.82
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 4.88,
+          "end": 5.02
+        },
+        {
+          "text": "were",
+          "type": "word",
+          "start": 5.08,
+          "end": 5.16
+        },
+        {
+          "text": "just",
+          "type": "word",
+          "start": 5.2,
+          "end": 5.34
+        },
+        {
+          "text": "singing",
+          "type": "word",
+          "start": 5.38,
+          "end": 5.68
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 5.72,
+          "end": 5.86
+        },
+        {
+          "text": "song.",
+          "type": "word",
+          "start": 5.94,
+          "end": 6.16
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 7.0,
+          "end": 7.28
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 7.38,
+          "end": 7.44
+        },
+        {
+          "text": "got",
+          "type": "word",
+          "start": 7.52,
+          "end": 7.64
+        },
+        {
+          "text": "nothing",
+          "type": "word",
+          "start": 7.7,
+          "end": 8.06
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 8.1,
+          "end": 8.16
+        },
+        {
+          "text": "say.",
+          "type": "word",
+          "start": 8.22,
+          "end": 8.26
+        },
+        {
+          "text": "Words",
+          "type": "word",
+          "start": 8.92,
+          "end": 9.26
+        },
+        {
+          "text": "just",
+          "type": "word",
+          "start": 9.56,
+          "end": 9.82
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 9.86,
+          "end": 9.86
+        },
+        {
+          "text": "flow",
+          "type": "word",
+          "start": 9.86,
+          "end": 10.0
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 10.04,
+          "end": 10.12
+        },
+        {
+          "text": "all.",
+          "type": "word",
+          "start": 10.18,
+          "end": 10.4
+        },
+        {
+          "text": "And",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.68
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 10.76,
+          "end": 10.9
+        },
+        {
+          "text": "got",
+          "type": "word",
+          "start": 11.04,
+          "end": 11.16
+        },
+        {
+          "text": "nothing,",
+          "type": "word",
+          "start": 11.16,
+          "end": 11.42
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 11.54,
+          "end": 11.58
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 11.66,
+          "end": 11.88
+        },
+        {
+          "text": "nothing,",
+          "type": "word",
+          "start": 11.94,
+          "end": 12.2
+        },
+        {
+          "text": "glory,",
+          "type": "word",
+          "start": 12.3,
+          "end": 12.84
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 13.48,
+          "end": 13.9
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:33+00:00"
+    },
+    "HMAA0SI2": {
+      "filename": "hmAa0si2.wav",
+      "source_audio": "ref/Hermit/hmAa0si2.wav",
+      "duration_s": 7.329,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing]",
+      "annotated_text": "[event: singing]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 1.34,
+          "end": 7.28
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 1.34,
+          "end": 7.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:33+00:00"
+    },
+    "HMAA0SI3": {
+      "filename": "hmAa0si3.wav",
+      "source_audio": "ref/Hermit/hmAa0si3.wav",
+      "duration_s": 11.68,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] And the ancestors in the heavens.",
+      "annotated_text": "[event: singing] And [pause 1.44s] the [pause 0.72s] ancestors in the heavens.",
+      "word_count": 6,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.0,
+          "end": 0.14
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "And",
+          "before_word": "the",
+          "start": 0.48,
+          "end": 1.92,
+          "duration_s": 1.44,
+          "severity": "long"
+        },
+        {
+          "after_word": "the",
+          "before_word": "ancestors",
+          "start": 1.96,
+          "end": 2.68,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "text": "And",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.48
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.92,
+          "end": 1.96
+        },
+        {
+          "text": "ancestors",
+          "type": "word",
+          "start": 2.68,
+          "end": 8.08
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 8.119,
+          "end": 8.32
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.34,
+          "end": 8.44
+        },
+        {
+          "text": "heavens.",
+          "type": "word",
+          "start": 8.5,
+          "end": 8.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:34+00:00"
+    },
+    "HMT12100": {
+      "filename": "HMT12100.WAV",
+      "source_audio": "ref/Hermit/HMT12100.WAV",
+      "duration_s": 7.887,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I know a way into the opera house. Must be as quiet as a wee little mouse.",
+      "annotated_text": "I know a way into the opera house. Must be as quiet as a wee little mouse.",
+      "word_count": 17,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.32
+        },
+        {
+          "text": "know",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.72
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.86
+        },
+        {
+          "text": "way",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.32
+        },
+        {
+          "text": "into",
+          "type": "word",
+          "start": 1.42,
+          "end": 2.08
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.38
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 2.58,
+          "end": 2.92
+        },
+        {
+          "text": "house.",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.3
+        },
+        {
+          "text": "Must",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.04
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.24
+        },
+        {
+          "text": "quiet",
+          "type": "word",
+          "start": 4.32,
+          "end": 5.02
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 5.14,
+          "end": 5.58
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 5.7,
+          "end": 5.96
+        },
+        {
+          "text": "wee",
+          "type": "word",
+          "start": 6.08,
+          "end": 6.44
+        },
+        {
+          "text": "little",
+          "type": "word",
+          "start": 6.52,
+          "end": 6.86
+        },
+        {
+          "text": "mouse.",
+          "type": "word",
+          "start": 6.96,
+          "end": 7.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:35+00:00"
+    },
+    "HMT12101": {
+      "filename": "HMT12101.WAV",
+      "source_audio": "ref/Hermit/HMT12101.WAV",
+      "duration_s": 8.164,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, Lady Balerius, cruel and carnivorous, do you think you have beaten me?",
+      "annotated_text": "Oh, Lady Balerius, cruel and carnivorous, do you think you have beaten me?",
+      "word_count": 13,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "Lady",
+          "type": "word",
+          "start": 0.42,
+          "end": 1.0
+        },
+        {
+          "text": "Balerius,",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.94
+        },
+        {
+          "text": "cruel",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.64
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.8
+        },
+        {
+          "text": "carnivorous,",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.72
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 3.9,
+          "end": 4.24
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.56
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 4.76,
+          "end": 5.08
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 5.16,
+          "end": 5.34
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 5.4,
+          "end": 5.6
+        },
+        {
+          "text": "beaten",
+          "type": "word",
+          "start": 5.66,
+          "end": 6.5
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 6.58,
+          "end": 6.84
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:36+00:00"
+    },
+    "HMT12102": {
+      "filename": "HMT12102.WAV",
+      "source_audio": "ref/Hermit/HMT12102.WAV",
+      "duration_s": 11.023,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Take a left at the sewer, though the right might look nearer. Take a left at the sewer and you're in. Yes, you're in.",
+      "annotated_text": "Take a left at the sewer, though the right might look nearer. Take a left at the sewer and you're in. [pause 0.52s] Yes, you're in.",
+      "word_count": 24,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "in.",
+          "before_word": "Yes,",
+          "start": 6.34,
+          "end": 6.86,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Take",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.34
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.44
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.04
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.22
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.4
+        },
+        {
+          "text": "sewer,",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.88
+        },
+        {
+          "text": "though",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.3
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 2.42,
+          "end": 2.68
+        },
+        {
+          "text": "might",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.0
+        },
+        {
+          "text": "look",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.22
+        },
+        {
+          "text": "nearer.",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "text": "Take",
+          "type": "word",
+          "start": 3.7,
+          "end": 3.86
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 3.92,
+          "end": 3.96
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.54
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 4.6,
+          "end": 4.74
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.78,
+          "end": 4.88
+        },
+        {
+          "text": "sewer",
+          "type": "word",
+          "start": 5.02,
+          "end": 5.48
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 5.52,
+          "end": 5.66
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 5.72,
+          "end": 5.98
+        },
+        {
+          "text": "in.",
+          "type": "word",
+          "start": 6.1,
+          "end": 6.34
+        },
+        {
+          "text": "Yes,",
+          "type": "word",
+          "start": 6.86,
+          "end": 7.44
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 7.64,
+          "end": 8.68
+        },
+        {
+          "text": "in.",
+          "type": "word",
+          "start": 8.96,
+          "end": 10.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:37+00:00"
+    },
+    "HMT12103": {
+      "filename": "HMT12103.WAV",
+      "source_audio": "ref/Hermit/HMT12103.WAV",
+      "duration_s": 4.474,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "La-la-la-la-loo. Ha-ha-ha-ha-hoo.",
+      "annotated_text": "La-la-la-la-loo. [pause 0.62s] Ha-ha-ha-ha-hoo.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "La-la-la-la-loo.",
+          "before_word": "Ha-ha-ha-ha-hoo.",
+          "start": 1.6,
+          "end": 2.22,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "La-la-la-la-loo.",
+          "type": "word",
+          "start": 0.48,
+          "end": 1.6
+        },
+        {
+          "text": "Ha-ha-ha-ha-hoo.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.88
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:38+00:00"
+    },
+    "HMT12104": {
+      "filename": "HMT12104.WAV",
+      "source_audio": "ref/Hermit/HMT12104.WAV",
+      "duration_s": 15.082,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, cruelest lady, you can take the treasure from the old keeper's shrine. But evil, evil lady, why, oh why, did you take everything that was mine?",
+      "annotated_text": "Oh, cruelest lady, [pause 0.68s] you can take the treasure from the old keeper's shrine. But evil, evil lady, [pause 0.48s] why, oh why, did you take everything that was mine?",
+      "word_count": 27,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "lady,",
+          "before_word": "you",
+          "start": 2.72,
+          "end": 3.4,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lady,",
+          "before_word": "why,",
+          "start": 9.18,
+          "end": 9.66,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.82
+        },
+        {
+          "text": "cruelest",
+          "type": "word",
+          "start": 1.04,
+          "end": 2.08
+        },
+        {
+          "text": "lady,",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.72
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.48
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 3.52,
+          "end": 3.66
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "start": 3.74,
+          "end": 3.92
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.96,
+          "end": 4.059
+        },
+        {
+          "text": "treasure",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.46
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.72,
+          "end": 4.84
+        },
+        {
+          "text": "old",
+          "type": "word",
+          "start": 4.94,
+          "end": 5.2
+        },
+        {
+          "text": "keeper's",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.72
+        },
+        {
+          "text": "shrine.",
+          "type": "word",
+          "start": 5.78,
+          "end": 6.56
+        },
+        {
+          "text": "But",
+          "type": "word",
+          "start": 6.64,
+          "end": 6.92
+        },
+        {
+          "text": "evil,",
+          "type": "word",
+          "start": 7.08,
+          "end": 7.82
+        },
+        {
+          "text": "evil",
+          "type": "word",
+          "start": 8.0,
+          "end": 8.46
+        },
+        {
+          "text": "lady,",
+          "type": "word",
+          "start": 8.74,
+          "end": 9.18
+        },
+        {
+          "text": "why,",
+          "type": "word",
+          "start": 9.66,
+          "end": 9.9
+        },
+        {
+          "text": "oh",
+          "type": "word",
+          "start": 10.0,
+          "end": 10.16
+        },
+        {
+          "text": "why,",
+          "type": "word",
+          "start": 10.24,
+          "end": 10.58
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 10.66,
+          "end": 10.76
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 10.82,
+          "end": 10.94
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "start": 11.0,
+          "end": 11.26
+        },
+        {
+          "text": "everything",
+          "type": "word",
+          "start": 11.34,
+          "end": 12.1
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 12.18,
+          "end": 12.4
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 12.5,
+          "end": 12.74
+        },
+        {
+          "text": "mine?",
+          "type": "word",
+          "start": 13.0,
+          "end": 14.62
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:39+00:00"
+    },
+    "HMT12201": {
+      "filename": "HMT12201.WAV",
+      "source_audio": "ref/Hermit/HMT12201.WAV",
+      "duration_s": 23.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I spy you, little fish. Oh no, it's a big fish, rather. Are you here to sing too? We'll reenact the memorable scene between Raoul and Valerius at the bridge. I'll begin. The city at night. Raoul, the handsome young opera house owner, sings to the lady Valerius. \"I, Raoul, do accuse you of using treachery to obtain your wealth.\"",
+      "annotated_text": "I spy you, little fish. [pause 0.74s] Oh no, it's a big fish, rather. [pause 0.42s] Are you here to sing too? We'll reenact the memorable scene between Raoul and Valerius at the bridge. I'll begin. The city at night. Raoul, [pause 0.46s] the handsome young opera house owner, sings to the lady Valerius. \"I, Raoul, do accuse you of using treachery to obtain your wealth.\"",
+      "word_count": 60,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "fish.",
+          "before_word": "Oh",
+          "start": 2.12,
+          "end": 2.86,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "rather.",
+          "before_word": "Are",
+          "start": 4.82,
+          "end": 5.24,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Raoul,",
+          "before_word": "the",
+          "start": 13.24,
+          "end": 13.7,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "spy",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.22
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.38
+        },
+        {
+          "text": "little",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.72
+        },
+        {
+          "text": "fish.",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.12
+        },
+        {
+          "text": "Oh",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.0
+        },
+        {
+          "text": "no,",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.3
+        },
+        {
+          "text": "it's",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.54
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.64
+        },
+        {
+          "text": "big",
+          "type": "word",
+          "start": 3.7,
+          "end": 3.92
+        },
+        {
+          "text": "fish,",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.2
+        },
+        {
+          "text": "rather.",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.82
+        },
+        {
+          "text": "Are",
+          "type": "word",
+          "start": 5.24,
+          "end": 5.36
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 5.4,
+          "end": 5.5
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 5.54,
+          "end": 5.74
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.78,
+          "end": 5.88
+        },
+        {
+          "text": "sing",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.16
+        },
+        {
+          "text": "too?",
+          "type": "word",
+          "start": 6.22,
+          "end": 6.46
+        },
+        {
+          "text": "We'll",
+          "type": "word",
+          "start": 6.74,
+          "end": 6.94
+        },
+        {
+          "text": "reenact",
+          "type": "word",
+          "start": 7.02,
+          "end": 7.42
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.46,
+          "end": 7.58
+        },
+        {
+          "text": "memorable",
+          "type": "word",
+          "start": 7.64,
+          "end": 8.06
+        },
+        {
+          "text": "scene",
+          "type": "word",
+          "start": 8.14,
+          "end": 8.34
+        },
+        {
+          "text": "between",
+          "type": "word",
+          "start": 8.38,
+          "end": 8.72
+        },
+        {
+          "text": "Raoul",
+          "type": "word",
+          "start": 8.76,
+          "end": 9.18
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 9.22,
+          "end": 9.34
+        },
+        {
+          "text": "Valerius",
+          "type": "word",
+          "start": 9.4,
+          "end": 9.92
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 9.98,
+          "end": 10.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 10.08,
+          "end": 10.16
+        },
+        {
+          "text": "bridge.",
+          "type": "word",
+          "start": 10.2,
+          "end": 10.52
+        },
+        {
+          "text": "I'll",
+          "type": "word",
+          "start": 10.86,
+          "end": 11.02
+        },
+        {
+          "text": "begin.",
+          "type": "word",
+          "start": 11.06,
+          "end": 11.4
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 11.6,
+          "end": 11.68
+        },
+        {
+          "text": "city",
+          "type": "word",
+          "start": 11.72,
+          "end": 11.9
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 11.96,
+          "end": 12.08
+        },
+        {
+          "text": "night.",
+          "type": "word",
+          "start": 12.14,
+          "end": 12.36
+        },
+        {
+          "text": "Raoul,",
+          "type": "word",
+          "start": 12.72,
+          "end": 13.24
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.7,
+          "end": 13.82
+        },
+        {
+          "text": "handsome",
+          "type": "word",
+          "start": 13.9,
+          "end": 14.42
+        },
+        {
+          "text": "young",
+          "type": "word",
+          "start": 14.72,
+          "end": 15.22
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 15.32,
+          "end": 15.58
+        },
+        {
+          "text": "house",
+          "type": "word",
+          "start": 15.64,
+          "end": 15.88
+        },
+        {
+          "text": "owner,",
+          "type": "word",
+          "start": 15.96,
+          "end": 16.16
+        },
+        {
+          "text": "sings",
+          "type": "word",
+          "start": 16.5,
+          "end": 16.86
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 16.92,
+          "end": 17.0
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 17.04,
+          "end": 17.1
+        },
+        {
+          "text": "lady",
+          "type": "word",
+          "start": 17.16,
+          "end": 17.38
+        },
+        {
+          "text": "Valerius.",
+          "type": "word",
+          "start": 17.44,
+          "end": 17.96
+        },
+        {
+          "text": "\"I,",
+          "type": "word",
+          "start": 18.08,
+          "end": 18.42
+        },
+        {
+          "text": "Raoul,",
+          "type": "word",
+          "start": 18.6,
+          "end": 19.1
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 19.16,
+          "end": 19.26
+        },
+        {
+          "text": "accuse",
+          "type": "word",
+          "start": 19.34,
+          "end": 19.7
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 19.72,
+          "end": 19.8
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 19.86,
+          "end": 19.94
+        },
+        {
+          "text": "using",
+          "type": "word",
+          "start": 20.02,
+          "end": 20.26
+        },
+        {
+          "text": "treachery",
+          "type": "word",
+          "start": 20.32,
+          "end": 21.14
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 21.2,
+          "end": 21.3
+        },
+        {
+          "text": "obtain",
+          "type": "word",
+          "start": 21.36,
+          "end": 21.9
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 21.98,
+          "end": 22.22
+        },
+        {
+          "text": "wealth.\"",
+          "type": "word",
+          "start": 22.38,
+          "end": 22.76
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:41+00:00"
+    },
+    "HMT12202": {
+      "filename": "HMT12202.WAV",
+      "source_audio": "ref/Hermit/HMT12202.WAV",
+      "duration_s": 24.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Then Lady Valerius sings. I, Lady Valerius, have obtained the opera house. Yes, right from under your nose. You must kiss the ground underneath my toes. Now, I live here under the opera, but I go back, stealing food and such as I need. She can't kick me out, not Raoul. [laughs] Then they come down looking for spiders, but they found the treasure from the shrine instead.",
+      "annotated_text": "Then Lady Valerius sings. [pause 0.82s] I, Lady Valerius, have obtained the opera house. Yes, [pause 0.60s] right from under your nose. You must kiss the ground underneath my toes. Now, I live here under the opera, but I go back, stealing food and such as I need. She can't kick me out, not Raoul. [laughs] Then they come down [pause 0.44s] looking for spiders, but they found the treasure from the shrine instead.",
+      "word_count": 67,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 18.46,
+          "end": 18.98
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "sings.",
+          "before_word": "I,",
+          "start": 1.8,
+          "end": 2.62,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "Yes,",
+          "before_word": "right",
+          "start": 5.98,
+          "end": 6.58,
+          "duration_s": 0.6,
+          "severity": "medium"
+        },
+        {
+          "after_word": "down",
+          "before_word": "looking",
+          "start": 19.84,
+          "end": 20.28,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Then",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.5
+        },
+        {
+          "text": "Lady",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.82
+        },
+        {
+          "text": "Valerius",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.52
+        },
+        {
+          "text": "sings.",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.8
+        },
+        {
+          "text": "I,",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.72
+        },
+        {
+          "text": "Lady",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.18
+        },
+        {
+          "text": "Valerius,",
+          "type": "word",
+          "start": 3.24,
+          "end": 3.92
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 3.98,
+          "end": 4.1
+        },
+        {
+          "text": "obtained",
+          "type": "word",
+          "start": 4.14,
+          "end": 4.64
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 4.66,
+          "end": 4.74
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 4.84,
+          "end": 5.1
+        },
+        {
+          "text": "house.",
+          "type": "word",
+          "start": 5.16,
+          "end": 5.46
+        },
+        {
+          "text": "Yes,",
+          "type": "word",
+          "start": 5.62,
+          "end": 5.98
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 6.58,
+          "end": 6.78
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 6.86,
+          "end": 7.04
+        },
+        {
+          "text": "under",
+          "type": "word",
+          "start": 7.1,
+          "end": 7.3
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 7.38,
+          "end": 7.52
+        },
+        {
+          "text": "nose.",
+          "type": "word",
+          "start": 7.62,
+          "end": 7.98
+        },
+        {
+          "text": "You",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.119
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 8.16,
+          "end": 8.34
+        },
+        {
+          "text": "kiss",
+          "type": "word",
+          "start": 8.4,
+          "end": 8.58
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.64,
+          "end": 8.74
+        },
+        {
+          "text": "ground",
+          "type": "word",
+          "start": 8.8,
+          "end": 9.26
+        },
+        {
+          "text": "underneath",
+          "type": "word",
+          "start": 9.6,
+          "end": 10.2
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 10.56,
+          "end": 10.96
+        },
+        {
+          "text": "toes.",
+          "type": "word",
+          "start": 11.18,
+          "end": 11.82
+        },
+        {
+          "text": "Now,",
+          "type": "word",
+          "start": 12.0,
+          "end": 12.12
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 12.2,
+          "end": 12.26
+        },
+        {
+          "text": "live",
+          "type": "word",
+          "start": 12.3,
+          "end": 12.44
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 12.48,
+          "end": 12.7
+        },
+        {
+          "text": "under",
+          "type": "word",
+          "start": 12.92,
+          "end": 13.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.14,
+          "end": 13.2
+        },
+        {
+          "text": "opera,",
+          "type": "word",
+          "start": 13.28,
+          "end": 13.5
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 13.68,
+          "end": 13.78
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 13.88,
+          "end": 13.92
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 13.96,
+          "end": 14.06
+        },
+        {
+          "text": "back,",
+          "type": "word",
+          "start": 14.12,
+          "end": 14.34
+        },
+        {
+          "text": "stealing",
+          "type": "word",
+          "start": 14.7,
+          "end": 15.04
+        },
+        {
+          "text": "food",
+          "type": "word",
+          "start": 15.12,
+          "end": 15.36
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 15.42,
+          "end": 15.68
+        },
+        {
+          "text": "such",
+          "type": "word",
+          "start": 15.78,
+          "end": 15.96
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 16.04,
+          "end": 16.16
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 16.28,
+          "end": 16.34
+        },
+        {
+          "text": "need.",
+          "type": "word",
+          "start": 16.4,
+          "end": 16.62
+        },
+        {
+          "text": "She",
+          "type": "word",
+          "start": 16.78,
+          "end": 16.88
+        },
+        {
+          "text": "can't",
+          "type": "word",
+          "start": 16.94,
+          "end": 17.14
+        },
+        {
+          "text": "kick",
+          "type": "word",
+          "start": 17.18,
+          "end": 17.36
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 17.4,
+          "end": 17.48
+        },
+        {
+          "text": "out,",
+          "type": "word",
+          "start": 17.56,
+          "end": 17.68
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 17.76,
+          "end": 17.9
+        },
+        {
+          "text": "Raoul.",
+          "type": "word",
+          "start": 17.96,
+          "end": 18.44
+        },
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 18.46,
+          "end": 18.98
+        },
+        {
+          "text": "Then",
+          "type": "word",
+          "start": 19.02,
+          "end": 19.16
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 19.18,
+          "end": 19.28
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 19.32,
+          "end": 19.5
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 19.56,
+          "end": 19.84
+        },
+        {
+          "text": "looking",
+          "type": "word",
+          "start": 20.28,
+          "end": 20.52
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 20.54,
+          "end": 20.66
+        },
+        {
+          "text": "spiders,",
+          "type": "word",
+          "start": 20.74,
+          "end": 21.14
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 21.5,
+          "end": 21.6
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 21.64,
+          "end": 21.8
+        },
+        {
+          "text": "found",
+          "type": "word",
+          "start": 21.86,
+          "end": 22.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 22.14,
+          "end": 22.24
+        },
+        {
+          "text": "treasure",
+          "type": "word",
+          "start": 22.3,
+          "end": 22.76
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 22.82,
+          "end": 22.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 23.02,
+          "end": 23.12
+        },
+        {
+          "text": "shrine",
+          "type": "word",
+          "start": 23.18,
+          "end": 23.66
+        },
+        {
+          "text": "instead.",
+          "type": "word",
+          "start": 23.72,
+          "end": 24.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:42+00:00"
+    },
+    "HMT12203": {
+      "filename": "HMT12203.WAV",
+      "source_audio": "ref/Hermit/HMT12203.WAV",
+      "duration_s": 16.189,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Now she has that too. I've seen her with it. It has powers. You, you could steal it from her. Yes. That would make her sad. Let's see. What would she sing?",
+      "annotated_text": "Now she has that too. [pause 0.82s] I've seen her with it. [pause 0.52s] It has powers. You, [pause 1.00s] you could steal it from her. Yes. [pause 1.02s] That would make her sad. [pause 0.76s] Let's see. [pause 0.90s] What would she sing?",
+      "word_count": 32,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "too.",
+          "before_word": "I've",
+          "start": 2.02,
+          "end": 2.84,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "It",
+          "start": 3.84,
+          "end": 4.36,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "You,",
+          "before_word": "you",
+          "start": 6.02,
+          "end": 7.02,
+          "duration_s": 1.0,
+          "severity": "long"
+        },
+        {
+          "after_word": "Yes.",
+          "before_word": "That",
+          "start": 9.08,
+          "end": 10.1,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "sad.",
+          "before_word": "Let's",
+          "start": 11.84,
+          "end": 12.6,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "see.",
+          "before_word": "What",
+          "start": 13.26,
+          "end": 14.16,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Now",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.7
+        },
+        {
+          "text": "she",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.92
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.18
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.6
+        },
+        {
+          "text": "too.",
+          "type": "word",
+          "start": 1.7,
+          "end": 2.02
+        },
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.0
+        },
+        {
+          "text": "seen",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.28
+        },
+        {
+          "text": "her",
+          "type": "word",
+          "start": 3.32,
+          "end": 3.42
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.62
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 3.66,
+          "end": 3.84
+        },
+        {
+          "text": "It",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.46
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 4.54,
+          "end": 5.02
+        },
+        {
+          "text": "powers.",
+          "type": "word",
+          "start": 5.12,
+          "end": 5.62
+        },
+        {
+          "text": "You,",
+          "type": "word",
+          "start": 5.86,
+          "end": 6.02
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 7.02,
+          "end": 7.14
+        },
+        {
+          "text": "could",
+          "type": "word",
+          "start": 7.2,
+          "end": 7.42
+        },
+        {
+          "text": "steal",
+          "type": "word",
+          "start": 7.52,
+          "end": 7.8
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 7.84,
+          "end": 7.96
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.24
+        },
+        {
+          "text": "her.",
+          "type": "word",
+          "start": 8.32,
+          "end": 8.6
+        },
+        {
+          "text": "Yes.",
+          "type": "word",
+          "start": 8.8,
+          "end": 9.08
+        },
+        {
+          "text": "That",
+          "type": "word",
+          "start": 10.1,
+          "end": 10.3
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 10.34,
+          "end": 10.52
+        },
+        {
+          "text": "make",
+          "type": "word",
+          "start": 10.58,
+          "end": 10.78
+        },
+        {
+          "text": "her",
+          "type": "word",
+          "start": 10.82,
+          "end": 11.02
+        },
+        {
+          "text": "sad.",
+          "type": "word",
+          "start": 11.26,
+          "end": 11.84
+        },
+        {
+          "text": "Let's",
+          "type": "word",
+          "start": 12.6,
+          "end": 12.86
+        },
+        {
+          "text": "see.",
+          "type": "word",
+          "start": 12.96,
+          "end": 13.26
+        },
+        {
+          "text": "What",
+          "type": "word",
+          "start": 14.16,
+          "end": 14.34
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 14.4,
+          "end": 14.58
+        },
+        {
+          "text": "she",
+          "type": "word",
+          "start": 14.66,
+          "end": 14.86
+        },
+        {
+          "text": "sing?",
+          "type": "word",
+          "start": 15.02,
+          "end": 15.36
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:44+00:00"
+    },
+    "HMT12204": {
+      "filename": "HMT12204.WAV",
+      "source_audio": "ref/Hermit/HMT12204.WAV",
+      "duration_s": 20.663,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah, I know. Lady Valerius weeping in her chamber, uh, sings, \"I, Lady Valerius, am so, so sad. Where has the treasure gone that once made me glad?\"",
+      "annotated_text": "Ah, I know. [pause 1.02s] Lady Valerius weeping in her chamber, [pause 0.82s] uh, sings, \"I, [pause 0.44s] Lady Valerius, am so, [pause 0.62s] so [pause 0.66s] sad. [pause 0.48s] Where has the treasure gone that once made me glad?\"",
+      "word_count": 28,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "know.",
+          "before_word": "Lady",
+          "start": 2.32,
+          "end": 3.34,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "chamber,",
+          "before_word": "uh,",
+          "start": 5.38,
+          "end": 6.2,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "\"I,",
+          "before_word": "Lady",
+          "start": 8.52,
+          "end": 8.96,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "so,",
+          "before_word": "so",
+          "start": 11.64,
+          "end": 12.26,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "so",
+          "before_word": "sad.",
+          "start": 12.6,
+          "end": 13.26,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "sad.",
+          "before_word": "Where",
+          "start": 13.98,
+          "end": 14.46,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.74
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.02
+        },
+        {
+          "text": "know.",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.32
+        },
+        {
+          "text": "Lady",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.58
+        },
+        {
+          "text": "Valerius",
+          "type": "word",
+          "start": 3.62,
+          "end": 4.08
+        },
+        {
+          "text": "weeping",
+          "type": "word",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 4.68,
+          "end": 4.74
+        },
+        {
+          "text": "her",
+          "type": "word",
+          "start": 4.78,
+          "end": 4.9
+        },
+        {
+          "text": "chamber,",
+          "type": "word",
+          "start": 4.98,
+          "end": 5.38
+        },
+        {
+          "text": "uh,",
+          "type": "word",
+          "start": 6.2,
+          "end": 6.32
+        },
+        {
+          "text": "sings,",
+          "type": "word",
+          "start": 6.68,
+          "end": 7.04
+        },
+        {
+          "text": "\"I,",
+          "type": "word",
+          "start": 7.08,
+          "end": 8.52
+        },
+        {
+          "text": "Lady",
+          "type": "word",
+          "start": 8.96,
+          "end": 9.5
+        },
+        {
+          "text": "Valerius,",
+          "type": "word",
+          "start": 9.56,
+          "end": 10.56
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 10.72,
+          "end": 11.14
+        },
+        {
+          "text": "so,",
+          "type": "word",
+          "start": 11.34,
+          "end": 11.64
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 12.26,
+          "end": 12.6
+        },
+        {
+          "text": "sad.",
+          "type": "word",
+          "start": 13.26,
+          "end": 13.98
+        },
+        {
+          "text": "Where",
+          "type": "word",
+          "start": 14.46,
+          "end": 14.82
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 14.9,
+          "end": 15.3
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 15.36,
+          "end": 15.5
+        },
+        {
+          "text": "treasure",
+          "type": "word",
+          "start": 15.58,
+          "end": 16.14
+        },
+        {
+          "text": "gone",
+          "type": "word",
+          "start": 16.219,
+          "end": 16.68
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 17.06,
+          "end": 17.24
+        },
+        {
+          "text": "once",
+          "type": "word",
+          "start": 17.46,
+          "end": 17.86
+        },
+        {
+          "text": "made",
+          "type": "word",
+          "start": 17.96,
+          "end": 18.4
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 18.48,
+          "end": 18.76
+        },
+        {
+          "text": "glad?\"",
+          "type": "word",
+          "start": 18.86,
+          "end": 19.9
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:45+00:00"
+    },
+    "HMT12205": {
+      "filename": "HMT12205.WAV",
+      "source_audio": "ref/Hermit/HMT12205.WAV",
+      "duration_s": 34.407,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You need a map? Raoul has a map. You need a key? You can get that too from me. Remember, left at the sewer, though the right might look newer. That's the secret of the way in. Now go, go, go. Up, up the rope you go. Why do you move so slow? Let us reenact the memorable scene again between Raoul and Valerius at the bridge. I'll begin. [humming]",
+      "annotated_text": "You need a map? [pause 1.02s] Raoul has a map. [pause 0.70s] You need a key? [pause 1.18s] You can get that too from me. [pause 1.14s] Remember, [pause 1.00s] left at the sewer, [pause 0.64s] though the right might look newer. That's the secret of the way in. Now go, go, go. [pause 0.50s] Up, up the rope you go. Why do you move so slow? [pause 2.76s] Let us reenact the memorable scene again between Raoul and Valerius at the bridge. [pause 0.40s] I'll begin. [event: humming]",
+      "word_count": 69,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 28.82,
+          "end": 34.36
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "map?",
+          "before_word": "Raoul",
+          "start": 1.06,
+          "end": 2.08,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "map.",
+          "before_word": "You",
+          "start": 3.06,
+          "end": 3.76,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "key?",
+          "before_word": "You",
+          "start": 4.46,
+          "end": 5.64,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "Remember,",
+          "start": 7.5,
+          "end": 8.64,
+          "duration_s": 1.14,
+          "severity": "long"
+        },
+        {
+          "after_word": "Remember,",
+          "before_word": "left",
+          "start": 9.18,
+          "end": 10.18,
+          "duration_s": 1.0,
+          "severity": "long"
+        },
+        {
+          "after_word": "sewer,",
+          "before_word": "though",
+          "start": 11.18,
+          "end": 11.82,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "go.",
+          "before_word": "Up,",
+          "start": 17.42,
+          "end": 17.92,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "slow?",
+          "before_word": "Let",
+          "start": 20.92,
+          "end": 23.68,
+          "duration_s": 2.76,
+          "severity": "long"
+        },
+        {
+          "after_word": "bridge.",
+          "before_word": "I'll",
+          "start": 27.6,
+          "end": 28.0,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.36
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.54
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.62
+        },
+        {
+          "text": "map?",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.06
+        },
+        {
+          "text": "Raoul",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.46
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.64
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.74
+        },
+        {
+          "text": "map.",
+          "type": "word",
+          "start": 2.8,
+          "end": 3.06
+        },
+        {
+          "text": "You",
+          "type": "word",
+          "start": 3.76,
+          "end": 3.84
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 3.88,
+          "end": 3.98
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 4.04,
+          "end": 4.08
+        },
+        {
+          "text": "key?",
+          "type": "word",
+          "start": 4.16,
+          "end": 4.46
+        },
+        {
+          "text": "You",
+          "type": "word",
+          "start": 5.64,
+          "end": 5.72
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 5.76,
+          "end": 5.9
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 5.94,
+          "end": 6.12
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 6.16,
+          "end": 6.38
+        },
+        {
+          "text": "too",
+          "type": "word",
+          "start": 6.48,
+          "end": 6.76
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 6.84,
+          "end": 7.06
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 7.16,
+          "end": 7.5
+        },
+        {
+          "text": "Remember,",
+          "type": "word",
+          "start": 8.64,
+          "end": 9.18
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 10.18,
+          "end": 10.42
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 10.48,
+          "end": 10.56
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.7
+        },
+        {
+          "text": "sewer,",
+          "type": "word",
+          "start": 10.82,
+          "end": 11.18
+        },
+        {
+          "text": "though",
+          "type": "word",
+          "start": 11.82,
+          "end": 11.94
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 11.98,
+          "end": 12.08
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 12.16,
+          "end": 12.38
+        },
+        {
+          "text": "might",
+          "type": "word",
+          "start": 12.44,
+          "end": 12.6
+        },
+        {
+          "text": "look",
+          "type": "word",
+          "start": 12.62,
+          "end": 12.8
+        },
+        {
+          "text": "newer.",
+          "type": "word",
+          "start": 12.86,
+          "end": 13.12
+        },
+        {
+          "text": "That's",
+          "type": "word",
+          "start": 13.18,
+          "end": 13.38
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.42,
+          "end": 13.54
+        },
+        {
+          "text": "secret",
+          "type": "word",
+          "start": 13.64,
+          "end": 13.96
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 14.04,
+          "end": 14.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 14.18,
+          "end": 14.3
+        },
+        {
+          "text": "way",
+          "type": "word",
+          "start": 14.38,
+          "end": 14.9
+        },
+        {
+          "text": "in.",
+          "type": "word",
+          "start": 15.04,
+          "end": 15.34
+        },
+        {
+          "text": "Now",
+          "type": "word",
+          "start": 15.64,
+          "end": 15.82
+        },
+        {
+          "text": "go,",
+          "type": "word",
+          "start": 15.9,
+          "end": 16.16
+        },
+        {
+          "text": "go,",
+          "type": "word",
+          "start": 16.44,
+          "end": 16.72
+        },
+        {
+          "text": "go.",
+          "type": "word",
+          "start": 16.98,
+          "end": 17.42
+        },
+        {
+          "text": "Up,",
+          "type": "word",
+          "start": 17.92,
+          "end": 18.06
+        },
+        {
+          "text": "up",
+          "type": "word",
+          "start": 18.34,
+          "end": 18.48
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 18.54,
+          "end": 18.66
+        },
+        {
+          "text": "rope",
+          "type": "word",
+          "start": 18.72,
+          "end": 18.98
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 19.04,
+          "end": 19.14
+        },
+        {
+          "text": "go.",
+          "type": "word",
+          "start": 19.2,
+          "end": 19.48
+        },
+        {
+          "text": "Why",
+          "type": "word",
+          "start": 19.56,
+          "end": 19.72
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 19.76,
+          "end": 19.78
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 19.82,
+          "end": 19.92
+        },
+        {
+          "text": "move",
+          "type": "word",
+          "start": 19.98,
+          "end": 20.14
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 20.24,
+          "end": 20.38
+        },
+        {
+          "text": "slow?",
+          "type": "word",
+          "start": 20.52,
+          "end": 20.92
+        },
+        {
+          "text": "Let",
+          "type": "word",
+          "start": 23.68,
+          "end": 23.82
+        },
+        {
+          "text": "us",
+          "type": "word",
+          "start": 23.86,
+          "end": 24.0
+        },
+        {
+          "text": "reenact",
+          "type": "word",
+          "start": 24.06,
+          "end": 24.44
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 24.5,
+          "end": 24.56
+        },
+        {
+          "text": "memorable",
+          "type": "word",
+          "start": 24.62,
+          "end": 25.0
+        },
+        {
+          "text": "scene",
+          "type": "word",
+          "start": 25.1,
+          "end": 25.3
+        },
+        {
+          "text": "again",
+          "type": "word",
+          "start": 25.36,
+          "end": 25.66
+        },
+        {
+          "text": "between",
+          "type": "word",
+          "start": 25.7,
+          "end": 26.02
+        },
+        {
+          "text": "Raoul",
+          "type": "word",
+          "start": 26.08,
+          "end": 26.46
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 26.48,
+          "end": 26.58
+        },
+        {
+          "text": "Valerius",
+          "type": "word",
+          "start": 26.64,
+          "end": 27.16
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 27.2,
+          "end": 27.28
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 27.3,
+          "end": 27.36
+        },
+        {
+          "text": "bridge.",
+          "type": "word",
+          "start": 27.4,
+          "end": 27.6
+        },
+        {
+          "text": "I'll",
+          "type": "word",
+          "start": 28.0,
+          "end": 28.34
+        },
+        {
+          "text": "begin.",
+          "type": "word",
+          "start": 28.38,
+          "end": 28.8
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 28.82,
+          "end": 34.36
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:47+00:00"
+    },
+    "HMTA0CO1": {
+      "filename": "HMTA0CO1.WAV",
+      "source_audio": "ref/Hermit/HMTA0CO1.WAV",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.34,
+          "end": 1.34
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.34,
+          "end": 1.34
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:47+00:00"
+    },
+    "HMTA0CO2": {
+      "filename": "HMTA0CO2.WAV",
+      "source_audio": "ref/Hermit/HMTA0CO2.WAV",
+      "duration_s": 3.413,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 2.72,
+          "end": 2.92
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 2.72,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:48+00:00"
+    },
+    "HMTA0CO3": {
+      "filename": "HMTA0CO3.WAV",
+      "source_audio": "ref/Hermit/HMTA0CO3.WAV",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.08,
+          "end": 1.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.08,
+          "end": 1.96
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:49+00:00"
+    },
+    "HMTA0CO4": {
+      "filename": "HMTA0CO4.WAV",
+      "source_audio": "ref/Hermit/HMTA0CO4.WAV",
+      "duration_s": 2.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 1.64,
+          "end": 2.42
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 1.64,
+          "end": 2.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:49+00:00"
+    },
+    "HMTA0CO5": {
+      "filename": "HMTA0CO5.WAV",
+      "source_audio": "ref/Hermit/HMTA0CO5.WAV",
+      "duration_s": 2.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.04,
+          "end": 2.82
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 2.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:50+00:00"
+    },
+    "HMTA0HU1": {
+      "filename": "HMTA0HU1.WAV",
+      "source_audio": "ref/Hermit/HMTA0HU1.WAV",
+      "duration_s": 9.64,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming] Oh, yes, it is very good, isn't it? Yes. Ah, yes. [humming]",
+      "annotated_text": "[event: humming] Oh, yes, it is very good, isn't it? Yes. Ah, yes. [event: humming]",
+      "word_count": 11,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.12,
+          "end": 2.16
+        },
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 5.2,
+          "end": 9.56
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.12,
+          "end": 2.16
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.38
+        },
+        {
+          "text": "yes,",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.68
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.8
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.0
+        },
+        {
+          "text": "very",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.28
+        },
+        {
+          "text": "good,",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.46
+        },
+        {
+          "text": "isn't",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.68
+        },
+        {
+          "text": "it?",
+          "type": "word",
+          "start": 3.74,
+          "end": 3.84
+        },
+        {
+          "text": "Yes.",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.12
+        },
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.78
+        },
+        {
+          "text": "yes.",
+          "type": "word",
+          "start": 4.94,
+          "end": 5.18
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 5.2,
+          "end": 9.56
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:51+00:00"
+    },
+    "HMTA0HU2": {
+      "filename": "HMTA0HU2.WAV",
+      "source_audio": "ref/Hermit/HMTA0HU2.WAV",
+      "duration_s": 17.342,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming] Oh, yeah. [clears throat] My throat is a bit dry, uh, down here in the dams. [humming]",
+      "annotated_text": "[event: humming] Oh, yeah. [clears throat] My throat is a bit dry, uh, [pause 1.16s] down here in the dams. [pause 0.54s] [event: humming]",
+      "word_count": 14,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 4.94,
+          "end": 5.66
+        },
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 10.64,
+          "end": 17.28
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "uh,",
+          "before_word": "down",
+          "start": 7.86,
+          "end": 9.02,
+          "duration_s": 1.16,
+          "severity": "long"
+        },
+        {
+          "after_word": "dams.",
+          "before_word": "[humming]",
+          "start": 10.1,
+          "end": 10.64,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.12,
+          "end": 4.54
+        },
+        {
+          "text": "yeah.",
+          "type": "word",
+          "start": 4.76,
+          "end": 4.94
+        },
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 4.94,
+          "end": 5.66
+        },
+        {
+          "text": "My",
+          "type": "word",
+          "start": 5.72,
+          "end": 6.42
+        },
+        {
+          "text": "throat",
+          "type": "word",
+          "start": 6.48,
+          "end": 6.74
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 6.78,
+          "end": 6.88
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 6.9,
+          "end": 6.94
+        },
+        {
+          "text": "bit",
+          "type": "word",
+          "start": 7.0,
+          "end": 7.14
+        },
+        {
+          "text": "dry,",
+          "type": "word",
+          "start": 7.2,
+          "end": 7.5
+        },
+        {
+          "text": "uh,",
+          "type": "word",
+          "start": 7.72,
+          "end": 7.86
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 9.02,
+          "end": 9.3
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 9.34,
+          "end": 9.5
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 9.54,
+          "end": 9.6
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 9.64,
+          "end": 9.72
+        },
+        {
+          "text": "dams.",
+          "type": "word",
+          "start": 9.78,
+          "end": 10.1
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 10.64,
+          "end": 17.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:52+00:00"
+    },
+    "HMTA0HU3": {
+      "filename": "HMTA0HU3.WAV",
+      "source_audio": "ref/Hermit/HMTA0HU3.WAV",
+      "duration_s": 12.084,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughing] Oh, you won't hear Rodrigo hit those low notes for you. No, not him ever. [humming]",
+      "annotated_text": "[laughs] [pause 0.76s] Oh, you won't hear Rodrigo hit those low notes for you. No, not him ever. [event: humming]",
+      "word_count": 15,
+      "audio_events": [
+        {
+          "raw": "[laughing]",
+          "v3_tag": "[laughs]",
+          "start": 0.1,
+          "end": 2.32
+        },
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 7.1,
+          "end": 12.02
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "[laughs]",
+          "before_word": "Oh,",
+          "start": 2.32,
+          "end": 3.08,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughing]",
+          "type": "audio_event",
+          "start": 0.1,
+          "end": 2.32
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.2
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.36
+        },
+        {
+          "text": "won't",
+          "type": "word",
+          "start": 3.42,
+          "end": 3.58
+        },
+        {
+          "text": "hear",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.78
+        },
+        {
+          "text": "Rodrigo",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.3
+        },
+        {
+          "text": "hit",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.5
+        },
+        {
+          "text": "those",
+          "type": "word",
+          "start": 4.52,
+          "end": 4.7
+        },
+        {
+          "text": "low",
+          "type": "word",
+          "start": 4.8,
+          "end": 4.94
+        },
+        {
+          "text": "notes",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.28
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 5.34,
+          "end": 5.46
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 5.5,
+          "end": 5.6
+        },
+        {
+          "text": "No,",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.18
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 6.34,
+          "end": 6.48
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 6.54,
+          "end": 6.74
+        },
+        {
+          "text": "ever.",
+          "type": "word",
+          "start": 6.82,
+          "end": 7.04
+        },
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 7.1,
+          "end": 12.02
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:53+00:00"
+    },
+    "HMTA0SI1": {
+      "filename": "HMTA0SI1.WAV",
+      "source_audio": "ref/Hermit/HMTA0SI1.WAV",
+      "duration_s": 14.851,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I am telling a terrible story, but it doesn't diminish my glory, for they would have taken my daughters over the... I can't remember the rest of the words. It's been so long now, but I had such glory, such fame.",
+      "annotated_text": "I am telling a terrible story, but it doesn't diminish my glory, for they would have taken my daughters over the... [pause 0.54s] I can't remember the rest of the words. It's been so long now, but [pause 0.54s] I had such glory, such fame.",
+      "word_count": 41,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "the...",
+          "before_word": "I",
+          "start": 6.86,
+          "end": 7.4,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "but",
+          "before_word": "I",
+          "start": 11.0,
+          "end": 11.54,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.5
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.78
+        },
+        {
+          "text": "telling",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.12
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "text": "terrible",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.66
+        },
+        {
+          "text": "story,",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.54
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.7
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.8
+        },
+        {
+          "text": "doesn't",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.08
+        },
+        {
+          "text": "diminish",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.56
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.72
+        },
+        {
+          "text": "glory,",
+          "type": "word",
+          "start": 3.76,
+          "end": 4.6
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 4.7,
+          "end": 4.82
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 4.86,
+          "end": 5.04
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 5.08,
+          "end": 5.18
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 5.2,
+          "end": 5.3
+        },
+        {
+          "text": "taken",
+          "type": "word",
+          "start": 5.36,
+          "end": 5.66
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 5.72,
+          "end": 5.86
+        },
+        {
+          "text": "daughters",
+          "type": "word",
+          "start": 5.92,
+          "end": 6.34
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 6.44,
+          "end": 6.62
+        },
+        {
+          "text": "the...",
+          "type": "word",
+          "start": 6.66,
+          "end": 6.86
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 7.4,
+          "end": 7.44
+        },
+        {
+          "text": "can't",
+          "type": "word",
+          "start": 7.5,
+          "end": 7.68
+        },
+        {
+          "text": "remember",
+          "type": "word",
+          "start": 7.7,
+          "end": 8.039
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.08,
+          "end": 8.16
+        },
+        {
+          "text": "rest",
+          "type": "word",
+          "start": 8.32,
+          "end": 8.54
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 8.58,
+          "end": 8.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.72,
+          "end": 8.8
+        },
+        {
+          "text": "words.",
+          "type": "word",
+          "start": 8.9,
+          "end": 9.24
+        },
+        {
+          "text": "It's",
+          "type": "word",
+          "start": 9.28,
+          "end": 9.48
+        },
+        {
+          "text": "been",
+          "type": "word",
+          "start": 9.54,
+          "end": 9.74
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 9.84,
+          "end": 10.06
+        },
+        {
+          "text": "long",
+          "type": "word",
+          "start": 10.14,
+          "end": 10.54
+        },
+        {
+          "text": "now,",
+          "type": "word",
+          "start": 10.62,
+          "end": 10.82
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 10.88,
+          "end": 11.0
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 11.54,
+          "end": 11.6
+        },
+        {
+          "text": "had",
+          "type": "word",
+          "start": 11.66,
+          "end": 11.84
+        },
+        {
+          "text": "such",
+          "type": "word",
+          "start": 11.92,
+          "end": 12.14
+        },
+        {
+          "text": "glory,",
+          "type": "word",
+          "start": 12.3,
+          "end": 12.9
+        },
+        {
+          "text": "such",
+          "type": "word",
+          "start": 13.02,
+          "end": 13.18
+        },
+        {
+          "text": "fame.",
+          "type": "word",
+          "start": 13.42,
+          "end": 14.04
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:54+00:00"
+    },
+    "HMTA0SI2": {
+      "filename": "HMTA0SI2.WAV",
+      "source_audio": "ref/Hermit/HMTA0SI2.WAV",
+      "duration_s": 12.038,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "A British tar is a soaring... What? A soaring bird, a soaring fish. I, I can't remember. Hmm. Oh, dear.",
+      "annotated_text": "A British tar is a soaring... [pause 0.84s] What? A soaring bird, a soaring [pause 1.06s] fish. I, I can't remember. Hmm. Oh, dear.",
+      "word_count": 20,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "soaring...",
+          "before_word": "What?",
+          "start": 3.2,
+          "end": 4.04,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "soaring",
+          "before_word": "fish.",
+          "start": 7.7,
+          "end": 8.76,
+          "duration_s": 1.06,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "British",
+          "type": "word",
+          "start": 0.56,
+          "end": 1.2
+        },
+        {
+          "text": "tar",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.7
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.86
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.92,
+          "end": 1.98
+        },
+        {
+          "text": "soaring...",
+          "type": "word",
+          "start": 2.1,
+          "end": 3.2
+        },
+        {
+          "text": "What?",
+          "type": "word",
+          "start": 4.04,
+          "end": 4.32
+        },
+        {
+          "text": "A",
+          "type": "word",
+          "start": 4.56,
+          "end": 5.08
+        },
+        {
+          "text": "soaring",
+          "type": "word",
+          "start": 5.4,
+          "end": 5.98
+        },
+        {
+          "text": "bird,",
+          "type": "word",
+          "start": 6.32,
+          "end": 6.84
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.06
+        },
+        {
+          "text": "soaring",
+          "type": "word",
+          "start": 7.18,
+          "end": 7.7
+        },
+        {
+          "text": "fish.",
+          "type": "word",
+          "start": 8.76,
+          "end": 9.16
+        },
+        {
+          "text": "I,",
+          "type": "word",
+          "start": 9.54,
+          "end": 9.64
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 9.82,
+          "end": 9.92
+        },
+        {
+          "text": "can't",
+          "type": "word",
+          "start": 9.98,
+          "end": 10.18
+        },
+        {
+          "text": "remember.",
+          "type": "word",
+          "start": 10.22,
+          "end": 10.72
+        },
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 10.86,
+          "end": 11.08
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 11.42,
+          "end": 11.52
+        },
+        {
+          "text": "dear.",
+          "type": "word",
+          "start": 11.6,
+          "end": 11.8
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:55+00:00"
+    },
+    "HMTA0SI3": {
+      "filename": "HMTA0SI3.WAV",
+      "source_audio": "ref/Hermit/HMTA0SI3.WAV",
+      "duration_s": 9.686,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] Yes, that's good, isn't it? [laughing]",
+      "annotated_text": "[event: singing] Yes, that's good, isn't it? [laughs]",
+      "word_count": 5,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 6.9,
+          "end": 7.28
+        },
+        {
+          "raw": "[laughing]",
+          "v3_tag": "[laughs]",
+          "start": 8.48,
+          "end": 9.22
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 6.9,
+          "end": 7.28
+        },
+        {
+          "text": "Yes,",
+          "type": "word",
+          "start": 7.3,
+          "end": 7.54
+        },
+        {
+          "text": "that's",
+          "type": "word",
+          "start": 7.6,
+          "end": 7.82
+        },
+        {
+          "text": "good,",
+          "type": "word",
+          "start": 7.86,
+          "end": 8.06
+        },
+        {
+          "text": "isn't",
+          "type": "word",
+          "start": 8.119,
+          "end": 8.3
+        },
+        {
+          "text": "it?",
+          "type": "word",
+          "start": 8.34,
+          "end": 8.44
+        },
+        {
+          "text": "[laughs]",
+          "raw": "[laughing]",
+          "type": "audio_event",
+          "start": 8.48,
+          "end": 9.22
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:56+00:00"
+    },
+    "HMTA1__1": {
+      "filename": "hmta1__1.wav",
+      "source_audio": "ref/Hermit/hmta1__1.wav",
+      "duration_s": 0.784,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Huh?",
+      "annotated_text": "Huh?",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Huh?",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.26
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:57+00:00"
+    },
+    "HMTA1H_1": {
+      "filename": "hmta1h_1.wav",
+      "source_audio": "ref/Hermit/hmta1h_1.wav",
+      "duration_s": 2.444,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Noise. Noise.",
+      "annotated_text": "Noise. [pause 0.54s] Noise.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Noise.",
+          "before_word": "Noise.",
+          "start": 0.92,
+          "end": 1.46,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Noise.",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.92
+        },
+        {
+          "text": "Noise.",
+          "type": "word",
+          "start": 1.46,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:57+00:00"
+    },
+    "HMTA1V_1": {
+      "filename": "hmta1v_1.wav",
+      "source_audio": "ref/Hermit/hmta1v_1.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm. Do mine eyes deceive?",
+      "annotated_text": "Hmm. [pause 0.42s] Do mine eyes deceive?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Do",
+          "start": 0.5,
+          "end": 0.92,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.5
+        },
+        {
+          "text": "Do",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.04
+        },
+        {
+          "text": "mine",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.4
+        },
+        {
+          "text": "eyes",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.84
+        },
+        {
+          "text": "deceive?",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:58+00:00"
+    },
+    "HMTA2__1": {
+      "filename": "hmta2__1.wav",
+      "source_audio": "ref/Hermit/hmta2__1.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's there?",
+      "annotated_text": "Who's there?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.42
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:58+00:00"
+    },
+    "HMTA3__1": {
+      "filename": "hmta3__1.wav",
+      "source_audio": "ref/Hermit/hmta3__1.wav",
+      "duration_s": 3.413,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Don't hurt me, please.",
+      "annotated_text": "Don't [pause 0.90s] hurt me, [pause 0.70s] please.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Don't",
+          "before_word": "hurt",
+          "start": 0.3,
+          "end": 1.2,
+          "duration_s": 0.9,
+          "severity": "long"
+        },
+        {
+          "after_word": "me,",
+          "before_word": "please.",
+          "start": 1.64,
+          "end": 2.34,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Don't",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.3
+        },
+        {
+          "text": "hurt",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.44
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.64
+        },
+        {
+          "text": "please.",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.84
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:59+00:00"
+    },
+    "HMTBAK_1": {
+      "filename": "hmtbak_1.wav",
+      "source_audio": "ref/Hermit/hmtbak_1.wav",
+      "duration_s": 0.83,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:00+00:00"
+    },
+    "HMTDIE": {
+      "filename": "hmtdie.wav",
+      "source_audio": "ref/Hermit/hmtdie.wav",
+      "duration_s": 0.784,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm.",
+      "annotated_text": "Hmm.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.24
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:00+00:00"
+    },
+    "HMTHHI_1": {
+      "filename": "hmthhi_1.wav",
+      "source_audio": "ref/Hermit/hmthhi_1.wav",
+      "duration_s": 0.738,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[grunts]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[grunts]",
+          "v3_tag": "[groans]",
+          "start": 0.08,
+          "end": 0.24
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[grunts]",
+          "type": "audio_event",
+          "start": 0.08,
+          "end": 0.24
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:01+00:00"
+    },
+    "HMTHHI_2": {
+      "filename": "hmthhi_2.wav",
+      "source_audio": "ref/Hermit/hmthhi_2.wav",
+      "duration_s": 1.061,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm.",
+      "annotated_text": "Hmm.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.48
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:01+00:00"
+    },
+    "HMTHLO_1": {
+      "filename": "hmthlo_1.wav",
+      "source_audio": "ref/Hermit/hmthlo_1.wav",
+      "duration_s": 1.707,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 0.06,
+          "end": 1.24
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.24
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:02+00:00"
+    },
+    "HMTHLO_2": {
+      "filename": "hmthlo_2.wav",
+      "source_audio": "ref/Hermit/hmthlo_2.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.64
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:02+00:00"
+    },
+    "HMTHLO_3": {
+      "filename": "hmthlo_3.wav",
+      "source_audio": "ref/Hermit/hmthlo_3.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 0.92
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:03+00:00"
+    },
+    "HMTHLO_4": {
+      "filename": "hmthlo_4.wav",
+      "source_audio": "ref/Hermit/hmthlo_4.wav",
+      "duration_s": 1.799,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[trumpet sounds]",
+      "annotated_text": "[event: trumpet sounds]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[trumpet sounds]",
+          "v3_tag": "[event: trumpet sounds]",
+          "start": 0.0,
+          "end": 1.74
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: trumpet sounds]",
+          "raw": "[trumpet sounds]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 1.74
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:04+00:00"
+    }
+  }
+}

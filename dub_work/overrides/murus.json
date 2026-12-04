@@ -1,0 +1,1173 @@
+{
+  "voice": "murus",
+  "generated_at": "2026-12-04T12:51:20+00:00",
+  "stt_cache": "stt/murus.json",
+  "summary": {
+    "total_files": 35,
+    "with_audio_events": 0,
+    "with_pauses": 26,
+    "with_discrepancies": 26
+  },
+  "items": {
+    "MURA0MU1": {
+      "filename": "MURA0MU1.WAV",
+      "duration_s": 5.176,
+      "stt_en": "Hmm. Why can I never remember where I have left things?",
+      "stt_en_annotated": "Hmm. [pause 0.70s] Why can I never remember where I have left things?",
+      "loc_en": "Hmm... Why can I never remember where I hath left things?",
+      "loc_pl": "Hmm... Czemu nigdy nie pamiętam, gdzie co położyłem?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Why",
+          "start": 0.68,
+          "end": 1.38,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Czemu nigdy nie pamiętam, gdzie co położyłem?"
+    },
+    "MURA0MU2": {
+      "filename": "MURA0MU2.WAV",
+      "duration_s": 6.962,
+      "stt_en": "Hmm. Oh, the- this place is a mess. Why have the initiates not been keeping it clean?",
+      "stt_en_annotated": "Hmm. Oh, the- this place is a mess. Why have the initiates not been keeping it clean?",
+      "loc_en": "Hmm. Oh, this place is a mess! Why have the initiates not been keeping it clean?",
+      "loc_pl": "Hmm. Och, co za bałagan! Czemu nowicjusze nie utrzymują tu porządku?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm. Och, co za bałagan! Czemu nowicjusze nie utrzymują tu porządku?"
+    },
+    "MURA0MU3": {
+      "filename": "MURA0MU3.WAV",
+      "duration_s": 3.893,
+      "stt_en": "Hmm, I wonder what that Luther is up to.",
+      "stt_en_annotated": "Hmm, [pause 0.46s] I wonder what that Luther is up to.",
+      "loc_en": "Hmm... I-I wonder what that looter's up to.",
+      "loc_pl": "Hmm... C-ciekaw jestem, co ten rabuś knuje.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "I",
+          "start": 0.46,
+          "end": 0.92,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Ciekaw jestem, co ten Luther knuje."
+    },
+    "MURA0MU4": {
+      "filename": "MURA0MU4.WAV",
+      "duration_s": 6.275,
+      "stt_en": "Sometimes I worry that I've been trapped here for so long, it makes it hard to think clearly.",
+      "stt_en_annotated": "Sometimes I worry that I've been trapped here for so long, it makes it hard to think clearly.",
+      "loc_en": "Sometimes I worry that I've been trapped here for so long it makes it hard to think clearly.",
+      "loc_pl": "Czasem martwię się, że jestem tu uwięziony tak długo, iż trudno mi jasno myśleć.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czasem martwię się, że jestem tu uwięziony tak długo, iż trudno mi jasno myśleć."
+    },
+    "MURA0MU5": {
+      "filename": "MURA0MU5.WAV",
+      "duration_s": 4.535,
+      "stt_en": "The master builder must be proud of our glorious cathedral.",
+      "stt_en_annotated": "The master builder must be proud of our glorious cathedral.",
+      "loc_en": "The Master Builder must be proud of our glorious Cathedral.",
+      "loc_pl": "Mistrz Budowniczy musi być dumny z naszej wspaniałej Katedry.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Mistrz Budowniczy musi być dumny z naszej wspaniałej Katedry."
+    },
+    "MURA0MU6": {
+      "filename": "MURA0MU6.WAV",
+      "duration_s": 4.031,
+      "stt_en": "People all over this city respect the Order of the Hammer.",
+      "stt_en_annotated": "People all over this city respect the Order of the Hammer.",
+      "loc_en": "People all over this city respect the Order of the Hammer.",
+      "loc_pl": "Ludzie w całym Mieście szanują Zakon Młota.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ludzie w całym Mieście szanują Zakon Młota."
+    },
+    "MURBAD": {
+      "filename": "MURBAD.WAV",
+      "duration_s": 11.405,
+      "stt_en": "Oh, no. The holy symbol thou hast has not been blessed. Thou must find a way to bestow the Builder's blessing on it. When thou hast done that, return here.",
+      "stt_en_annotated": "Oh, no. The holy symbol thou hast has not been blessed. [pause 0.64s] Thou must find a way to bestow the Builder's blessing on it. [pause 0.68s] When thou hast done that, return here.",
+      "loc_en": "Oh no! The Holy Symbol thou hast has not been blessed. Thou must find a way to bestow the Builder's Blessing on it. When thou hast done that, return here.",
+      "loc_pl": "O nie! Święty Symbol, który masz, nie został pobłogosławiony. Musisz znaleźć sposób, by zesłać nań Błogosławieństwo Budowniczego. Gdy to uczynisz, wróć tutaj.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "blessed.",
+          "before_word": "Thou",
+          "start": 4.22,
+          "end": 4.86,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "When",
+          "start": 8.24,
+          "end": 8.92,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "O nie. Święty Symbol, który masz, nie został pobłogosławiony... Musisz znaleźć sposób, by zesłać nań Błogosławieństwo Budowniczego... Gdy to uczynisz, wróć tutaj."
+    },
+    "MURBOOK1": {
+      "filename": "MURBOOK1.WAV",
+      "duration_s": 13.238,
+      "stt_en": "Confound it, I seem to have misplaced my prayer book. Novice, please go get it for me. It's called the Prayer of Consecration. I don't have any idea where I was last reading it.",
+      "stt_en_annotated": "Confound it, I seem to have misplaced my prayer book. [pause 0.76s] Novice, please go get it for me. [pause 0.80s] It's called the Prayer of Consecration. [pause 0.76s] I don't have any idea where I was last reading it.",
+      "loc_en": "Confound it, I seem to have misplaced my prayer book. Novice, please go get it for me. It's called 'The Prayer of Consecration'. I don't have any idea where I was last reading it.",
+      "loc_pl": "Niech to licho, zdaje się, że gdzieś zapodziałem mój modlitewnik. Nowicjuszu, idź proszę i przynieś mi go. Nazywa się „Modlitwa Konsekracji”. Nie mam pojęcia, gdzie go ostatnio czytałem.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "book.",
+          "before_word": "Novice,",
+          "start": 3.8,
+          "end": 4.56,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "It's",
+          "start": 6.52,
+          "end": 7.32,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "Consecration.",
+          "before_word": "I",
+          "start": 9.6,
+          "end": 10.36,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niech to licho, zdaje się, że gdzieś zapodziałem mój modlitewnik... Nowicjuszu, idź proszę i przynieś mi go... Nazywa się „Modlitwa Konsekracji”... Nie mam pojęcia, gdzie go ostatnio czytałem."
+    },
+    "MURBOOK2": {
+      "filename": "MURBOOK2.WAV",
+      "duration_s": 9.619,
+      "stt_en": "Hast thou found the prayer of consecration yet? I've been looking in this area, but I haven't found it. Try looking somewhere else.",
+      "stt_en_annotated": "Hast thou found the prayer of consecration yet? [pause 0.80s] I've been looking in this area, but I haven't found it. [pause 0.84s] Try looking somewhere else.",
+      "loc_en": "Hast thou found 'The Prayer of Consecration' yet? I've been looking in this area but I haven't found it. Try looking somewhere else.",
+      "loc_pl": "Czy znalazłeś już „Modlitwę Konsekracji”? Szukałem w tej okolicy, lecz nie znalazłem. Spróbuj poszukać gdzie indziej.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "yet?",
+          "before_word": "I've",
+          "start": 3.04,
+          "end": 3.84,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "Try",
+          "start": 6.88,
+          "end": 7.72,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.84s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy znalazłeś już „Modlitwę Konsekracji”?... Szukałem w tej okolicy, lecz nie znalazłem... Spróbuj poszukać gdzie indziej."
+    },
+    "MURBOOK3": {
+      "filename": "MURBOOK3.WAV",
+      "duration_s": 10.81,
+      "stt_en": "Who would have thought back then that an unsavory character such as thyself could be my salvation? Thank thee for getting that book for me.",
+      "stt_en_annotated": "Who would have thought back then that an unsavory character such as thyself could be my salvation? [pause 0.80s] Thank thee for getting that book for me.",
+      "loc_en": "Who would've thought back then that an unsavory character such as thyself could be my salvation? Thank thee for getting that book for me.",
+      "loc_pl": "Kto by pomyślał, że tak podejrzana osoba jak ty okaże się mym zbawieniem? Dziękuję ci za przyniesienie tej księgi.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "salvation?",
+          "before_word": "Thank",
+          "start": 7.7,
+          "end": 8.5,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto by pomyślał, że tak podejrzana osoba jak ty okaże się mym zbawieniem?... Dziękuję ci za przyniesienie tej księgi."
+    },
+    "MURBUR": {
+      "filename": "MURBUR.WAV",
+      "duration_s": 15.161,
+      "stt_en": "Acolyte, thou has saved me from eternal unrest, but I need thee to help my friends from life as well. I've prepared their final resting places for them, but I need thee to place their bodies in their graves.",
+      "stt_en_annotated": "Acolyte, [pause 0.50s] thou has saved me from eternal unrest, [pause 0.54s] but I need thee to help my friends from life as well. [pause 0.88s] I've prepared their final resting places for them, [pause 0.56s] but I need thee to place their bodies in their graves.",
+      "loc_en": "Acolyte, thou hast saved me from eternal unrest, but I need thee to help my friends from life as well. I've prepared their final resting places for them, but I need thee to place their bodies in their graves.",
+      "loc_pl": "Akolito, ocaliłeś mnie od wiecznego niepokoju, lecz proszę cię, pomóż także moim przyjaciołom z czasów życia. Przygotowałem im miejsca wiecznego spoczynku, lecz musisz złożyć ich ciała w grobach.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Acolyte,",
+          "before_word": "thou",
+          "start": 0.84,
+          "end": 1.34,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "unrest,",
+          "before_word": "but",
+          "start": 3.98,
+          "end": 4.52,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "well.",
+          "before_word": "I've",
+          "start": 7.42,
+          "end": 8.3,
+          "duration_s": 0.88,
+          "severity": "long"
+        },
+        {
+          "after_word": "them,",
+          "before_word": "but",
+          "start": 11.2,
+          "end": 11.76,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Akolito — ocaliłeś mnie od wiecznego niepokoju — lecz proszę cię, pomóż także moim przyjaciołom z czasów życia... Przygotowałem im miejsca wiecznego spoczynku — lecz musisz złożyć ich ciała w grobach."
+    },
+    "MURCAND1": {
+      "filename": "MURCAND1.WAV",
+      "duration_s": 18.917,
+      "stt_en": "I need to find a candle I used when I was still alive. The last time I remember using a candle is the night of my death. I was in the work yard where the well is. My personal possessions were hidden, but I think the candle is back there still.",
+      "stt_en_annotated": "I need to find a candle I used when I was still alive. [pause 0.72s] The last time I remember using a candle is the night of my death. [pause 0.86s] I was in the work yard where the well is. [pause 0.80s] My personal possessions were hidden, but I think the candle is back there still.",
+      "loc_en": "I need to find a candle I used when I was still alive. The last time I remember using a candle is the night of my death. I was in the work yard, where the well is. My personal possessions were hidden but I think the candle is back there still.",
+      "loc_pl": "Muszę odnaleźć świecę, której używałem, gdy jeszcze żyłem. Ostatni raz pamiętam ją z nocy mej śmierci. Byłem na dziedzińcu roboczym, tam gdzie studnia. Moje osobiste rzeczy były ukryte, ale myślę, że świeca wciąż tam jest.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "alive.",
+          "before_word": "The",
+          "start": 3.84,
+          "end": 4.56,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "death.",
+          "before_word": "I",
+          "start": 8.88,
+          "end": 9.74,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "is.",
+          "before_word": "My",
+          "start": 12.32,
+          "end": 13.12,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Muszę odnaleźć świecę, której używałem, gdy jeszcze żyłem... Ostatni raz pamiętam ją z nocy mej śmierci... Byłem na dziedzińcu roboczym, tam gdzie studnia... Moje osobiste rzeczy były ukryte, ale myślę, że świeca wciąż tam jest."
+    },
+    "MURCAND2": {
+      "filename": "MURCAND2.WAV",
+      "duration_s": 4.81,
+      "stt_en": "Please, go get my candle. It's somewhere near the well.",
+      "stt_en_annotated": "Please, [pause 0.44s] go get my candle. [pause 0.72s] It's somewhere near the well.",
+      "loc_en": "Please, go get my candle. It's somewhere near the well.",
+      "loc_pl": "Proszę, idź po moją świecę. Jest gdzieś w pobliżu studni.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Please,",
+          "before_word": "go",
+          "start": 0.62,
+          "end": 1.06,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "candle.",
+          "before_word": "It's",
+          "start": 2.08,
+          "end": 2.8,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Proszę — idź po moją świecę... Jest gdzieś w pobliżu studni."
+    },
+    "MURCAND3": {
+      "filename": "MURCAND3.WAV",
+      "duration_s": 6.825,
+      "stt_en": "Yes, that is the candle I was using to see the night I died. It will do for our needs.",
+      "stt_en_annotated": "Yes, that is the candle I was using to see the night I died. [pause 0.66s] It will do for our needs.",
+      "loc_en": "Yes, that is the candle I was using to see the night I died. It will do for our needs.",
+      "loc_pl": "Tak, to ta świeca, której używałem, by widzieć w noc mej śmierci. Nada się do naszych potrzeb.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "died.",
+          "before_word": "It",
+          "start": 4.18,
+          "end": 4.84,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tak, to ta świeca, której używałem, by widzieć w noc mej śmierci... Nada się do naszych potrzeb."
+    },
+    "MURDEAL": {
+      "filename": "MURDEAL.WAV",
+      "duration_s": 19.192,
+      "stt_en": "Aha, our newest acolyte. Thou seems to have gotten thyself into some trouble, hmm? And from the looks of thee, I'd say thou art used to trouble. Well, I can help thee escape this desolate place if thou wilt help me with something.",
+      "stt_en_annotated": "Aha, our newest acolyte. [pause 0.74s] Thou seems to have gotten thyself into some trouble, hmm? [pause 0.80s] And from the looks of thee, I'd say thou art used to trouble. [pause 0.82s] Well, I can help thee escape this desolate place [pause 0.62s] if thou wilt help me with something.",
+      "loc_en": "Aha, our newest acolyte! Thou seems to have gotten thyself into some trouble, hmm? And, from the looks of thee, I'd say thou art used to trouble. Well, I can help thee escape this desolate place if thou wilt help me with something.",
+      "loc_pl": "Aha, nasz najnowszy akolita! Zdaje się, że wpadłeś w jakieś tarapaty, hmm? A sądząc po twym wyglądzie, rzekłbym, żeś przywykł do kłopotów. Cóż, mogę pomóc ci uciec z tego opustoszałego miejsca, jeśli pomożesz mi w pewnej sprawie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "acolyte.",
+          "before_word": "Thou",
+          "start": 2.7,
+          "end": 3.44,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "hmm?",
+          "before_word": "And",
+          "start": 6.64,
+          "end": 7.44,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "trouble.",
+          "before_word": "Well,",
+          "start": 11.32,
+          "end": 12.14,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "place",
+          "before_word": "if",
+          "start": 15.82,
+          "end": 16.44,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.82s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Aha, nasz najnowszy akolita... Zdaje się, że wpadłeś w jakieś tarapaty, hmm?... A sądząc po twym wyglądzie, rzekłbym, żeś przywykł do kłopotów... Cóż, mogę pomóc ci uciec z tego opustoszałego miejsca — jeśli pomożesz mi w pewnej sprawie."
+    },
+    "MURFIN": {
+      "filename": "MURFIN.WAV",
+      "duration_s": 26.613,
+      "stt_en": "Thou hast been a great help to me, friend, and I owe thee great thanks. I wish I could give thee the key to the cloister gate, but that is long lost. Take this key instead. It opens the armory in the attic. There is something up there that a crafty person like thee will find useful. I go now to my rest. Once again, I thank thee.",
+      "stt_en_annotated": "Thou hast been a great help to me, friend, [pause 0.44s] and I owe thee great thanks. [pause 0.76s] I wish I could give thee the key to the cloister gate, but [pause 0.42s] that is long lost. [pause 0.70s] Take this key instead. [pause 0.70s] It opens the armory in the attic. [pause 0.76s] There is something up there that a crafty person like thee will find useful. [pause 0.94s] I go now to my rest. [pause 0.66s] Once again, [pause 0.46s] I thank thee.",
+      "loc_en": "Thou hast been a great helps me, friend, and I owe thee great thanks. I wish I couldst give thee the key to the cloister gate but... that is long lost. Take this key instead. It opens the armoury in the attic. There is something up there that a crafty person like thee will find useful. I go now to my rest. Once again, I thank thee.",
+      "loc_pl": "Byłeś mi wielką pomocą, przyjacielu, i winienem ci głęboką wdzięczność. Chciałbym móc dać ci klucz do bramy krużganka, lecz... przepadł dawno temu. Weź zamiast niego ten klucz. Otwiera zbrojownię na poddaszu. Jest tam coś, co przyda się tak przebiegłej osobie jak ty. Odchodzę teraz na spoczynek. Raz jeszcze ci dziękuję.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "friend,",
+          "before_word": "and",
+          "start": 2.66,
+          "end": 3.1,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thanks.",
+          "before_word": "I",
+          "start": 5.0,
+          "end": 5.76,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "but",
+          "before_word": "that",
+          "start": 9.0,
+          "end": 9.42,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lost.",
+          "before_word": "Take",
+          "start": 10.82,
+          "end": 11.52,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "instead.",
+          "before_word": "It",
+          "start": 13.22,
+          "end": 13.92,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "attic.",
+          "before_word": "There",
+          "start": 15.96,
+          "end": 16.72,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "useful.",
+          "before_word": "I",
+          "start": 21.32,
+          "end": 22.26,
+          "duration_s": 0.94,
+          "severity": "long"
+        },
+        {
+          "after_word": "rest.",
+          "before_word": "Once",
+          "start": 23.92,
+          "end": 24.58,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "again,",
+          "before_word": "I",
+          "start": 25.18,
+          "end": 25.64,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=9,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Byłeś mi wielką pomocą, przyjacielu — i winienem ci głęboką wdzięczność... Chciałbym móc dać ci klucz do bramy krużganka, lecz... przepadł dawno temu... Weź zamiast niego ten klucz... Otwiera zbrojownię na poddaszu... Jest tam coś, co przyda się tak przebiegłej osobie jak ty... Odchodzę teraz na spoczynek... Raz jeszcze — ci dziękuję."
+    },
+    "MURGRAV": {
+      "filename": "MURGRAV.WAV",
+      "duration_s": 9.024,
+      "stt_en": "I see that thou hast all of the items we need to perform the ritual of consecration. Meet me at my grave in the cemetery.",
+      "stt_en_annotated": "I see that thou hast all of the items we need to perform the ritual of consecration. [pause 0.76s] Meet me at my grave in the cemetery.",
+      "loc_en": "I see that thou hast all of the items we need to perform the Ritual of Consecration. Meet me at my grave in the cemetery.",
+      "loc_pl": "Widzę, że masz już wszystkie przedmioty potrzebne do odprawienia Rytuału Konsekracji. Spotkajmy się przy moim grobie na cmentarzu.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "consecration.",
+          "before_word": "Meet",
+          "start": 5.76,
+          "end": 6.52,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widzę, że masz już wszystkie przedmioty potrzebne do odprawienia Rytuału Konsekracji... Spotkajmy się przy moim grobie na cmentarzu."
+    },
+    "MURHAU1": {
+      "filename": "MURHAU1.WAV",
+      "duration_s": 9.527,
+      "stt_en": "Now, I must ask thee for one last thing. These haunts who inhabit the bodies of my brethren, they must all be killed.",
+      "stt_en_annotated": "Now, I must ask thee for one last thing. [pause 0.76s] These haunts who inhabit the bodies of my brethren, [pause 0.72s] they must all be killed.",
+      "loc_en": "Now I must ask thee for one last thing: These haunts who inhabit the bodies of my brethren... they must all be killed.",
+      "loc_pl": "Teraz muszę prosić cię o ostatnią rzecz: te haunty, które zamieszkują ciała moich braci... wszystkie muszą zostać zabite.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "thing.",
+          "before_word": "These",
+          "start": 3.32,
+          "end": 4.08,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "brethren,",
+          "before_word": "they",
+          "start": 7.06,
+          "end": 7.78,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz muszę prosić cię o ostatnią rzecz... Te haunty, które zamieszkują ciała moich braci... wszystkie muszą zostać zabite."
+    },
+    "MURHAU2": {
+      "filename": "MURHAU2.WAV",
+      "duration_s": 4.489,
+      "stt_en": "Kill all of the Hammerhunts and return here for thy reward.",
+      "stt_en_annotated": "Kill all of the Hammerhunts and return here for thy reward.",
+      "loc_en": "Kill all of the Hammer Haunts and return here for thy reward.",
+      "loc_pl": "Zabij wszystkie haunty Młota i wróć tutaj po swą nagrodę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zabij wszystkie haunty Młota i wróć tutaj po swą nagrodę."
+    },
+    "MURINT": {
+      "filename": "MURINT.WAV",
+      "duration_s": 22.124,
+      "stt_en": "Welcome to the majestic and splendid Hammer Cathedral. How pleasing to welcome new initiates into our fold. I am Brother Murus, and I will be thy spiritual guide. I see that thou art tired from your journey, so I'll leave thee be. But if thou needst my help, I can be found down in the cloister.",
+      "stt_en_annotated": "Welcome to the majestic and splendid Hammer Cathedral. [pause 0.62s] How pleasing to welcome new initiates into our fold. [pause 0.74s] I am Brother Murus, and I will be thy spiritual guide. [pause 0.72s] I see that thou art tired from your journey, so I'll leave thee be. [pause 0.60s] But if thou needst my help, I can be found down in the cloister.",
+      "loc_en": "Welcome to the majestic and splendid Hammer Cathedral. How pleasing to welcome new initiates into our fold. I am Brother Murus, and I will be thy spiritual guide. I see that thou art tired from your journey, so I'll leave thee be. But if thou needst my help, I can be found down in the cloister.",
+      "loc_pl": "Witaj w majestatycznej i wspaniałej Katedrze Młota. Jakże miło powitać nowych nowicjuszy w naszym gronie. Jestem Brat Murus i będę twym duchowym przewodnikiem. Widzę, żeś strudzony podróżą, więc zostawię cię w spokoju. Lecz jeśli będziesz potrzebował mej pomocy, znajdziesz mnie na dole, w krużganku.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Cathedral.",
+          "before_word": "How",
+          "start": 3.68,
+          "end": 4.3,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "fold.",
+          "before_word": "I",
+          "start": 7.9,
+          "end": 8.64,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "guide.",
+          "before_word": "I",
+          "start": 12.38,
+          "end": 13.1,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "be.",
+          "before_word": "But",
+          "start": 16.94,
+          "end": 17.54,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.74s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Witaj w majestatycznej i wspaniałej Katedrze Młota... Jakże miło powitać nowych nowicjuszy w naszym gronie... Jestem Brat Murus i będę twym duchowym przewodnikiem... Widzę, żeś strudzony podróżą, więc zostawię cię w spokoju... Lecz jeśli będziesz potrzebował mej pomocy, znajdziesz mnie na dole, w krużganku."
+    },
+    "MURMART": {
+      "filename": "MURMART.WAV",
+      "duration_s": 4.81,
+      "stt_en": "Please bury Brother Marcello. He died in the cathedral attic.",
+      "stt_en_annotated": "Please bury Brother Marcello. [pause 0.68s] He died in the cathedral attic.",
+      "loc_en": "Please bury Brother Martello. He died in the Cathedral attic.",
+      "loc_pl": "Pochowaj proszę Brata Martello. Zginął na poddaszu Katedry.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Marcello.",
+          "before_word": "He",
+          "start": 2.06,
+          "end": 2.74,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Pochowaj proszę Brata Marcello... Zginął na poddaszu Katedry."
+    },
+    "MURREN": {
+      "filename": "MURREN.WAV",
+      "duration_s": 22.994,
+      "stt_en": "Acolyte, thou hast saved me from eternal unrest, but I need thee to help my friends from life as well. I have prepared their final resting places for them, but I need thee to place their bodies in their graves. The first is Brother Renault. He died in the cellar of the cathedral. Please go get his body and place it in his grave.",
+      "stt_en_annotated": "Acolyte, [pause 0.56s] thou hast saved me from eternal unrest, [pause 0.64s] but I need thee to help my friends from life as well. [pause 0.90s] I have prepared their final resting places for them, [pause 0.46s] but I need thee to place their bodies in their graves. [pause 0.70s] The first is Brother Renault. [pause 0.80s] He died in the cellar of the cathedral. [pause 0.70s] Please go get his body and place it in his grave.",
+      "loc_en": "Acolyte, thou hast saved me from eternal unrest. But I need thee to help my friends from life as well. I've prepared their final resting places for them, but I need thee to place their bodies in their graves. First is Brother Renault. He died in the cellar of the Cathedral. Please, go get his body and place it in his grave.",
+      "loc_pl": "Akolito, ocaliłeś mnie od wiecznego niepokoju. Lecz proszę cię, pomóż także moim przyjaciołom z czasów życia. Przygotowałem im miejsca wiecznego spoczynku, lecz musisz złożyć ich ciała w grobach. Pierwszy jest Brat Renault. Zginął w piwnicy Katedry. Proszę, idź po jego ciało i złóż je w jego grobie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Acolyte,",
+          "before_word": "thou",
+          "start": 0.64,
+          "end": 1.2,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "unrest,",
+          "before_word": "but",
+          "start": 3.54,
+          "end": 4.18,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "well.",
+          "before_word": "I",
+          "start": 7.4,
+          "end": 8.3,
+          "duration_s": 0.9,
+          "severity": "long"
+        },
+        {
+          "after_word": "them,",
+          "before_word": "but",
+          "start": 10.72,
+          "end": 11.18,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "graves.",
+          "before_word": "The",
+          "start": 13.88,
+          "end": 14.58,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Renault.",
+          "before_word": "He",
+          "start": 15.96,
+          "end": 16.76,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "cathedral.",
+          "before_word": "Please",
+          "start": 18.8,
+          "end": 19.5,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=7,max=0.90s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Akolito — ocaliłeś mnie od wiecznego niepokoju — lecz proszę cię, pomóż także moim przyjaciołom z czasów życia... Przygotowałem im miejsca wiecznego spoczynku — lecz musisz złożyć ich ciała w grobach... Pierwszy jest Brat Renault... Zginął w piwnicy Katedry... Proszę, idź po jego ciało i złóż je w jego grobie."
+    },
+    "MURREN1": {
+      "filename": "MURREN1.WAV",
+      "duration_s": 9.756,
+      "stt_en": "The first is Brother Renault. He died in the cellar of the cathedral. Please go get his body and place it in his grave.",
+      "stt_en_annotated": "The first is Brother Renault. [pause 0.94s] He died in the cellar of the cathedral. [pause 0.88s] Please [pause 0.44s] go get his body and place it in his grave.",
+      "loc_en": "The first is Brother Renault. He died in the cellar of the Cathedral. Please, go get his body and place it in his grave.",
+      "loc_pl": "Pierwszy jest Brat Renault. Zginął w piwnicy Katedry. Proszę, idź po jego ciało i złóż je w jego grobie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Renault.",
+          "before_word": "He",
+          "start": 1.94,
+          "end": 2.88,
+          "duration_s": 0.94,
+          "severity": "long"
+        },
+        {
+          "after_word": "cathedral.",
+          "before_word": "Please",
+          "start": 5.18,
+          "end": 6.06,
+          "duration_s": 0.88,
+          "severity": "long"
+        },
+        {
+          "after_word": "Please",
+          "before_word": "go",
+          "start": 6.5,
+          "end": 6.94,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Pierwszy jest Brat Renault... Zginął w piwnicy Katedry... Proszę — idź po jego ciało i złóż je w jego grobie."
+    },
+    "MURREN2": {
+      "filename": "MURREN2.WAV",
+      "duration_s": 4.764,
+      "stt_en": "Please go get the body of Brother Renault and place it in his grave.",
+      "stt_en_annotated": "Please go get the body of Brother Renault and place it in his grave.",
+      "loc_en": "Please go get the body of Brother Renault and place it in his grave.",
+      "loc_pl": "Proszę, idź po ciało Brata Renault i złóż je w jego grobie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Proszę, idź po ciało Brata Renault i złóż je w jego grobie."
+    },
+    "MURRIT1": {
+      "filename": "MURRIT1.WAV",
+      "duration_s": 5.222,
+      "stt_en": "Let us begin, my friend. Wave the rosary over my tombstone.",
+      "stt_en_annotated": "Let us begin, my friend. [pause 0.66s] Wave the rosary over my tombstone.",
+      "loc_en": "Let us begin my friend. Wave the rosary over my tombstone.",
+      "loc_pl": "Zacznijmy, mój przyjacielu. Przesuń różaniec nad moim nagrobkiem.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "friend.",
+          "before_word": "Wave",
+          "start": 1.74,
+          "end": 2.4,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zacznijmy, mój przyjacielu... Przesuń różaniec nad moim nagrobkiem."
+    },
+    "MURRIT2": {
+      "filename": "MURRIT2.WAV",
+      "duration_s": 3.619,
+      "stt_en": "Now, place the candle on my tombstone.",
+      "stt_en_annotated": "Now, place the candle on my tombstone.",
+      "loc_en": "Now place the candle on my tombstone.",
+      "loc_pl": "Teraz postaw świecę na moim nagrobku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz postaw świecę na moim nagrobku."
+    },
+    "MURRIT3": {
+      "filename": "MURRIT3.WAV",
+      "duration_s": 3.252,
+      "stt_en": "Read the prayer of consecration.",
+      "stt_en_annotated": "Read the prayer of consecration.",
+      "loc_en": "Read The Prayer of Consecration.",
+      "loc_pl": "Przeczytaj „Modlitwę Konsekracji”.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Przeczytaj „Modlitwę Konsekracji”."
+    },
+    "MURRIT4": {
+      "filename": "MURRIT4.WAV",
+      "duration_s": 3.344,
+      "stt_en": "Touch my tombstone with the holy symbol.",
+      "stt_en_annotated": "Touch my tombstone with the holy symbol.",
+      "loc_en": "Touch my tombstone with the Holy Symbol.",
+      "loc_pl": "Dotknij mojego nagrobka Świętym Symbolem.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dotknij mojego nagrobka Świętym Symbolem."
+    },
+    "MURRIT5": {
+      "filename": "MURRIT5.WAV",
+      "duration_s": 7.146,
+      "stt_en": "At last, my prayers have been answered. My soul is finally free.",
+      "stt_en_annotated": "At last, [pause 0.56s] my prayers have been answered. [pause 0.58s] My soul is finally free.",
+      "loc_en": "At last! My prayers have been answered. My soul is finally free.",
+      "loc_pl": "Nareszcie! Moje modlitwy zostały wysłuchane. Moja dusza jest w końcu wolna.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "last,",
+          "before_word": "my",
+          "start": 1.28,
+          "end": 1.84,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "answered.",
+          "before_word": "My",
+          "start": 3.76,
+          "end": 4.34,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nareszcie... moje modlitwy zostały wysłuchane... Moja dusza jest w końcu wolna."
+    },
+    "MURROS1": {
+      "filename": "MURROS1.WAV",
+      "duration_s": 27.758,
+      "stt_en": "Since thou clearly camest here to collect things, thou can start by collecting some things for me. All brothers have rosary beads, so thou'lt need some too. Thou can borrow mine. I think I left them in my room. I remember that it was so nice to look out over the fountain in the garden. So be a good lad and bring me my rosary.",
+      "stt_en_annotated": "Since thou clearly camest here to [pause 0.74s] collect [pause 0.40s] things, [pause 0.72s] thou can start by collecting some things for me. [pause 0.68s] All brothers have rosary beads, so thou'lt need some too. [pause 0.86s] Thou can borrow mine. [pause 0.78s] I think I left them in my room. [pause 0.96s] I remember that it was so nice to look out over the fountain in the garden. [pause 0.52s] So [pause 0.40s] be a good lad and bring me my rosary.",
+      "loc_en": "Since thou clearly camest here to... collect things, thou can start by collecting some things for me. All Brothers have rosary beads so thou't needs some too. Thou canst borrow mine! I think I left them in my room. I remember that it was so nice to look out over the fountain in the garden... So, be a good lad and bring me my rosary.",
+      "loc_pl": "Skoro wyraźnie przybyłeś tu, by... zbierać rzeczy, możesz zacząć od zebrania kilku rzeczy dla mnie. Wszyscy Bracia mają różańce, więc i ty będziesz potrzebować. Możesz pożyczyć mój! Chyba zostawiłem go w swoim pokoju. Pamiętam, jak miło było spoglądać stamtąd na fontannę w ogrodzie... Bądź więc dobrym chłopcem i przynieś mi mój różaniec.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "to",
+          "before_word": "collect",
+          "start": 2.56,
+          "end": 3.3,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "collect",
+          "before_word": "things,",
+          "start": 3.9,
+          "end": 4.3,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "things,",
+          "before_word": "thou",
+          "start": 4.74,
+          "end": 5.46,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "All",
+          "start": 8.26,
+          "end": 8.94,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "too.",
+          "before_word": "Thou",
+          "start": 12.9,
+          "end": 13.76,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "mine.",
+          "before_word": "I",
+          "start": 15.48,
+          "end": 16.26,
+          "duration_s": 0.78,
+          "severity": "medium"
+        },
+        {
+          "after_word": "room.",
+          "before_word": "I",
+          "start": 18.28,
+          "end": 19.24,
+          "duration_s": 0.96,
+          "severity": "long"
+        },
+        {
+          "after_word": "garden.",
+          "before_word": "So",
+          "start": 23.7,
+          "end": 24.22,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "So",
+          "before_word": "be",
+          "start": 24.5,
+          "end": 24.9,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=9,max=0.96s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Skoro wyraźnie przybyłeś tu, by... zbierać — rzeczy... możesz zacząć od zebrania kilku rzeczy dla mnie... Wszyscy Bracia mają różańce, więc i ty będziesz potrzebować... Możesz pożyczyć mój... Chyba zostawiłem go w swoim pokoju... Pamiętam, jak miło było spoglądać stamtąd na fontannę w ogrodzie... Bądź więc — dobrym chłopcem i przynieś mi mój różaniec."
+    },
+    "MURROS2": {
+      "filename": "MURROS2.WAV",
+      "duration_s": 10.947,
+      "stt_en": "Hast thou found my rosary beads yet, sneaky acolyte? They're not here. They must be someplace else in this beautiful, sacred compound.",
+      "stt_en_annotated": "Hast thou found my rosary beads yet, sneaky acolyte? [pause 0.80s] They're not here. [pause 0.70s] They must be someplace else in this beautiful, sacred compound.",
+      "loc_en": "Hast thou found my rosary beads yet, sneaky Acolyte? They're not here. They must be someplace else in this beautiful, sacred compound.",
+      "loc_pl": "Znalazłeś już mój różaniec, chytry Akolito? Nie ma go tutaj. Musi być gdzieś indziej na terenie tego pięknego, świętego kompleksu.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "acolyte?",
+          "before_word": "They're",
+          "start": 4.08,
+          "end": 4.88,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "here.",
+          "before_word": "They",
+          "start": 5.82,
+          "end": 6.52,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Znalazłeś już mój różaniec, chytry Akolito?... Nie ma go tutaj... Musi być gdzieś indziej na terenie tego pięknego, świętego kompleksu."
+    },
+    "MURROS3": {
+      "filename": "MURROS3.WAV",
+      "duration_s": 9.39,
+      "stt_en": "Aha, what a wonderful looter thou art. Thou hast found my rosary. I have some other things for thee to do as well.",
+      "stt_en_annotated": "Aha, what a wonderful looter thou art. [pause 0.56s] Thou hast found my rosary. [pause 0.76s] I have some other things for thee to do as well.",
+      "loc_en": "Aha! What a wonderful looter thou art. Thou hast found my rosary. I have some other things for thee to do as well.",
+      "loc_pl": "Aha! Cóż za wspaniały z ciebie rabuś. Znalazłeś mój różaniec. Mam dla ciebie także kilka innych spraw do załatwienia.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "art.",
+          "before_word": "Thou",
+          "start": 3.2,
+          "end": 3.76,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "rosary.",
+          "before_word": "I",
+          "start": 5.76,
+          "end": 6.52,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Aha, cóż za wspaniały z ciebie rabuś... Znalazłeś mój różaniec... Mam dla ciebie także kilka innych spraw do załatwienia."
+    },
+    "MURSYM1": {
+      "filename": "MURSYM1.WAV",
+      "duration_s": 19.971,
+      "stt_en": "I needs for thou to get a holy symbol. This place is not as holy as it once was, I'm afraid, so thou might have a hard time finding one. Thou canst always make one for thyself in the Tanner Factory. We do it all the time and praise the Builder for his works.",
+      "stt_en_annotated": "I needs for thou to get a holy symbol. [pause 0.80s] This place is not as holy as it once was, I'm afraid, [pause 0.60s] so thou might have a hard time finding one. [pause 0.98s] Thou canst always make one for thyself in the Tanner Factory. [pause 1.02s] We do it all the time and praise the Builder for his works.",
+      "loc_en": "I needs for thou to get a Holy Symbol. This place is not as holy as it once was, I'm afraid, so thou might have a hard time finding one. Thou canst always make one for thyself in the Tennor factory. We do it all the time and praise The Builder for His works.",
+      "loc_pl": "Potrzebuję, byś zdobył Święty Symbol. Obawiam się, że to miejsce nie jest już tak święte jak niegdyś, więc możesz mieć trudność ze znalezieniem go. Zawsze możesz wykuć go sam w fabryce Tennora. Robimy to bez ustanku i chwalimy Budowniczego za Jego dzieła.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "symbol.",
+          "before_word": "This",
+          "start": 2.72,
+          "end": 3.52,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "afraid,",
+          "before_word": "so",
+          "start": 6.94,
+          "end": 7.54,
+          "duration_s": 0.6,
+          "severity": "medium"
+        },
+        {
+          "after_word": "one.",
+          "before_word": "Thou",
+          "start": 10.1,
+          "end": 11.08,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "Factory.",
+          "before_word": "We",
+          "start": 14.52,
+          "end": 15.54,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Potrzebuję, byś zdobył Święty Symbol... Obawiam się, że to miejsce nie jest już tak święte jak niegdyś — więc możesz mieć trudność ze znalezieniem go... Zawsze możesz wykuć go sam w fabryce Tannera... Robimy to bez ustanku i chwalimy Budowniczego za Jego dzieła."
+    },
+    "MURSYM2": {
+      "filename": "MURSYM2.WAV",
+      "duration_s": 11.039,
+      "stt_en": "Aren't thou still poking around for a holy symbol? There might not be any to find any longer. Why dost thou not go to the factory and make one for thyself?",
+      "stt_en_annotated": "Aren't thou still poking around for a holy symbol? [pause 0.74s] There might not be any to find any longer. [pause 0.82s] Why dost thou not go to the factory and make one for thyself?",
+      "loc_en": "Art thou still poking around for a Holy Symbol? There might not be any to find any longer. Why dost thou not go to the factory and make one for thyself?",
+      "loc_pl": "Czy wciąż kręcisz się w poszukiwaniu Świętego Symbolu? Być może żadnego już nie znajdziesz. Czemu nie pójdziesz do fabryki i nie wykujesz go sam?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "symbol?",
+          "before_word": "There",
+          "start": 3.18,
+          "end": 3.92,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "longer.",
+          "before_word": "Why",
+          "start": 6.28,
+          "end": 7.1,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.82s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy wciąż kręcisz się w poszukiwaniu Świętego Symbolu?... Być może żadnego już nie znajdziesz... Czemu nie pójdziesz do fabryki i nie wykujesz go sam?"
+    },
+    "MURSYM3": {
+      "filename": "MURSYM3.WAV",
+      "duration_s": 5.13,
+      "stt_en": "Excellent. With that holy symbol, thou art truly a novice of the order.",
+      "stt_en_annotated": "Excellent. [pause 0.42s] With that holy symbol, thou art truly a novice of the order.",
+      "loc_en": "Excellent. With that Holy Symbol thou art truly a Novice of The Order.",
+      "loc_pl": "Doskonale. Z tym Świętym Symbolem jesteś prawdziwym Nowicjuszem Zakonu.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Excellent.",
+          "before_word": "With",
+          "start": 0.82,
+          "end": 1.24,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Doskonale... Z tym Świętym Symbolem jesteś prawdziwym Nowicjuszem Zakonu."
+    }
+  }
+}

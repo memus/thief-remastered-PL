@@ -1,0 +1,3208 @@
+{
+  "voice": "ape1",
+  "generated_at": "2026-12-04T16:42:50+00:00",
+  "stt_cache": "stt/ape1.json",
+  "summary": {
+    "total_files": 179,
+    "with_audio_events": 45,
+    "with_pauses": 49,
+    "with_discrepancies": 74
+  },
+  "items": {
+    "AB1A0CO1": {
+      "filename": "ab1a0co1.wav",
+      "duration_s": 4.059,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0CO2": {
+      "filename": "ab1a0co2.wav",
+      "duration_s": 3.413,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0CO3": {
+      "filename": "ab1a0co3.wav",
+      "duration_s": 2.352,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0HU1": {
+      "filename": "AB1A0HU1.WAV",
+      "duration_s": 4.704,
+      "stt_en": "[laughing]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0HU2": {
+      "filename": "AB1A0HU2.WAV",
+      "duration_s": 4.889,
+      "stt_en": "[panting]",
+      "stt_en_annotated": "[gasps]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[gasps]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([gasps])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0HU3": {
+      "filename": "AB1A0HU3.WAV",
+      "duration_s": 5.35,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0MU1": {
+      "filename": "ab1a0mu1.wav",
+      "duration_s": 7.057,
+      "stt_en": "[chewing] Finally, it's Friday. I don't know how you can chew pineapple and salmon. I don't know how you do it.",
+      "stt_en_annotated": "[event: chewing] Finally, it's Friday. [pause 0.44s] I don't know how you can chew pineapple and salmon. [pause 1.50s] I don't know how you do it.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: chewing]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "Friday.",
+          "before_word": "I",
+          "start": 1.88,
+          "end": 2.32,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "salmon.",
+          "before_word": "I",
+          "start": 4.4,
+          "end": 5.9,
+          "duration_s": 1.5,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=2,max=1.50s)"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0MU2": {
+      "filename": "ab1a0mu2.wav",
+      "duration_s": 3.92,
+      "stt_en": "Anyone who can't wait to tell you now why you're wrong.",
+      "stt_en_annotated": "Anyone who can't wait to [pause 0.90s] tell you now why you're wrong.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "to",
+          "before_word": "tell",
+          "start": 1.32,
+          "end": 2.22,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=1,max=0.90s)"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A0MU3": {
+      "filename": "ab1a0mu3.wav",
+      "duration_s": 5.027,
+      "stt_en": "[whispering]",
+      "stt_en_annotated": "[whispers]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[whispers]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([whispers])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A1__1": {
+      "filename": "ab1a1__1.wav",
+      "duration_s": 1.476,
+      "stt_en": "What's he there?",
+      "stt_en_annotated": "What's he there?",
+      "loc_en": "Whatsie that?",
+      "loc_pl": "A cóż to?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "A cóż to?"
+    },
+    "AB1A1__2": {
+      "filename": "ab1a1__2.wav",
+      "duration_s": 1.891,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A1__3": {
+      "filename": "ab1a1__3.wav",
+      "duration_s": 1.384,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Huggh?",
+      "loc_pl": "Hę?",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hę?"
+    },
+    "AB1A1__4": {
+      "filename": "ab1a1__4.wav",
+      "duration_s": 1.845,
+      "stt_en": "Please say something.",
+      "stt_en_annotated": "Please say something.",
+      "loc_en": "Beesie something?",
+      "loc_pl": "Byłoby tam co?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Byłoby tam co?"
+    },
+    "AB1A1__5": {
+      "filename": "ab1a1__5.wav",
+      "duration_s": 2.214,
+      "stt_en": "[tape ripping]",
+      "stt_en_annotated": "[event: tape ripping]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[event: tape ripping]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1A1__6": {
+      "filename": "ab1a1__6.wav",
+      "duration_s": 1.43,
+      "stt_en": "What the hell?",
+      "stt_en_annotated": "What the hell?",
+      "loc_en": "What there?",
+      "loc_pl": "Co tam?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co tam?"
+    },
+    "AB1A1_W1": {
+      "filename": "ab1a1_w1.wav",
+      "duration_s": 2.214,
+      "stt_en": "Hey, what's he got you?",
+      "stt_en_annotated": "Hey, [pause 0.48s] what's he got you?",
+      "loc_en": "Hey! Whatsie that, you?",
+      "loc_pl": "Hej! Co to takiego, ty?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "what's",
+          "start": 0.28,
+          "end": 0.76,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hej! Co to takiego, ty?"
+    },
+    "AB1A1_W2": {
+      "filename": "ab1a1_w2.wav",
+      "duration_s": 1.614,
+      "stt_en": "Something moves.",
+      "stt_en_annotated": "Something moves.",
+      "loc_en": "Something moves?",
+      "loc_pl": "Coś się rucha?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Coś się rucha?"
+    },
+    "AB1A1H_1": {
+      "filename": "ab1a1h_1.wav",
+      "duration_s": 1.522,
+      "stt_en": "You see that?",
+      "stt_en_annotated": "You see that?",
+      "loc_en": "Hearsie that?",
+      "loc_pl": "Słyszy to?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszy to?"
+    },
+    "AB1A1H_2": {
+      "filename": "ab1a1h_2.wav",
+      "duration_s": 2.537,
+      "stt_en": "[grunts] Ah, nice.",
+      "stt_en_annotated": "[groans] Ah, nice.",
+      "loc_en": "Huggh? Odd noise.",
+      "loc_pl": "Hy? Dziwny dźwięk.",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hy? Dziwny dźwięk."
+    },
+    "AB1A1HW1": {
+      "filename": "ab1a1hw1.wav",
+      "duration_s": 1.43,
+      "stt_en": "Here's you that.",
+      "stt_en_annotated": "Here's you that.",
+      "loc_en": "Hears you that?",
+      "loc_pl": "Słyszysz to?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszysz to?"
+    },
+    "AB1A1HW2": {
+      "filename": "ab1a1hw2.wav",
+      "duration_s": 1.338,
+      "stt_en": "Did you hear that?",
+      "stt_en_annotated": "Did you hear that?",
+      "loc_en": "Did you hear that?",
+      "loc_pl": "Słyszałeś to?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszałeś to?"
+    },
+    "AB1A1HW3": {
+      "filename": "ab1a1hw3.wav",
+      "duration_s": 2.721,
+      "stt_en": "Hush, hush. Here's you the noise.",
+      "stt_en_annotated": "Hush, hush. [pause 0.54s] Here's you the noise.",
+      "loc_en": "Hush hush! Hears you the noise?",
+      "loc_pl": "Cichoj, cichoj! Słyszysz ten szmer?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "hush.",
+          "before_word": "Here's",
+          "start": 0.56,
+          "end": 1.1,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Cichoj, cichoj! Słyszysz ten szmer?"
+    },
+    "AB1A1HW4": {
+      "filename": "ab1a1hw4.wav",
+      "duration_s": 2.26,
+      "stt_en": "[sniffs] Hear something.",
+      "stt_en_annotated": "[event: sniffs] Hear something.",
+      "loc_en": "(Sniff) Hear something?",
+      "loc_pl": "(Węszy) Słyszy co?",
+      "detected_audio_events": [
+        "[event: sniffs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszy co?"
+    },
+    "AB1A1HW5": {
+      "filename": "ab1a1hw5.wav",
+      "duration_s": 1.522,
+      "stt_en": "Here's that too.",
+      "stt_en_annotated": "Here's that too.",
+      "loc_en": "Hears that too?",
+      "loc_pl": "Też to słyszy?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Też to słyszy?"
+    },
+    "AB1A1V_1": {
+      "filename": "ab1a1v_1.wav",
+      "duration_s": 2.952,
+      "stt_en": "[chuckles] I is the trickster.",
+      "stt_en_annotated": "[chuckles] I is the trickster.",
+      "loc_en": "Eye's be trickster?",
+      "loc_pl": "Oczy psikusy stroją?",
+      "detected_audio_events": [
+        "[chuckles]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([chuckles])"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Oczy psikusy stroją?"
+    },
+    "AB1A1V_2": {
+      "filename": "ab1a1v_2.wav",
+      "duration_s": 2.444,
+      "stt_en": "[growling] Let's seize.",
+      "stt_en_annotated": "[event: growling] Let's seize.",
+      "loc_en": "Huggh! What sees?",
+      "loc_pl": "Hy! Co widzi?",
+      "detected_audio_events": [
+        "[event: growling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hy! Co widzi?"
+    },
+    "AB1A1VW1": {
+      "filename": "ab1a1vw1.wav",
+      "duration_s": 1.66,
+      "stt_en": "You see something?",
+      "stt_en_annotated": "You see something?",
+      "loc_en": "You sees something?",
+      "loc_pl": "Widzisz co?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widzisz co?"
+    },
+    "AB1A1VW2": {
+      "filename": "ab1a1vw2.wav",
+      "duration_s": 2.629,
+      "stt_en": "Hey, there's someone over there.",
+      "stt_en_annotated": "Hey, [pause 0.68s] there's someone over there.",
+      "loc_en": "Hey! Sees someone over there?",
+      "loc_pl": "Hej! Widzi kogo tamoj?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "there's",
+          "start": 0.2,
+          "end": 0.88,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hej! Widzi kogo tamoj?"
+    },
+    "AB1A1VW3": {
+      "filename": "ab1a1vw3.wav",
+      "duration_s": 1.891,
+      "stt_en": "You looksy that too.",
+      "stt_en_annotated": "You looksy that too.",
+      "loc_en": "You looksie that too?",
+      "loc_pl": "Też na to patrzy?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Też na to patrzy?"
+    },
+    "AB1A1VW4": {
+      "filename": "ab1a1vw4.wav",
+      "duration_s": 2.583,
+      "stt_en": "Over there, something moved.",
+      "stt_en_annotated": "Over there, [pause 0.50s] something moved.",
+      "loc_en": "Over there! Something moved!",
+      "loc_pl": "Tamoj! Coś się poruszyło!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there,",
+          "before_word": "something",
+          "start": 0.64,
+          "end": 1.14,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Tamoj! Coś się poruszyło!"
+    },
+    "AB1A2__1": {
+      "filename": "ab1a2__1.wav",
+      "duration_s": 3.413,
+      "stt_en": "Ugh, knowing you're there now.",
+      "stt_en_annotated": "Ugh, [pause 0.96s] knowing you're there now.",
+      "loc_en": "Hhhgh... Knowing you're there now.",
+      "loc_pl": "Hhhgh... Wiem, żeś tam teraz jest.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ugh,",
+          "before_word": "knowing",
+          "start": 0.52,
+          "end": 1.48,
+          "duration_s": 0.96,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.96s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hhhgh... Wiem, żeś tam teraz jest."
+    },
+    "AB1A2__2": {
+      "filename": "ab1a2__2.wav",
+      "duration_s": 2.952,
+      "stt_en": "Keep hiding. I'll still find you.",
+      "stt_en_annotated": "Keep hiding. I'll still find you.",
+      "loc_en": "Keep hiding... I'll still find you!",
+      "loc_pl": "Kryj się dalej... i tak cię znajdę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kryj się dalej... i tak cię znajdę!"
+    },
+    "AB1A2__3": {
+      "filename": "ab1a2__3.wav",
+      "duration_s": 2.076,
+      "stt_en": "Hey, what's that now?",
+      "stt_en_annotated": "Hey, what's that now?",
+      "loc_en": "Hhhgh! What's that now?",
+      "loc_pl": "Hhhgh! Cóż to znów?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Hhhgh! Cóż to znów?"
+    },
+    "AB1A2__4": {
+      "filename": "ab1a2__4.wav",
+      "duration_s": 2.491,
+      "stt_en": "Who's creepy around there?",
+      "stt_en_annotated": "Who's creepy around there?",
+      "loc_en": "Who's creepsie around there?",
+      "loc_pl": "Kto się tamoj skrada?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kto się tamoj skrada?"
+    },
+    "AB1A2__5": {
+      "filename": "ab1a2__5.wav",
+      "duration_s": 2.444,
+      "stt_en": "Hey, come out at once.",
+      "stt_en_annotated": "Hey, come out at once.",
+      "loc_en": "Hey, come out at once!",
+      "loc_pl": "Hej, wyłaź zaraz!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Hej, wyłaź zaraz!"
+    },
+    "AB1A2__6": {
+      "filename": "ab1a2__6.wav",
+      "duration_s": 2.583,
+      "stt_en": "Who's there? Over there.",
+      "stt_en_annotated": "Who's there? [pause 0.60s] Over there.",
+      "loc_en": "Who's there? Over there!",
+      "loc_pl": "Kto tam? Tamoj!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "Over",
+          "start": 0.86,
+          "end": 1.46,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Kto tam? Tamoj!"
+    },
+    "AB1A2H_1": {
+      "filename": "ab1a2h_1.wav",
+      "duration_s": 3.229,
+      "stt_en": "Heard that. [laughs] Come out now.",
+      "stt_en_annotated": "Heard that. [laughs] Come out now.",
+      "loc_en": "Heard that! Heh heh, come out now!",
+      "loc_pl": "Słyszałem! Heh heh, wyłaź teraz!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Słyszałem! [laughs] Wyłaź teraz!"
+    },
+    "AB1A2H_2": {
+      "filename": "ab1a2h_2.wav",
+      "duration_s": 2.444,
+      "stt_en": "Come out, noisy Taffer.",
+      "stt_en_annotated": "Come out, noisy Taffer.",
+      "loc_en": "Come out, noisy taffer!",
+      "loc_pl": "Wyłaź, hałaśliwy tafferze!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Wyłaź, hałaśliwy tafferze!"
+    },
+    "AB1A2V_1": {
+      "filename": "ab1a2v_1.wav",
+      "duration_s": 2.214,
+      "stt_en": "See you now. Come out.",
+      "stt_en_annotated": "See you now. Come out.",
+      "loc_en": "See you now! Come out!",
+      "loc_pl": "Widzę cię już! Wyłaź!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Widzę cię już! Wyłaź!"
+    },
+    "AB1A2V_2": {
+      "filename": "ab1a2v_2.wav",
+      "duration_s": 2.306,
+      "stt_en": "Who's that there I spy?",
+      "stt_en_annotated": "Who's that there I spy?",
+      "loc_en": "Who's that there I spy?",
+      "loc_pl": "Kogoż to tam wypatrzyłem?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kogoż to tam wypatrzyłem?"
+    },
+    "AB1A3B_1": {
+      "filename": "ab1a3b_1.wav",
+      "duration_s": 3.92,
+      "stt_en": "You slay him. Now I slay you.",
+      "stt_en_annotated": "You slay him. Now I slay you.",
+      "loc_en": "You slay him? Now I slay you!",
+      "loc_pl": "Zabiłeś go? Teraz ja zabiję ciebie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zabiłeś go? Teraz ja zabiję ciebie!"
+    },
+    "AB1A3NA1": {
+      "filename": "ab1a3na1.wav",
+      "duration_s": 1.753,
+      "stt_en": "Halt, thief!",
+      "stt_en_annotated": "Halt, thief!",
+      "loc_en": "Halt, thief!",
+      "loc_pl": "Stój, złodzieju!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Stój, złodzieju!"
+    },
+    "AB1A3NA2": {
+      "filename": "ab1a3na2.wav",
+      "duration_s": 2.491,
+      "stt_en": "[growls] Got you now.",
+      "stt_en_annotated": "[event: growls] Got you now.",
+      "loc_en": "Hhhgggh! Got you now!",
+      "loc_pl": "Hhhgggh! Mam cię!",
+      "detected_audio_events": [
+        "[event: growls]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Hhhgggh! Mam cię!"
+    },
+    "AB1A3NA3": {
+      "filename": "ab1a3na3.wav",
+      "duration_s": 2.029,
+      "stt_en": "Ha! Found you.",
+      "stt_en_annotated": "Ha! [pause 0.46s] Found you.",
+      "loc_en": "Hah! Found you!",
+      "loc_pl": "Hah! Znalazłem cię!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "Found",
+          "start": 0.26,
+          "end": 0.72,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Hah! Znalazłem cię!"
+    },
+    "AB1A3NA4": {
+      "filename": "ab1a3na4.wav",
+      "duration_s": 2.214,
+      "stt_en": "You there! Hold, you!",
+      "stt_en_annotated": "You there! [pause 0.40s] Hold, you!",
+      "loc_en": "You there! Hold you!",
+      "loc_pl": "Ty tam! Stójże!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there!",
+          "before_word": "Hold,",
+          "start": 0.56,
+          "end": 0.96,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Ty tam! Stójże!"
+    },
+    "AB1A3NA5": {
+      "filename": "ab1a3na5.wav",
+      "duration_s": 2.491,
+      "stt_en": "Show us your face, did you?",
+      "stt_en_annotated": "Show us your face, did you?",
+      "loc_en": "Showsie your face, did you?",
+      "loc_pl": "Pokażże gębę, co?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Pokażże gębę, co?"
+    },
+    "AB1A3NA6": {
+      "filename": "ab1a3na6.wav",
+      "duration_s": 4.289,
+      "stt_en": "[growling] Where's your shadows now, man flesh?",
+      "stt_en_annotated": "[event: growling] Where's your shadows now, man flesh?",
+      "loc_en": "Hgghh! Where's your shadows now, manflesh!",
+      "loc_pl": "Hgghh! Kaj twoje cienie teraz, cłecze miącho!",
+      "detected_audio_events": [
+        "[event: growling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Hgghh! Kaj twoje cienie teraz, cłecze miącho!"
+    },
+    "AB1A3S_1": {
+      "filename": "ab1a3s_1.wav",
+      "duration_s": 2.583,
+      "stt_en": "Ah! Who is a you here?",
+      "stt_en_annotated": "Ah! [pause 0.48s] Who is a you here?",
+      "loc_en": "Aaah! Whosie you here?",
+      "loc_pl": "Aaach! Ktoś ty tu?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Who",
+          "start": 0.44,
+          "end": 0.92,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Aaach! Ktoś ty tu?"
+    },
+    "AB1A3S_2": {
+      "filename": "ab1a3s_2.wav",
+      "duration_s": 2.306,
+      "stt_en": "Hey! [growling]",
+      "stt_en_annotated": "Hey! [pause 0.40s] [event: growling]",
+      "loc_en": "Hey! Hgggh!",
+      "loc_pl": "Hej! Hgggh!",
+      "detected_audio_events": [
+        "[event: growling]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "Hey!",
+          "before_word": "[growling]",
+          "start": 0.42,
+          "end": 0.82,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Hej! [groans]"
+    },
+    "AB1A3S_3": {
+      "filename": "ab1a3s_3.wav",
+      "duration_s": 2.122,
+      "stt_en": "Yah! How old are you?",
+      "stt_en_annotated": "Yah! How old are you?",
+      "loc_en": "Yaa! Hold you!",
+      "loc_pl": "Jaa! Stójże!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Jaa! Stójże!"
+    },
+    "AB1A3S_4": {
+      "filename": "ab1a3s_4.wav",
+      "duration_s": 1.568,
+      "stt_en": "Ah! Halt!",
+      "stt_en_annotated": "Ah! [pause 0.46s] Halt!",
+      "loc_en": "Hah! Halt!",
+      "loc_pl": "Hah! Stój!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Halt!",
+          "start": 0.32,
+          "end": 0.78,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Hah! Stój!"
+    },
+    "AB1A3S_5": {
+      "filename": "ab1a3s_5.wav",
+      "duration_s": 1.983,
+      "stt_en": "Hey, who are you?",
+      "stt_en_annotated": "Hey, who are you?",
+      "loc_en": "Hey, who are you?!",
+      "loc_pl": "Hej, kto ty?!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Hej, kto ty?!"
+    },
+    "AB1ALMA1": {
+      "filename": "ab1alma1.wav",
+      "duration_s": 1.983,
+      "stt_en": "Ring the alarm.",
+      "stt_en_annotated": "Ring the alarm.",
+      "loc_en": "Ringsie the alarm!",
+      "loc_pl": "Bij na alarm!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Bij na alarm!"
+    },
+    "AB1ALMA2": {
+      "filename": "ab1alma2.wav",
+      "duration_s": 2.398,
+      "stt_en": "For the alarm, aye.",
+      "stt_en_annotated": "For the alarm, aye.",
+      "loc_en": "For the alarm, I...!",
+      "loc_pl": "Na alarm, ja...!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Na alarm, ja...!"
+    },
+    "AB1ALMA3": {
+      "filename": "ab1alma3.wav",
+      "duration_s": 3.136,
+      "stt_en": "Alarm for you. Sound your death.",
+      "stt_en_annotated": "Alarm for you. [pause 0.40s] Sound your death.",
+      "loc_en": "Alarm for you! Sound your death!",
+      "loc_pl": "Alarm na ciebie! Dźwięk twej śmierci!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "you.",
+          "before_word": "Sound",
+          "start": 1.22,
+          "end": 1.62,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Alarm na ciebie! Dźwięk twej śmierci!"
+    },
+    "AB1ALMW1": {
+      "filename": "ab1almw1.wav",
+      "duration_s": 2.076,
+      "stt_en": "Sounds you the alarming.",
+      "stt_en_annotated": "Sounds you the alarming.",
+      "loc_en": "Sounds you the alarming!",
+      "loc_pl": "Dźwięczcie na alarm!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dźwięczcie na alarm!"
+    },
+    "AB1AMB_1": {
+      "filename": "ab1amb_1.wav",
+      "duration_s": 2.444,
+      "stt_en": "Fight me, sneaky coward.",
+      "stt_en_annotated": "Fight me, sneaky coward.",
+      "loc_en": "Fight me, sneaksie coward!",
+      "loc_pl": "Bij się ze mną, skradajku tchórzliwy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Bij się ze mną, skradajku tchórzliwy!"
+    },
+    "AB1AMB_2": {
+      "filename": "ab1amb_2.wav",
+      "duration_s": 3.69,
+      "stt_en": "Ah, you shadow lurksy, tougher.",
+      "stt_en_annotated": "Ah, [pause 0.86s] you shadow lurksy, tougher.",
+      "loc_en": "Aaagh! You shadow-lurksie taffer!",
+      "loc_pl": "Aaagh! Ty w cieniu skryty tafferze!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "you",
+          "start": 0.3,
+          "end": 1.16,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Aaagh! Ty w cieniu skryty tafferze!"
+    },
+    "AB1AMB_3": {
+      "filename": "ab1amb_3.wav",
+      "duration_s": 2.998,
+      "stt_en": "Come spit out your plan for me, coward.",
+      "stt_en_annotated": "Come spit out your plan for me, coward.",
+      "loc_en": "Come spills your blood for me, coward!",
+      "loc_pl": "Chodź, przelej dla mnie krew, tchórzu!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Chodź, przelej dla mnie krew, tchórzu!"
+    },
+    "AB1AMB_4": {
+      "filename": "ab1amb_4.wav",
+      "duration_s": 2.629,
+      "stt_en": "[growls] Comes out and fights.",
+      "stt_en_annotated": "[event: growls] Comes out and fights.",
+      "loc_en": "Aaagh! Comes out and fights!",
+      "loc_pl": "Aaagh! Wyłaź i walcz!",
+      "detected_audio_events": [
+        "[event: growls]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Aaagh! Wyłaź i walcz!"
+    },
+    "AB1AMBW1": {
+      "filename": "ab1ambw1.wav",
+      "duration_s": 3.69,
+      "stt_en": "Ah! Alexi Assassin hit me.",
+      "stt_en_annotated": "Ah! [pause 0.60s] Alexi Assassin hit me.",
+      "loc_en": "Aaagh! A lurksie assassin hits me!",
+      "loc_pl": "Aaagh! Skrytobójca w cieniu mnie trafił!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Alexi",
+          "start": 0.56,
+          "end": 1.16,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Aaagh! Skrytobójca w cieniu mnie trafił!"
+    },
+    "AB1AMBW2": {
+      "filename": "ab1ambw2.wav",
+      "duration_s": 1.568,
+      "stt_en": "We are ambushed.",
+      "stt_en_annotated": "We are ambushed.",
+      "loc_en": "We are ambushed!",
+      "loc_pl": "Zasadzka na nas!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zasadzka na nas!"
+    },
+    "AB1AMBW3": {
+      "filename": "ab1ambw3.wav",
+      "duration_s": 2.583,
+      "stt_en": "A man flesh coward snipes me.",
+      "stt_en_annotated": "A man flesh coward snipes me.",
+      "loc_en": "A man-flesh coward snipes me!",
+      "loc_pl": "Tchórzliwe cłecze miącho z ukrycia strzela!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Tchórzliwe cłecze miącho z ukrycia strzela!"
+    },
+    "AB1ATN_1": {
+      "filename": "ab1atn_1.wav",
+      "duration_s": 1.476,
+      "stt_en": "[growls]",
+      "stt_en_annotated": "[event: growls]",
+      "loc_en": "Aaaargh!",
+      "loc_pl": "Aaaargh!",
+      "detected_audio_events": [
+        "[event: growls]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaargh!"
+    },
+    "AB1ATN_2": {
+      "filename": "ab1atn_2.wav",
+      "duration_s": 0.738,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Hah!",
+      "loc_pl": "Ha!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Ha!"
+    },
+    "AB1ATN_3": {
+      "filename": "ab1atn_3.wav",
+      "duration_s": 1.153,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Eeeyaah!",
+      "loc_pl": "Eeeyaah!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Eeeyaah!"
+    },
+    "AB1ATW_1": {
+      "filename": "ab1atw_1.wav",
+      "duration_s": 1.937,
+      "stt_en": "Die, Sneaksy.",
+      "stt_en_annotated": "Die, Sneaksy.",
+      "loc_en": "Die, sneaksie!",
+      "loc_pl": "Zdychaj, skradajku!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zdychaj, skradajku!"
+    },
+    "AB1ATW_2": {
+      "filename": "ab1atw_2.wav",
+      "duration_s": 1.476,
+      "stt_en": "Father Wutzi.",
+      "stt_en_annotated": "Father Wutzi.",
+      "loc_en": "For the Woodsie!",
+      "loc_pl": "Za Leśnego Pana!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Za Leśnego Pana!"
+    },
+    "AB1ATWW1": {
+      "filename": "ab1atww1.wav",
+      "duration_s": 1.614,
+      "stt_en": "We takes him.",
+      "stt_en_annotated": "We takes him.",
+      "loc_en": "We takes him!",
+      "loc_pl": "Bierzemy go!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Bierzemy go!"
+    },
+    "AB1BAK_1": {
+      "filename": "ab1bak_1.wav",
+      "duration_s": 3.321,
+      "stt_en": "Hmm. Nobody's now.",
+      "stt_en_annotated": "Hmm. [pause 0.78s] Nobody's now.",
+      "loc_en": "Hmm... Nobodies now.",
+      "loc_pl": "Hmm... Nikogo już nie ma.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Nobody's",
+          "start": 0.64,
+          "end": 1.42,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.78s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hmm... Nikogo już nie ma."
+    },
+    "AB1BAK_2": {
+      "filename": "ab1bak_2.wav",
+      "duration_s": 2.076,
+      "stt_en": "Seems in nothing.",
+      "stt_en_annotated": "Seems in nothing.",
+      "loc_en": "Seemsie nothing.",
+      "loc_pl": "Zdaje się, że nic.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zdaje się, że nic."
+    },
+    "AB1BAK_3": {
+      "filename": "ab1bak_3.wav",
+      "duration_s": 2.076,
+      "stt_en": "Must have been nothing.",
+      "stt_en_annotated": "Must have been nothing.",
+      "loc_en": "Must have been nothing.",
+      "loc_pl": "Pewnie nic takiego.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Pewnie nic takiego."
+    },
+    "AB1BAK_4": {
+      "filename": "ab1bak_4.wav",
+      "duration_s": 2.076,
+      "stt_en": "Greasy gone now.",
+      "stt_en_annotated": "Greasy gone now.",
+      "loc_en": "Creepsie gone now.",
+      "loc_pl": "Skradajek już polazł.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Skradajek już polazł."
+    },
+    "AB1BAK_5": {
+      "filename": "ab1bak_5.wav",
+      "duration_s": 2.767,
+      "stt_en": "Dark and quiet. Nothing.",
+      "stt_en_annotated": "Dark and quiet. [pause 0.70s] Nothing.",
+      "loc_en": "Dark and quiet. Nothing.",
+      "loc_pl": "Ciemno i cicho. Nic.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "quiet.",
+          "before_word": "Nothing.",
+          "start": 1.24,
+          "end": 1.94,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Ciemno i cicho. Nic."
+    },
+    "AB1BAK_6": {
+      "filename": "ab1bak_6.wav",
+      "duration_s": 2.214,
+      "stt_en": "All gone now.",
+      "stt_en_annotated": "All gone now.",
+      "loc_en": "All gones now.",
+      "loc_pl": "Wszystko przepadło.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wszystko przepadło."
+    },
+    "AB1BAK_7": {
+      "filename": "ab1bak_7.wav",
+      "duration_s": 1.614,
+      "stt_en": "Nothing now.",
+      "stt_en_annotated": "Nothing now.",
+      "loc_en": "Nothing now.",
+      "loc_pl": "Nic już nie ma.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nic już nie ma."
+    },
+    "AB1BAK_8": {
+      "filename": "ab1bak_8.wav",
+      "duration_s": 3.967,
+      "stt_en": "Probably nothing. Always nothing.",
+      "stt_en_annotated": "Probably nothing. [pause 0.74s] Always nothing.",
+      "loc_en": "Probably nothing. Always nothing.",
+      "loc_pl": "Pewnie nic. Zawsze nic.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "nothing.",
+          "before_word": "Always",
+          "start": 1.14,
+          "end": 1.88,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.74s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Pewnie nic. Zawsze nic."
+    },
+    "AB1BKD_1": {
+      "filename": "ab1bkd_1.wav",
+      "duration_s": 1.937,
+      "stt_en": "Next time, you'll bleed.",
+      "stt_en_annotated": "Next time, you'll bleed.",
+      "loc_en": "Next time you'll bleed!",
+      "loc_pl": "Następnym razem pokrwawisz!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Następnym razem pokrwawisz!"
+    },
+    "AB1BKD_2": {
+      "filename": "ab1bkd_2.wav",
+      "duration_s": 1.983,
+      "stt_en": "The man flesh is quick.",
+      "stt_en_annotated": "The man flesh is quick.",
+      "loc_en": "The manflesh is quick.",
+      "loc_pl": "Szybkie to cłecze miącho.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Szybkie to cłecze miącho."
+    },
+    "AB1BKD_3": {
+      "filename": "ab1bkd_3.wav",
+      "duration_s": 2.444,
+      "stt_en": "Your bloods will flow yet.",
+      "stt_en_annotated": "Your bloods will flow yet.",
+      "loc_en": "Your bloods will flow yet!",
+      "loc_pl": "Jeszcze popłynie twoja krew!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Jeszcze popłynie twoja krew!"
+    },
+    "AB1BKDW1": {
+      "filename": "ab1bkdw1.wav",
+      "duration_s": 2.214,
+      "stt_en": "He's quick, the man flesh.",
+      "stt_en_annotated": "He's quick, the man flesh.",
+      "loc_en": "He's quick, the manflesh!",
+      "loc_pl": "Szybki jest, to cłecze miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Szybki jest, to cłecze miącho!"
+    },
+    "AB1BLK_1": {
+      "filename": "ab1blk_1.wav",
+      "duration_s": 2.214,
+      "stt_en": "Ha! Missed me.",
+      "stt_en_annotated": "Ha! [pause 0.50s] Missed me.",
+      "loc_en": "Hah! Missed me!",
+      "loc_pl": "Hah! Chybiłeś!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "Missed",
+          "start": 0.34,
+          "end": 0.84,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hah! Chybiłeś!"
+    },
+    "AB1BLK_2": {
+      "filename": "ab1blk_2.wav",
+      "duration_s": 2.583,
+      "stt_en": "Manflesh's arm is weak.",
+      "stt_en_annotated": "Manflesh's arm is weak.",
+      "loc_en": "Manflesh's arm is weak!",
+      "loc_pl": "Słabe ramię ma cłecze miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Słabe ramię ma cłecze miącho!"
+    },
+    "AB1BLK_3": {
+      "filename": "ab1blk_3.wav",
+      "duration_s": 2.721,
+      "stt_en": "Might as well fight a little mouse.",
+      "stt_en_annotated": "Might as well fight a little mouse.",
+      "loc_en": "Might as well fight a little mouse!",
+      "loc_pl": "Równie dobrze mógłbym bić się z małą myszą!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Równie dobrze mógłbym bić się z małą myszą!"
+    },
+    "AB1BLK_4": {
+      "filename": "ab1blk_4.wav",
+      "duration_s": 1.614,
+      "stt_en": "You fails.",
+      "stt_en_annotated": "You fails.",
+      "loc_en": "You fails!",
+      "loc_pl": "Nie udało ci się!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Nie udało ci się!"
+    },
+    "AB1BLKW1": {
+      "filename": "ab1blkw1.wav",
+      "duration_s": 1.845,
+      "stt_en": "He's not hurting us.",
+      "stt_en_annotated": "He's not hurting us.",
+      "loc_en": "He's not hurting us!",
+      "loc_pl": "Nic nam nie robi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Nic nam nie robi!"
+    },
+    "AB1BOD_1": {
+      "filename": "ab1bod_1.wav",
+      "duration_s": 2.398,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Haaaaaaarggh!",
+      "loc_pl": "Haaaaaaarggh!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Haaaaaaarggh!"
+    },
+    "AB1BOD_2": {
+      "filename": "ab1bod_2.wav",
+      "duration_s": 3.229,
+      "stt_en": "Argh! My bloody spleen!",
+      "stt_en_annotated": "Argh! [pause 0.42s] My bloody spleen!",
+      "loc_en": "Haaggh! Our blood he spills!",
+      "loc_pl": "Haaggh! Naszą krew przelewa!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Argh!",
+          "before_word": "My",
+          "start": 0.68,
+          "end": 1.1,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Haaggh! Naszą krew przelewa!"
+    },
+    "AB1CHGA1": {
+      "filename": "ab1chga1.wav",
+      "duration_s": 1.753,
+      "stt_en": "[screeching]",
+      "stt_en_annotated": "[event: screeching]",
+      "loc_en": "Aaaayaargh!!",
+      "loc_pl": "Aaaayaargh!!",
+      "detected_audio_events": [
+        "[event: screeching]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Aaaayaargh!!"
+    },
+    "AB1CHGA2": {
+      "filename": "ab1chga2.wav",
+      "duration_s": 3.367,
+      "stt_en": "[screaming]",
+      "stt_en_annotated": "[event: screaming]",
+      "loc_en": "Haaaeeeyaaaaaaaarh!!",
+      "loc_pl": "Haaaeeeyaaaaaaaarh!!",
+      "detected_audio_events": [
+        "[event: screaming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Haaaeeeyaaaaaaaarh!!"
+    },
+    "AB1CHGA3": {
+      "filename": "ab1chga3.wav",
+      "duration_s": 1.845,
+      "stt_en": "Fun for me now.",
+      "stt_en_annotated": "Fun for me now.",
+      "loc_en": "Fun for me now!",
+      "loc_pl": "Teraz będzie zabawa!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Teraz będzie zabawa!"
+    },
+    "AB1CHGW1": {
+      "filename": "ab1chgw1.wav",
+      "duration_s": 1.476,
+      "stt_en": "After hims.",
+      "stt_en_annotated": "After hims.",
+      "loc_en": "After hims!",
+      "loc_pl": "Za nim!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Za nim!"
+    },
+    "AB1CHGW2": {
+      "filename": "ab1chgw2.wav",
+      "duration_s": 2.306,
+      "stt_en": "Help rend the manfleshies.",
+      "stt_en_annotated": "Help rend the manfleshies.",
+      "loc_en": "Help rend the manfleshes!",
+      "loc_pl": "Pomóżcie rozszarpać cłecze miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Pomóżcie rozszarpać cłecze miącho!"
+    },
+    "AB1CHGW3": {
+      "filename": "ab1chgw3.wav",
+      "duration_s": 1.338,
+      "stt_en": "On him.",
+      "stt_en_annotated": "On him.",
+      "loc_en": "On him!",
+      "loc_pl": "Na niego!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Na niego!"
+    },
+    "AB1CHGW4": {
+      "filename": "ab1chgw4.wav",
+      "duration_s": 1.983,
+      "stt_en": "Helps me get the human.",
+      "stt_en_annotated": "Helps me get the human.",
+      "loc_en": "Helps me get the human!",
+      "loc_pl": "Pomóżcie mi dorwać cłeka!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Pomóżcie mi dorwać cłeka!"
+    },
+    "AB1CHGW5": {
+      "filename": "ab1chgw5.wav",
+      "duration_s": 2.398,
+      "stt_en": "We slay him, Brother Gin.",
+      "stt_en_annotated": "We slay him, Brother Gin.",
+      "loc_en": "We slay him, brother-kin!",
+      "loc_pl": "Zabijemy go, pobratymcy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zabijemy go, pobratymcy!"
+    },
+    "AB1DET_1": {
+      "filename": "ab1det_1.wav",
+      "duration_s": 2.029,
+      "stt_en": "Ha! Scared?",
+      "stt_en_annotated": "Ha! [pause 0.52s] Scared?",
+      "loc_en": "Hah! Scared?",
+      "loc_pl": "Hah! Strach obleciał?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "Scared?",
+          "start": 0.3,
+          "end": 0.82,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hah! Strach obleciał?"
+    },
+    "AB1DET_2": {
+      "filename": "ab1det_2.wav",
+      "duration_s": 3.136,
+      "stt_en": "Oh, the man flesh cowers.",
+      "stt_en_annotated": "Oh, the man flesh cowers.",
+      "loc_en": "Aww! The manflesh cowers!",
+      "loc_pl": "Ojej! Cłecze miącho się kuli!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Ojej! Cłecze miącho się kuli!"
+    },
+    "AB1DET_3": {
+      "filename": "ab1det_3.wav",
+      "duration_s": 1.891,
+      "stt_en": "Train bones to you.",
+      "stt_en_annotated": "Train bones to you.",
+      "loc_en": "Trembles, do you?",
+      "loc_pl": "Drżyjże, co?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Drżysz, co?"
+    },
+    "AB1DET_4": {
+      "filename": "ab1det_4.wav",
+      "duration_s": 1.799,
+      "stt_en": "Run and hide.",
+      "stt_en_annotated": "Run and hide.",
+      "loc_en": "Run and hide?",
+      "loc_pl": "Uciekasz i się kryjesz?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Uciekasz i się kryjesz?"
+    },
+    "AB1DETW1": {
+      "filename": "ab1detw1.wav",
+      "duration_s": 2.721,
+      "stt_en": "We'll scare the poor manzi.",
+      "stt_en_annotated": "We'll scare the poor manzi.",
+      "loc_en": "We've scared the poor mansie!",
+      "loc_pl": "Nastraszyliśmy biednego cłeczynę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Nastraszyliśmy biednego cłeczynę!"
+    },
+    "AB1DIEA1": {
+      "filename": "ab1diea1.wav",
+      "duration_s": 0.784,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1DIEA2": {
+      "filename": "ab1diea2.wav",
+      "duration_s": 0.692,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1DIEA3": {
+      "filename": "ab1diea3.wav",
+      "duration_s": 0.83,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1DIEC1": {
+      "filename": "ab1diec1.wav",
+      "duration_s": 2.537,
+      "stt_en": "[screaming]",
+      "stt_en_annotated": "[event: screaming]",
+      "loc_en": "Aaaaargh!",
+      "loc_pl": "Aaaaargh!",
+      "detected_audio_events": [
+        "[event: screaming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaargh!"
+    },
+    "AB1DIEC2": {
+      "filename": "ab1diec2.wav",
+      "duration_s": 4.059,
+      "stt_en": "[screaming]",
+      "stt_en_annotated": "[event: screaming]",
+      "loc_en": "Aaaar... uuuugh!",
+      "loc_pl": "Aaaar... uuuugh!",
+      "detected_audio_events": [
+        "[event: screaming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Aaaar... uuuugh!"
+    },
+    "AB1DIEC3": {
+      "filename": "ab1diec3.wav",
+      "duration_s": 2.168,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Uuurgh!",
+      "loc_pl": "Uuurgh!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Uuurgh!"
+    },
+    "AB1GRUN1": {
+      "filename": "ab1grun1.wav",
+      "duration_s": 0.969,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Huh?",
+      "loc_pl": "Hę?",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Hę?"
+    },
+    "AB1HHI_1": {
+      "filename": "ab1hhi_1.wav",
+      "duration_s": 0.922,
+      "stt_en": "Ha!",
+      "stt_en_annotated": "Ha!",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1HHI_2": {
+      "filename": "ab1hhi_2.wav",
+      "duration_s": 1.107,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1HHI_3": {
+      "filename": "ab1hhi_3.wav",
+      "duration_s": 2.491,
+      "stt_en": "Ha! Curse you!",
+      "stt_en_annotated": "Ha! [pause 0.48s] Curse you!",
+      "loc_en": "Ugh... Curse you!",
+      "loc_pl": "Ugh... Przeklęty bądź!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "Curse",
+          "start": 0.46,
+          "end": 0.94,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[groans] Przeklęty bądź!"
+    },
+    "AB1HIT_1": {
+      "filename": "ab1hit_1.wav",
+      "duration_s": 2.86,
+      "stt_en": "Ha! Sees you bleeding.",
+      "stt_en_annotated": "Ha! [pause 0.52s] Sees you bleeding.",
+      "loc_en": "Hah! Sees you bleeding!",
+      "loc_pl": "Hah! Widzę, jak krwawisz!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "Sees",
+          "start": 0.32,
+          "end": 0.84,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hah! Widzę, jak krwawisz!"
+    },
+    "AB1HIT_2": {
+      "filename": "ab1hit_2.wav",
+      "duration_s": 2.998,
+      "stt_en": "Throws you red for our lord.",
+      "stt_en_annotated": "Throws you red for our lord.",
+      "loc_en": "Flows you red for our Lord!",
+      "loc_pl": "Płyniesz czerwienią dla naszego Pana!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Płyniesz czerwienią dla naszego Pana!"
+    },
+    "AB1HIT_3": {
+      "filename": "ab1hit_3.wav",
+      "duration_s": 2.952,
+      "stt_en": "Your blood feeds the grattis.",
+      "stt_en_annotated": "Your blood feeds the grattis.",
+      "loc_en": "Your blood feeds the grassies!",
+      "loc_pl": "Twoja krew nakarmi trawę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Twoja krew nakarmi trawę!"
+    },
+    "AB1HIT_4": {
+      "filename": "ab1hit_4.wav",
+      "duration_s": 1.937,
+      "stt_en": "Ready to run yet?",
+      "stt_en_annotated": "Ready to run yet?",
+      "loc_en": "Ready to run, yet?",
+      "loc_pl": "Gotów już uciekać?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Gotów już uciekać?"
+    },
+    "AB1HIT_5": {
+      "filename": "ab1hit_5.wav",
+      "duration_s": 2.029,
+      "stt_en": "Leave, man flesh.",
+      "stt_en_annotated": "Leave, man flesh.",
+      "loc_en": "Bleed, manflesh!",
+      "loc_pl": "Krwaw, cłecze miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Krwaw, cłecze miącho!"
+    },
+    "AB1HIT_6": {
+      "filename": "ab1hit_6.wav",
+      "duration_s": 2.629,
+      "stt_en": "I'll find your heart next.",
+      "stt_en_annotated": "I'll find your heart next.",
+      "loc_en": "I finds your heart next!",
+      "loc_pl": "Następnym razem trafię w serce!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Następnym razem trafię w serce!"
+    },
+    "AB1HITW1": {
+      "filename": "ab1hitw1.wav",
+      "duration_s": 2.491,
+      "stt_en": "He staggers, brotherkin.",
+      "stt_en_annotated": "He staggers, brotherkin.",
+      "loc_en": "He staggers, brother-kin!",
+      "loc_pl": "Chwieje się, pobratymcy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Chwieje się, pobratymcy!"
+    },
+    "AB1HITW2": {
+      "filename": "ab1hitw2.wav",
+      "duration_s": 1.753,
+      "stt_en": "We drive him back.",
+      "stt_en_annotated": "We drive him back.",
+      "loc_en": "We drive him back!",
+      "loc_pl": "Zepchniemy go!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Zepchniemy go!"
+    },
+    "AB1HITW3": {
+      "filename": "ab1hitw3.wav",
+      "duration_s": 2.214,
+      "stt_en": "I cuts his fleshes.",
+      "stt_en_annotated": "I cuts his fleshes.",
+      "loc_en": "I cutsies fleshes!",
+      "loc_pl": "Tnę to miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Tnę to miącho!"
+    },
+    "AB1HLO_1": {
+      "filename": "ab1hlo_1.wav",
+      "duration_s": 1.845,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1HLO_2": {
+      "filename": "ab1hlo_2.wav",
+      "duration_s": 2.076,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1HLO_3": {
+      "filename": "ab1hlo_3.wav",
+      "duration_s": 1.799,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1HLOW1": {
+      "filename": "ab1hlow1.wav",
+      "duration_s": 2.952,
+      "stt_en": "Ah, I bleed, brother kin.",
+      "stt_en_annotated": "Ah, [pause 0.52s] I bleed, brother kin.",
+      "loc_en": "Aaah! I bleed, brother-kin!",
+      "loc_pl": "Aaach! Krwawię, pobratymcy!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "I",
+          "start": 0.42,
+          "end": 0.94,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Aaach! Krwawię, pobratymcy!"
+    },
+    "AB1HND_1": {
+      "filename": "ab1hnd_1.wav",
+      "duration_s": 2.491,
+      "stt_en": "Ha! No blood from me.",
+      "stt_en_annotated": "Ha! [pause 0.52s] No blood from me.",
+      "loc_en": "Hah! No blood from me!",
+      "loc_pl": "Hah! Ze mnie krwi nie upuścisz!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "No",
+          "start": 0.28,
+          "end": 0.8,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hah! Ze mnie krwi nie upuścisz!"
+    },
+    "AB1HND_2": {
+      "filename": "ab1hnd_2.wav",
+      "duration_s": 2.583,
+      "stt_en": "I meant the manse to hurt.",
+      "stt_en_annotated": "I meant the manse to hurt.",
+      "loc_en": "Meant the mansie to hurt?",
+      "loc_pl": "Miałeś zamiar skrzywdzić, cłeczyno?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Miałeś zamiar skrzywdzić, cłeczyno?"
+    },
+    "AB1HND_3": {
+      "filename": "ab1hnd_3.wav",
+      "duration_s": 3.09,
+      "stt_en": "My skins be tougher than your iron.",
+      "stt_en_annotated": "My skins be tougher than your iron.",
+      "loc_en": "My skins be tougher than your iron!",
+      "loc_pl": "Moja skóra twardsza niż twoje żelazo!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Moja skóra twardsza niż twoje żelazo!"
+    },
+    "AB1LAR_1": {
+      "filename": "ab1lar_1.wav",
+      "duration_s": 2.122,
+      "stt_en": "Hey, see this?",
+      "stt_en_annotated": "Hey, [pause 0.56s] see this?",
+      "loc_en": "Hey! See this?",
+      "loc_pl": "Hej! Widzisz to?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "see",
+          "start": 0.3,
+          "end": 0.86,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.56s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hej! Widzisz to?"
+    },
+    "AB1LAR_2": {
+      "filename": "ab1lar_2.wav",
+      "duration_s": 2.675,
+      "stt_en": "Zizzy here. Get out.",
+      "stt_en_annotated": "Zizzy here. [pause 0.48s] Get out.",
+      "loc_en": "Seesie here! Get help!",
+      "loc_pl": "Patrzaj tu! Wołaj pomoc!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "here.",
+          "before_word": "Get",
+          "start": 1.0,
+          "end": 1.48,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Patrzaj tu! Wołaj pomoc!"
+    },
+    "AB1LAR_3": {
+      "filename": "ab1lar_3.wav",
+      "duration_s": 2.398,
+      "stt_en": "Help! Lookie here.",
+      "stt_en_annotated": "Help! [pause 0.50s] Lookie here.",
+      "loc_en": "Help! Looksie here!",
+      "loc_pl": "Pomocy! Patrzajcie tu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Help!",
+          "before_word": "Lookie",
+          "start": 0.54,
+          "end": 1.04,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Pomocy! Patrzajcie tu!"
+    },
+    "AB1LOS_1": {
+      "filename": "ab1los_1.wav",
+      "duration_s": 3.828,
+      "stt_en": "[growling] Where'd he go?",
+      "stt_en_annotated": "[event: growling] Where'd he go?",
+      "loc_en": "Hhhggh! Uggh! Wheresie go?!",
+      "loc_pl": "Hhhggh! Uggh! Kaj polazł?!",
+      "detected_audio_events": [
+        "[event: growling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hhhggh! Uggh! Kaj polazł?!"
+    },
+    "AB1LOS_2": {
+      "filename": "ab1los_2.wav",
+      "duration_s": 3.828,
+      "stt_en": "[growling] Got you yet.",
+      "stt_en_annotated": "[event: growling] Got you yet.",
+      "loc_en": "Hgggh! Hgggh! Catch you yet!",
+      "loc_pl": "Hgggh! Hgggh! Jeszcze cię dopadnę!",
+      "detected_audio_events": [
+        "[event: growling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hgggh! Hgggh! Jeszcze cię dopadnę!"
+    },
+    "AB1LOS_3": {
+      "filename": "ab1los_3.wav",
+      "duration_s": 1.983,
+      "stt_en": "Snakes, he got away.",
+      "stt_en_annotated": "Snakes, he got away.",
+      "loc_en": "Sneaksie got away!",
+      "loc_pl": "Skradajek uciekł!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Skradajek uciekł!"
+    },
+    "AB1LOS_4": {
+      "filename": "ab1los_4.wav",
+      "duration_s": 3.09,
+      "stt_en": "Oh, where is he now?",
+      "stt_en_annotated": "Oh, [pause 0.72s] where is he now?",
+      "loc_en": "Ooh! Wheresie now?",
+      "loc_pl": "Och! Kaj on teraz?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "where",
+          "start": 0.66,
+          "end": 1.38,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Och! Kaj on teraz?"
+    },
+    "AB1MIS_1": {
+      "filename": "ab1mis_1.wav",
+      "duration_s": 3.275,
+      "stt_en": "Thief! Sexy thief been here!",
+      "stt_en_annotated": "Thief! [pause 0.48s] Sexy thief been here!",
+      "loc_en": "Thief! Sneaksie thief in here!",
+      "loc_pl": "Złodziej! Podstępny złodziej tu wlazł!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Thief!",
+          "before_word": "Sexy",
+          "start": 0.58,
+          "end": 1.06,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Złodziej! Podstępny złodziej tu wlazł!"
+    },
+    "AB1MIS_2": {
+      "filename": "ab1mis_2.wav",
+      "duration_s": 2.675,
+      "stt_en": "Hey, where'd that go?",
+      "stt_en_annotated": "Hey, [pause 0.54s] where'd that go?",
+      "loc_en": "Hey! Where'd that go?",
+      "loc_pl": "Hej! Kaj to się podziało?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "where'd",
+          "start": 0.44,
+          "end": 0.98,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Hej! Kaj to się podziało?"
+    },
+    "AB1MIS_3": {
+      "filename": "ab1mis_3.wav",
+      "duration_s": 2.813,
+      "stt_en": "Where's it go? Thief!",
+      "stt_en_annotated": "Where's it go? [pause 0.56s] Thief!",
+      "loc_en": "Wheresie go? Thief!",
+      "loc_pl": "Kaj polazł? Złodziej!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "go?",
+          "before_word": "Thief!",
+          "start": 1.04,
+          "end": 1.6,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.56s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Kaj polazł? Złodziej!"
+    },
+    "AB1RBOD1": {
+      "filename": "ab1rbod1.wav",
+      "duration_s": 2.906,
+      "stt_en": "A man flesh kills us, brother Kim.",
+      "stt_en_annotated": "A man flesh kills us, brother Kim.",
+      "loc_en": "A manflesh kills us, brother-kin!",
+      "loc_pl": "Cłecze miącho nas zabija, pobratymcy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Cłecze miącho nas zabija, pobratymcy!"
+    },
+    "AB1RBOD2": {
+      "filename": "ab1rbod2.wav",
+      "duration_s": 2.583,
+      "stt_en": "Since one was slain already.",
+      "stt_en_annotated": "Since one was slain already.",
+      "loc_en": "Sees one of us slain, already!",
+      "loc_pl": "Widzę jednego z nas już ubitego!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Widzę jednego z nas już ubitego!"
+    },
+    "AB1RBOD3": {
+      "filename": "ab1rbod3.wav",
+      "duration_s": 2.998,
+      "stt_en": "Watches for the human who kills us.",
+      "stt_en_annotated": "Watches for the human who kills us.",
+      "loc_en": "Watches for the human who kills us!",
+      "loc_pl": "Uważajcie na cłeka, co nas zabija!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Uważajcie na cłeka, co nas zabija!"
+    },
+    "AB1RINT1": {
+      "filename": "ab1rint1.wav",
+      "duration_s": 3.09,
+      "stt_en": "See if there are creeper around.",
+      "stt_en_annotated": "See if there are creeper around.",
+      "loc_en": "Sees for a creeper around.",
+      "loc_pl": "Rozglądaj się za skradajkiem w okolicy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Rozglądaj się za skradajkiem w okolicy."
+    },
+    "AB1RINT2": {
+      "filename": "ab1rint2.wav",
+      "duration_s": 5.073,
+      "stt_en": "I saws me a sneak scene long ago. What is you?",
+      "stt_en_annotated": "I saws me a sneak scene long ago. [pause 0.82s] What is you?",
+      "loc_en": "I saw's me a sneaksie not long ago. Watches you.",
+      "loc_pl": "Widziałem niedawno skradajka. Miej się na baczności.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "ago.",
+          "before_word": "What",
+          "start": 2.82,
+          "end": 3.64,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.82s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Widziałem niedawno skradajka. Miej się na baczności."
+    },
+    "AB1RINT3": {
+      "filename": "ab1rint3.wav",
+      "duration_s": 4.935,
+      "stt_en": "Watch for the lurksy humans. I saw someone.",
+      "stt_en_annotated": "Watch for the lurksy humans. [pause 0.50s] I saw someone.",
+      "loc_en": "Watch for the lurksie humans. I saw someone.",
+      "loc_pl": "Uważaj na skrytych cłeków. Widziałem kogoś.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "humans.",
+          "before_word": "I",
+          "start": 2.48,
+          "end": 2.98,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Uważaj na skrytych cłeków. Widziałem kogoś."
+    },
+    "AB1RMIS1": {
+      "filename": "ab1rmis1.wav",
+      "duration_s": 2.998,
+      "stt_en": "A sneaky thief robs us.",
+      "stt_en_annotated": "A sneaky thief robs us.",
+      "loc_en": "A sneaksie thief robs us.",
+      "loc_pl": "Podstępny złodziej nas okrada.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Podstępny złodziej nas okrada."
+    },
+    "AB1RMIS2": {
+      "filename": "ab1rmis2.wav",
+      "duration_s": 4.336,
+      "stt_en": "Tells the others. Watch for stealer, takes our things.",
+      "stt_en_annotated": "Tells the others. [pause 0.42s] Watch for stealer, takes our things.",
+      "loc_en": "Tells the others! Watch for stealer takes our things!",
+      "loc_pl": "Powiedz innym! Pilnujcie złodzieja, co zabiera nasze rzeczy!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "others.",
+          "before_word": "Watch",
+          "start": 1.04,
+          "end": 1.46,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Powiedz innym! Pilnujcie złodzieja, co zabiera nasze rzeczy!"
+    },
+    "AB1RMIS3": {
+      "filename": "ab1rmis3.wav",
+      "duration_s": 4.013,
+      "stt_en": "The thief's come to steal us away.",
+      "stt_en_annotated": "The thief's come [pause 0.40s] to steal us away.",
+      "loc_en": "The thief's come to steals us away!",
+      "loc_pl": "Złodziej przylazł, żeby nas ograbić!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "come",
+          "before_word": "to",
+          "start": 1.38,
+          "end": 1.78,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Złodziej przylazł, żeby nas ograbić!"
+    },
+    "AB1ROTH1": {
+      "filename": "ab1roth1.wav",
+      "duration_s": 3.413,
+      "stt_en": "Sees the prince, a sneaksy makes.",
+      "stt_en_annotated": "Sees the prince, a sneaksy makes.",
+      "loc_en": "Sees the prints a sneaksie makes!",
+      "loc_pl": "Widzę ślady, co je skradajek zostawił!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Widzę ślady, co je skradajek zostawił!"
+    },
+    "AB1ROTH2": {
+      "filename": "ab1roth2.wav",
+      "duration_s": 3.967,
+      "stt_en": "Keeps watch careful. I see something.",
+      "stt_en_annotated": "Keeps watch careful. [pause 0.64s] I see something.",
+      "loc_en": "Keeps watch careful. I see something!",
+      "loc_pl": "Pilnuj bacznie. Coś widzę!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "careful.",
+          "before_word": "I",
+          "start": 1.42,
+          "end": 2.06,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Pilnuj bacznie. Coś widzę!"
+    },
+    "AB1ROTH3": {
+      "filename": "ab1roth3.wav",
+      "duration_s": 4.428,
+      "stt_en": "Someone creeps by among us. Watchers.",
+      "stt_en_annotated": "Someone creeps by among us. [pause 0.68s] Watchers.",
+      "loc_en": "Someone creepsie by among us! Watches!",
+      "loc_pl": "Ktoś się tu między nami skrada! Uważaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "us.",
+          "before_word": "Watchers.",
+          "start": 2.56,
+          "end": 3.24,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Ktoś się tu między nami skrada! Uważaj!"
+    },
+    "AB1ROTH4": {
+      "filename": "ab1roth4.wav",
+      "duration_s": 4.197,
+      "stt_en": "Begone, you. I thinks there is something afoot.",
+      "stt_en_annotated": "Begone, you. [pause 0.86s] I thinks there is something afoot.",
+      "loc_en": "Be guards, you! I think there is something afoot!",
+      "loc_pl": "Bądź czujny, ty! Zdaje się, że coś się święci!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "you.",
+          "before_word": "I",
+          "start": 1.24,
+          "end": 2.1,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Bądź czujny, ty! Zdaje się, że coś się święci!"
+    },
+    "AB1ROTH5": {
+      "filename": "ab1roth5.wav",
+      "duration_s": 3.551,
+      "stt_en": "I sees things. Watches you too.",
+      "stt_en_annotated": "I sees things. [pause 0.64s] Watches you too.",
+      "loc_en": "I sees things! Watches you too!",
+      "loc_pl": "Widzę różne rzeczy! Też uważaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "things.",
+          "before_word": "Watches",
+          "start": 1.3,
+          "end": 1.94,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[angry] Widzę różne rzeczy! Też uważaj!"
+    },
+    "AB1RUNA1": {
+      "filename": "ab1runa1.wav",
+      "duration_s": 1.937,
+      "stt_en": "Oh, my ears.",
+      "stt_en_annotated": "Oh, my ears.",
+      "loc_en": "Over heres!",
+      "loc_pl": "Tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Tutaj!"
+    },
+    "AB1RUNA2": {
+      "filename": "ab1runa2.wav",
+      "duration_s": 3.644,
+      "stt_en": "This way. Iron, shut up, man flesh.",
+      "stt_en_annotated": "This way. [pause 0.60s] Iron, shut up, man flesh.",
+      "loc_en": "This way! I heard... shot... Manflesh!",
+      "loc_pl": "Tędy! Słyszałem... strzał... Cłecze miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "way.",
+          "before_word": "Iron,",
+          "start": 0.62,
+          "end": 1.22,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Tędy! Słyszałem... strzał... Cłecze miącho!"
+    },
+    "AB1RUNA3": {
+      "filename": "ab1runa3.wav",
+      "duration_s": 2.537,
+      "stt_en": "Hurry! Here! Help!",
+      "stt_en_annotated": "Hurry! [pause 0.50s] Here! Help!",
+      "loc_en": "Hey! Here! Help!",
+      "loc_pl": "Hej! Tutaj! Pomocy!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hurry!",
+          "before_word": "Here!",
+          "start": 0.44,
+          "end": 0.94,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Hej! Tutaj! Pomocy!"
+    },
+    "AB1RUNA4": {
+      "filename": "ab1runa4.wav",
+      "duration_s": 3.598,
+      "stt_en": "Aye, the man flesh struts with sword.",
+      "stt_en_annotated": "Aye, [pause 0.60s] the man flesh struts with sword.",
+      "loc_en": "Ai! The Manflesh threats with sword!",
+      "loc_pl": "Aj! Cłecze miącho mieczem grozi!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Aye,",
+          "before_word": "the",
+          "start": 0.46,
+          "end": 1.06,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Aj! Cłecze miącho mieczem grozi!"
+    },
+    "AB1RUNA5": {
+      "filename": "ab1runa5.wav",
+      "duration_s": 2.122,
+      "stt_en": "Guard me. Help.",
+      "stt_en_annotated": "Guard me. Help.",
+      "loc_en": "Guard me! Help!",
+      "loc_pl": "Brońcie mnie! Pomocy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Brońcie mnie! Pomocy!"
+    },
+    "AB1SEC_1": {
+      "filename": "ab1sec_1.wav",
+      "duration_s": 4.243,
+      "stt_en": "[sniffing] Manflesh been through here.",
+      "stt_en_annotated": "[event: sniffing] Manflesh been through here.",
+      "loc_en": "(Sniffs) Manflesh been through here!",
+      "loc_pl": "(Węszy) Cłecze miącho tędy łaziło!",
+      "detected_audio_events": [
+        "[event: sniffing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cłecze miącho tędy łaziło!"
+    },
+    "AB1SEC_2": {
+      "filename": "ab1sec_2.wav",
+      "duration_s": 1.753,
+      "stt_en": "Who does with this?",
+      "stt_en_annotated": "Who does with this?",
+      "loc_en": "Who does with this?",
+      "loc_pl": "Kto to narobił?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Kto to narobił?"
+    },
+    "AB1SEC_3": {
+      "filename": "ab1sec_3.wav",
+      "duration_s": 1.568,
+      "stt_en": "Over here.",
+      "stt_en_annotated": "Over here.",
+      "loc_en": "Over here!",
+      "loc_pl": "Tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Tutaj!"
+    },
+    "AB1SEC_4": {
+      "filename": "ab1sec_4.wav",
+      "duration_s": 3.551,
+      "stt_en": "Look, see this? Someone's break in.",
+      "stt_en_annotated": "Look, see this? [pause 0.60s] Someone's break in.",
+      "loc_en": "Looksie this! Someone's break in!",
+      "loc_pl": "Patrzaj na to! Ktoś się włamał!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "this?",
+          "before_word": "Someone's",
+          "start": 0.98,
+          "end": 1.58,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Patrzaj na to! Ktoś się włamał!"
+    },
+    "AB1SMA_1": {
+      "filename": "ab1sma_1.wav",
+      "duration_s": 1.937,
+      "stt_en": "What's he done this?",
+      "stt_en_annotated": "What's he done this?",
+      "loc_en": "Whatsie does this?",
+      "loc_pl": "Cóż to ma znaczyć?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż to ma znaczyć?"
+    },
+    "AB1SMA_2": {
+      "filename": "ab1sma_2.wav",
+      "duration_s": 2.537,
+      "stt_en": "Someone's a naughty boy.",
+      "stt_en_annotated": "Someone's a naughty boy.",
+      "loc_en": "Someone's a naughty boy!",
+      "loc_pl": "Niegrzeczny z kogoś chłopak!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niegrzeczny z kogoś chłopak!"
+    },
+    "AB1SMA_3": {
+      "filename": "ab1sma_3.wav",
+      "duration_s": 2.029,
+      "stt_en": "Who's been this here?",
+      "stt_en_annotated": "Who's been this here?",
+      "loc_en": "Who's been this here?",
+      "loc_pl": "Kto tu był?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto tu był?"
+    },
+    "AB1SNIF1": {
+      "filename": "ab1snif1.wav",
+      "duration_s": 1.384,
+      "stt_en": "[sniffing]",
+      "stt_en_annotated": "[event: sniffing]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[event: sniffing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1SNIF2": {
+      "filename": "ab1snif2.wav",
+      "duration_s": 0.876,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1SNIF3": {
+      "filename": "ab1snif3.wav",
+      "duration_s": 1.199,
+      "stt_en": "[sniffing]",
+      "stt_en_annotated": "[event: sniffing]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[event: sniffing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1SNRT1": {
+      "filename": "ab1snrt1.wav",
+      "duration_s": 2.076,
+      "stt_en": "[sniffing]",
+      "stt_en_annotated": "[event: sniffing]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[event: sniffing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1SNRT2": {
+      "filename": "ab1snrt2.wav",
+      "duration_s": 2.214,
+      "stt_en": "[sniffing]",
+      "stt_en_annotated": "[event: sniffing]",
+      "loc_en": "(Sniffing)",
+      "loc_pl": "(Węszy)",
+      "detected_audio_events": [
+        "[event: sniffing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "AB1TELC1": {
+      "filename": "ab1telc1.wav",
+      "duration_s": 2.214,
+      "stt_en": "Found you, the man flesh.",
+      "stt_en_annotated": "Found you, the man flesh.",
+      "loc_en": "Foundsie the manflesh!",
+      "loc_pl": "Znalazłem cłecze miącho!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Znalazłem cłecze miącho!"
+    },
+    "AB1TELC2": {
+      "filename": "ab1telc2.wav",
+      "duration_s": 2.214,
+      "stt_en": "Man flesh over there.",
+      "stt_en_annotated": "Man flesh over there.",
+      "loc_en": "Manflesh over there!",
+      "loc_pl": "Cłecze miącho tamoj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cłecze miącho tamoj!"
+    },
+    "AB1TELC3": {
+      "filename": "ab1telc3.wav",
+      "duration_s": 2.122,
+      "stt_en": "Man flesh over here.",
+      "stt_en_annotated": "Man flesh over here.",
+      "loc_en": "Manflesh over here!",
+      "loc_pl": "Cłecze miącho tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cłecze miącho tutaj!"
+    },
+    "AB1TELC4": {
+      "filename": "ab1telc4.wav",
+      "duration_s": 1.522,
+      "stt_en": "Seize him again.",
+      "stt_en_annotated": "Seize him again.",
+      "loc_en": "Sees him again!",
+      "loc_pl": "Znów go widzę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Znów go widzę!"
+    },
+    "AB1TELC5": {
+      "filename": "ab1telc5.wav",
+      "duration_s": 3.044,
+      "stt_en": "Over here. Human here.",
+      "stt_en_annotated": "Over here. [pause 0.54s] Human here.",
+      "loc_en": "Over here! Human, here!",
+      "loc_pl": "Tutaj! Cłek, tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "here.",
+          "before_word": "Human",
+          "start": 0.88,
+          "end": 1.42,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Tutaj! Cłek, tutaj!"
+    },
+    "AB1TELC6": {
+      "filename": "ab1telc6.wav",
+      "duration_s": 1.199,
+      "stt_en": "Found him.",
+      "stt_en_annotated": "Found him.",
+      "loc_en": "Found him!",
+      "loc_pl": "Znalazłem go!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Znalazłem go!"
+    },
+    "AB1TELR1": {
+      "filename": "ab1telr1.wav",
+      "duration_s": 1.845,
+      "stt_en": "Mem flashabangas.",
+      "stt_en_annotated": "Mem flashabangas.",
+      "loc_en": "Manflesh among us!",
+      "loc_pl": "Cłecze miącho między nami!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cłecze miącho między nami!"
+    },
+    "AB1TELR2": {
+      "filename": "ab1telr2.wav",
+      "duration_s": 2.306,
+      "stt_en": "A human dunsey here.",
+      "stt_en_annotated": "A human dunsey here.",
+      "loc_en": "A human comesie here!",
+      "loc_pl": "Cłek tu przylazł!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cłek tu przylazł!"
+    },
+    "AB1TELR3": {
+      "filename": "ab1telr3.wav",
+      "duration_s": 3.275,
+      "stt_en": "Look, see there, the intruder.",
+      "stt_en_annotated": "Look, see there, [pause 0.50s] the intruder.",
+      "loc_en": "Looksie there! Be an intruder!",
+      "loc_pl": "Patrzaj tam! Intruz!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there,",
+          "before_word": "the",
+          "start": 0.96,
+          "end": 1.46,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Patrzaj tam! Intruz!"
+    },
+    "AB1TELR4": {
+      "filename": "ab1telr4.wav",
+      "duration_s": 2.583,
+      "stt_en": "Hey, someone is here.",
+      "stt_en_annotated": "Hey, [pause 0.42s] someone is here.",
+      "loc_en": "Hey! Someone is here!",
+      "loc_pl": "Hej! Ktoś tu jest!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "someone",
+          "start": 0.38,
+          "end": 0.8,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Hej! Ktoś tu jest!"
+    },
+    "AB1TELR5": {
+      "filename": "ab1telr5.wav",
+      "duration_s": 2.583,
+      "stt_en": "Look there, a snake seed.",
+      "stt_en_annotated": "Look there, [pause 0.70s] a snake seed.",
+      "loc_en": "Look there! A sneaksie!",
+      "loc_pl": "Patrz tam! Skradajek!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there,",
+          "before_word": "a",
+          "start": 0.6,
+          "end": 1.3,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[shouts] Patrz tam! Skradajek!"
+    }
+  }
+}

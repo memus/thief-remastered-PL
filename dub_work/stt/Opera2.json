@@ -1,0 +1,4194 @@
+{
+  "voice": "Opera2",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T18:59:29+00:00",
+  "items": {
+    "KUNGFUA1": {
+      "filename": "kungfuA1.wav",
+      "source_audio": "ref/Opera2/kungfuA1.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hello!",
+      "annotated_text": "Hello!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hello!",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.38
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:40+00:00"
+    },
+    "KUNGFUA2": {
+      "filename": "kungfuA2.wav",
+      "source_audio": "ref/Opera2/kungfuA2.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Whoo-ya!",
+      "annotated_text": "Whoo-ya!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Whoo-ya!",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.72
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:40+00:00"
+    },
+    "KUNGFUA3": {
+      "filename": "kungfuA3.wav",
+      "source_audio": "ref/Opera2/kungfuA3.wav",
+      "duration_s": 1.015,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "So long!",
+      "annotated_text": "So long!",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "So",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "long!",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:41+00:00"
+    },
+    "KUNGFUA4": {
+      "filename": "kungfuA4.wav",
+      "source_audio": "ref/Opera2/kungfuA4.wav",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Woo-ah!",
+      "annotated_text": "Woo-ah!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Woo-ah!",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.94
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:41+00:00"
+    },
+    "KUNGFUA5": {
+      "filename": "kungfuA5.wav",
+      "source_audio": "ref/Opera2/kungfuA5.wav",
+      "duration_s": 1.476,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hi-yah!",
+      "annotated_text": "Hi-yah!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hi-yah!",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.48
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:42+00:00"
+    },
+    "KUNGFUA6": {
+      "filename": "kungfuA6.wav",
+      "source_audio": "ref/Opera2/kungfuA6.wav",
+      "duration_s": 1.568,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Woo!",
+      "annotated_text": "Woo!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Woo!",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.34
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:43+00:00"
+    },
+    "KUNGFUA7": {
+      "filename": "kungfuA7.wav",
+      "source_audio": "ref/Opera2/kungfuA7.wav",
+      "duration_s": 1.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Yaaah!",
+      "annotated_text": "Yaaah!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Yaaah!",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.7
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:43+00:00"
+    },
+    "OP212400": {
+      "filename": "op212400.wav",
+      "source_audio": "ref/Opera2/op212400.wav",
+      "duration_s": 7.011,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "But wait, who is this I spy? Who dares fell wood from my domain?",
+      "annotated_text": "But wait, [pause 0.42s] who is this I spy? [pause 0.50s] Who dares fell wood from my domain?",
+      "word_count": 14,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "wait,",
+          "before_word": "who",
+          "start": 1.0,
+          "end": 1.42,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "spy?",
+          "before_word": "Who",
+          "start": 3.04,
+          "end": 3.54,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "But",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.26
+        },
+        {
+          "text": "wait,",
+          "type": "word",
+          "start": 0.54,
+          "end": 1.0
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.56
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.76
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.0
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.22
+        },
+        {
+          "text": "spy?",
+          "type": "word",
+          "start": 2.34,
+          "end": 3.04
+        },
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.68
+        },
+        {
+          "text": "dares",
+          "type": "word",
+          "start": 3.74,
+          "end": 4.019
+        },
+        {
+          "text": "fell",
+          "type": "word",
+          "start": 4.059,
+          "end": 4.28
+        },
+        {
+          "text": "wood",
+          "type": "word",
+          "start": 4.36,
+          "end": 4.6
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 4.68,
+          "end": 4.92
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 4.98,
+          "end": 5.18
+        },
+        {
+          "text": "domain?",
+          "type": "word",
+          "start": 5.26,
+          "end": 6.18
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:44+00:00"
+    },
+    "OP212402": {
+      "filename": "OP212402.WAV",
+      "source_audio": "ref/Opera2/OP212402.WAV",
+      "duration_s": 4.336,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "But wait, who is this I spy? Who dares fail?",
+      "annotated_text": "But wait, [pause 0.44s] who is this I spy? [pause 0.56s] Who dares fail?",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "wait,",
+          "before_word": "who",
+          "start": 0.82,
+          "end": 1.26,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "spy?",
+          "before_word": "Who",
+          "start": 2.48,
+          "end": 3.04,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "But",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.28
+        },
+        {
+          "text": "wait,",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.82
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.4
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.58
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.78
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.88,
+          "end": 1.94
+        },
+        {
+          "text": "spy?",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.48
+        },
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 3.04,
+          "end": 3.22
+        },
+        {
+          "text": "dares",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.58
+        },
+        {
+          "text": "fail?",
+          "type": "word",
+          "start": 3.64,
+          "end": 3.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:45+00:00"
+    },
+    "OP212404": {
+      "filename": "op212404.wav",
+      "source_audio": "ref/Opera2/op212404.wav",
+      "duration_s": 9.916,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I've got a better idea. Why don't you sing the part of Canandra, Forest Princess, tomorrow night? And while you're at it, why don't you find yourself another leading lady?",
+      "annotated_text": "I've got a better idea. Why don't you sing the part of Canandra, Forest Princess, tomorrow night? And while you're at it, why don't you find yourself another leading lady?",
+      "word_count": 30,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.36
+        },
+        {
+          "text": "got",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.62
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.74
+        },
+        {
+          "text": "better",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.24
+        },
+        {
+          "text": "idea.",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.84
+        },
+        {
+          "text": "Why",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.26
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.94
+        },
+        {
+          "text": "sing",
+          "type": "word",
+          "start": 3.04,
+          "end": 3.18
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.3
+        },
+        {
+          "text": "part",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.58
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.72
+        },
+        {
+          "text": "Canandra,",
+          "type": "word",
+          "start": 3.8,
+          "end": 4.3
+        },
+        {
+          "text": "Forest",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.76
+        },
+        {
+          "text": "Princess,",
+          "type": "word",
+          "start": 4.84,
+          "end": 5.18
+        },
+        {
+          "text": "tomorrow",
+          "type": "word",
+          "start": 5.26,
+          "end": 5.5
+        },
+        {
+          "text": "night?",
+          "type": "word",
+          "start": 5.54,
+          "end": 5.68
+        },
+        {
+          "text": "And",
+          "type": "word",
+          "start": 5.84,
+          "end": 5.96
+        },
+        {
+          "text": "while",
+          "type": "word",
+          "start": 6.02,
+          "end": 6.2
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 6.26,
+          "end": 6.48
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 6.58,
+          "end": 6.68
+        },
+        {
+          "text": "it,",
+          "type": "word",
+          "start": 6.74,
+          "end": 6.82
+        },
+        {
+          "text": "why",
+          "type": "word",
+          "start": 7.14,
+          "end": 7.3
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 7.34,
+          "end": 7.5
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 7.54,
+          "end": 7.62
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 7.68,
+          "end": 7.86
+        },
+        {
+          "text": "yourself",
+          "type": "word",
+          "start": 7.9,
+          "end": 8.16
+        },
+        {
+          "text": "another",
+          "type": "word",
+          "start": 8.22,
+          "end": 8.52
+        },
+        {
+          "text": "leading",
+          "type": "word",
+          "start": 8.58,
+          "end": 8.82
+        },
+        {
+          "text": "lady?",
+          "type": "word",
+          "start": 8.88,
+          "end": 9.2
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:46+00:00"
+    },
+    "OP212406": {
+      "filename": "op212406.wav",
+      "source_audio": "ref/Opera2/op212406.wav",
+      "duration_s": 4.013,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Fine. Untalented, taffer troglodyte.",
+      "annotated_text": "Fine. [pause 0.78s] Untalented, taffer troglodyte.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Fine.",
+          "before_word": "Untalented,",
+          "start": 0.52,
+          "end": 1.3,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Fine.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.52
+        },
+        {
+          "text": "Untalented,",
+          "type": "word",
+          "start": 1.3,
+          "end": 2.16
+        },
+        {
+          "text": "taffer",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.7
+        },
+        {
+          "text": "troglodyte.",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.52
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:47+00:00"
+    },
+    "OP212501": {
+      "filename": "op212501.wav",
+      "source_audio": "ref/Opera2/op212501.wav",
+      "duration_s": 4.336,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ironic, since I always considered your art to be a waste.",
+      "annotated_text": "Ironic, since I always considered your art to be a waste.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ironic,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.8
+        },
+        {
+          "text": "since",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.16
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.36
+        },
+        {
+          "text": "always",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.78
+        },
+        {
+          "text": "considered",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.3
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.72
+        },
+        {
+          "text": "art",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.02
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.14
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.38
+        },
+        {
+          "text": "waste.",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.9
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:48+00:00"
+    },
+    "OP212503": {
+      "filename": "op212503.wav",
+      "source_audio": "ref/Opera2/op212503.wav",
+      "duration_s": 11.9,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I can't believe the opera house is still losing money. It's all these lower-class people working in the ticket office and such. They steal whatever they can get their hands on. Valeris should fire all of them.",
+      "annotated_text": "I can't believe the opera house is still losing money. [pause 0.48s] It's all these lower-class people working in the ticket office and such. They steal whatever they can get their hands on. [pause 0.46s] Valeris should fire all of them.",
+      "word_count": 37,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "money.",
+          "before_word": "It's",
+          "start": 2.76,
+          "end": 3.24,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "on.",
+          "before_word": "Valeris",
+          "start": 9.06,
+          "end": 9.52,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "text": "can't",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.42
+        },
+        {
+          "text": "believe",
+          "type": "word",
+          "start": 0.46,
+          "end": 1.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.26
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.56
+        },
+        {
+          "text": "house",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.78
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.82,
+          "end": 1.92
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.12
+        },
+        {
+          "text": "losing",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.42
+        },
+        {
+          "text": "money.",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.76
+        },
+        {
+          "text": "It's",
+          "type": "word",
+          "start": 3.24,
+          "end": 3.36
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 3.42,
+          "end": 3.54
+        },
+        {
+          "text": "these",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.78
+        },
+        {
+          "text": "lower-class",
+          "type": "word",
+          "start": 3.88,
+          "end": 4.52
+        },
+        {
+          "text": "people",
+          "type": "word",
+          "start": 4.58,
+          "end": 4.84
+        },
+        {
+          "text": "working",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.12
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 5.16,
+          "end": 5.22
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.24,
+          "end": 5.32
+        },
+        {
+          "text": "ticket",
+          "type": "word",
+          "start": 5.36,
+          "end": 5.6
+        },
+        {
+          "text": "office",
+          "type": "word",
+          "start": 5.68,
+          "end": 5.92
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.08
+        },
+        {
+          "text": "such.",
+          "type": "word",
+          "start": 6.16,
+          "end": 6.38
+        },
+        {
+          "text": "They",
+          "type": "word",
+          "start": 6.72,
+          "end": 6.9
+        },
+        {
+          "text": "steal",
+          "type": "word",
+          "start": 7.06,
+          "end": 7.38
+        },
+        {
+          "text": "whatever",
+          "type": "word",
+          "start": 7.42,
+          "end": 7.72
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 7.76,
+          "end": 7.86
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 7.9,
+          "end": 8.02
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 8.039,
+          "end": 8.18
+        },
+        {
+          "text": "their",
+          "type": "word",
+          "start": 8.2,
+          "end": 8.34
+        },
+        {
+          "text": "hands",
+          "type": "word",
+          "start": 8.44,
+          "end": 8.78
+        },
+        {
+          "text": "on.",
+          "type": "word",
+          "start": 8.86,
+          "end": 9.06
+        },
+        {
+          "text": "Valeris",
+          "type": "word",
+          "start": 9.52,
+          "end": 9.96
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 10.02,
+          "end": 10.18
+        },
+        {
+          "text": "fire",
+          "type": "word",
+          "start": 10.24,
+          "end": 10.5
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.74
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 10.78,
+          "end": 10.88
+        },
+        {
+          "text": "them.",
+          "type": "word",
+          "start": 10.92,
+          "end": 11.12
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:49+00:00"
+    },
+    "OP212505": {
+      "filename": "op212505.wav",
+      "source_audio": "ref/Opera2/op212505.wav",
+      "duration_s": 1.153,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Taffer.",
+      "annotated_text": "Taffer.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Taffer.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.56
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:49+00:00"
+    },
+    "OP212601": {
+      "filename": "op212601.wav",
+      "source_audio": "ref/Opera2/op212601.wav",
+      "duration_s": 11.623,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I couldn't disagree with you more. This opera is more of a travesty than a testament. The only thing overcome were my poor ears by that horrendous music Cribs has written.",
+      "annotated_text": "I couldn't disagree with you more. [pause 0.66s] This opera is more of a travesty than a testament. [pause 0.60s] The only thing overcome were my poor ears by that horrendous music Cribs has written.",
+      "word_count": 31,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "more.",
+          "before_word": "This",
+          "start": 1.78,
+          "end": 2.44,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "testament.",
+          "before_word": "The",
+          "start": 5.16,
+          "end": 5.76,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.26
+        },
+        {
+          "text": "couldn't",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.58
+        },
+        {
+          "text": "disagree",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.06
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.26
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.44
+        },
+        {
+          "text": "more.",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.78
+        },
+        {
+          "text": "This",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.62
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.04
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.18
+        },
+        {
+          "text": "more",
+          "type": "word",
+          "start": 3.24,
+          "end": 3.36
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.44
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.54
+        },
+        {
+          "text": "travesty",
+          "type": "word",
+          "start": 3.64,
+          "end": 4.32
+        },
+        {
+          "text": "than",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.44
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.54
+        },
+        {
+          "text": "testament.",
+          "type": "word",
+          "start": 4.62,
+          "end": 5.16
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 5.76,
+          "end": 5.84
+        },
+        {
+          "text": "only",
+          "type": "word",
+          "start": 5.9,
+          "end": 6.12
+        },
+        {
+          "text": "thing",
+          "type": "word",
+          "start": 6.16,
+          "end": 6.36
+        },
+        {
+          "text": "overcome",
+          "type": "word",
+          "start": 6.44,
+          "end": 6.92
+        },
+        {
+          "text": "were",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.06
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 7.12,
+          "end": 7.36
+        },
+        {
+          "text": "poor",
+          "type": "word",
+          "start": 7.46,
+          "end": 7.88
+        },
+        {
+          "text": "ears",
+          "type": "word",
+          "start": 8.0,
+          "end": 8.58
+        },
+        {
+          "text": "by",
+          "type": "word",
+          "start": 8.66,
+          "end": 8.84
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 8.94,
+          "end": 9.1
+        },
+        {
+          "text": "horrendous",
+          "type": "word",
+          "start": 9.16,
+          "end": 9.78
+        },
+        {
+          "text": "music",
+          "type": "word",
+          "start": 9.86,
+          "end": 10.12
+        },
+        {
+          "text": "Cribs",
+          "type": "word",
+          "start": 10.18,
+          "end": 10.42
+        },
+        {
+          "text": "has",
+          "type": "word",
+          "start": 10.44,
+          "end": 10.58
+        },
+        {
+          "text": "written.",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:51+00:00"
+    },
+    "OP212603": {
+      "filename": "op212603.wav",
+      "source_audio": "ref/Opera2/op212603.wav",
+      "duration_s": 13.329,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "That's not it at all. Since Valerius took over, we've had to endure this Mr. Cribbs and his twisted little operettas with Bines and Lycas as villains and other complete nonsense. How can you stand it?",
+      "annotated_text": "That's not it at all. [pause 0.60s] Since Valerius took over, we've had to endure this Mr. Cribbs and his twisted little operettas with Bines and Lycas as villains and other complete nonsense. [pause 0.68s] How can you stand it?",
+      "word_count": 36,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "all.",
+          "before_word": "Since",
+          "start": 1.26,
+          "end": 1.86,
+          "duration_s": 0.6,
+          "severity": "medium"
+        },
+        {
+          "after_word": "nonsense.",
+          "before_word": "How",
+          "start": 10.68,
+          "end": 11.36,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "That's",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.38
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.58
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.78
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 0.84,
+          "end": 0.94
+        },
+        {
+          "text": "all.",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.26
+        },
+        {
+          "text": "Since",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.04
+        },
+        {
+          "text": "Valerius",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.56
+        },
+        {
+          "text": "took",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.76
+        },
+        {
+          "text": "over,",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.02
+        },
+        {
+          "text": "we've",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.32
+        },
+        {
+          "text": "had",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.48
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.6
+        },
+        {
+          "text": "endure",
+          "type": "word",
+          "start": 3.66,
+          "end": 4.1
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 4.14,
+          "end": 4.32
+        },
+        {
+          "text": "Mr.",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.66
+        },
+        {
+          "text": "Cribbs",
+          "type": "word",
+          "start": 4.74,
+          "end": 5.02
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 5.06,
+          "end": 5.12
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 5.14,
+          "end": 5.34
+        },
+        {
+          "text": "twisted",
+          "type": "word",
+          "start": 5.44,
+          "end": 5.86
+        },
+        {
+          "text": "little",
+          "type": "word",
+          "start": 5.9,
+          "end": 6.1
+        },
+        {
+          "text": "operettas",
+          "type": "word",
+          "start": 6.18,
+          "end": 6.88
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 6.94,
+          "end": 7.16
+        },
+        {
+          "text": "Bines",
+          "type": "word",
+          "start": 7.22,
+          "end": 7.62
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 7.66,
+          "end": 7.78
+        },
+        {
+          "text": "Lycas",
+          "type": "word",
+          "start": 7.86,
+          "end": 8.32
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 8.38,
+          "end": 8.52
+        },
+        {
+          "text": "villains",
+          "type": "word",
+          "start": 8.58,
+          "end": 8.92
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 8.96,
+          "end": 9.04
+        },
+        {
+          "text": "other",
+          "type": "word",
+          "start": 9.08,
+          "end": 9.2
+        },
+        {
+          "text": "complete",
+          "type": "word",
+          "start": 9.26,
+          "end": 9.96
+        },
+        {
+          "text": "nonsense.",
+          "type": "word",
+          "start": 10.02,
+          "end": 10.68
+        },
+        {
+          "text": "How",
+          "type": "word",
+          "start": 11.36,
+          "end": 11.48
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 11.52,
+          "end": 11.64
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 11.68,
+          "end": 11.8
+        },
+        {
+          "text": "stand",
+          "type": "word",
+          "start": 12.0,
+          "end": 12.36
+        },
+        {
+          "text": "it?",
+          "type": "word",
+          "start": 12.42,
+          "end": 12.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:52+00:00"
+    },
+    "OP212700": {
+      "filename": "op212700.wav",
+      "source_audio": "ref/Opera2/op212700.wav",
+      "duration_s": 5.673,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "May I take your cloak, sir? Wait a minute. Help! Thief!",
+      "annotated_text": "May I take your cloak, sir? [pause 0.74s] Wait a minute. [pause 0.64s] Help! [pause 0.46s] Thief!",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "sir?",
+          "before_word": "Wait",
+          "start": 1.54,
+          "end": 2.28,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "minute.",
+          "before_word": "Help!",
+          "start": 2.98,
+          "end": 3.62,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Help!",
+          "before_word": "Thief!",
+          "start": 3.98,
+          "end": 4.44,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "May",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.38
+        },
+        {
+          "text": "take",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.64
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.78
+        },
+        {
+          "text": "cloak,",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.12
+        },
+        {
+          "text": "sir?",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.54
+        },
+        {
+          "text": "Wait",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.42
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.5
+        },
+        {
+          "text": "minute.",
+          "type": "word",
+          "start": 2.58,
+          "end": 2.98
+        },
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 3.62,
+          "end": 3.98
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 4.44,
+          "end": 4.94
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:53+00:00"
+    },
+    "OP2A0CO1": {
+      "filename": "op2a0co1.wav",
+      "source_audio": "ref/Opera2/op2a0co1.wav",
+      "duration_s": 1.707,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.62,
+          "end": 1.26
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.62,
+          "end": 1.26
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:53+00:00"
+    },
+    "OP2A0CO2": {
+      "filename": "op2a0co2.wav",
+      "source_audio": "ref/Opera2/op2a0co2.wav",
+      "duration_s": 1.245,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughs]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 0.0,
+          "end": 0.76
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.76
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:54+00:00"
+    },
+    "OP2A0HU1": {
+      "filename": "op2a0hu1.wav",
+      "source_audio": "ref/Opera2/op2a0hu1.wav",
+      "duration_s": 9.04,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 0.04,
+          "end": 5.64
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 5.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:55+00:00"
+    },
+    "OP2A0HU2": {
+      "filename": "op2a0hu2.wav",
+      "source_audio": "ref/Opera2/op2a0hu2.wav",
+      "duration_s": 9.455,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 7.72,
+          "end": 8.48
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 7.72,
+          "end": 8.48
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:56+00:00"
+    },
+    "OP2A0HU3": {
+      "filename": "op2a0hu3.wav",
+      "source_audio": "ref/Opera2/op2a0hu3.wav",
+      "duration_s": 8.948,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[humming]",
+      "annotated_text": "[event: humming]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[humming]",
+          "v3_tag": "[event: humming]",
+          "start": 6.46,
+          "end": 8.119
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: humming]",
+          "raw": "[humming]",
+          "type": "audio_event",
+          "start": 6.46,
+          "end": 8.119
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:57+00:00"
+    },
+    "OP2A0SI1": {
+      "filename": "op2a0si1.wav",
+      "source_audio": "ref/Opera2/op2a0si1.wav",
+      "duration_s": 8.256,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] La, la, la, la, la, la, la, la, la, la, la, la.",
+      "annotated_text": "[event: singing] La, la, la, la, la, la, [pause 3.16s] la, la, la, la, [pause 1.24s] la, la.",
+      "word_count": 12,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.16,
+          "end": 0.76
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "la,",
+          "before_word": "la,",
+          "start": 2.02,
+          "end": 5.18,
+          "duration_s": 3.16,
+          "severity": "long"
+        },
+        {
+          "after_word": "la,",
+          "before_word": "la,",
+          "start": 5.62,
+          "end": 6.86,
+          "duration_s": 1.24,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.16,
+          "end": 0.76
+        },
+        {
+          "text": "La,",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.02
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.06
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.34
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.4
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.62
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.02
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 5.18,
+          "end": 5.32
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 5.32,
+          "end": 5.32
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 5.32,
+          "end": 5.32
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 5.48,
+          "end": 5.62
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 6.86,
+          "end": 7.0
+        },
+        {
+          "text": "la.",
+          "type": "word",
+          "start": 7.3,
+          "end": 7.36
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:58+00:00"
+    },
+    "OP2A0SI2": {
+      "filename": "op2a0si2.wav",
+      "source_audio": "ref/Opera2/op2a0si2.wav",
+      "duration_s": 4.704,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "La, la, la, la, la, la, la, la, la, la, la.",
+      "annotated_text": "La, la, la, la, la, la, la, la, [pause 0.74s] la, la, la.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "la,",
+          "before_word": "la,",
+          "start": 2.2,
+          "end": 2.94,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "La,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.34
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.6
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.6
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.14
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.68
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.0
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.2
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.04
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.3
+        },
+        {
+          "text": "la.",
+          "type": "word",
+          "start": 3.48,
+          "end": 3.68
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:58+00:00"
+    },
+    "OP2A0SI3": {
+      "filename": "op2a0si3.wav",
+      "source_audio": "ref/Opera2/op2a0si3.wav",
+      "duration_s": 6.134,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] La, la, la, la, la, la, la, la.",
+      "annotated_text": "[event: singing] La, la, la, la, [pause 1.26s] la, [pause 0.40s] la, la, la.",
+      "word_count": 8,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.0,
+          "end": 1.16
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "la,",
+          "before_word": "la,",
+          "start": 2.0,
+          "end": 3.26,
+          "duration_s": 1.26,
+          "severity": "long"
+        },
+        {
+          "after_word": "la,",
+          "before_word": "la,",
+          "start": 3.3,
+          "end": 3.7,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 1.16
+        },
+        {
+          "text": "La,",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.24
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.72
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.0
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 3.26,
+          "end": 3.3
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 3.7,
+          "end": 3.7
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 3.88,
+          "end": 4.26
+        },
+        {
+          "text": "la.",
+          "type": "word",
+          "start": 4.46,
+          "end": 4.74
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:59+00:00"
+    },
+    "OP2A0SI4": {
+      "filename": "OP2A0SI4.WAV",
+      "source_audio": "ref/Opera2/OP2A0SI4.WAV",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Do, re, mi, fa, so, la, ti, do.",
+      "annotated_text": "Do, re, mi, fa, so, la, ti, do.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Do,",
+          "type": "word",
+          "start": 0.02,
+          "end": 0.14
+        },
+        {
+          "text": "re,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.32
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.54
+        },
+        {
+          "text": "fa,",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.76
+        },
+        {
+          "text": "so,",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.0
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.26
+        },
+        {
+          "text": "ti,",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "text": "do.",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.88
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:00+00:00"
+    },
+    "OP2A0SI5": {
+      "filename": "op2a0si5.wav",
+      "source_audio": "ref/Opera2/op2a0si5.wav",
+      "duration_s": 7.103,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Seven salty sailors sweetly sang some sad sea songs. Seven sadly swiller... Oh, goodness me.",
+      "annotated_text": "Seven salty sailors sweetly sang some sad sea songs. Seven sadly swiller... [pause 0.42s] Oh, goodness me.",
+      "word_count": 15,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "swiller...",
+          "before_word": "Oh,",
+          "start": 4.76,
+          "end": 5.18,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Seven",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.4
+        },
+        {
+          "text": "salty",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.88
+        },
+        {
+          "text": "sailors",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.34
+        },
+        {
+          "text": "sweetly",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.76
+        },
+        {
+          "text": "sang",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.06
+        },
+        {
+          "text": "some",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.26
+        },
+        {
+          "text": "sad",
+          "type": "word",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "text": "sea",
+          "type": "word",
+          "start": 2.62,
+          "end": 2.8
+        },
+        {
+          "text": "songs.",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.24
+        },
+        {
+          "text": "Seven",
+          "type": "word",
+          "start": 3.6,
+          "end": 3.94
+        },
+        {
+          "text": "sadly",
+          "type": "word",
+          "start": 4.019,
+          "end": 4.38
+        },
+        {
+          "text": "swiller...",
+          "type": "word",
+          "start": 4.48,
+          "end": 4.76
+        },
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 5.18,
+          "end": 5.26
+        },
+        {
+          "text": "goodness",
+          "type": "word",
+          "start": 5.46,
+          "end": 5.88
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 5.98,
+          "end": 6.22
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:01+00:00"
+    },
+    "OP2A0SI6": {
+      "filename": "op2a0si6.wav",
+      "source_audio": "ref/Opera2/op2a0si6.wav",
+      "duration_s": 10.193,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing]",
+      "annotated_text": "[event: singing]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.04,
+          "end": 10.16
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 10.16
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:02+00:00"
+    },
+    "OP2A0SI7": {
+      "filename": "op2a0si7.wav",
+      "source_audio": "ref/Opera2/op2a0si7.wav",
+      "duration_s": 2.306,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Mi, mi, mi, mi, mi, mi.",
+      "annotated_text": "Mi, mi, mi, mi, mi, mi.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Mi,",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.36
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.68
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.82
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 0.9,
+          "end": 0.98
+        },
+        {
+          "text": "mi.",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.2
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:02+00:00"
+    },
+    "OP2A0SI8": {
+      "filename": "op2a0si8.wav",
+      "source_audio": "ref/Opera2/op2a0si8.wav",
+      "duration_s": 6.642,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "La, la, la, la, la, la, la. La, la, la, la, la, la, la. La, la, la, la, la, la, la.",
+      "annotated_text": "La, la, la, la, la, la, la. La, [pause 0.92s] la, la, la, la, la, la. [pause 0.66s] La, la, la, la, la, la, la.",
+      "word_count": 21,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "La,",
+          "before_word": "la,",
+          "start": 1.44,
+          "end": 2.36,
+          "duration_s": 0.92,
+          "severity": "long"
+        },
+        {
+          "after_word": "la.",
+          "before_word": "La,",
+          "start": 3.44,
+          "end": 4.1,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "La,",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.32
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.46
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.62
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.66
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.0
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.0
+        },
+        {
+          "text": "la.",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.32
+        },
+        {
+          "text": "La,",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.42
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.7
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.7,
+          "end": 2.76
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.84,
+          "end": 2.92
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 2.98,
+          "end": 3.14
+        },
+        {
+          "text": "la.",
+          "type": "word",
+          "start": 3.22,
+          "end": 3.44
+        },
+        {
+          "text": "La,",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.34
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 4.42,
+          "end": 4.52
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 4.56,
+          "end": 4.66
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 4.76,
+          "end": 4.86
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 4.94,
+          "end": 5.04
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 5.12,
+          "end": 5.28
+        },
+        {
+          "text": "la.",
+          "type": "word",
+          "start": 5.36,
+          "end": 5.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:03+00:00"
+    },
+    "OP2A0SI9": {
+      "filename": "op2a0si9.wav",
+      "source_audio": "ref/Opera2/op2a0si9.wav",
+      "duration_s": 5.304,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[singing] Do, re, mi, fa, sol, la, ti, do. Ti, la, sol, fa, mi, re, do.",
+      "annotated_text": "[event: singing] Do, re, mi, fa, sol, la, ti, do. Ti, la, sol, fa, mi, re, do.",
+      "word_count": 15,
+      "audio_events": [
+        {
+          "raw": "[singing]",
+          "v3_tag": "[event: singing]",
+          "start": 0.0,
+          "end": 0.02
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: singing]",
+          "raw": "[singing]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.02
+        },
+        {
+          "text": "Do,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "re,",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.74
+        },
+        {
+          "text": "fa,",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "text": "sol,",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.42
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.64
+        },
+        {
+          "text": "ti,",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.96
+        },
+        {
+          "text": "do.",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.36
+        },
+        {
+          "text": "Ti,",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.9
+        },
+        {
+          "text": "la,",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.18
+        },
+        {
+          "text": "sol,",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.48
+        },
+        {
+          "text": "fa,",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.76
+        },
+        {
+          "text": "mi,",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.0
+        },
+        {
+          "text": "re,",
+          "type": "word",
+          "start": 4.1,
+          "end": 4.28
+        },
+        {
+          "text": "do.",
+          "type": "word",
+          "start": 4.4,
+          "end": 4.86
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:04+00:00"
+    },
+    "OP2A1__1": {
+      "filename": "op2a1__1.wav",
+      "source_audio": "ref/Opera2/op2a1__1.wav",
+      "duration_s": 1.753,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Is someone there?",
+      "annotated_text": "Is someone there?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Is",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.36
+        },
+        {
+          "text": "someone",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.7
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.76,
+          "end": 0.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:05+00:00"
+    },
+    "OP2A1__2": {
+      "filename": "op2a1__2.wav",
+      "source_audio": "ref/Opera2/op2a1__2.wav",
+      "duration_s": 1.245,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What was that?",
+      "annotated_text": "What was that?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.18
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.34
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.68
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:05+00:00"
+    },
+    "OP2A1__3": {
+      "filename": "op2a1__3.wav",
+      "source_audio": "ref/Opera2/op2a1__3.wav",
+      "duration_s": 1.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Huh?",
+      "annotated_text": "Huh?",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Huh?",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.34
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:06+00:00"
+    },
+    "OP2A1V_1": {
+      "filename": "op2a1v_1.wav",
+      "source_audio": "ref/Opera2/op2a1v_1.wav",
+      "duration_s": 2.767,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm? I thought I saw something.",
+      "annotated_text": "Hmm? [pause 0.48s] I thought I saw something.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm?",
+          "before_word": "I",
+          "start": 0.32,
+          "end": 0.8,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm?",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.32
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.84
+        },
+        {
+          "text": "thought",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.3
+        },
+        {
+          "text": "saw",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.6
+        },
+        {
+          "text": "something.",
+          "type": "word",
+          "start": 1.7,
+          "end": 2.2
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:06+00:00"
+    },
+    "OP2A2__1": {
+      "filename": "op2a2__1.wav",
+      "source_audio": "ref/Opera2/op2a2__1.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What the devil is going on?",
+      "annotated_text": "What the devil is going on?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.24
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "devil",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.84
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.0
+        },
+        {
+          "text": "going",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.3
+        },
+        {
+          "text": "on?",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.72
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:07+00:00"
+    },
+    "OP2A2__2": {
+      "filename": "op2a2__2.wav",
+      "source_audio": "ref/Opera2/op2a2__2.wav",
+      "duration_s": 1.707,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's there?",
+      "annotated_text": "Who's there?",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.54
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.6,
+          "end": 1.0
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:08+00:00"
+    },
+    "OP2A3S_1": {
+      "filename": "op2a3s_1.wav",
+      "source_audio": "ref/Opera2/op2a3s_1.wav",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah, intruder.",
+      "annotated_text": "Ah, intruder.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 0.56,
+          "end": 1.14
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:08+00:00"
+    },
+    "OP2A3S_2": {
+      "filename": "op2a3s_2.wav",
+      "source_audio": "ref/Opera2/op2a3s_2.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "God.",
+      "annotated_text": "God.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "God.",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.88
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:09+00:00"
+    },
+    "OP2ALMA1": {
+      "filename": "op2alma1.wav",
+      "source_audio": "ref/Opera2/op2alma1.wav",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sound the alarm.",
+      "annotated_text": "Sound the alarm.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sound",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.4
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.52
+        },
+        {
+          "text": "alarm.",
+          "type": "word",
+          "start": 0.58,
+          "end": 1.22
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:09+00:00"
+    },
+    "OP2BAK_1": {
+      "filename": "op2bak_1.wav",
+      "source_audio": "ref/Opera2/op2bak_1.wav",
+      "duration_s": 3.044,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The rats around here perform more than we do.",
+      "annotated_text": "The rats around here perform more than we do.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "rats",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.54
+        },
+        {
+          "text": "around",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.9
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.06
+        },
+        {
+          "text": "perform",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.42
+        },
+        {
+          "text": "more",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.6
+        },
+        {
+          "text": "than",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.78
+        },
+        {
+          "text": "we",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "do.",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.36
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:10+00:00"
+    },
+    "OP2BAK_2": {
+      "filename": "op2bak_2.wav",
+      "source_audio": "ref/Opera2/op2bak_2.wav",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guess it was nothing.",
+      "annotated_text": "Guess it was nothing.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Guess",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.44
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.66
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.2
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:11+00:00"
+    },
+    "OP2BAK_3": {
+      "filename": "op2bak_3.wav",
+      "source_audio": "ref/Opera2/op2bak_3.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "These halls must speak from the past.",
+      "annotated_text": "These halls must speak from the past.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "These",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.26
+        },
+        {
+          "text": "halls",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.8
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.16
+        },
+        {
+          "text": "speak",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.56
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.78
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.84,
+          "end": 1.9
+        },
+        {
+          "text": "past.",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.58
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:11+00:00"
+    },
+    "OP2BOD_1": {
+      "filename": "op2bod_1.wav",
+      "source_audio": "ref/Opera2/op2bod_1.wav",
+      "duration_s": 2.26,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Good Lord, a corpse.",
+      "annotated_text": "Good Lord, a corpse.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Good",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "Lord,",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.72
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.9,
+          "end": 0.96
+        },
+        {
+          "text": "corpse.",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:12+00:00"
+    },
+    "OP2BOD_2": {
+      "filename": "op2bod_2.wav",
+      "source_audio": "ref/Opera2/op2bod_2.wav",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ugh, the Reaper's work. Guards!",
+      "annotated_text": "Ugh, the Reaper's work. [pause 0.60s] Guards!",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "work.",
+          "before_word": "Guards!",
+          "start": 1.74,
+          "end": 2.34,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ugh,",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.74
+        },
+        {
+          "text": "Reaper's",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.3
+        },
+        {
+          "text": "work.",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.74
+        },
+        {
+          "text": "Guards!",
+          "type": "word",
+          "start": 2.34,
+          "end": 3.02
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:13+00:00"
+    },
+    "OP2DIEA1": {
+      "filename": "op2diea1.wav",
+      "source_audio": "ref/Opera2/op2diea1.wav",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.3
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:13+00:00"
+    },
+    "OP2DIEA2": {
+      "filename": "op2diea2.wav",
+      "source_audio": "ref/Opera2/op2diea2.wav",
+      "duration_s": 0.876,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.0,
+          "end": 0.8
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.8
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:14+00:00"
+    },
+    "OP2DIEA3": {
+      "filename": "op2diea3.wav",
+      "source_audio": "ref/Opera2/op2diea3.wav",
+      "duration_s": 0.876,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "No.",
+      "annotated_text": "No.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "No.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:14+00:00"
+    },
+    "OP2DIEC1": {
+      "filename": "op2diec1.wav",
+      "source_audio": "ref/Opera2/op2diec1.wav",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.44
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:15+00:00"
+    },
+    "OP2DIEC2": {
+      "filename": "op2diec2.wav",
+      "source_audio": "ref/Opera2/op2diec2.wav",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.28
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:16+00:00"
+    },
+    "OP2DIEC3": {
+      "filename": "op2diec3.wav",
+      "source_audio": "ref/Opera2/op2diec3.wav",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.5
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:17+00:00"
+    },
+    "OP2HLO_1": {
+      "filename": "op2hlo_1.wav",
+      "source_audio": "ref/Opera2/op2hlo_1.wav",
+      "duration_s": 1.061,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.42
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:17+00:00"
+    },
+    "OP2HLO_2": {
+      "filename": "op2hlo_2.wav",
+      "source_audio": "ref/Opera2/op2hlo_2.wav",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:18+00:00"
+    },
+    "OP2HLO_3": {
+      "filename": "op2hlo_3.wav",
+      "source_audio": "ref/Opera2/op2hlo_3.wav",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groans]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groans]",
+          "v3_tag": "[groans]",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groans]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:18+00:00"
+    },
+    "OP2HLOW1": {
+      "filename": "op2hlow1.wav",
+      "source_audio": "ref/Opera2/op2hlow1.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, help me.",
+      "annotated_text": "Oh, [pause 0.70s] help me.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "help",
+          "start": 0.26,
+          "end": 0.96,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.26
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.36
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.88
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:19+00:00"
+    },
+    "OP2HLOW2": {
+      "filename": "op2hlow2.wav",
+      "source_audio": "ref/Opera2/op2hlow2.wav",
+      "duration_s": 4.059,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, is there a doctor in the house?",
+      "annotated_text": "Oh, [pause 0.76s] is there a doctor in the house?",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "is",
+          "start": 0.44,
+          "end": 1.2,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.44
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.32
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.52
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.64
+        },
+        {
+          "text": "doctor",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.38
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.58
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.64,
+          "end": 2.76
+        },
+        {
+          "text": "house?",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.46
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:20+00:00"
+    },
+    "OP2LAR_1": {
+      "filename": "op2lar_1.wav",
+      "source_audio": "ref/Opera2/op2lar_1.wav",
+      "duration_s": 3.182,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What a mess. Guards!",
+      "annotated_text": "What a mess. [pause 0.78s] Guards!",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "mess.",
+          "before_word": "Guards!",
+          "start": 1.12,
+          "end": 1.9,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.36
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.52
+        },
+        {
+          "text": "mess.",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.12
+        },
+        {
+          "text": "Guards!",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:20+00:00"
+    },
+    "OP2MIS_1": {
+      "filename": "op2mis_1.wav",
+      "source_audio": "ref/Opera2/op2mis_1.wav",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What robbery is this? Guards!",
+      "annotated_text": "What robbery is this? [pause 0.60s] Guards!",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "this?",
+          "before_word": "Guards!",
+          "start": 1.32,
+          "end": 1.92,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "text": "robbery",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.76
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "text": "this?",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.32
+        },
+        {
+          "text": "Guards!",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:21+00:00"
+    },
+    "OP2RBOD1": {
+      "filename": "op2rbod1.wav",
+      "source_audio": "ref/Opera2/op2rbod1.wav",
+      "duration_s": 4.474,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I tell you, he's dead. The blood was still fresh on the floor.",
+      "annotated_text": "I tell you, he's dead. The blood was still fresh on the floor.",
+      "word_count": 13,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.2
+        },
+        {
+          "text": "tell",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.58
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.76
+        },
+        {
+          "text": "he's",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.1
+        },
+        {
+          "text": "dead.",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.46
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.9
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "was",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.38
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.7
+        },
+        {
+          "text": "fresh",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.0
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.22
+        },
+        {
+          "text": "floor.",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.72
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:22+00:00"
+    },
+    "OP2RINT1": {
+      "filename": "op2rint1.wav",
+      "source_audio": "ref/Opera2/op2rint1.wav",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I have spied the criminal.",
+      "annotated_text": "I have spied the criminal.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.4
+        },
+        {
+          "text": "spied",
+          "type": "word",
+          "start": 0.58,
+          "end": 1.02
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.14
+        },
+        {
+          "text": "criminal.",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.78
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:22+00:00"
+    },
+    "OP2RMIS1": {
+      "filename": "op2rmis1.wav",
+      "source_audio": "ref/Opera2/op2rmis1.wav",
+      "duration_s": 3.828,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Robbed, I tell you. There is a burglar somewhere.",
+      "annotated_text": "Robbed, I tell you. There is a burglar somewhere.",
+      "word_count": 9,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Robbed,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.44
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.66
+        },
+        {
+          "text": "tell",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.02
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "text": "There",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.72
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.74,
+          "end": 1.82
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.86,
+          "end": 1.96
+        },
+        {
+          "text": "burglar",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.42
+        },
+        {
+          "text": "somewhere.",
+          "type": "word",
+          "start": 2.5,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:23+00:00"
+    },
+    "OP2ROTH1": {
+      "filename": "op2roth1.wav",
+      "source_audio": "ref/Opera2/op2roth1.wav",
+      "duration_s": 4.566,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Someone is lurking in the halls of the opera house that should not be.",
+      "annotated_text": "Someone is lurking in the halls of the opera house that should not be.",
+      "word_count": 14,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Someone",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.88
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "text": "lurking",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.42
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.52
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.62
+        },
+        {
+          "text": "halls",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.84
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 1.88,
+          "end": 1.94
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.08
+        },
+        {
+          "text": "opera",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.38
+        },
+        {
+          "text": "house",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.68
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.88
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.14
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 3.2,
+          "end": 3.46
+        },
+        {
+          "text": "be.",
+          "type": "word",
+          "start": 3.54,
+          "end": 3.88
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:24+00:00"
+    },
+    "OP2RUNA1": {
+      "filename": "op2runa1.wav",
+      "source_audio": "ref/Opera2/op2runa1.wav",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guards, there's a thief lurking about.",
+      "annotated_text": "Guards, there's a thief lurking about.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Guards,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.48
+        },
+        {
+          "text": "there's",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.78
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.86,
+          "end": 0.9
+        },
+        {
+          "text": "thief",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.26
+        },
+        {
+          "text": "lurking",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.62
+        },
+        {
+          "text": "about.",
+          "type": "word",
+          "start": 1.68,
+          "end": 2.1
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:24+00:00"
+    },
+    "OP2RUNA2": {
+      "filename": "op2runa2.wav",
+      "source_audio": "ref/Opera2/op2runa2.wav",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Help, someone! There's an intruder.",
+      "annotated_text": "Help, someone! There's an intruder.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Help,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "text": "someone!",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.34
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 1.4,
+          "end": 2.04
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:25+00:00"
+    },
+    "OP2RUNA3": {
+      "filename": "op2runa3.wav",
+      "source_audio": "ref/Opera2/op2runa3.wav",
+      "duration_s": 4.105,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guards! Thief! Don't let him escape justice.",
+      "annotated_text": "Guards! [pause 0.62s] Thief! [pause 0.52s] Don't let him escape justice.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Guards!",
+          "before_word": "Thief!",
+          "start": 0.56,
+          "end": 1.18,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Thief!",
+          "before_word": "Don't",
+          "start": 1.58,
+          "end": 2.1,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Guards!",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.56
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.58
+        },
+        {
+          "text": "Don't",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.28
+        },
+        {
+          "text": "let",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.42
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.56
+        },
+        {
+          "text": "escape",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.94
+        },
+        {
+          "text": "justice.",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:26+00:00"
+    },
+    "OP2RUNA4": {
+      "filename": "op2runa4.wav",
+      "source_audio": "ref/Opera2/op2runa4.wav",
+      "duration_s": 2.583,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Thief! Go after him.",
+      "annotated_text": "Thief! [pause 0.42s] Go after him.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Thief!",
+          "before_word": "Go",
+          "start": 0.52,
+          "end": 0.94,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.52
+        },
+        {
+          "text": "Go",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.1
+        },
+        {
+          "text": "after",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.52
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.92
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:26+00:00"
+    },
+    "OP2SEC_1": {
+      "filename": "op2sec_1.wav",
+      "source_audio": "ref/Opera2/op2sec_1.wav",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Help! There is a rogue amongst us.",
+      "annotated_text": "Help! There is a rogue amongst us.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Help!",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.38
+        },
+        {
+          "text": "There",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.72
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.82
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "text": "rogue",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.3
+        },
+        {
+          "text": "amongst",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.86
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.22
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:27+00:00"
+    },
+    "OP2SMA_1": {
+      "filename": "op2sma_1.wav",
+      "source_audio": "ref/Opera2/op2sma_1.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm. Strange.",
+      "annotated_text": "Hmm. [pause 0.68s] Strange.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Strange.",
+          "start": 0.54,
+          "end": 1.22,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.54
+        },
+        {
+          "text": "Strange.",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.98
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:27+00:00"
+    },
+    "OP2TELC1": {
+      "filename": "op2telc1.wav",
+      "source_audio": "ref/Opera2/op2telc1.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I've spotted him.",
+      "annotated_text": "I've spotted him.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I've",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.16
+        },
+        {
+          "text": "spotted",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.88
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:28+00:00"
+    },
+    "OP2TELC2": {
+      "filename": "op2telc2.wav",
+      "source_audio": "ref/Opera2/op2telc2.wav",
+      "duration_s": 2.168,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guards, he's over here.",
+      "annotated_text": "Guards, he's over here.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Guards,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.5
+        },
+        {
+          "text": "he's",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.78
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.04
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.56
+        }
+      ],
+      "updated_at": "2026-12-04T18:59:29+00:00"
+    }
+  }
+}

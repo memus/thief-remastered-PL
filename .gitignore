@@ -1,0 +1,14 @@
+patch_report.md
+__pycache__/
+*.pyc
+prototype_voice/
+dub_work/raw/
+dub_work/src/
+dub_work/ref/
+local/snd/**/*.WAV
+local/snd/**/*.wav
+local/snd/**/*.mp3
+.env
+*.zip
+dub_work/.venv_fx/
+

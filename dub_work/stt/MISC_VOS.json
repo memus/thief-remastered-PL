@@ -1,0 +1,1154 @@
+{
+  "voice": "MISC_VOS",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:50:11+00:00",
+  "items": {
+    "FAC001": {
+      "filename": "Fac001.wav",
+      "source_audio": "ref/MISC_VOS/Fac001.wav",
+      "duration_s": 7.38,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stay away from my face, thief, or you'll be sorry.",
+      "annotated_text": "Stay away from my face, [pause 0.40s] thief, [pause 0.82s] or you'll be sorry.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "face,",
+          "before_word": "thief,",
+          "start": 3.3,
+          "end": 3.7,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thief,",
+          "before_word": "or",
+          "start": 4.18,
+          "end": 5.0,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Stay",
+          "type": "word",
+          "start": 0.24,
+          "end": 1.0
+        },
+        {
+          "text": "away",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.8
+        },
+        {
+          "text": "from",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.06
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.54
+        },
+        {
+          "text": "face,",
+          "type": "word",
+          "start": 2.84,
+          "end": 3.3
+        },
+        {
+          "text": "thief,",
+          "type": "word",
+          "start": 3.7,
+          "end": 4.18
+        },
+        {
+          "text": "or",
+          "type": "word",
+          "start": 5.0,
+          "end": 5.2
+        },
+        {
+          "text": "you'll",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.7
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 5.78,
+          "end": 5.92
+        },
+        {
+          "text": "sorry.",
+          "type": "word",
+          "start": 6.16,
+          "end": 6.9
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:00+00:00"
+    },
+    "FAC002": {
+      "filename": "Fac002.wav",
+      "source_audio": "ref/MISC_VOS/Fac002.wav",
+      "duration_s": 5.073,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.06,
+          "end": 1.08
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.08
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:01+00:00"
+    },
+    "GH1GOLD": {
+      "filename": "Gh1gold.wav",
+      "source_audio": "ref/MISC_VOS/Gh1gold.wav",
+      "duration_s": 2.26,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "My thanks, stranger.",
+      "annotated_text": "My thanks, stranger.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "My",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.44
+        },
+        {
+          "text": "thanks,",
+          "type": "word",
+          "start": 0.52,
+          "end": 1.02
+        },
+        {
+          "text": "stranger.",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:01+00:00"
+    },
+    "HH1M0401": {
+      "filename": "Hh1m0401.wav",
+      "source_audio": "ref/MISC_VOS/Hh1m0401.wav",
+      "duration_s": 5.581,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He who would steal my heart must first defeat my minions.",
+      "annotated_text": "He who would steal my heart must first defeat my minions.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.38
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.58
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.76
+        },
+        {
+          "text": "steal",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.1
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "text": "heart",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.68
+        },
+        {
+          "text": "must",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.08
+        },
+        {
+          "text": "first",
+          "type": "word",
+          "start": 3.24,
+          "end": 3.5
+        },
+        {
+          "text": "defeat",
+          "type": "word",
+          "start": 3.62,
+          "end": 4.059
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 4.12,
+          "end": 4.28
+        },
+        {
+          "text": "minions.",
+          "type": "word",
+          "start": 4.36,
+          "end": 5.0
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:02+00:00"
+    },
+    "LEFT": {
+      "filename": "LEFT.WAV",
+      "source_audio": "ref/MISC_VOS/LEFT.WAV",
+      "duration_s": 0.823,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Left.",
+      "annotated_text": "Left.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Left.",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.62
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:03+00:00"
+    },
+    "RENTHANK": {
+      "filename": "Renthank.wav",
+      "source_audio": "ref/MISC_VOS/Renthank.wav",
+      "duration_s": 35.191,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I do not know who thou art, but by thy hand, I can finally depart this earth and go to the Builder's home. It is only fitting that I reward thee. In the winter tunnels beneath the cloister, seek thee a room with a mural on one of the walls. In the upper right-hand corner of this mural, spy out a hidden button. Press that button. Thou hast what thou will find there and my full thanks. Farewell.",
+      "annotated_text": "I do not know who thou art, [pause 1.04s] but by thy hand, I can finally depart this earth and go to the Builder's home. [pause 0.94s] It is only fitting that I reward thee. [pause 1.58s] In the winter tunnels beneath the cloister, seek thee a room with a mural on one of the walls. [pause 1.12s] In the upper right-hand corner of this mural, [pause 0.62s] spy out a hidden button. [pause 1.62s] Press that button. [pause 1.98s] Thou hast what thou will find there [pause 0.64s] and my full thanks. [pause 1.88s] Farewell.",
+      "word_count": 78,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "art,",
+          "before_word": "but",
+          "start": 2.08,
+          "end": 3.12,
+          "duration_s": 1.04,
+          "severity": "long"
+        },
+        {
+          "after_word": "home.",
+          "before_word": "It",
+          "start": 7.76,
+          "end": 8.7,
+          "duration_s": 0.94,
+          "severity": "long"
+        },
+        {
+          "after_word": "thee.",
+          "before_word": "In",
+          "start": 10.8,
+          "end": 12.38,
+          "duration_s": 1.58,
+          "severity": "long"
+        },
+        {
+          "after_word": "walls.",
+          "before_word": "In",
+          "start": 17.92,
+          "end": 19.04,
+          "duration_s": 1.12,
+          "severity": "long"
+        },
+        {
+          "after_word": "mural,",
+          "before_word": "spy",
+          "start": 21.32,
+          "end": 21.94,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "button.",
+          "before_word": "Press",
+          "start": 23.44,
+          "end": 25.06,
+          "duration_s": 1.62,
+          "severity": "long"
+        },
+        {
+          "after_word": "button.",
+          "before_word": "Thou",
+          "start": 26.04,
+          "end": 28.02,
+          "duration_s": 1.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "there",
+          "before_word": "and",
+          "start": 30.38,
+          "end": 31.02,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thanks.",
+          "before_word": "Farewell.",
+          "start": 32.42,
+          "end": 34.3,
+          "duration_s": 1.88,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.26
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.42
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.68
+        },
+        {
+          "text": "know",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.08
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.64
+        },
+        {
+          "text": "art,",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.08
+        },
+        {
+          "text": "but",
+          "type": "word",
+          "start": 3.12,
+          "end": 3.28
+        },
+        {
+          "text": "by",
+          "type": "word",
+          "start": 3.34,
+          "end": 3.5
+        },
+        {
+          "text": "thy",
+          "type": "word",
+          "start": 3.58,
+          "end": 3.76
+        },
+        {
+          "text": "hand,",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.28
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 4.38,
+          "end": 4.42
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 4.48,
+          "end": 4.68
+        },
+        {
+          "text": "finally",
+          "type": "word",
+          "start": 4.78,
+          "end": 5.16
+        },
+        {
+          "text": "depart",
+          "type": "word",
+          "start": 5.22,
+          "end": 5.64
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 5.68,
+          "end": 5.82
+        },
+        {
+          "text": "earth",
+          "type": "word",
+          "start": 5.9,
+          "end": 6.16
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 6.2,
+          "end": 6.34
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 6.42,
+          "end": 6.58
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 6.64,
+          "end": 6.72
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 6.76,
+          "end": 6.82
+        },
+        {
+          "text": "Builder's",
+          "type": "word",
+          "start": 6.88,
+          "end": 7.32
+        },
+        {
+          "text": "home.",
+          "type": "word",
+          "start": 7.38,
+          "end": 7.76
+        },
+        {
+          "text": "It",
+          "type": "word",
+          "start": 8.7,
+          "end": 8.76
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 8.82,
+          "end": 8.9
+        },
+        {
+          "text": "only",
+          "type": "word",
+          "start": 8.96,
+          "end": 9.18
+        },
+        {
+          "text": "fitting",
+          "type": "word",
+          "start": 9.26,
+          "end": 9.66
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 9.78,
+          "end": 9.9
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 9.98,
+          "end": 10.06
+        },
+        {
+          "text": "reward",
+          "type": "word",
+          "start": 10.12,
+          "end": 10.54
+        },
+        {
+          "text": "thee.",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.8
+        },
+        {
+          "text": "In",
+          "type": "word",
+          "start": 12.38,
+          "end": 12.46
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 12.5,
+          "end": 12.56
+        },
+        {
+          "text": "winter",
+          "type": "word",
+          "start": 12.62,
+          "end": 12.92
+        },
+        {
+          "text": "tunnels",
+          "type": "word",
+          "start": 12.98,
+          "end": 13.44
+        },
+        {
+          "text": "beneath",
+          "type": "word",
+          "start": 13.5,
+          "end": 13.8
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 13.82,
+          "end": 13.92
+        },
+        {
+          "text": "cloister,",
+          "type": "word",
+          "start": 14.0,
+          "end": 14.52
+        },
+        {
+          "text": "seek",
+          "type": "word",
+          "start": 14.88,
+          "end": 15.12
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 15.2,
+          "end": 15.32
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 15.4,
+          "end": 15.44
+        },
+        {
+          "text": "room",
+          "type": "word",
+          "start": 15.52,
+          "end": 16.059
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 16.12,
+          "end": 16.219
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 16.26,
+          "end": 16.32
+        },
+        {
+          "text": "mural",
+          "type": "word",
+          "start": 16.4,
+          "end": 16.76
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 16.82,
+          "end": 16.92
+        },
+        {
+          "text": "one",
+          "type": "word",
+          "start": 16.96,
+          "end": 17.04
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 17.08,
+          "end": 17.16
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 17.18,
+          "end": 17.26
+        },
+        {
+          "text": "walls.",
+          "type": "word",
+          "start": 17.34,
+          "end": 17.92
+        },
+        {
+          "text": "In",
+          "type": "word",
+          "start": 19.04,
+          "end": 19.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 19.16,
+          "end": 19.24
+        },
+        {
+          "text": "upper",
+          "type": "word",
+          "start": 19.3,
+          "end": 19.52
+        },
+        {
+          "text": "right-hand",
+          "type": "word",
+          "start": 19.6,
+          "end": 20.12
+        },
+        {
+          "text": "corner",
+          "type": "word",
+          "start": 20.22,
+          "end": 20.58
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 20.64,
+          "end": 20.7
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 20.74,
+          "end": 20.9
+        },
+        {
+          "text": "mural,",
+          "type": "word",
+          "start": 20.96,
+          "end": 21.32
+        },
+        {
+          "text": "spy",
+          "type": "word",
+          "start": 21.94,
+          "end": 22.24
+        },
+        {
+          "text": "out",
+          "type": "word",
+          "start": 22.32,
+          "end": 22.48
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 22.56,
+          "end": 22.6
+        },
+        {
+          "text": "hidden",
+          "type": "word",
+          "start": 22.68,
+          "end": 22.96
+        },
+        {
+          "text": "button.",
+          "type": "word",
+          "start": 23.1,
+          "end": 23.44
+        },
+        {
+          "text": "Press",
+          "type": "word",
+          "start": 25.06,
+          "end": 25.36
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 25.44,
+          "end": 25.62
+        },
+        {
+          "text": "button.",
+          "type": "word",
+          "start": 25.68,
+          "end": 26.04
+        },
+        {
+          "text": "Thou",
+          "type": "word",
+          "start": 28.02,
+          "end": 28.3
+        },
+        {
+          "text": "hast",
+          "type": "word",
+          "start": 28.4,
+          "end": 28.76
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 29.02,
+          "end": 29.18
+        },
+        {
+          "text": "thou",
+          "type": "word",
+          "start": 29.22,
+          "end": 29.42
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 29.46,
+          "end": 29.64
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 29.74,
+          "end": 30.04
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 30.12,
+          "end": 30.38
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 31.02,
+          "end": 31.24
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 31.3,
+          "end": 31.48
+        },
+        {
+          "text": "full",
+          "type": "word",
+          "start": 31.56,
+          "end": 31.82
+        },
+        {
+          "text": "thanks.",
+          "type": "word",
+          "start": 31.9,
+          "end": 32.42
+        },
+        {
+          "text": "Farewell.",
+          "type": "word",
+          "start": 34.3,
+          "end": 34.84
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:05+00:00"
+    },
+    "RIGHT": {
+      "filename": "RIGHT.WAV",
+      "source_audio": "ref/MISC_VOS/RIGHT.WAV",
+      "duration_s": 0.8,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Right.",
+      "annotated_text": "Right.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Right.",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.52
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:06+00:00"
+    },
+    "STATUEMA": {
+      "filename": "STATUEMA.WAV",
+      "source_audio": "ref/MISC_VOS/STATUEMA.WAV",
+      "duration_s": 9.178,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Betrayal will force you to see, Garrett.",
+      "annotated_text": "Betrayal will force you to see, [pause 0.54s] Garrett.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "see,",
+          "before_word": "Garrett.",
+          "start": 3.68,
+          "end": 4.22,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Betrayal",
+          "type": "word",
+          "start": 0.98,
+          "end": 2.14
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 2.3,
+          "end": 2.48
+        },
+        {
+          "text": "force",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.88
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.96,
+          "end": 3.12
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.18,
+          "end": 3.34
+        },
+        {
+          "text": "see,",
+          "type": "word",
+          "start": 3.46,
+          "end": 3.68
+        },
+        {
+          "text": "Garrett.",
+          "type": "word",
+          "start": 4.22,
+          "end": 4.7
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:07+00:00"
+    },
+    "STATUEME": {
+      "filename": "STATUEME.WAV",
+      "source_audio": "ref/MISC_VOS/STATUEME.WAV",
+      "duration_s": 10.47,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[ominous music] Greed shall be your undoing, poor Garrett.",
+      "annotated_text": "[event: ominous music] Greed shall be your undoing, poor Garrett.",
+      "word_count": 7,
+      "audio_events": [
+        {
+          "raw": "[ominous music]",
+          "v3_tag": "[event: ominous music]",
+          "start": 1.32,
+          "end": 1.74
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: ominous music]",
+          "raw": "[ominous music]",
+          "type": "audio_event",
+          "start": 1.32,
+          "end": 1.74
+        },
+        {
+          "text": "Greed",
+          "type": "word",
+          "start": 1.86,
+          "end": 2.44
+        },
+        {
+          "text": "shall",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.86
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 2.94,
+          "end": 3.08
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.48
+        },
+        {
+          "text": "undoing,",
+          "type": "word",
+          "start": 3.56,
+          "end": 4.28
+        },
+        {
+          "text": "poor",
+          "type": "word",
+          "start": 4.58,
+          "end": 4.96
+        },
+        {
+          "text": "Garrett.",
+          "type": "word",
+          "start": 5.08,
+          "end": 5.64
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:08+00:00"
+    },
+    "STATUEMF": {
+      "filename": "STATUEMF.WAV",
+      "source_audio": "ref/MISC_VOS/STATUEMF.WAV",
+      "duration_s": 10.378,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[fire crackling] Deception. Deception is your power, Garrett. [fire crackling]",
+      "annotated_text": "[event: fire crackling] Deception. Deception is your power, [pause 0.50s] Garrett. [event: fire crackling]",
+      "word_count": 6,
+      "audio_events": [
+        {
+          "raw": "[fire crackling]",
+          "v3_tag": "[event: fire crackling]",
+          "start": 0.34,
+          "end": 1.24
+        },
+        {
+          "raw": "[fire crackling]",
+          "v3_tag": "[event: fire crackling]",
+          "start": 4.84,
+          "end": 10.32
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "power,",
+          "before_word": "Garrett.",
+          "start": 3.84,
+          "end": 4.34,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "[event: fire crackling]",
+          "raw": "[fire crackling]",
+          "type": "audio_event",
+          "start": 0.34,
+          "end": 1.24
+        },
+        {
+          "text": "Deception.",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.72
+        },
+        {
+          "text": "Deception",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.54
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 2.8,
+          "end": 3.0
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.26
+        },
+        {
+          "text": "power,",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.84
+        },
+        {
+          "text": "Garrett.",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.82
+        },
+        {
+          "text": "[event: fire crackling]",
+          "raw": "[fire crackling]",
+          "type": "audio_event",
+          "start": 4.84,
+          "end": 10.32
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:09+00:00"
+    },
+    "STATUEMW": {
+      "filename": "STATUEMW.WAV",
+      "source_audio": "ref/MISC_VOS/STATUEMW.WAV",
+      "duration_s": 10.562,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[waves crashing] Do not let fear control your path, Garrett. [waves crashing]",
+      "annotated_text": "[event: waves crashing] Do not let fear control your path, Garrett. [event: waves crashing]",
+      "word_count": 8,
+      "audio_events": [
+        {
+          "raw": "[waves crashing]",
+          "v3_tag": "[event: waves crashing]",
+          "start": 2.32,
+          "end": 2.76
+        },
+        {
+          "raw": "[waves crashing]",
+          "v3_tag": "[event: waves crashing]",
+          "start": 6.36,
+          "end": 10.48
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: waves crashing]",
+          "raw": "[waves crashing]",
+          "type": "audio_event",
+          "start": 2.32,
+          "end": 2.76
+        },
+        {
+          "text": "Do",
+          "type": "word",
+          "start": 2.84,
+          "end": 2.96
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 3.06,
+          "end": 3.3
+        },
+        {
+          "text": "let",
+          "type": "word",
+          "start": 3.42,
+          "end": 3.62
+        },
+        {
+          "text": "fear",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.16
+        },
+        {
+          "text": "control",
+          "type": "word",
+          "start": 4.32,
+          "end": 4.9
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 4.98,
+          "end": 5.16
+        },
+        {
+          "text": "path,",
+          "type": "word",
+          "start": 5.3,
+          "end": 5.66
+        },
+        {
+          "text": "Garrett.",
+          "type": "word",
+          "start": 5.92,
+          "end": 6.36
+        },
+        {
+          "text": "[event: waves crashing]",
+          "raw": "[waves crashing]",
+          "type": "audio_event",
+          "start": 6.36,
+          "end": 10.48
+        }
+      ],
+      "updated_at": "2026-12-04T12:50:11+00:00"
+    }
+  }
+}

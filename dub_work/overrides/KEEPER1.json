@@ -1,0 +1,1068 @@
+{
+  "voice": "KEEPER1",
+  "generated_at": "2026-12-04T12:51:18+00:00",
+  "stt_cache": "stt/KEEPER1.json",
+  "summary": {
+    "total_files": 43,
+    "with_audio_events": 0,
+    "with_pauses": 23,
+    "with_discrepancies": 23
+  },
+  "items": {
+    "KE1M0101": {
+      "filename": "KE1M0101.WAV",
+      "duration_s": 4.704,
+      "stt_en": "Come on, son. Proceed with your training. If you wish to hear the instructions again, tell me.",
+      "stt_en_annotated": "Come on, son. [pause 0.48s] Proceed with your training. [pause 0.46s] If you wish to hear the instructions again, tell me.",
+      "loc_en": "Come on son, proceed with your training. If you wish to hear the instructions again, tell me.",
+      "loc_pl": "Dalej, chłopcze, kontynuuj szkolenie. Jeśli chcesz ponownie usłyszeć instrukcje, powiedz mi.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "son.",
+          "before_word": "Proceed",
+          "start": 0.66,
+          "end": 1.14,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "training.",
+          "before_word": "If",
+          "start": 2.06,
+          "end": 2.52,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dalej, chłopcze... Kontynuuj szkolenie... Jeśli chcesz ponownie usłyszeć instrukcje, powiedz mi."
+    },
+    "KE1M0102": {
+      "filename": "KE1M0102.WAV",
+      "duration_s": 2.26,
+      "stt_en": "You aren't playing by the rules, young one.",
+      "stt_en_annotated": "You aren't playing by the rules, young one.",
+      "loc_en": "You aren't playing by the rules, young one.",
+      "loc_pl": "Nie postępujesz według zasad, młody.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie postępujesz według zasad, młody."
+    },
+    "KE1M0103": {
+      "filename": "KE1M0103.WAV",
+      "duration_s": 1.43,
+      "stt_en": "Welcome, young Garrett.",
+      "stt_en_annotated": "Welcome, young Garrett.",
+      "loc_en": "Welcome, young Garrett.",
+      "loc_pl": "Witaj, młody Garrettcie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Witaj, młody Garecie."
+    },
+    "KE1M0104": {
+      "filename": "KE1M0104.WAV",
+      "duration_s": 13.007,
+      "stt_en": "In the nearby rooms, I will instruct you in the various skills you will need to survive. Please stay in the entrance area to each room while I explain the room's purpose. When you are ready to begin your lessons, proceed down this hallway to the first room.",
+      "stt_en_annotated": "In the nearby rooms, I will instruct you in the various skills you will need to survive. [pause 0.56s] Please stay in the entrance area to each room while I explain the room's purpose. [pause 0.54s] When you are ready to begin your lessons, [pause 0.50s] proceed down this hallway to the first room.",
+      "loc_en": "In the nearby rooms I will instruct you in the various skills you will need to survive. Please stay in the entrance area to each room while I explain the room's purpose. When you are ready to begin your lessons, proceed down this hallway to the first room.",
+      "loc_pl": "W pobliskich salach nauczę cię umiejętności niezbędnych do przetrwania. Pozostań przy wejściu do każdej sali, dopóki nie wyjaśnię jej przeznaczenia. Gdy będziesz gotów rozpocząć nauki, ruszaj tym korytarzem do pierwszej sali.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "survive.",
+          "before_word": "Please",
+          "start": 4.04,
+          "end": 4.6,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "purpose.",
+          "before_word": "When",
+          "start": 8.34,
+          "end": 8.88,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lessons,",
+          "before_word": "proceed",
+          "start": 10.4,
+          "end": 10.9,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.56s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "W pobliskich salach nauczę cię umiejętności niezbędnych do przetrwania... Pozostań przy wejściu do każdej sali, dopóki nie wyjaśnię jej przeznaczenia... Gdy będziesz gotów rozpocząć nauki — ruszaj tym korytarzem do pierwszej sali."
+    },
+    "KE1M0105": {
+      "filename": "KE1M0105.WAV",
+      "duration_s": 11.116,
+      "stt_en": "You must learn how to move unseen. Stay in the shadows. Avoid the light. The indicator on your screen will tell you how visible you are. Try to reach the top of the platform without being seen.",
+      "stt_en_annotated": "You must learn how to move unseen. [pause 0.50s] Stay in the shadows. Avoid the light. The indicator on your screen will tell you how visible you are. Try to reach the top of the platform without being seen.",
+      "loc_en": "You must learn how to move unseen. Stay in the shadows, avoid the light. The indicator on your screen will tell you how visible you are. Try to reach the top of the platform without being seen.",
+      "loc_pl": "Musisz nauczyć się poruszać niezauważenie. Trzymaj się cienia, unikaj światła. Wskaźnik na ekranie pokaże ci, na ile jesteś widoczny. Spróbuj dotrzeć na szczyt podestu, nie dając się dostrzec.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "unseen.",
+          "before_word": "Stay",
+          "start": 2.1,
+          "end": 2.6,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Musisz nauczyć się poruszać niezauważenie... Trzymaj się cienia, unikaj światła. Wskaźnik na ekranie pokaże ci, na ile jesteś widoczny. Spróbuj dotrzeć na szczyt podestu, nie dając się dostrzec."
+    },
+    "KE1M0106": {
+      "filename": "KE1M0106.WAV",
+      "duration_s": 4.751,
+      "stt_en": "Try again. Remember, stay out of the well-lit areas until you reach the platform.",
+      "stt_en_annotated": "Try again. [pause 0.58s] Remember, [pause 0.58s] stay out of the well-lit areas until you reach the platform.",
+      "loc_en": "Try again. Remember, stay out of the well-lit areas until you reach the platform.",
+      "loc_pl": "Spróbuj ponownie. Pamiętaj: unikaj dobrze oświetlonych miejsc, dopóki nie dotrzesz na podest.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "again.",
+          "before_word": "Remember,",
+          "start": 0.58,
+          "end": 1.16,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Remember,",
+          "before_word": "stay",
+          "start": 1.54,
+          "end": 2.12,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Spróbuj ponownie... Pamiętaj — unikaj dobrze oświetlonych miejsc, dopóki nie dotrzesz na podest."
+    },
+    "KE1M0107": {
+      "filename": "KE1M0107.WAV",
+      "duration_s": 10.793,
+      "stt_en": "Open this door to continue. When the door is near the center of your screen, it will light up, indicating that it is selected. To manipulate selected doors and other objects, use them.",
+      "stt_en_annotated": "Open this door to continue. [pause 0.50s] When the door is near the center of your screen, it will light up, [pause 0.42s] indicating that it is selected. [pause 0.74s] To manipulate selected doors and other objects, [pause 0.48s] use them.",
+      "loc_en": "Open this door to continue. When the door is near the center of your screen, it will light up, indicating that it is selected. To manipulate selected doors and other objects, 'Use' them.",
+      "loc_pl": "Otwórz te drzwi, aby przejść dalej. Gdy drzwi znajdą się blisko środka ekranu, podświetlą się, co oznacza, że są zaznaczone. Aby użyć zaznaczonych drzwi lub innych obiektów, naciśnij „Użyj”.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "continue.",
+          "before_word": "When",
+          "start": 1.34,
+          "end": 1.84,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "up,",
+          "before_word": "indicating",
+          "start": 4.72,
+          "end": 5.14,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "selected.",
+          "before_word": "To",
+          "start": 6.72,
+          "end": 7.46,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "objects,",
+          "before_word": "use",
+          "start": 9.88,
+          "end": 10.36,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.74s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Otwórz te drzwi, aby przejść dalej... Gdy drzwi znajdą się blisko środka ekranu, podświetlą się — co oznacza, że są zaznaczone... Aby poruszyć zaznaczone drzwi lub inne obiekty — użyj ich."
+    },
+    "KE1M0108": {
+      "filename": "KE1M0108.WAV",
+      "duration_s": 0.369,
+      "stt_en": "Good.",
+      "stt_en_annotated": "Good.",
+      "loc_en": "Good.",
+      "loc_pl": "Dobrze.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobrze."
+    },
+    "KE1M0109": {
+      "filename": "KE1M0109.WAV",
+      "duration_s": 2.952,
+      "stt_en": "Proceed down this corridor for your next test.",
+      "stt_en_annotated": "Proceed down this corridor for your next test.",
+      "loc_en": "Proceed down this corridor for your next test.",
+      "loc_pl": "Idź tym korytarzem na następną próbę.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Idź tym korytarzem na następną próbę."
+    },
+    "KE1M0110": {
+      "filename": "KE1M0110.WAV",
+      "duration_s": 2.26,
+      "stt_en": "Now you must learn to move quietly.",
+      "stt_en_annotated": "Now you must learn to move quietly.",
+      "loc_en": "Now you must learn to move quietly.",
+      "loc_pl": "Teraz musisz nauczyć się poruszać bezszelestnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz musisz nauczyć się poruszać bezszelestnie."
+    },
+    "KE1M0111": {
+      "filename": "KE1M0111.WAV",
+      "duration_s": 14.713,
+      "stt_en": "Some surfaces are louder than others when walked upon, and moving quickly makes more noise than moving slowly. Listen to your own footsteps to hear how much noise you are making. The instructor will have his back turned. You must get to the top of the platform without being heard.",
+      "stt_en_annotated": "Some surfaces are louder than others when walked upon, and moving quickly makes more noise than moving slowly. [pause 0.88s] Listen to your own footsteps to hear how much noise you are making. [pause 0.64s] The instructor will have his back turned. [pause 0.48s] You must get to the top of the platform without being heard.",
+      "loc_en": "Some surfaces are louder than others when walked upon, and moving quickly makes more noise than moving slowly. Listen to your own footsteps to hear how much noise you are making. The instructor will have his back turned. You must get to the top of the platform without being heard.",
+      "loc_pl": "Niektóre powierzchnie są głośniejsze od innych, gdy po nich stąpasz, a szybki ruch wywołuje więcej hałasu niż powolny. Wsłuchuj się we własne kroki, by ocenić, jak głośno się poruszasz. Instruktor będzie odwrócony plecami. Musisz dostać się na szczyt podestu, nie dając się usłyszeć.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "slowly.",
+          "before_word": "Listen",
+          "start": 5.16,
+          "end": 6.04,
+          "duration_s": 0.88,
+          "severity": "long"
+        },
+        {
+          "after_word": "making.",
+          "before_word": "The",
+          "start": 9.2,
+          "end": 9.84,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "turned.",
+          "before_word": "You",
+          "start": 11.22,
+          "end": 11.7,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niektóre powierzchnie są głośniejsze od innych, gdy po nich stąpasz, a szybki ruch wywołuje więcej hałasu niż powolny... Wsłuchuj się we własne kroki, by ocenić, jak głośno się poruszasz... Instruktor będzie odwrócony plecami... Musisz dostać się na szczyt podestu, nie dając się usłyszeć."
+    },
+    "KE1M0112": {
+      "filename": "KE1M0112.WAV",
+      "duration_s": 4.704,
+      "stt_en": "Try again. Remember, walk on quiet surfaces and move slowly.",
+      "stt_en_annotated": "Try again. [pause 0.68s] Remember, [pause 0.56s] walk on quiet surfaces and move slowly.",
+      "loc_en": "Try again. Remember, walk on quiet surfaces and move slowly.",
+      "loc_pl": "Spróbuj ponownie. Pamiętaj: stąpaj po cichych powierzchniach i poruszaj się powoli.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "again.",
+          "before_word": "Remember,",
+          "start": 0.58,
+          "end": 1.26,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Remember,",
+          "before_word": "walk",
+          "start": 1.62,
+          "end": 2.18,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Spróbuj ponownie... Pamiętaj — stąpaj po cichych powierzchniach i poruszaj się powoli."
+    },
+    "KE1M0113": {
+      "filename": "KE1M0113.WAV",
+      "duration_s": 3.505,
+      "stt_en": "Beyond this door is a hallway that will lead you to your next task.",
+      "stt_en_annotated": "Beyond this door is a hallway that will lead you to your next task.",
+      "loc_en": "Beyond this door is a hallway that will lead you to your next task.",
+      "loc_pl": "Za tymi drzwiami znajduje się korytarz, który zaprowadzi cię do kolejnego zadania.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Za tymi drzwiami znajduje się korytarz, który zaprowadzi cię do kolejnego zadania."
+    },
+    "KE1M0114": {
+      "filename": "KE1M0114.WAV",
+      "duration_s": 7.472,
+      "stt_en": "Now get your weapons. To pick up objects, select them by centering them on screen until they light up, then use them.",
+      "stt_en_annotated": "Now get your weapons. [pause 0.54s] To pick up objects, select them by centering them on screen until they light up, [pause 0.74s] then use them.",
+      "loc_en": "Now get your weapons. To pick up objects, select them by centering them on-screen until they light up, then 'Use' them.",
+      "loc_pl": "Teraz zabierz swoją broń. Aby podnieść przedmioty, zaznacz je, kierując na nie środek ekranu, aż się podświetlą, a następnie naciśnij „Użyj”.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "weapons.",
+          "before_word": "To",
+          "start": 1.04,
+          "end": 1.58,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "up,",
+          "before_word": "then",
+          "start": 6.04,
+          "end": 6.78,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.74s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz zabierz swoją broń... Aby podnieść przedmioty, zaznacz je, kierując na nie środek ekranu, aż się podświetlą... a następnie użyj ich."
+    },
+    "KE1M0115": {
+      "filename": "KE1M0115.WAV",
+      "duration_s": 6.596,
+      "stt_en": "Choose your weapon now. Try readying your sword and then your bow. You can always put them away again if you need your hands free.",
+      "stt_en_annotated": "Choose your weapon now. [pause 0.54s] Try readying your sword and then your bow. [pause 0.78s] You can always put them away again if you need your hands free.",
+      "loc_en": "Choose your weapon now. Try readying your sword, and then your bow. You can always put them away again if you need your hands free.",
+      "loc_pl": "Wybierz teraz broń. Spróbuj dobyć miecza, a potem łuku. Zawsze możesz je schować, jeśli będziesz potrzebować wolnych rąk.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "now.",
+          "before_word": "Try",
+          "start": 1.04,
+          "end": 1.58,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "bow.",
+          "before_word": "You",
+          "start": 3.56,
+          "end": 4.34,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wybierz teraz broń... Spróbuj dobyć miecza, a potem łuku... Zawsze możesz je schować, jeśli będziesz potrzebować wolnych rąk."
+    },
+    "KE1M0116": {
+      "filename": "KE1M0116.WAV",
+      "duration_s": 2.491,
+      "stt_en": "Now let's go out to the courtyard for some target practice.",
+      "stt_en_annotated": "Now let's go out to the courtyard for some target practice.",
+      "loc_en": "Now let's go out to the courtyard for some target practice.",
+      "loc_pl": "Teraz wyjdźmy na dziedziniec na ćwiczenia strzeleckie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz wyjdźmy na dziedziniec na ćwiczenia strzeleckie."
+    },
+    "KE1M0117": {
+      "filename": "KE1M0117.WAV",
+      "duration_s": 13.883,
+      "stt_en": "Ready your bow. Knock an arrow and draw back the string by holding down the attack button. Make sure you draw all the way back, or your shot will not have full power. Take aim, and when you are ready to shoot, release your attack. See if you can hit one of these targets.",
+      "stt_en_annotated": "Ready your bow. [pause 0.62s] Knock an arrow and draw back the string by holding down the attack button. [pause 0.50s] Make sure you draw all the way back, or your shot will not have full power. [pause 0.66s] Take aim, and when you are ready to shoot, [pause 0.50s] release your attack. [pause 0.84s] See if you can hit one of these targets.",
+      "loc_en": "Ready your bow. Nock an arrow and draw back the string by holding down the 'Attack' button. Make sure you draw all the way back, or your shot will not have full power. Take aim, and when you are ready to shoot, release your attack. See if you can hit one of these targets.",
+      "loc_pl": "Przygotuj łuk. Nałóż strzałę i napnij cięciwę, przytrzymując przycisk „Atak”. Upewnij się, że naciągasz cięciwę do końca, inaczej strzał nie będzie miał pełnej mocy. Wyceluj, a gdy będziesz gotów, zwolnij przycisk. Zobacz, czy trafisz w jeden z tych celów.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "bow.",
+          "before_word": "Knock",
+          "start": 0.68,
+          "end": 1.3,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "button.",
+          "before_word": "Make",
+          "start": 4.18,
+          "end": 4.68,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "power.",
+          "before_word": "Take",
+          "start": 7.98,
+          "end": 8.64,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "shoot,",
+          "before_word": "release",
+          "start": 10.24,
+          "end": 10.74,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "attack.",
+          "before_word": "See",
+          "start": 11.52,
+          "end": 12.36,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=5,max=0.84s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Przygotuj łuk... Nałóż strzałę i napnij cięciwę, przytrzymując przycisk ataku... Upewnij się, że naciągasz cięciwę do końca, inaczej strzał nie będzie miał pełnej mocy... Wyceluj, a gdy będziesz gotów do strzału — zwolnij przycisk... Zobacz, czy trafisz w jeden z tych celów."
+    },
+    "KE1M0118": {
+      "filename": "KE1M0118.WAV",
+      "duration_s": 2.214,
+      "stt_en": "Good shot. Keep practicing if you wish.",
+      "stt_en_annotated": "Good shot. Keep practicing if you wish.",
+      "loc_en": "Good shot. Keep practicing if you wish.",
+      "loc_pl": "Dobry strzał. Ćwicz dalej, jeśli chcesz.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobry strzał. Ćwicz dalej, jeśli chcesz."
+    },
+    "KE1M0119": {
+      "filename": "KE1M0119.WAV",
+      "duration_s": 3.459,
+      "stt_en": "When you are ready to proceed, approach the training dummy and ready your sword.",
+      "stt_en_annotated": "When you are ready to proceed, approach the training dummy and ready your sword.",
+      "loc_en": "When you are ready to proceed, approach the training dummy, and ready your sword.",
+      "loc_pl": "Gdy będziesz gotów przejść dalej, podejdź do manekina treningowego i dobądź miecza.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Gdy będziesz gotów przejść dalej, podejdź do manekina treningowego i dobądź miecza."
+    },
+    "KE1M0120": {
+      "filename": "KE1M0120.WAV",
+      "duration_s": 17.25,
+      "stt_en": "Swing at the target with the attack button. A quick tap will give you a slash. Move the tip of your sword to the left of the target for a left slash and to the right of the target for a right slash. Hold the attack button down, then release for an overhead swing. Try both slashes and the overhead swing on the practice dummy.",
+      "stt_en_annotated": "Swing at the target with the attack button. [pause 0.60s] A quick tap will give you a slash. [pause 0.48s] Move the tip of your sword to the left of the target for a left slash and to the right of the target for a right slash. [pause 0.68s] Hold the attack button down, then release for an overhead swing. [pause 0.86s] Try both slashes and the overhead swing on the practice dummy.",
+      "loc_en": "Swing at the target with the 'Attack' button. A quick tap will give you a slash. Move the tip of your sword to the left of the target for a left slash, and to the right of the target for a right slash. Hold the 'Attack' button down, then release for an overhead swing. Try both slashes and the overhead swing on the practice dummy.",
+      "loc_pl": "Uderz w cel przyciskiem „Atak”. Szybkie naciśnięcie wykona cięcie. Przesuń czubek miecza w lewo od celu, aby ciąć z lewej, lub w prawo, aby ciąć z prawej. Przytrzymaj przycisk „Atak” i puść, by zadać cios znad głowy. Wypróbuj oba cięcia oraz cios znad głowy na manekinie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "button.",
+          "before_word": "A",
+          "start": 1.6,
+          "end": 2.2,
+          "duration_s": 0.6,
+          "severity": "medium"
+        },
+        {
+          "after_word": "slash.",
+          "before_word": "Move",
+          "start": 3.74,
+          "end": 4.22,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "slash.",
+          "before_word": "Hold",
+          "start": 9.48,
+          "end": 10.16,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "swing.",
+          "before_word": "Try",
+          "start": 13.16,
+          "end": 14.02,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Uderz w cel przyciskiem ataku... Szybkie naciśnięcie wykona cięcie... Przesuń czubek miecza w lewo od celu, aby ciąć z lewej, lub w prawo, aby ciąć z prawej... Przytrzymaj przycisk ataku, a potem puść, by zadać cios znad głowy... Wypróbuj oba cięcia oraz cios znad głowy na manekinie."
+    },
+    "KE1M0121": {
+      "filename": "KE1M0121.WAV",
+      "duration_s": 5.166,
+      "stt_en": "Good job. You're ready for a live opponent. To practice against your partner, enter the cobbled sparring area.",
+      "stt_en_annotated": "Good job. You're ready for a live opponent. [pause 0.52s] To practice against your partner, enter the cobbled sparring area.",
+      "loc_en": "Good job. You're ready for a live opponent. To practice against your partner, enter the cobbled sparring area.",
+      "loc_pl": "Dobra robota. Jesteś gotów na żywego przeciwnika. Aby poćwiczyć z partnerem, wejdź na brukowaną arenę sparingową.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "opponent.",
+          "before_word": "To",
+          "start": 1.84,
+          "end": 2.36,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobra robota. Jesteś gotów na żywego przeciwnika... Aby poćwiczyć z partnerem, wejdź na brukowaną arenę sparingową."
+    },
+    "KE1M0122": {
+      "filename": "KE1M0122.WAV",
+      "duration_s": 2.583,
+      "stt_en": "Attack him with your sword, not your bow.",
+      "stt_en_annotated": "Attack him with your sword, [pause 0.52s] not your bow.",
+      "loc_en": "Attack him with your sword, not your bow.",
+      "loc_pl": "Atakuj go mieczem, nie łukiem.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "sword,",
+          "before_word": "not",
+          "start": 1.46,
+          "end": 1.98,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Atakuj go mieczem — nie łukiem."
+    },
+    "KE1M0123": {
+      "filename": "KE1M0123.WAV",
+      "duration_s": 4.105,
+      "stt_en": "Well done. Keep sparring if you wish. When you are done, leave the sparring area.",
+      "stt_en_annotated": "Well done. [pause 0.50s] Keep sparring if you wish. When you are done, leave the sparring area.",
+      "loc_en": "Well done. Keep sparring if you wish. When you are done, leave the sparring area.",
+      "loc_pl": "Znakomicie. Ćwicz dalej, jeśli chcesz. Gdy skończysz, opuść arenę sparingową.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "done.",
+          "before_word": "Keep",
+          "start": 0.44,
+          "end": 0.94,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Znakomicie... Ćwicz dalej, jeśli chcesz. Gdy skończysz, opuść arenę sparingową."
+    },
+    "KE1M0124": {
+      "filename": "KE1M0124.WAV",
+      "duration_s": 3.367,
+      "stt_en": "That's enough sparring for today. Please walk over to the table.",
+      "stt_en_annotated": "That's enough sparring for today. [pause 0.48s] Please walk over to the table.",
+      "loc_en": "That's enough sparring for today. Please walk over to the table.",
+      "loc_pl": "Dość sparingu na dziś. Podejdź proszę do stołu.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "today.",
+          "before_word": "Please",
+          "start": 1.46,
+          "end": 1.94,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dość sparingu na dziś... Podejdź proszę do stołu."
+    },
+    "KE1M0125": {
+      "filename": "KE1M0125.WAV",
+      "duration_s": 2.906,
+      "stt_en": "Would you care for some refreshment before we move on, young Gareth?",
+      "stt_en_annotated": "Would you care for some refreshment before we move on, young Gareth?",
+      "loc_en": "Would you care for some refreshment before we move on, young Garrett?",
+      "loc_pl": "Czy życzysz sobie posilić się przed dalszą drogą, młody Garrettcie?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy życzysz sobie posilić się przed dalszą drogą, młody Garecie?"
+    },
+    "KE1M0126": {
+      "filename": "KE1M0126.WAV",
+      "duration_s": 2.122,
+      "stt_en": "Please pick up all of the items on this table.",
+      "stt_en_annotated": "Please pick up all of the items on this table.",
+      "loc_en": "Please pick up all of the items on this table.",
+      "loc_pl": "Zbierz proszę wszystkie przedmioty z tego stołu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zbierz proszę wszystkie przedmioty z tego stołu."
+    },
+    "KE1M0127": {
+      "filename": "KE1M0127.WAV",
+      "duration_s": 13.329,
+      "stt_en": "Cycle through your inventory to see the objects you have in your pockets. Once an object is displayed, you may use it. Have something to eat if you wish, then you may proceed. The next test is waiting on the other side of the metal door.",
+      "stt_en_annotated": "Cycle through your inventory to see the objects you have in your pockets. [pause 0.54s] Once an object is displayed, you may use it. [pause 0.78s] Have something to eat if you wish, then you may proceed. [pause 0.46s] The next test is waiting on the other side of the metal door.",
+      "loc_en": "Cycle through your inventory to see the objects you have in your pockets. Once an object is displayed, you may use it. Have something to eat if you wish, then you may proceed. The next test is waiting on the other side of the metal door.",
+      "loc_pl": "Przeglądaj ekwipunek, aby zobaczyć przedmioty, które masz w kieszeniach. Gdy przedmiot jest wyświetlony, możesz go użyć. Zjedz coś, jeśli chcesz, a potem ruszaj dalej. Następna próba czeka po drugiej stronie metalowych drzwi.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "pockets.",
+          "before_word": "Once",
+          "start": 3.7,
+          "end": 4.24,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "Have",
+          "start": 6.54,
+          "end": 7.32,
+          "duration_s": 0.78,
+          "severity": "medium"
+        },
+        {
+          "after_word": "proceed.",
+          "before_word": "The",
+          "start": 9.86,
+          "end": 10.32,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Przeglądaj ekwipunek, aby zobaczyć przedmioty, które masz w kieszeniach... Gdy przedmiot jest wyświetlony, możesz go użyć... Zjedz coś, jeśli chcesz, a potem ruszaj dalej... Następna próba czeka po drugiej stronie metalowych drzwi."
+    },
+    "KE1M0128": {
+      "filename": "KE1M0128.WAV",
+      "duration_s": 2.86,
+      "stt_en": "The door is locked, but the key from the table will open it.",
+      "stt_en_annotated": "The door is locked, but the key from the table will open it.",
+      "loc_en": "The door is locked, but the key from the table will open it.",
+      "loc_pl": "Drzwi są zamknięte na klucz, ale otworzy je klucz ze stołu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Drzwi są zamknięte na klucz, ale otworzy je klucz ze stołu."
+    },
+    "KE1M0129": {
+      "filename": "KE1M0129.WAV",
+      "duration_s": 6.78,
+      "stt_en": "To unlock the door, select the key in your inventory. Center the door on screen until it lights up, then use the key on the door.",
+      "stt_en_annotated": "To unlock the door, select the key in your inventory. [pause 0.48s] Center the door on screen until it lights up, then use the key on the door.",
+      "loc_en": "To unlock the door, select the key in your inventory. Center the door on-screen until it lights up, then 'Use' the key on the door.",
+      "loc_pl": "Aby otworzyć drzwi, wybierz klucz z ekwipunku. Wyceluj w drzwi środkiem ekranu, aż się podświetlą, a następnie „Użyj” klucza na drzwiach.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "inventory.",
+          "before_word": "Center",
+          "start": 2.5,
+          "end": 2.98,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Aby otworzyć drzwi, wybierz klucz z ekwipunku... Wyceluj w drzwi środkiem ekranu, aż się podświetlą, a następnie użyj klucza na drzwiach."
+    },
+    "KE1M0130": {
+      "filename": "KE1M0130.WAV",
+      "duration_s": 0.323,
+      "stt_en": "Good.",
+      "stt_en_annotated": "Good.",
+      "loc_en": "Good.",
+      "loc_pl": "Dobrze.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobrze."
+    },
+    "KE1M0131": {
+      "filename": "KE1M0131.WAV",
+      "duration_s": 2.767,
+      "stt_en": "Now head down this hallway to get to your next test.",
+      "stt_en_annotated": "Now head down this hallway to get to your next test.",
+      "loc_en": "Now head down this hallway to get to your next test.",
+      "loc_pl": "Teraz idź tym korytarzem do kolejnej próby.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz idź tym korytarzem do kolejnej próby."
+    },
+    "KE1M0132": {
+      "filename": "KE1M0132.WAV",
+      "duration_s": 2.491,
+      "stt_en": "Now you will learn new movement skills.",
+      "stt_en_annotated": "Now you will learn new movement skills.",
+      "loc_en": "Now you will learn new movement skills.",
+      "loc_pl": "Teraz nauczysz się nowych umiejętności poruszania.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz nauczysz się nowych umiejętności poruszania."
+    },
+    "KE1M0133": {
+      "filename": "KE1M0133.WAV",
+      "duration_s": 2.26,
+      "stt_en": "First, climb the rope by jumping onto it.",
+      "stt_en_annotated": "First, climb the rope by jumping onto it.",
+      "loc_en": "First, climb the rope by 'Jumping' onto it.",
+      "loc_pl": "Najpierw wspnij się na linę, wykonując na nią „Skok”.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Najpierw wspnij się na linę, wykonując na nią „Skok”."
+    },
+    "KE1M0134": {
+      "filename": "KE1M0134.WAV",
+      "duration_s": 9.824,
+      "stt_en": "Move while looking up or down to climb up or down the rope. Turn to change your facing. If you jump again, you will release the rope. Now climb the rope to get to the top of the platform.",
+      "stt_en_annotated": "Move while looking up or down to climb up or down the rope. [pause 0.66s] Turn to change your facing. [pause 0.48s] If you jump again, you will release the rope. [pause 0.62s] Now climb the rope to get to the top of the platform.",
+      "loc_en": "Move while looking up or down to climb up or down the rope. Turn to change your facing. If you 'Jump' again, you will release the rope. Now climb the rope to get to the top of the platform.",
+      "loc_pl": "Poruszaj się, patrząc w górę lub w dół, aby wspinać się lub schodzić po linie. Obracaj się, by zmienić kierunek. Jeśli znów użyjesz „Skoku”, puścisz linę. Teraz wspnij się po linie na szczyt podestu.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "rope.",
+          "before_word": "Turn",
+          "start": 2.86,
+          "end": 3.52,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "facing.",
+          "before_word": "If",
+          "start": 4.66,
+          "end": 5.14,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "rope.",
+          "before_word": "Now",
+          "start": 6.98,
+          "end": 7.6,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Poruszaj się, patrząc w górę lub w dół, aby wspinać się lub schodzić po linie... Obracaj się, by zmienić kierunek... Jeśli znów skoczysz, puścisz linę... Teraz wspnij się po linie na szczyt podestu."
+    },
+    "KE1M0135": {
+      "filename": "KE1M0135.WAV",
+      "duration_s": 0.692,
+      "stt_en": "Well done.",
+      "stt_en_annotated": "Well done.",
+      "loc_en": "Well done.",
+      "loc_pl": "Znakomicie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Znakomicie."
+    },
+    "KE1M0136": {
+      "filename": "KE1M0136.WAV",
+      "duration_s": 2.86,
+      "stt_en": "Run and jump across the gap to the other side of the stream.",
+      "stt_en_annotated": "Run and jump across the gap to the other side of the stream.",
+      "loc_en": "Run and jump across the gap to the other side of the stream.",
+      "loc_pl": "Rozpędź się i przeskocz nad przepaścią na drugą stronę strumienia.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Rozpędź się i przeskocz nad przepaścią na drugą stronę strumienia."
+    },
+    "KE1M0137": {
+      "filename": "KE1M0137.WAV",
+      "duration_s": 7.933,
+      "stt_en": "Looks like you got a bit wet, my boy. Make sure you jump while running to get over a gap of that size. Climb the rope again and make another attempt.",
+      "stt_en_annotated": "Looks like you got a bit wet, my boy. [pause 0.72s] Make sure you jump while running to get over a gap of that size. [pause 0.68s] Climb the rope again and make another attempt.",
+      "loc_en": "Looks like you got a bit wet, my boy. Make sure you 'Jump' while running to get over a gap of that size. Climb the rope again and make another attempt.",
+      "loc_pl": "Wygląda na to, że nieco zmokłeś, chłopcze. Upewnij się, że używasz „Skoku” w trakcie biegu, aby pokonać tak szeroką przerwę. Wspnij się znów po linie i spróbuj jeszcze raz.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "boy.",
+          "before_word": "Make",
+          "start": 1.7,
+          "end": 2.42,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "size.",
+          "before_word": "Climb",
+          "start": 5.38,
+          "end": 6.06,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wygląda na to, że nieco zmokłeś, chłopcze... Upewnij się, że skaczesz w trakcie biegu, aby pokonać tak szeroką przerwę... Wspnij się znów po linie i spróbuj jeszcze raz."
+    },
+    "KE1M0138": {
+      "filename": "KE1M0138.WAV",
+      "duration_s": 0.83,
+      "stt_en": "Good job.",
+      "stt_en_annotated": "Good job.",
+      "loc_en": "Good jump.",
+      "loc_pl": "Dobry skok.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobry skok."
+    },
+    "KE1M0139": {
+      "filename": "KE1M0139.WAV",
+      "duration_s": 2.906,
+      "stt_en": "This obstacle is easy to climb if you know how.",
+      "stt_en_annotated": "This obstacle is easy to climb if you know how.",
+      "loc_en": "This obstacle is easy to climb if you know how.",
+      "loc_pl": "Tę przeszkodę łatwo pokonać, jeśli wiesz jak.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tę przeszkodę łatwo pokonać, jeśli wiesz jak."
+    },
+    "KE1M0140": {
+      "filename": "KE1M0140.WAV",
+      "duration_s": 5.212,
+      "stt_en": "First, move close to the wall. Next, jump to grab the edge of the wall and pull yourself up.",
+      "stt_en_annotated": "First, move close to the wall. [pause 0.78s] Next, jump to grab the edge of the wall and pull yourself up.",
+      "loc_en": "First, move close to the wall. Next, 'Jump' to grab the edge of the wall, and pull yourself up.",
+      "loc_pl": "Najpierw podejdź blisko ściany. Następnie wykonaj „Skok”, aby chwycić krawędź muru i się podciągnąć.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "wall.",
+          "before_word": "Next,",
+          "start": 1.52,
+          "end": 2.3,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Najpierw podejdź blisko ściany... Następnie skocz, aby chwycić krawędź muru i się podciągnąć."
+    },
+    "KE1M0141": {
+      "filename": "KE1M0141.WAV",
+      "duration_s": 5.212,
+      "stt_en": "Good job. I'm most pleased with your progress. You have passed the last test for today.",
+      "stt_en_annotated": "Good job. I'm most pleased with your progress. [pause 0.42s] You have passed the last test for today.",
+      "loc_en": "Good job. I am most pleased with your progress. You have passed the last test for today.",
+      "loc_pl": "Dobra robota. Jestem wielce rad z twych postępów. Zdałeś ostatnią próbę na dziś.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "progress.",
+          "before_word": "You",
+          "start": 2.5,
+          "end": 2.92,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobra robota. Jestem wielce rad z twych postępów... Zdałeś ostatnią próbę na dziś."
+    },
+    "KE1M0142": {
+      "filename": "KE1M0142.WAV",
+      "duration_s": 10.7,
+      "stt_en": "If you wish, you may stay to practice your climbing and jumping, or swimming, ducking, leaning, or crawling. When you are finished, you may return to your chambers by going through that red door. Farewell.",
+      "stt_en_annotated": "If you wish, you may stay to practice your climbing and jumping, or swimming, ducking, leaning, or crawling. [pause 0.68s] When you are finished, you may return to your chambers by going through that red door. [pause 0.80s] Farewell.",
+      "loc_en": "If you wish, you may stay to practice your climbing and jumping, or swimming, ducking, leaning or crawling. When you are finished, you may return to your chambers by going through that red door. Farewell.",
+      "loc_pl": "Jeśli chcesz, możesz zostać, by poćwiczyć wspinaczkę i skoki, albo pływanie, kucanie, wychylanie się czy czołganie. Gdy skończysz, wróć do swych komnat przez tamte czerwone drzwi. Żegnaj.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "crawling.",
+          "before_word": "When",
+          "start": 4.94,
+          "end": 5.62,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "door.",
+          "before_word": "Farewell.",
+          "start": 9.44,
+          "end": 10.24,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jeśli chcesz, możesz zostać, by poćwiczyć wspinaczkę i skoki, albo pływanie, kucanie, wychylanie się czy czołganie... Gdy skończysz, wróć do swych komnat przez tamte czerwone drzwi... Żegnaj."
+    },
+    "KE1M0143": {
+      "filename": "KE1M0143.WAV",
+      "duration_s": 4.935,
+      "stt_en": "Most impressive, lad. I hope you use your talent with as much prudence as skill.",
+      "stt_en_annotated": "Most impressive, lad. [pause 0.50s] I hope you use your talent with as much prudence as skill.",
+      "loc_en": "Most impressive, lad. I hope you use your talent with as much prudence as skill.",
+      "loc_pl": "Nader imponujące, chłopcze. Mam nadzieję, że użyjesz swego talentu z równie wielką rozwagą, co wprawą.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "lad.",
+          "before_word": "I",
+          "start": 1.22,
+          "end": 1.72,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nader imponujące, chłopcze... Mam nadzieję, że użyjesz swego talentu z równie wielką rozwagą, co wprawą."
+    }
+  }
+}

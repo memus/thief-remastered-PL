@@ -1,0 +1,479 @@
+{
+  "voice": "Pris1",
+  "generated_at": "2026-12-04T18:58:18+00:00",
+  "stt_cache": "stt/Pris1.json",
+  "summary": {
+    "total_files": 27,
+    "with_audio_events": 14,
+    "with_pauses": 4,
+    "with_discrepancies": 7
+  },
+  "items": {
+    "PR1A0HU1": {
+      "filename": "Pr1a0hu1.wav",
+      "duration_s": 8.902,
+      "stt_en": "[mumbling]",
+      "stt_en_annotated": "[event: mumbling]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: mumbling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A0HU2": {
+      "filename": "Pr1a0hu2.wav",
+      "duration_s": 7.149,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A0HU3": {
+      "filename": "Pr1a0hu3.wav",
+      "duration_s": 10.009,
+      "stt_en": "[humming] [sneezing]",
+      "stt_en_annotated": "[event: humming] [event: sneezing]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]",
+        "[event: sneezing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A0LA1": {
+      "filename": "PR1A0LA1.WAV",
+      "duration_s": 4.428,
+      "stt_en": "[laughing]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Maniacal laughing)",
+      "loc_pl": "(Szaleńczy śmiech)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[laughs]"
+    },
+    "PR1A0LA2": {
+      "filename": "PR1A0LA2.WAV",
+      "duration_s": 5.581,
+      "stt_en": "[crying]",
+      "stt_en_annotated": "[event: crying]",
+      "loc_en": "(Maniacal laughing)",
+      "loc_pl": "(Szaleńczy śmiech)",
+      "detected_audio_events": [
+        "[event: crying]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[laughs]"
+    },
+    "PR1A0LA3": {
+      "filename": "PR1A0LA3.WAV",
+      "duration_s": 3.09,
+      "stt_en": "[crying]",
+      "stt_en_annotated": "[event: crying]",
+      "loc_en": "(Maniacal laughing)",
+      "loc_pl": "(Szaleńczy śmiech)",
+      "detected_audio_events": [
+        "[event: crying]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[laughs]"
+    },
+    "PR1A0MU1": {
+      "filename": "PR1A0MU1.WAV",
+      "duration_s": 2.444,
+      "stt_en": "[instrumental music]",
+      "stt_en_annotated": "[event: instrumental music]",
+      "loc_en": "Uuuuuuuuuh!",
+      "loc_pl": "Uuuuuuuuuh!",
+      "detected_audio_events": [
+        "[event: instrumental music]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Uuuuuuuuuh!"
+    },
+    "PR1A0MU2": {
+      "filename": "PR1A0MU2.WAV",
+      "duration_s": 4.981,
+      "stt_en": "[singing]",
+      "stt_en_annotated": "[event: singing]",
+      "loc_en": "Uuuuhh woe is me...",
+      "loc_pl": "Uuuuch, biada mi...",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=4)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sighs] [sad] Uuuuch, biada mi..."
+    },
+    "PR1A0MU3": {
+      "filename": "PR1A0MU3.WAV",
+      "duration_s": 5.027,
+      "stt_en": "[mumbling]",
+      "stt_en_annotated": "[event: mumbling]",
+      "loc_en": "(Maniacal rambling)",
+      "loc_pl": "(Szaleńcze bredzenie)",
+      "detected_audio_events": [
+        "[event: mumbling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A0WH1": {
+      "filename": "PR1A0WH1.WAV",
+      "duration_s": 5.719,
+      "stt_en": "[mumbling]",
+      "stt_en_annotated": "[event: mumbling]",
+      "loc_en": "(Maniacal rambling)",
+      "loc_pl": "(Szaleńcze bredzenie)",
+      "detected_audio_events": [
+        "[event: mumbling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A0WH2": {
+      "filename": "Pr1a0wh2.wav",
+      "duration_s": 7.749,
+      "stt_en": "[whistling]",
+      "stt_en_annotated": "[event: whistling]",
+      "loc_en": "(Tuneless whistling)",
+      "loc_pl": "(Gwiżdże bez melodii)",
+      "detected_audio_events": [
+        "[event: whistling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A0WH3": {
+      "filename": "Pr1a0wh3.wav",
+      "duration_s": 6.688,
+      "stt_en": "[whistling]",
+      "stt_en_annotated": "[event: whistling]",
+      "loc_en": "(Tuneless whistling)",
+      "loc_pl": "(Gwiżdże bez melodii)",
+      "detected_audio_events": [
+        "[event: whistling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "PR1A1__1": {
+      "filename": "PR1A1__1.WAV",
+      "duration_s": 1.43,
+      "stt_en": "What was that?",
+      "stt_en_annotated": "What was that?",
+      "loc_en": "What was that?",
+      "loc_pl": "Co to było?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to było?"
+    },
+    "PR1A1__2": {
+      "filename": "PR1A1__2.WAV",
+      "duration_s": 3.229,
+      "stt_en": "Hmm? Go away.",
+      "stt_en_annotated": "Hmm? [pause 1.22s] Go away.",
+      "loc_en": "Hmm...? Go away.",
+      "loc_pl": "Hmm...? Odejdź.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm?",
+          "before_word": "Go",
+          "start": 0.36,
+          "end": 1.58,
+          "duration_s": 1.22,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.22s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm...? ... Odejdź."
+    },
+    "PR1A2__1": {
+      "filename": "PR1A2__1.WAV",
+      "duration_s": 0.922,
+      "stt_en": "Huh?",
+      "stt_en_annotated": "Huh?",
+      "loc_en": "Huh?",
+      "loc_pl": "Hę?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę?"
+    },
+    "PR1A2__2": {
+      "filename": "PR1A2__2.WAV",
+      "duration_s": 2.352,
+      "stt_en": "Woe is me.",
+      "stt_en_annotated": "Woe is me.",
+      "loc_en": "Woe is me!",
+      "loc_pl": "Biada mi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sad] Biada mi!"
+    },
+    "PR1A3__1": {
+      "filename": "PR1A3__1.WAV",
+      "duration_s": 4.658,
+      "stt_en": "Huh? Who are you? Go away.",
+      "stt_en_annotated": "Huh? [pause 1.12s] Who are you? [pause 0.92s] Go away.",
+      "loc_en": "Huh? Who are you? Go away!",
+      "loc_pl": "Hę? Kim jesteś? Odejdź!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Huh?",
+          "before_word": "Who",
+          "start": 0.42,
+          "end": 1.54,
+          "duration_s": 1.12,
+          "severity": "long"
+        },
+        {
+          "after_word": "you?",
+          "before_word": "Go",
+          "start": 2.18,
+          "end": 3.1,
+          "duration_s": 0.92,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.12s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked] Hę? ... Kim jesteś? ... Odejdź!"
+    },
+    "PR1A3__2": {
+      "filename": "PR1A3__2.WAV",
+      "duration_s": 5.719,
+      "stt_en": "Sorry, sorry, sorry, sorry, sorry, sorry. Don't hurt me.",
+      "stt_en_annotated": "Sorry, sorry, sorry, sorry, sorry, sorry. Don't hurt me.",
+      "loc_en": "Sorry! Sorry! Sorry sorry sorry sorry! Don't hurt meeee!",
+      "loc_pl": "Przepraszam! Przepraszam! Przepraszam, przepraszam! Nie bij mnieeee!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked] Przepraszam! Przepraszam! Przepraszam, przepraszam! Nie bij mnieeee!"
+    },
+    "PR1A3__3": {
+      "filename": "PR1A3__3.WAV",
+      "duration_s": 3.136,
+      "stt_en": "Sonic, can you get me out of here?",
+      "stt_en_annotated": "Sonic, [pause 0.52s] can you get me out of here?",
+      "loc_en": "Hey! Can you get me outta here?",
+      "loc_pl": "Hej! Możesz mnie stąd wyciągnąć?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Sonic,",
+          "before_word": "can",
+          "start": 0.58,
+          "end": 1.1,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[pleading] Hej! ... Możesz mnie stąd wyciągnąć?"
+    },
+    "PR1BAK_1": {
+      "filename": "PR1BAK_1.WAV",
+      "duration_s": 1.291,
+      "stt_en": "Oh, well.",
+      "stt_en_annotated": "Oh, well.",
+      "loc_en": "Oh well.",
+      "loc_pl": "No cóż.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "No cóż."
+    },
+    "PR1BAK_2": {
+      "filename": "PR1BAK_2.WAV",
+      "duration_s": 4.428,
+      "stt_en": "Rats. Always rats.",
+      "stt_en_annotated": "Rats. [pause 1.00s] Always rats.",
+      "loc_en": "Rats. Always rats.",
+      "loc_pl": "Szczury. Zawsze szczury.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Rats.",
+          "before_word": "Always",
+          "start": 0.74,
+          "end": 1.74,
+          "duration_s": 1.0,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.00s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[disgusted] Szczury. ... Zawsze szczury."
+    },
+    "PR1DIEA1": {
+      "filename": "PR1DIEA1.WAV",
+      "duration_s": 0.784,
+      "stt_en": "No.",
+      "stt_en_annotated": "No.",
+      "loc_en": "Ugh!",
+      "loc_pl": "Ech!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ech!"
+    },
+    "PR1DIEC1": {
+      "filename": "PR1DIEC1.WAV",
+      "duration_s": 0.784,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Gah!",
+      "loc_pl": "Gah!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Gah!"
+    },
+    "PR1HHI_1": {
+      "filename": "PR1HHI_1.WAV",
+      "duration_s": 1.245,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Daaah!",
+      "loc_pl": "Daaach!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Daaach!"
+    },
+    "PR1HHI_2": {
+      "filename": "PR1HHI_2.WAV",
+      "duration_s": 0.922,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Son of a-...",
+      "loc_pl": "Skurwy...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=3)",
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Skurwy..."
+    },
+    "PR1HLO_1": {
+      "filename": "PR1HLO_1.WAV",
+      "duration_s": 1.153,
+      "stt_en": "No!",
+      "stt_en_annotated": "No!",
+      "loc_en": "Naaa-uuuuaah!",
+      "loc_pl": "Naaa-uuuuaach!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Naaa-uuuuaach!"
+    },
+    "PR1HLO_2": {
+      "filename": "PR1HLO_2.WAV",
+      "duration_s": 1.107,
+      "stt_en": "Ouch.",
+      "stt_en_annotated": "Ouch.",
+      "loc_en": "Duuuh-aaaaah!",
+      "loc_pl": "Duuuch-aaaaach!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Duuuch-aaaaach!"
+    }
+  }
+}

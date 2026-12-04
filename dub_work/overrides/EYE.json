@@ -1,0 +1,422 @@
+{
+  "voice": "EYE",
+  "generated_at": "2026-12-04T12:49:59+00:00",
+  "stt_cache": "stt/EYE.json",
+  "summary": {
+    "total_files": 9,
+    "with_audio_events": 0,
+    "with_pauses": 9,
+    "with_discrepancies": 9
+  },
+  "items": {
+    "EYE01": {
+      "filename": "EYE01.WAV",
+      "duration_s": 39.586,
+      "stt_en": "Comes a man to rescue me. Poor man. The keepers have sealed the door, and only they know how to open them. Cross you the bridge to the grotto of the keeper's sentinel. Stand you on the pedestal and illuminate the statue with fire. Then will you discover the secret of the talisman.",
+      "stt_en_annotated": "Comes a man to rescue me. [pause 1.34s] Poor man. [pause 1.28s] The keepers have sealed the door, [pause 1.62s] and only they know how to open them. [pause 1.40s] Cross you the bridge to the grotto of the keeper's sentinel. [pause 1.70s] Stand you on the pedestal [pause 1.06s] and illuminate the statue with fire. [pause 1.84s] Then will you discover [pause 1.18s] the secret [pause 0.66s] of the talisman.",
+      "loc_en": "Comes a man to rescue me. Poor man. The Keepers have sealed the door and only they know how to open them. Cross you the bridge to the grotto of the Keepers' Sentinel. Stand you on the pedestal, and illuminate the statue with fire. Then you can discover the secret of the Talismans.",
+      "loc_pl": "Przychodzi człowiek, by mnie ocalić. Biedny człowiek. Strażnicy zapieczętowali drzwi i tylko oni wiedzą, jak je otworzyć. Przejdź przez most do groty Wartownika Strażników. Stań na piedestale i oświetl posąg ogniem. Wtedy odkryjesz sekret Talizmanów.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me.",
+          "before_word": "Poor",
+          "start": 2.34,
+          "end": 3.68,
+          "duration_s": 1.34,
+          "severity": "long"
+        },
+        {
+          "after_word": "man.",
+          "before_word": "The",
+          "start": 4.92,
+          "end": 6.2,
+          "duration_s": 1.28,
+          "severity": "long"
+        },
+        {
+          "after_word": "door,",
+          "before_word": "and",
+          "start": 8.98,
+          "end": 10.6,
+          "duration_s": 1.62,
+          "severity": "long"
+        },
+        {
+          "after_word": "them.",
+          "before_word": "Cross",
+          "start": 13.52,
+          "end": 14.92,
+          "duration_s": 1.4,
+          "severity": "long"
+        },
+        {
+          "after_word": "sentinel.",
+          "before_word": "Stand",
+          "start": 20.34,
+          "end": 22.04,
+          "duration_s": 1.7,
+          "severity": "long"
+        },
+        {
+          "after_word": "pedestal",
+          "before_word": "and",
+          "start": 24.22,
+          "end": 25.28,
+          "duration_s": 1.06,
+          "severity": "long"
+        },
+        {
+          "after_word": "fire.",
+          "before_word": "Then",
+          "start": 28.46,
+          "end": 30.3,
+          "duration_s": 1.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "discover",
+          "before_word": "the",
+          "start": 32.4,
+          "end": 33.58,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "secret",
+          "before_word": "of",
+          "start": 34.5,
+          "end": 35.16,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=9,max=1.84s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Przychodzi człowiek, by mnie ocalić... Biedny człowiek... Strażnicy zapieczętowali drzwi... i tylko oni wiedzą, jak je otworzyć... Przejdź przez most do groty wartownika Strażników... Stań na piedestale — i oświetl posąg ogniem... Wtedy odkryjesz... sekret — Talizmanu."
+    },
+    "EYE02": {
+      "filename": "EYE02.WAV",
+      "duration_s": 13.276,
+      "stt_en": "So, you have returned with the talismans, you clever man. I did not think it likely that you would succeed.",
+      "stt_en_annotated": "So, [pause 1.48s] you have returned with the talismans, you clever man. [pause 1.26s] I did not think it likely [pause 0.66s] that you would succeed.",
+      "loc_en": "So... you have returned with the Talismans, you clever man. I did not think it likely that you would succeed.",
+      "loc_pl": "A więc... wróciłeś z Talizmanami, sprytny człowieku. Nie sądziłem, że zdołasz tego dokonać.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "So,",
+          "before_word": "you",
+          "start": 0.9,
+          "end": 2.38,
+          "duration_s": 1.48,
+          "severity": "long"
+        },
+        {
+          "after_word": "man.",
+          "before_word": "I",
+          "start": 6.18,
+          "end": 7.44,
+          "duration_s": 1.26,
+          "severity": "long"
+        },
+        {
+          "after_word": "likely",
+          "before_word": "that",
+          "start": 9.18,
+          "end": 9.84,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "A więc... wróciłeś z Talizmanami, sprytny człowieku... Nie sądziłem — że zdołasz tego dokonać."
+    },
+    "EYE03": {
+      "filename": "EYE03.WAV",
+      "duration_s": 17.536,
+      "stt_en": "I am the Eye, trapped on this altar these many years. Can you reach me, or will you fail, having come so far?",
+      "stt_en_annotated": "I am [pause 0.76s] the Eye, [pause 0.98s] trapped on this altar these many years. [pause 1.04s] Can you reach me, [pause 1.30s] or will you fail, having come so far?",
+      "loc_en": "I am The Eye. Trapped on this altar these many years. Can you reach me, or will you fail having come so far?",
+      "loc_pl": "Jam jest Oko. Uwięzione na tym ołtarzu od tylu lat. Czy zdołasz do mnie dotrzeć, czy też zawiedziesz, zaszedłszy tak daleko?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "am",
+          "before_word": "the",
+          "start": 1.56,
+          "end": 2.32,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Eye,",
+          "before_word": "trapped",
+          "start": 3.32,
+          "end": 4.3,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "years.",
+          "before_word": "Can",
+          "start": 8.28,
+          "end": 9.32,
+          "duration_s": 1.04,
+          "severity": "long"
+        },
+        {
+          "after_word": "me,",
+          "before_word": "or",
+          "start": 10.54,
+          "end": 11.84,
+          "duration_s": 1.3,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=1.30s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jam jest — Oko... uwięzione na tym ołtarzu od tylu lat... Czy zdołasz do mnie dotrzeć... czy też zawiedziesz, zaszedłszy tak daleko?"
+    },
+    "EYE04": {
+      "filename": "EYE04.WAV",
+      "duration_s": 12.24,
+      "stt_en": "Well done, thief. Now that you have attained your prize, can you escape with your skin?",
+      "stt_en_annotated": "Well done, [pause 0.72s] thief. [pause 1.24s] Now that you have attained your prize, [pause 1.06s] can you escape with your skin?",
+      "loc_en": "Well done, thief. Now that you have obtained your prize, can you escape with your skin?",
+      "loc_pl": "Dobra robota, złodzieju. Teraz, gdy zdobyłeś swoją nagrodę, czy zdołasz ujść z życiem?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "done,",
+          "before_word": "thief.",
+          "start": 1.02,
+          "end": 1.74,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thief.",
+          "before_word": "Now",
+          "start": 2.28,
+          "end": 3.52,
+          "duration_s": 1.24,
+          "severity": "long"
+        },
+        {
+          "after_word": "prize,",
+          "before_word": "can",
+          "start": 6.8,
+          "end": 7.86,
+          "duration_s": 1.06,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.24s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobra robota — złodzieju... Teraz, gdy zdobyłeś swoją nagrodę... czy zdołasz ujść z życiem?"
+    },
+    "EYE05": {
+      "filename": "EYE05.WAV",
+      "duration_s": 14.313,
+      "stt_en": "Leaving so soon? I think that would be too easy. These doors I sealed once again. You have to find another way.",
+      "stt_en_annotated": "Leaving so soon? [pause 1.30s] I think that would be too easy. [pause 0.98s] These doors I sealed once again. [pause 1.02s] You have to find another way.",
+      "loc_en": "Leaving so soon? I think that would be too easy. These doors I've sealed once again. You have to find another way.",
+      "loc_pl": "Już wychodzisz? Myślę, że to byłoby zbyt łatwe. Te drzwi znów zapieczętowałem. Musisz znaleźć inną drogę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "soon?",
+          "before_word": "I",
+          "start": 2.1,
+          "end": 3.4,
+          "duration_s": 1.3,
+          "severity": "long"
+        },
+        {
+          "after_word": "easy.",
+          "before_word": "These",
+          "start": 5.76,
+          "end": 6.74,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "again.",
+          "before_word": "You",
+          "start": 9.78,
+          "end": 10.8,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.30s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Już wychodzisz?... Myślę, że to byłoby zbyt łatwe... Te drzwi znów zapieczętowałem... Musisz znaleźć inną drogę."
+    },
+    "EYE06": {
+      "filename": "EYE06.WAV",
+      "duration_s": 10.23,
+      "stt_en": "Where are you going? Have you come all this way only to leave me as I fall within your grasp?",
+      "stt_en_annotated": "Where are you going? [pause 1.30s] Have you come all this way [pause 0.64s] only to leave me [pause 0.64s] as I fall within your grasp?",
+      "loc_en": "Where are you going? Have you come all this way only to leave me as I fall within your grasp?",
+      "loc_pl": "Dokąd idziesz? Czy przebyłeś całą tę drogę tylko po to, by mnie zostawić, gdy jestem już w twoim zasięgu?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "going?",
+          "before_word": "Have",
+          "start": 1.12,
+          "end": 2.42,
+          "duration_s": 1.3,
+          "severity": "long"
+        },
+        {
+          "after_word": "way",
+          "before_word": "only",
+          "start": 4.22,
+          "end": 4.86,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me",
+          "before_word": "as",
+          "start": 6.24,
+          "end": 6.88,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.30s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dokąd idziesz?... Czy przebyłeś całą tę drogę — tylko po to, by mnie zostawić — gdy jestem już w twoim zasięgu?"
+    },
+    "EYE07": {
+      "filename": "EYE07.WAV",
+      "duration_s": 12.038,
+      "stt_en": "Poor Murus, still struggling against me all these years. He's gone quite mad, I hear.",
+      "stt_en_annotated": "Poor Murus, [pause 1.08s] still struggling against me all these years. [pause 0.72s] He's gone [pause 0.48s] quite mad, I hear.",
+      "loc_en": "Poor Murus. Still struggling against me all these years. He's gone quite mad I fear.",
+      "loc_pl": "Biedny Murus. Wciąż walczy ze mną przez te wszystkie lata. Obawiam się, że zupełnie oszalał.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Murus,",
+          "before_word": "still",
+          "start": 1.68,
+          "end": 2.76,
+          "duration_s": 1.08,
+          "severity": "long"
+        },
+        {
+          "after_word": "years.",
+          "before_word": "He's",
+          "start": 6.78,
+          "end": 7.5,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "gone",
+          "before_word": "quite",
+          "start": 8.119,
+          "end": 8.6,
+          "duration_s": 0.481,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.08s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Biedny Murus... wciąż walczy ze mną przez te wszystkie lata... Zupełnie — oszalał, jak słyszę."
+    },
+    "EYE08": {
+      "filename": "EYE08.WAV",
+      "duration_s": 6.527,
+      "stt_en": "Now you have your precious eye. What do you hope to do with me?",
+      "stt_en_annotated": "Now you have your precious eye. [pause 0.66s] What do you hope to do with me?",
+      "loc_en": "Now you have your precious Eye. What do you hope to do with me?",
+      "loc_pl": "Teraz masz swoje cenne Oko. Co zamierzasz ze mną zrobić?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "eye.",
+          "before_word": "What",
+          "start": 2.16,
+          "end": 2.82,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz masz swoje cenne Oko... Co zamierzasz ze mną zrobić?"
+    },
+    "EYE09": {
+      "filename": "EYE09.WAV",
+      "duration_s": 8.864,
+      "stt_en": "Master, beware. Something is amiss. Master.",
+      "stt_en_annotated": "Master, [pause 1.14s] beware. [pause 0.84s] Something is amiss. [pause 0.74s] Master.",
+      "loc_en": "Master, beware! Something's amiss. Master!",
+      "loc_pl": "Panie, strzeż się! Coś jest nie tak. Panie!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Master,",
+          "before_word": "beware.",
+          "start": 0.9,
+          "end": 2.04,
+          "duration_s": 1.14,
+          "severity": "long"
+        },
+        {
+          "after_word": "beware.",
+          "before_word": "Something",
+          "start": 3.04,
+          "end": 3.88,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "amiss.",
+          "before_word": "Master.",
+          "start": 5.3,
+          "end": 6.04,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.14s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Panie... strzeż się... Coś jest nie tak... Panie."
+    }
+  }
+}

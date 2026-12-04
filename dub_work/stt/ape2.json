@@ -1,0 +1,7339 @@
+{
+  "voice": "ape2",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T16:43:00+00:00",
+  "items": {
+    "AB2A0CO1": {
+      "filename": "ab2a0co1.wav",
+      "source_audio": "ref/ape2/ab2a0co1.wav",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.04,
+          "end": 2.94
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 2.94
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:48+00:00"
+    },
+    "AB2A0CO2": {
+      "filename": "ab2a0co2.wav",
+      "source_audio": "ref/ape2/ab2a0co2.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.62,
+          "end": 0.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.62,
+          "end": 0.96
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:49+00:00"
+    },
+    "AB2A0CO3": {
+      "filename": "ab2a0co3.wav",
+      "source_audio": "ref/ape2/ab2a0co3.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.04,
+          "end": 1.26
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.26
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:49+00:00"
+    },
+    "AB2A0HU1": {
+      "filename": "ab2a0hu1.wav",
+      "source_audio": "ref/ape2/ab2a0hu1.wav",
+      "duration_s": 6.134,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 4.5
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 4.5
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:50+00:00"
+    },
+    "AB2A0HU2": {
+      "filename": "ab2a0hu2.wav",
+      "source_audio": "ref/ape2/ab2a0hu2.wav",
+      "duration_s": 7.933,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[snoring]",
+      "annotated_text": "[event: snoring]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[snoring]",
+          "v3_tag": "[event: snoring]",
+          "start": 3.72,
+          "end": 6.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: snoring]",
+          "raw": "[snoring]",
+          "type": "audio_event",
+          "start": 3.72,
+          "end": 6.96
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:51+00:00"
+    },
+    "AB2A0HU3": {
+      "filename": "ab2a0hu3.wav",
+      "source_audio": "ref/ape2/ab2a0hu3.wav",
+      "duration_s": 8.21,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[growling]",
+      "annotated_text": "[event: growling]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[growling]",
+          "v3_tag": "[event: growling]",
+          "start": 0.04,
+          "end": 7.68
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: growling]",
+          "raw": "[growling]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 7.68
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:52+00:00"
+    },
+    "AB2A0MU1": {
+      "filename": "ab2a0mu1.wav",
+      "source_audio": "ref/ape2/ab2a0mu1.wav",
+      "duration_s": 5.996,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[growling]",
+      "annotated_text": "[event: growling]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[growling]",
+          "v3_tag": "[event: growling]",
+          "start": 0.02,
+          "end": 5.92
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: growling]",
+          "raw": "[growling]",
+          "type": "audio_event",
+          "start": 0.02,
+          "end": 5.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:53+00:00"
+    },
+    "AB2A0MU2": {
+      "filename": "ab2a0mu2.wav",
+      "source_audio": "ref/ape2/ab2a0mu2.wav",
+      "duration_s": 6.042,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "And you will burn, you bat. And you will burn.",
+      "annotated_text": "And you will burn, you bat. [pause 0.64s] And you will burn.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "bat.",
+          "before_word": "And",
+          "start": 2.72,
+          "end": 3.36,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "And",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.3
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.46
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.72
+        },
+        {
+          "text": "burn,",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.34
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.74
+        },
+        {
+          "text": "bat.",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.72
+        },
+        {
+          "text": "And",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.68
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.8,
+          "end": 3.86
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 3.94,
+          "end": 4.16
+        },
+        {
+          "text": "burn.",
+          "type": "word",
+          "start": 4.24,
+          "end": 4.68
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:54+00:00"
+    },
+    "AB2A0MU3": {
+      "filename": "ab2a0mu3.wav",
+      "source_audio": "ref/ape2/ab2a0mu3.wav",
+      "duration_s": 5.996,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I want to go. No. Go away.",
+      "annotated_text": "I want to go. [pause 0.98s] No. [pause 0.64s] Go away.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "go.",
+          "before_word": "No.",
+          "start": 1.04,
+          "end": 2.02,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "No.",
+          "before_word": "Go",
+          "start": 2.32,
+          "end": 2.96,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.6
+        },
+        {
+          "text": "want",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.88
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.9,
+          "end": 0.98
+        },
+        {
+          "text": "go.",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.04
+        },
+        {
+          "text": "No.",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.32
+        },
+        {
+          "text": "Go",
+          "type": "word",
+          "start": 2.96,
+          "end": 3.08
+        },
+        {
+          "text": "away.",
+          "type": "word",
+          "start": 3.18,
+          "end": 5.08
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:55+00:00"
+    },
+    "AB2A1__1": {
+      "filename": "ab2a1__1.wav",
+      "source_audio": "ref/ape2/ab2a1__1.wav",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[gasps] What's that?",
+      "annotated_text": "[gasps] What's that?",
+      "word_count": 2,
+      "audio_events": [
+        {
+          "raw": "[gasps]",
+          "v3_tag": "[gasps]",
+          "start": 0.04,
+          "end": 0.92
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[gasps]",
+          "raw": "[gasps]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.92
+        },
+        {
+          "text": "What's",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.5
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 1.56,
+          "end": 2.16
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:55+00:00"
+    },
+    "AB2A1__2": {
+      "filename": "ab2a1__2.wav",
+      "source_audio": "ref/ape2/ab2a1__2.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sneezing]",
+      "annotated_text": "[event: sneezing]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sneezing]",
+          "v3_tag": "[event: sneezing]",
+          "start": 0.04,
+          "end": 1.36
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: sneezing]",
+          "raw": "[sneezing]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.36
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:56+00:00"
+    },
+    "AB2A1__3": {
+      "filename": "ab2a1__3.wav",
+      "source_audio": "ref/ape2/ab2a1__3.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's in there?",
+      "annotated_text": "Who's in there?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.62
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.0
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.84
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:56+00:00"
+    },
+    "AB2A1__4": {
+      "filename": "ab2a1__4.wav",
+      "source_audio": "ref/ape2/ab2a1__4.wav",
+      "duration_s": 1.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm?",
+      "annotated_text": "Hmm?",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hmm?",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:57+00:00"
+    },
+    "AB2A1__5": {
+      "filename": "ab2a1__5.wav",
+      "source_audio": "ref/ape2/ab2a1__5.wav",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sniffs]",
+      "annotated_text": "[event: sniffs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sniffs]",
+          "v3_tag": "[event: sniffs]",
+          "start": 0.06,
+          "end": 1.5
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: sniffs]",
+          "raw": "[sniffs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.5
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:57+00:00"
+    },
+    "AB2A1__6": {
+      "filename": "ab2a1__6.wav",
+      "source_audio": "ref/ape2/ab2a1__6.wav",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What's in there?",
+      "annotated_text": "What's in there?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What's",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.48
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.68
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.16
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:58+00:00"
+    },
+    "AB2A1_W1": {
+      "filename": "ab2a1_w1.wav",
+      "source_audio": "ref/ape2/ab2a1_w1.wav",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Something there, you think?",
+      "annotated_text": "Something there, you think?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Something",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.78
+        },
+        {
+          "text": "there,",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.44
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "text": "think?",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.34
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:59+00:00"
+    },
+    "AB2A1H_1": {
+      "filename": "ab2a1h_1.wav",
+      "source_audio": "ref/ape2/ab2a1h_1.wav",
+      "duration_s": 3.321,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's the noisy one?",
+      "annotated_text": "Who's the noisy one?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.84
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.06
+        },
+        {
+          "text": "noisy",
+          "type": "word",
+          "start": 1.34,
+          "end": 2.04
+        },
+        {
+          "text": "one?",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.72
+        }
+      ],
+      "updated_at": "2026-12-04T16:40:59+00:00"
+    },
+    "AB2A1H_2": {
+      "filename": "ab2a1h_2.wav",
+      "source_audio": "ref/ape2/ab2a1h_2.wav",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Drip, drop.",
+      "annotated_text": "Drip, [pause 0.48s] drop.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Drip,",
+          "before_word": "drop.",
+          "start": 0.62,
+          "end": 1.1,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Drip,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.62
+        },
+        {
+          "text": "drop.",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:00+00:00"
+    },
+    "AB2A1H_3": {
+      "filename": "ab2a1h_3.wav",
+      "source_audio": "ref/ape2/ab2a1h_3.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who said that?",
+      "annotated_text": "Who said that?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.56
+        },
+        {
+          "text": "said",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.98
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:01+00:00"
+    },
+    "AB2A1HW1": {
+      "filename": "ab2a1hw1.wav",
+      "source_audio": "ref/ape2/ab2a1hw1.wav",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Something noises about.",
+      "annotated_text": "Something noises about.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Something",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.64
+        },
+        {
+          "text": "noises",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.42
+        },
+        {
+          "text": "about.",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.96
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:01+00:00"
+    },
+    "AB2A1HW2": {
+      "filename": "ab2a1hw2.wav",
+      "source_audio": "ref/ape2/ab2a1hw2.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Listen, Brother Ken. Listen.",
+      "annotated_text": "Listen, Brother Ken. [pause 0.62s] Listen.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ken.",
+          "before_word": "Listen.",
+          "start": 1.36,
+          "end": 1.98,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Listen,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.52
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.88
+        },
+        {
+          "text": "Ken.",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.36
+        },
+        {
+          "text": "Listen.",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.72
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:02+00:00"
+    },
+    "AB2A1HW3": {
+      "filename": "ab2a1hw3.wav",
+      "source_audio": "ref/ape2/ab2a1hw3.wav",
+      "duration_s": 1.753,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who is that?",
+      "annotated_text": "Who is that?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.36
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.64
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.18
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:03+00:00"
+    },
+    "AB2A1HW4": {
+      "filename": "ab2a1hw4.wav",
+      "source_audio": "ref/ape2/ab2a1hw4.wav",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Is you a noise?",
+      "annotated_text": "Is you a noise?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Is",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.38
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.7
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.92,
+          "end": 0.98
+        },
+        {
+          "text": "noise?",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.7
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:03+00:00"
+    },
+    "AB2A1V_1": {
+      "filename": "ab2a1v_1.wav",
+      "source_audio": "ref/ape2/ab2a1v_1.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Seize that knee.",
+      "annotated_text": "Seize that knee.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Seize",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.56
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.6,
+          "end": 1.08
+        },
+        {
+          "text": "knee.",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:04+00:00"
+    },
+    "AB2A1VW1": {
+      "filename": "ab2a1vw1.wav",
+      "source_audio": "ref/ape2/ab2a1vw1.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "See that? You see it?",
+      "annotated_text": "See that? [pause 0.62s] You see it?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "that?",
+          "before_word": "You",
+          "start": 0.74,
+          "end": 1.36,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "See",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.36
+        },
+        {
+          "text": "that?",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "text": "You",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.82
+        },
+        {
+          "text": "it?",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.1
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:05+00:00"
+    },
+    "AB2A1VW2": {
+      "filename": "ab2a1vw2.wav",
+      "source_audio": "ref/ape2/ab2a1vw2.wav",
+      "duration_s": 1.983,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "She's you, Dad.",
+      "annotated_text": "She's you, Dad.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "She's",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.44
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.86
+        },
+        {
+          "text": "Dad.",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.48
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:05+00:00"
+    },
+    "AB2A1VW3": {
+      "filename": "ab2a1vw3.wav",
+      "source_audio": "ref/ape2/ab2a1vw3.wav",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, looky there. Something.",
+      "annotated_text": "Hey, looky there. [pause 0.46s] Something.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "there.",
+          "before_word": "Something.",
+          "start": 1.3,
+          "end": 1.76,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.34
+        },
+        {
+          "text": "looky",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.94
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.3
+        },
+        {
+          "text": "Something.",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:06+00:00"
+    },
+    "AB2A1VW4": {
+      "filename": "ab2a1vw4.wav",
+      "source_audio": "ref/ape2/ab2a1vw4.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Sees that, my brother kitten?",
+      "annotated_text": "Sees that, my brother kitten?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Sees",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.5
+        },
+        {
+          "text": "that,",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.86
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.22
+        },
+        {
+          "text": "brother",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "text": "kitten?",
+          "type": "word",
+          "start": 1.66,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:07+00:00"
+    },
+    "AB2A1VW5": {
+      "filename": "ab2a1vw5.wav",
+      "source_audio": "ref/ape2/ab2a1vw5.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Are you see something too?",
+      "annotated_text": "Are you see something too?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Are",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.26
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.56
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "text": "something",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.46
+        },
+        {
+          "text": "too?",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.9
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:07+00:00"
+    },
+    "AB2A2__1": {
+      "filename": "ab2a2__1.wav",
+      "source_audio": "ref/ape2/ab2a2__1.wav",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's there? Come thee out.",
+      "annotated_text": "Who's there? [pause 0.46s] Come thee out.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "Come",
+          "start": 0.9,
+          "end": 1.36,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.48
+        },
+        {
+          "text": "there?",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.9
+        },
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.72
+        },
+        {
+          "text": "thee",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.9
+        },
+        {
+          "text": "out.",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:08+00:00"
+    },
+    "AB2A2__2": {
+      "filename": "ab2a2__2.wav",
+      "source_audio": "ref/ape2/ab2a2__2.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Show yourself, Dava.",
+      "annotated_text": "Show yourself, Dava.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Show",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.46
+        },
+        {
+          "text": "yourself,",
+          "type": "word",
+          "start": 0.58,
+          "end": 1.28
+        },
+        {
+          "text": "Dava.",
+          "type": "word",
+          "start": 1.38,
+          "end": 2.02
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:09+00:00"
+    },
+    "AB2A2__3": {
+      "filename": "ab2a2__3.wav",
+      "source_audio": "ref/ape2/ab2a2__3.wav",
+      "duration_s": 3.92,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Come out, come out, thiefsy mouse.",
+      "annotated_text": "Come out, come out, thiefsy mouse.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.26
+        },
+        {
+          "text": "out,",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.9
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.26
+        },
+        {
+          "text": "out,",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.7
+        },
+        {
+          "text": "thiefsy",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.6
+        },
+        {
+          "text": "mouse.",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.38
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:10+00:00"
+    },
+    "AB2A2__4": {
+      "filename": "ab2a2__4.wav",
+      "source_audio": "ref/ape2/ab2a2__4.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "That's it. Come out now.",
+      "annotated_text": "That's it. Come out now.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "That's",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.32
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.64
+        },
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.08
+        },
+        {
+          "text": "out",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.54
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.68,
+          "end": 2.46
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:10+00:00"
+    },
+    "AB2A2__5": {
+      "filename": "ab2a2__5.wav",
+      "source_audio": "ref/ape2/ab2a2__5.wav",
+      "duration_s": 3.736,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I know you're there now.",
+      "annotated_text": "I know you're there now.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.24
+        },
+        {
+          "text": "know",
+          "type": "word",
+          "start": 0.36,
+          "end": 1.04
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 1.54,
+          "end": 2.02
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:11+00:00"
+    },
+    "AB2A2__6": {
+      "filename": "ab2a2__6.wav",
+      "source_audio": "ref/ape2/ab2a2__6.wav",
+      "duration_s": 4.474,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Finders keepers. Finding you next.",
+      "annotated_text": "Finders keepers. Finding you next.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Finders",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.72
+        },
+        {
+          "text": "keepers.",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.68
+        },
+        {
+          "text": "Finding",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.46
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.54,
+          "end": 2.88
+        },
+        {
+          "text": "next.",
+          "type": "word",
+          "start": 3.26,
+          "end": 3.76
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:12+00:00"
+    },
+    "AB2A2H_1": {
+      "filename": "ab2a2h_1.wav",
+      "source_audio": "ref/ape2/ab2a2h_1.wav",
+      "duration_s": 6.964,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Show yourself now, show your blood later. All the same to me.",
+      "annotated_text": "Show yourself now, show your blood later. [pause 0.46s] All the same to me.",
+      "word_count": 12,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "later.",
+          "before_word": "All",
+          "start": 4.36,
+          "end": 4.82,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Show",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.64
+        },
+        {
+          "text": "yourself",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.48
+        },
+        {
+          "text": "now,",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.0
+        },
+        {
+          "text": "show",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.56
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.98
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.46
+        },
+        {
+          "text": "later.",
+          "type": "word",
+          "start": 3.58,
+          "end": 4.36
+        },
+        {
+          "text": "All",
+          "type": "word",
+          "start": 4.82,
+          "end": 4.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 5.04,
+          "end": 5.16
+        },
+        {
+          "text": "same",
+          "type": "word",
+          "start": 5.24,
+          "end": 5.6
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.66,
+          "end": 5.84
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 5.92,
+          "end": 6.46
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:16+00:00"
+    },
+    "AB2A2H_2": {
+      "filename": "ab2a2h_2.wav",
+      "source_audio": "ref/ape2/ab2a2h_2.wav",
+      "duration_s": 3.182,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hurts you this time, I did.",
+      "annotated_text": "Hurts you this time, I did.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hurts",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.58
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.28
+        },
+        {
+          "text": "time,",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.74
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.0
+        },
+        {
+          "text": "did.",
+          "type": "word",
+          "start": 2.12,
+          "end": 2.66
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:17+00:00"
+    },
+    "AB2A2H_3": {
+      "filename": "ab2a2h_3.wav",
+      "source_audio": "ref/ape2/ab2a2h_3.wav",
+      "duration_s": 2.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Heard that. Heard you.",
+      "annotated_text": "Heard that. [pause 0.40s] Heard you.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "that.",
+          "before_word": "Heard",
+          "start": 0.88,
+          "end": 1.28,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Heard",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.46
+        },
+        {
+          "text": "that.",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.88
+        },
+        {
+          "text": "Heard",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.68
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:18+00:00"
+    },
+    "AB2A2V_1": {
+      "filename": "ab2a2v_1.wav",
+      "source_audio": "ref/ape2/ab2a2v_1.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I saw that.",
+      "annotated_text": "I saw that.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.22
+        },
+        {
+          "text": "saw",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.44
+        },
+        {
+          "text": "that.",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:18+00:00"
+    },
+    "AB2A3B_1": {
+      "filename": "ab2a3b_1.wav",
+      "source_audio": "ref/ape2/ab2a3b_1.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I sees what you done.",
+      "annotated_text": "I sees what you done.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.16
+        },
+        {
+          "text": "sees",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.84
+        },
+        {
+          "text": "what",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.26
+        },
+        {
+          "text": "done.",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.86
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:19+00:00"
+    },
+    "AB2A3NA1": {
+      "filename": "ab2a3na1.wav",
+      "source_audio": "ref/ape2/ab2a3na1.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "In turret of the years.",
+      "annotated_text": "In turret of the years.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "In",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.3
+        },
+        {
+          "text": "turret",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.76
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.9
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.18
+        },
+        {
+          "text": "years.",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.94
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:20+00:00"
+    },
+    "AB2A3NA2": {
+      "filename": "ab2a3na2.wav",
+      "source_audio": "ref/ape2/ab2a3na2.wav",
+      "duration_s": 1.983,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Not to move, you.",
+      "annotated_text": "Not to move, you.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Not",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.38
+        },
+        {
+          "text": "move,",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.36
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:20+00:00"
+    },
+    "AB2A3NA3": {
+      "filename": "ab2a3na3.wav",
+      "source_audio": "ref/ape2/ab2a3na3.wav",
+      "duration_s": 3.598,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah, got you.",
+      "annotated_text": "Ah, [pause 0.46s] got you.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "got",
+          "start": 0.86,
+          "end": 1.32,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.86
+        },
+        {
+          "text": "got",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.78
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:21+00:00"
+    },
+    "AB2A3NA4": {
+      "filename": "ab2a3na4.wav",
+      "source_audio": "ref/ape2/ab2a3na4.wav",
+      "duration_s": 2.306,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Catches you, ah.",
+      "annotated_text": "Catches you, ah.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Catches",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.72
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "text": "ah.",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.56
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:21+00:00"
+    },
+    "AB2A3NA5": {
+      "filename": "ab2a3na5.wav",
+      "source_audio": "ref/ape2/ab2a3na5.wav",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Time to heal now.",
+      "annotated_text": "Time to heal now.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Time",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.38
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.66
+        },
+        {
+          "text": "heal",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.16
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.94
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:22+00:00"
+    },
+    "AB2A3NA6": {
+      "filename": "ab2a3na6.wav",
+      "source_audio": "ref/ape2/ab2a3na6.wav",
+      "duration_s": 3.92,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, little mouse. Fear the cat.",
+      "annotated_text": "Hey, little mouse. [pause 0.40s] Fear the cat.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "mouse.",
+          "before_word": "Fear",
+          "start": 1.36,
+          "end": 1.76,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.44
+        },
+        {
+          "text": "little",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.82
+        },
+        {
+          "text": "mouse.",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.36
+        },
+        {
+          "text": "Fear",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.4
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.62
+        },
+        {
+          "text": "cat.",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.38
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:23+00:00"
+    },
+    "AB2A3NA7": {
+      "filename": "ab2a3na7.wav",
+      "source_audio": "ref/ape2/ab2a3na7.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Not so tricksy now.",
+      "annotated_text": "Not so tricksy now.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Not",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.34
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.5
+        },
+        {
+          "text": "tricksy",
+          "type": "word",
+          "start": 0.58,
+          "end": 1.12
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.24,
+          "end": 2.12
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:24+00:00"
+    },
+    "AB2A3S_1": {
+      "filename": "ab2a3s_1.wav",
+      "source_audio": "ref/ape2/ab2a3s_1.wav",
+      "duration_s": 1.799,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah, stop.",
+      "annotated_text": "Ah, [pause 0.52s] stop.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "stop.",
+          "start": 0.32,
+          "end": 0.84,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "text": "stop.",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.2
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:24+00:00"
+    },
+    "AB2A3S_2": {
+      "filename": "ab2a3s_2.wav",
+      "source_audio": "ref/ape2/ab2a3s_2.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 0.3
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:25+00:00"
+    },
+    "AB2A3S_3": {
+      "filename": "ab2a3s_3.wav",
+      "source_audio": "ref/ape2/ab2a3s_3.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stop. What's you here?",
+      "annotated_text": "Stop. [pause 0.60s] What's you here?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Stop.",
+          "before_word": "What's",
+          "start": 0.26,
+          "end": 0.86,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Stop.",
+          "type": "word",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "text": "What's",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.16
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.8
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.5
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:26+00:00"
+    },
+    "AB2A3S_4": {
+      "filename": "ab2a3s_4.wav",
+      "source_audio": "ref/ape2/ab2a3s_4.wav",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, Manfred's here.",
+      "annotated_text": "Hey, [pause 0.72s] Manfred's here.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "Manfred's",
+          "start": 0.48,
+          "end": 1.2,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.48
+        },
+        {
+          "text": "Manfred's",
+          "type": "word",
+          "start": 1.2,
+          "end": 2.12
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.18,
+          "end": 2.96
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:26+00:00"
+    },
+    "AB2ALMA1": {
+      "filename": "ab2alma1.wav",
+      "source_audio": "ref/ape2/ab2alma1.wav",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "To the alarm!",
+      "annotated_text": "To the alarm!",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "To",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.36
+        },
+        {
+          "text": "alarm!",
+          "type": "word",
+          "start": 0.44,
+          "end": 1.36
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:27+00:00"
+    },
+    "AB2ALMA2": {
+      "filename": "ab2alma2.wav",
+      "source_audio": "ref/ape2/ab2alma2.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Speedy, to the alarm.",
+      "annotated_text": "Speedy, to the alarm.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Speedy,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.52
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.06
+        },
+        {
+          "text": "alarm.",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.7
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:28+00:00"
+    },
+    "AB2ALMA3": {
+      "filename": "ab2alma3.wav",
+      "source_audio": "ref/ape2/ab2alma3.wav",
+      "duration_s": 2.352,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Cause the rest I will.",
+      "annotated_text": "Cause the rest I will.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Cause",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.52
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.68
+        },
+        {
+          "text": "rest",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.2
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.44
+        },
+        {
+          "text": "will.",
+          "type": "word",
+          "start": 1.52,
+          "end": 1.88
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:28+00:00"
+    },
+    "AB2ALMW1": {
+      "filename": "ab2almw1.wav",
+      "source_audio": "ref/ape2/ab2almw1.wav",
+      "duration_s": 2.26,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "How do you sound the alarm?",
+      "annotated_text": "How do you sound the alarm?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "How",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 0.24,
+          "end": 0.28
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.48
+        },
+        {
+          "text": "sound",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.02
+        },
+        {
+          "text": "alarm?",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.74
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:29+00:00"
+    },
+    "AB2ALMW2": {
+      "filename": "ab2almw2.wav",
+      "source_audio": "ref/ape2/ab2almw2.wav",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You the alarms, I the sneaksy one.",
+      "annotated_text": "You the alarms, [pause 0.40s] I the sneaksy one.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "alarms,",
+          "before_word": "I",
+          "start": 0.94,
+          "end": 1.34,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.18
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.34
+        },
+        {
+          "text": "alarms,",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.94
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.84
+        },
+        {
+          "text": "sneaksy",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.52
+        },
+        {
+          "text": "one.",
+          "type": "word",
+          "start": 2.62,
+          "end": 3.06
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:30+00:00"
+    },
+    "AB2AMB_1": {
+      "filename": "ab2amb_1.wav",
+      "source_audio": "ref/ape2/ab2amb_1.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Here, come on. Ventriloize that again.",
+      "annotated_text": "Here, come on. Ventriloize that again.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Here,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.6
+        },
+        {
+          "text": "on.",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.8
+        },
+        {
+          "text": "Ventriloize",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.42
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.66
+        },
+        {
+          "text": "again.",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.32
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:31+00:00"
+    },
+    "AB2AMB_2": {
+      "filename": "ab2amb_2.wav",
+      "source_audio": "ref/ape2/ab2amb_2.wav",
+      "duration_s": 4.889,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Here, where are you, Rexy Sniper?",
+      "annotated_text": "Here, [pause 0.84s] where are you, Rexy Sniper?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Here,",
+          "before_word": "where",
+          "start": 0.42,
+          "end": 1.26,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Here,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.42
+        },
+        {
+          "text": "where",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.74
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.02
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.4
+        },
+        {
+          "text": "Rexy",
+          "type": "word",
+          "start": 2.72,
+          "end": 3.4
+        },
+        {
+          "text": "Sniper?",
+          "type": "word",
+          "start": 3.48,
+          "end": 4.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:31+00:00"
+    },
+    "AB2AMB_3": {
+      "filename": "ab2amb_3.wav",
+      "source_audio": "ref/ape2/ab2amb_3.wav",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[growling] Come fight me, coward.",
+      "annotated_text": "[event: growling] Come fight me, coward.",
+      "word_count": 4,
+      "audio_events": [
+        {
+          "raw": "[growling]",
+          "v3_tag": "[event: growling]",
+          "start": 0.06,
+          "end": 0.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: growling]",
+          "raw": "[growling]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.96
+        },
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "text": "fight",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.8
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.04
+        },
+        {
+          "text": "coward.",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.86
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:32+00:00"
+    },
+    "AB2AMB_4": {
+      "filename": "ab2amb_4.wav",
+      "source_audio": "ref/ape2/ab2amb_4.wav",
+      "duration_s": 3.136,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "My blood calls you, traitor.",
+      "annotated_text": "My blood calls you, traitor.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "My",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.34
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.8
+        },
+        {
+          "text": "calls",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.24
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.6
+        },
+        {
+          "text": "traitor.",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.54
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:33+00:00"
+    },
+    "AB2AMBW1": {
+      "filename": "ab2ambw1.wav",
+      "source_audio": "ref/ape2/ab2ambw1.wav",
+      "duration_s": 2.352,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[growling] Animals.",
+      "annotated_text": "[event: growling] Animals.",
+      "word_count": 1,
+      "audio_events": [
+        {
+          "raw": "[growling]",
+          "v3_tag": "[event: growling]",
+          "start": 0.02,
+          "end": 0.66
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: growling]",
+          "raw": "[growling]",
+          "type": "audio_event",
+          "start": 0.02,
+          "end": 0.66
+        },
+        {
+          "text": "Animals.",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.66
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:34+00:00"
+    },
+    "AB2AMBW2": {
+      "filename": "ab2ambw2.wav",
+      "source_audio": "ref/ape2/ab2ambw2.wav",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[gasps] A sniper bludge me.",
+      "annotated_text": "[gasps] A sniper bludge me.",
+      "word_count": 4,
+      "audio_events": [
+        {
+          "raw": "[gasps]",
+          "v3_tag": "[gasps]",
+          "start": 0.04,
+          "end": 0.66
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[gasps]",
+          "raw": "[gasps]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.66
+        },
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.8
+        },
+        {
+          "text": "sniper",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.64
+        },
+        {
+          "text": "bludge",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.24
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:35+00:00"
+    },
+    "AB2AMBW3": {
+      "filename": "ab2ambw3.wav",
+      "source_audio": "ref/ape2/ab2ambw3.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah, I need brother Kim.",
+      "annotated_text": "Ah, I need brother Kim.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.72
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.08
+        },
+        {
+          "text": "need",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.56
+        },
+        {
+          "text": "brother",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.12
+        },
+        {
+          "text": "Kim.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.62
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:35+00:00"
+    },
+    "AB2ATN_1": {
+      "filename": "ab2atn_1.wav",
+      "source_audio": "ref/ape2/ab2atn_1.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sighs]",
+      "annotated_text": "[sighs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sighs]",
+          "v3_tag": "[sighs]",
+          "start": 0.06,
+          "end": 0.42
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[sighs]",
+          "raw": "[sighs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:36+00:00"
+    },
+    "AB2ATN_2": {
+      "filename": "ab2atn_2.wav",
+      "source_audio": "ref/ape2/ab2atn_2.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screeching]",
+      "annotated_text": "[event: screeching]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screeching]",
+          "v3_tag": "[event: screeching]",
+          "start": 0.06,
+          "end": 1.36
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screeching]",
+          "raw": "[screeching]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.36
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:36+00:00"
+    },
+    "AB2ATN_3": {
+      "filename": "ab2atn_3.wav",
+      "source_audio": "ref/ape2/ab2atn_3.wav",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sighs]",
+      "annotated_text": "[sighs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sighs]",
+          "v3_tag": "[sighs]",
+          "start": 0.06,
+          "end": 0.78
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[sighs]",
+          "raw": "[sighs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:37+00:00"
+    },
+    "AB2ATW_1": {
+      "filename": "ab2atw_1.wav",
+      "source_audio": "ref/ape2/ab2atw_1.wav",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Now you die.",
+      "annotated_text": "Now you die.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Now",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.76
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.06
+        },
+        {
+          "text": "die.",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:38+00:00"
+    },
+    "AB2ATW_2": {
+      "filename": "ab2atw_2.wav",
+      "source_audio": "ref/ape2/ab2atw_2.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 1.52
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:38+00:00"
+    },
+    "AB2ATWW1": {
+      "filename": "ab2atww1.wav",
+      "source_audio": "ref/ape2/ab2atww1.wav",
+      "duration_s": 3.782,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "We drink his blood, don't we?",
+      "annotated_text": "We drink his blood, don't we?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "We",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.46
+        },
+        {
+          "text": "drink",
+          "type": "word",
+          "start": 0.66,
+          "end": 1.02
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.28
+        },
+        {
+          "text": "blood,",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.9
+        },
+        {
+          "text": "don't",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.4
+        },
+        {
+          "text": "we?",
+          "type": "word",
+          "start": 2.56,
+          "end": 2.9
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:39+00:00"
+    },
+    "AB2ATWW2": {
+      "filename": "ab2atww2.wav",
+      "source_audio": "ref/ape2/ab2atww2.wav",
+      "duration_s": 3.828,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "We give his bones to the Lord.",
+      "annotated_text": "We give his bones to the Lord.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "We",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.24
+        },
+        {
+          "text": "give",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.86
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.24
+        },
+        {
+          "text": "bones",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.98
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.18
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.24,
+          "end": 2.34
+        },
+        {
+          "text": "Lord.",
+          "type": "word",
+          "start": 2.56,
+          "end": 3.18
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:40+00:00"
+    },
+    "AB2BAK_1": {
+      "filename": "ab2bak_1.wav",
+      "source_audio": "ref/ape2/ab2bak_1.wav",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Shit, these shadows all empty.",
+      "annotated_text": "Shit, these shadows all empty.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Shit,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.34
+        },
+        {
+          "text": "these",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.58
+        },
+        {
+          "text": "shadows",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.28
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 1.32,
+          "end": 1.6
+        },
+        {
+          "text": "empty.",
+          "type": "word",
+          "start": 1.64,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:41+00:00"
+    },
+    "AB2BAK_2": {
+      "filename": "ab2bak_2.wav",
+      "source_audio": "ref/ape2/ab2bak_2.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Guess you are nothing.",
+      "annotated_text": "Guess you are [pause 0.46s] nothing.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "are",
+          "before_word": "nothing.",
+          "start": 0.68,
+          "end": 1.14,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Guess",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.26
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.44
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.68
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.64
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:41+00:00"
+    },
+    "AB2BAK_3": {
+      "filename": "ab2bak_3.wav",
+      "source_audio": "ref/ape2/ab2bak_3.wav",
+      "duration_s": 3.09,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stop jumping. Nothing there.",
+      "annotated_text": "Stop jumping. Nothing there.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Stop",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.58
+        },
+        {
+          "text": "jumping.",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.24
+        },
+        {
+          "text": "Nothing",
+          "type": "word",
+          "start": 1.62,
+          "end": 2.02
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:42+00:00"
+    },
+    "AB2BAK_4": {
+      "filename": "ab2bak_4.wav",
+      "source_audio": "ref/ape2/ab2bak_4.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Nobody, nothing.",
+      "annotated_text": "Nobody, nothing.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Nobody,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.8
+        },
+        {
+          "text": "nothing.",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.66
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:43+00:00"
+    },
+    "AB2BAK_5": {
+      "filename": "ab2bak_5.wav",
+      "source_audio": "ref/ape2/ab2bak_5.wav",
+      "duration_s": 4.059,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Not this time. Sneaky next time.",
+      "annotated_text": "Not this time. [pause 0.56s] Sneaky next time.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "time.",
+          "before_word": "Sneaky",
+          "start": 1.42,
+          "end": 1.98,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Not",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.54
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.84
+        },
+        {
+          "text": "time.",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.42
+        },
+        {
+          "text": "Sneaky",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.62
+        },
+        {
+          "text": "next",
+          "type": "word",
+          "start": 2.74,
+          "end": 3.04
+        },
+        {
+          "text": "time.",
+          "type": "word",
+          "start": 3.1,
+          "end": 3.64
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:44+00:00"
+    },
+    "AB2BAK_6": {
+      "filename": "ab2bak_6.wav",
+      "source_audio": "ref/ape2/ab2bak_6.wav",
+      "duration_s": 2.076,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, quiet.",
+      "annotated_text": "Oh, quiet.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.4
+        },
+        {
+          "text": "quiet.",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:44+00:00"
+    },
+    "AB2BAK_7": {
+      "filename": "ab2bak_7.wav",
+      "source_audio": "ref/ape2/ab2bak_7.wav",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, I have nobody homes.",
+      "annotated_text": "Oh, I have nobody homes.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.7
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.88,
+          "end": 0.9
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.24
+        },
+        {
+          "text": "nobody",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.84
+        },
+        {
+          "text": "homes.",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.94
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:45+00:00"
+    },
+    "AB2BKD_1": {
+      "filename": "ab2bkd_1.wav",
+      "source_audio": "ref/ape2/ab2bkd_1.wav",
+      "duration_s": 1.845,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "But Daddy, man flesh.",
+      "annotated_text": "But Daddy, man flesh.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "But",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "Daddy,",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.74
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.92,
+          "end": 1.12
+        },
+        {
+          "text": "flesh.",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:46+00:00"
+    },
+    "AB2BKD_2": {
+      "filename": "ab2bkd_2.wav",
+      "source_audio": "ref/ape2/ab2bkd_2.wav",
+      "duration_s": 1.245,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[clears throat]",
+      "annotated_text": "[clears throat]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[clears throat]",
+          "v3_tag": "[clears throat]",
+          "start": 0.04,
+          "end": 1.18
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[clears throat]",
+          "raw": "[clears throat]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.18
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:46+00:00"
+    },
+    "AB2BKD_3": {
+      "filename": "ab2bkd_3.wav",
+      "source_audio": "ref/ape2/ab2bkd_3.wav",
+      "duration_s": 3.828,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, dodged again, Snixie.",
+      "annotated_text": "Hey, [pause 0.74s] dodged again, Snixie.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "dodged",
+          "start": 0.7,
+          "end": 1.44,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.7
+        },
+        {
+          "text": "dodged",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.9
+        },
+        {
+          "text": "again,",
+          "type": "word",
+          "start": 1.96,
+          "end": 2.44
+        },
+        {
+          "text": "Snixie.",
+          "type": "word",
+          "start": 2.6,
+          "end": 3.32
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:47+00:00"
+    },
+    "AB2BKD_4": {
+      "filename": "ab2bkd_4.wav",
+      "source_audio": "ref/ape2/ab2bkd_4.wav",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 0.34
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.34
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:48+00:00"
+    },
+    "AB2BKDW1": {
+      "filename": "ab2bkdw1.wav",
+      "source_audio": "ref/ape2/ab2bkdw1.wav",
+      "duration_s": 3.92,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The man-creature thinks he can block forever.",
+      "annotated_text": "The man-creature thinks he can block forever.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.18
+        },
+        {
+          "text": "man-creature",
+          "type": "word",
+          "start": 0.4,
+          "end": 1.2
+        },
+        {
+          "text": "thinks",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "text": "he",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.74
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.0
+        },
+        {
+          "text": "block",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.5
+        },
+        {
+          "text": "forever.",
+          "type": "word",
+          "start": 2.58,
+          "end": 3.34
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:48+00:00"
+    },
+    "AB2BLK_1": {
+      "filename": "ab2blk_1.wav",
+      "source_audio": "ref/ape2/ab2blk_1.wav",
+      "duration_s": 3.182,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Try again, Manfred.",
+      "annotated_text": "Try [pause 0.66s] again, Manfred.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Try",
+          "before_word": "again,",
+          "start": 0.3,
+          "end": 0.96,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Try",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "text": "again,",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.48
+        },
+        {
+          "text": "Manfred.",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.4
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:49+00:00"
+    },
+    "AB2BLK_2": {
+      "filename": "ab2blk_2.wav",
+      "source_audio": "ref/ape2/ab2blk_2.wav",
+      "duration_s": 1.153,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Missed.",
+      "annotated_text": "Missed.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Missed.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.6
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:50+00:00"
+    },
+    "AB2BLK_3": {
+      "filename": "ab2blk_3.wav",
+      "source_audio": "ref/ape2/ab2blk_3.wav",
+      "duration_s": 1.476,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You weak.",
+      "annotated_text": "You weak.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.38
+        },
+        {
+          "text": "weak.",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.84
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:50+00:00"
+    },
+    "AB2BLK_4": {
+      "filename": "ab2blk_4.wav",
+      "source_audio": "ref/ape2/ab2blk_4.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.06,
+          "end": 1.6
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.6
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:51+00:00"
+    },
+    "AB2BLKW1": {
+      "filename": "ab2blkw1.wav",
+      "source_audio": "ref/ape2/ab2blkw1.wav",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The sneakiest flow.",
+      "annotated_text": "The sneakiest flow.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.16
+        },
+        {
+          "text": "sneakiest",
+          "type": "word",
+          "start": 0.3,
+          "end": 1.28
+        },
+        {
+          "text": "flow.",
+          "type": "word",
+          "start": 1.38,
+          "end": 2.12
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:52+00:00"
+    },
+    "AB2BOD_1": {
+      "filename": "ab2bod_1.wav",
+      "source_audio": "ref/ape2/ab2bod_1.wav",
+      "duration_s": 4.105,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Returns to the earth, you do.",
+      "annotated_text": "Returns to the earth, you do.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Returns",
+          "type": "word",
+          "start": 0.12,
+          "end": 1.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.38
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.62
+        },
+        {
+          "text": "earth,",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.32
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.5,
+          "end": 2.78
+        },
+        {
+          "text": "do.",
+          "type": "word",
+          "start": 2.88,
+          "end": 3.44
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:53+00:00"
+    },
+    "AB2BOD_2": {
+      "filename": "ab2bod_2.wav",
+      "source_audio": "ref/ape2/ab2bod_2.wav",
+      "duration_s": 3.09,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You die too, man flesh.",
+      "annotated_text": "You die too, man flesh.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.44
+        },
+        {
+          "text": "die",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.98
+        },
+        {
+          "text": "too,",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.32
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.84
+        },
+        {
+          "text": "flesh.",
+          "type": "word",
+          "start": 1.94,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:53+00:00"
+    },
+    "AB2BOD_3": {
+      "filename": "ab2bod_3.wav",
+      "source_audio": "ref/ape2/ab2bod_3.wav",
+      "duration_s": 1.799,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.06,
+          "end": 1.08
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.08
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:54+00:00"
+    },
+    "AB2CHGA1": {
+      "filename": "ab2chga1.wav",
+      "source_audio": "ref/ape2/ab2chga1.wav",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.04,
+          "end": 2.42
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 2.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:55+00:00"
+    },
+    "AB2CHGA2": {
+      "filename": "ab2chga2.wav",
+      "source_audio": "ref/ape2/ab2chga2.wav",
+      "duration_s": 2.537,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.04,
+          "end": 1.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.96
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:55+00:00"
+    },
+    "AB2CHGA3": {
+      "filename": "ab2chga3.wav",
+      "source_audio": "ref/ape2/ab2chga3.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You die now.",
+      "annotated_text": "You die now.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.6
+        },
+        {
+          "text": "die",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.26
+        },
+        {
+          "text": "now.",
+          "type": "word",
+          "start": 1.36,
+          "end": 2.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:56+00:00"
+    },
+    "AB2CHGW1": {
+      "filename": "ab2chgw1.wav",
+      "source_audio": "ref/ape2/ab2chgw1.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Helps me get him.",
+      "annotated_text": "Helps me get him.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Helps",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.5
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.86
+        },
+        {
+          "text": "get",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.32
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.38,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:57+00:00"
+    },
+    "AB2CHGW2": {
+      "filename": "ab2chgw2.wav",
+      "source_audio": "ref/ape2/ab2chgw2.wav",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "After him.",
+      "annotated_text": "After him.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "After",
+          "type": "word",
+          "start": 0.1,
+          "end": 1.12
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.88
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:58+00:00"
+    },
+    "AB2CHGW3": {
+      "filename": "ab2chgw3.wav",
+      "source_audio": "ref/ape2/ab2chgw3.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "God is the human.",
+      "annotated_text": "God is the human.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "God",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.66
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.9
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "text": "human.",
+          "type": "word",
+          "start": 1.22,
+          "end": 2.04
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:58+00:00"
+    },
+    "AB2CHGW4": {
+      "filename": "ab2chgw4.wav",
+      "source_audio": "ref/ape2/ab2chgw4.wav",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Get him!",
+      "annotated_text": "Get him!",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Get",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.44
+        },
+        {
+          "text": "him!",
+          "type": "word",
+          "start": 0.48,
+          "end": 1.4
+        }
+      ],
+      "updated_at": "2026-12-04T16:41:59+00:00"
+    },
+    "AB2DET_1": {
+      "filename": "ab2det_1.wav",
+      "source_audio": "ref/ape2/ab2det_1.wav",
+      "duration_s": 1.799,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Are there ones to hide?",
+      "annotated_text": "Are there ones to hide?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Are",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.1
+        },
+        {
+          "text": "there",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.26
+        },
+        {
+          "text": "ones",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.58
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.76
+        },
+        {
+          "text": "hide?",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.5
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:00+00:00"
+    },
+    "AB2DET_2": {
+      "filename": "ab2det_2.wav",
+      "source_audio": "ref/ape2/ab2det_2.wav",
+      "duration_s": 1.983,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Howie Mandelish.",
+      "annotated_text": "Howie Mandelish.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Howie",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.6
+        },
+        {
+          "text": "Mandelish.",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.62
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:01+00:00"
+    },
+    "AB2DET_3": {
+      "filename": "AB2DET_3.WAV",
+      "source_audio": "ref/ape2/AB2DET_3.WAV",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Duck, little soft belly.",
+      "annotated_text": "Duck, little soft belly.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Duck,",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.42
+        },
+        {
+          "text": "little",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.04
+        },
+        {
+          "text": "soft",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.56
+        },
+        {
+          "text": "belly.",
+          "type": "word",
+          "start": 1.64,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:01+00:00"
+    },
+    "AB2DET_4": {
+      "filename": "ab2det_4.wav",
+      "source_audio": "ref/ape2/ab2det_4.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I scares you, does I?",
+      "annotated_text": "I scares you, does I?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.44
+        },
+        {
+          "text": "scares",
+          "type": "word",
+          "start": 0.6,
+          "end": 1.24
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "text": "does",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.06
+        },
+        {
+          "text": "I?",
+          "type": "word",
+          "start": 2.2,
+          "end": 2.54
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:02+00:00"
+    },
+    "AB2DETW1": {
+      "filename": "ab2detw1.wav",
+      "source_audio": "ref/ape2/ab2detw1.wav",
+      "duration_s": 2.352,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He's scared, dearie.",
+      "annotated_text": "He's scared, dearie.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.4
+        },
+        {
+          "text": "scared,",
+          "type": "word",
+          "start": 0.48,
+          "end": 0.94
+        },
+        {
+          "text": "dearie.",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.9
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:03+00:00"
+    },
+    "AB2DETW2": {
+      "filename": "ab2detw2.wav",
+      "source_audio": "ref/ape2/ab2detw2.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The man plus cowards.",
+      "annotated_text": "The man plus cowards.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.7
+        },
+        {
+          "text": "plus",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.16
+        },
+        {
+          "text": "cowards.",
+          "type": "word",
+          "start": 1.28,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:03+00:00"
+    },
+    "AB2DIEA1": {
+      "filename": "ab2diea1.wav",
+      "source_audio": "ref/ape2/ab2diea1.wav",
+      "duration_s": 0.876,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ouch.",
+      "annotated_text": "Ouch.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ouch.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:04+00:00"
+    },
+    "AB2DIEA2": {
+      "filename": "ab2diea2.wav",
+      "source_audio": "ref/ape2/ab2diea2.wav",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ooh.",
+      "annotated_text": "Ooh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ooh.",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.48
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:05+00:00"
+    },
+    "AB2DIEA3": {
+      "filename": "ab2diea3.wav",
+      "source_audio": "ref/ape2/ab2diea3.wav",
+      "duration_s": 1.199,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[grunts]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[grunts]",
+          "v3_tag": "[groans]",
+          "start": 0.04,
+          "end": 0.54
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[grunts]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.54
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:06+00:00"
+    },
+    "AB2DIEC1": {
+      "filename": "ab2diec1.wav",
+      "source_audio": "ref/ape2/ab2diec1.wav",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah.",
+      "annotated_text": "Ah.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ah.",
+          "type": "word",
+          "start": 2.76,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:06+00:00"
+    },
+    "AB2DIEC2": {
+      "filename": "ab2diec2.wav",
+      "source_audio": "ref/ape2/ab2diec2.wav",
+      "duration_s": 2.767,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.02,
+          "end": 2.68
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.02,
+          "end": 2.68
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:07+00:00"
+    },
+    "AB2DIEC3": {
+      "filename": "ab2diec3.wav",
+      "source_audio": "ref/ape2/ab2diec3.wav",
+      "duration_s": 3.459,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah, yeah.",
+      "annotated_text": "Ah, [pause 1.46s] yeah.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "yeah.",
+          "start": 0.34,
+          "end": 1.8,
+          "duration_s": 1.46,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Ah,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.34
+        },
+        {
+          "text": "yeah.",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.48
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:09+00:00"
+    },
+    "AB2GRUN1": {
+      "filename": "ab2grun1.wav",
+      "source_audio": "ref/ape2/ab2grun1.wav",
+      "duration_s": 1.43,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:10+00:00"
+    },
+    "AB2HHI_1": {
+      "filename": "ab2hhi_1.wav",
+      "source_audio": "ref/ape2/ab2hhi_1.wav",
+      "duration_s": 1.199,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[choking]",
+      "annotated_text": "[event: choking]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[choking]",
+          "v3_tag": "[event: choking]",
+          "start": 0.04,
+          "end": 0.24
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: choking]",
+          "raw": "[choking]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.24
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:10+00:00"
+    },
+    "AB2HHI_2": {
+      "filename": "ab2hhi_2.wav",
+      "source_audio": "ref/ape2/ab2hhi_2.wav",
+      "duration_s": 1.107,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[growls]",
+      "annotated_text": "[event: growls]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[growls]",
+          "v3_tag": "[event: growls]",
+          "start": 0.0,
+          "end": 0.52
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: growls]",
+          "raw": "[growls]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:11+00:00"
+    },
+    "AB2HHI_3": {
+      "filename": "ab2hhi_3.wav",
+      "source_audio": "ref/ape2/ab2hhi_3.wav",
+      "duration_s": 3.09,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing] Damn your eye.",
+      "annotated_text": "[cough] Damn your eye.",
+      "word_count": 3,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.02,
+          "end": 0.78
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.02,
+          "end": 0.78
+        },
+        {
+          "text": "Damn",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.36
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "eye.",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:11+00:00"
+    },
+    "AB2HIT_1": {
+      "filename": "ab2hit_1.wav",
+      "source_audio": "ref/ape2/ab2hit_1.wav",
+      "duration_s": 3.736,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I smell your blood flesh.",
+      "annotated_text": "I smell your blood flesh.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.54
+        },
+        {
+          "text": "smell",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.44
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 1.58,
+          "end": 1.72
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.38
+        },
+        {
+          "text": "flesh.",
+          "type": "word",
+          "start": 2.52,
+          "end": 3.04
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:12+00:00"
+    },
+    "AB2HIT_2": {
+      "filename": "ab2hit_2.wav",
+      "source_audio": "ref/ape2/ab2hit_2.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Man flesh blood is sweet.",
+      "annotated_text": "Man flesh blood is sweet.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Man",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.52
+        },
+        {
+          "text": "flesh",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.88
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.24
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "text": "sweet.",
+          "type": "word",
+          "start": 1.6,
+          "end": 2.18
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:13+00:00"
+    },
+    "AB2HIT_3": {
+      "filename": "ab2hit_3.wav",
+      "source_audio": "ref/ape2/ab2hit_3.wav",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The green with cheese for your life.",
+      "annotated_text": "The green with cheese for your life.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.16
+        },
+        {
+          "text": "green",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.72
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.14
+        },
+        {
+          "text": "cheese",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.72
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.92
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 2.16,
+          "end": 2.48
+        },
+        {
+          "text": "life.",
+          "type": "word",
+          "start": 2.62,
+          "end": 3.14
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:14+00:00"
+    },
+    "AB2HIT_4": {
+      "filename": "ab2hit_4.wav",
+      "source_audio": "ref/ape2/ab2hit_4.wav",
+      "duration_s": 3.598,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "You feed the Leafies.",
+      "annotated_text": "You feed the Leafies.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "You",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.62
+        },
+        {
+          "text": "feed",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.46
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.54,
+          "end": 1.68
+        },
+        {
+          "text": "Leafies.",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.9
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:14+00:00"
+    },
+    "AB2HIT_5": {
+      "filename": "ab2hit_5.wav",
+      "source_audio": "ref/ape2/ab2hit_5.wav",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Your hot blood drains for us.",
+      "annotated_text": "Your hot blood drains for us.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.62
+        },
+        {
+          "text": "hot",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.1
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.5
+        },
+        {
+          "text": "drains",
+          "type": "word",
+          "start": 1.58,
+          "end": 2.38
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.66
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.14
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:15+00:00"
+    },
+    "AB2HIT_6": {
+      "filename": "ab2hit_6.wav",
+      "source_audio": "ref/ape2/ab2hit_6.wav",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Diamond plush.",
+      "annotated_text": "Diamond plush.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Diamond",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.88
+        },
+        {
+          "text": "plush.",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:16+00:00"
+    },
+    "AB2HITW1": {
+      "filename": "ab2hitw1.wav",
+      "source_audio": "ref/ape2/ab2hitw1.wav",
+      "duration_s": 3.598,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "He falls. He falls.",
+      "annotated_text": "He falls. He falls.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "He",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.2
+        },
+        {
+          "text": "falls.",
+          "type": "word",
+          "start": 0.28,
+          "end": 0.92
+        },
+        {
+          "text": "He",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.66
+        },
+        {
+          "text": "falls.",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.88
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:17+00:00"
+    },
+    "AB2HITW2": {
+      "filename": "ab2hitw2.wav",
+      "source_audio": "ref/ape2/ab2hitw2.wav",
+      "duration_s": 2.998,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Catch him. Catch him, Brother King.",
+      "annotated_text": "Catch him. [pause 0.42s] Catch him, Brother King.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "him.",
+          "before_word": "Catch",
+          "start": 0.58,
+          "end": 1.0,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Catch",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.32
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.58
+        },
+        {
+          "text": "Catch",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.36
+        },
+        {
+          "text": "him,",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.62
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.04
+        },
+        {
+          "text": "King.",
+          "type": "word",
+          "start": 2.14,
+          "end": 2.52
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:17+00:00"
+    },
+    "AB2HITW3": {
+      "filename": "ab2hitw3.wav",
+      "source_audio": "ref/ape2/ab2hitw3.wav",
+      "duration_s": 1.66,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Watch him, boss.",
+      "annotated_text": "Watch him, boss.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Watch",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.42
+        },
+        {
+          "text": "him,",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.66
+        },
+        {
+          "text": "boss.",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.46
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:18+00:00"
+    },
+    "AB2HLO_1": {
+      "filename": "ab2hlo_1.wav",
+      "source_audio": "ref/ape2/ab2hlo_1.wav",
+      "duration_s": 1.338,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.04,
+          "end": 0.62
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.62
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:19+00:00"
+    },
+    "AB2HLO_2": {
+      "filename": "ab2hlo_2.wav",
+      "source_audio": "ref/ape2/ab2hlo_2.wav",
+      "duration_s": 1.753,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.04,
+          "end": 1.18
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 1.18
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:19+00:00"
+    },
+    "AB2HLO_3": {
+      "filename": "ab2hlo_3.wav",
+      "source_audio": "ref/ape2/ab2hlo_3.wav",
+      "duration_s": 1.753,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ah!",
+      "annotated_text": "Ah!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ah!",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.22
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:20+00:00"
+    },
+    "AB2HLOW1": {
+      "filename": "ab2hlow1.wav",
+      "source_audio": "ref/ape2/ab2hlow1.wav",
+      "duration_s": 2.26,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The man flesh slays me.",
+      "annotated_text": "The man flesh slays me.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.22,
+          "end": 0.5
+        },
+        {
+          "text": "flesh",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.86
+        },
+        {
+          "text": "slays",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.38
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.7
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:21+00:00"
+    },
+    "AB2HLOW2": {
+      "filename": "ab2hlow2.wav",
+      "source_audio": "ref/ape2/ab2hlow2.wav",
+      "duration_s": 2.26,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "No, not slimy.",
+      "annotated_text": "No, [pause 0.60s] not slimy.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "No,",
+          "before_word": "not",
+          "start": 0.18,
+          "end": 0.78,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "No,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.78,
+          "end": 0.92
+        },
+        {
+          "text": "slimy.",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.7
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:21+00:00"
+    },
+    "AB2HND_1": {
+      "filename": "ab2hnd_1.wav",
+      "source_audio": "ref/ape2/ab2hnd_1.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Try again, we see ball.",
+      "annotated_text": "Try again, we see ball.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Try",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.22
+        },
+        {
+          "text": "again,",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.62
+        },
+        {
+          "text": "we",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.8
+        },
+        {
+          "text": "see",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.18
+        },
+        {
+          "text": "ball.",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.76
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:22+00:00"
+    },
+    "AB2HND_2": {
+      "filename": "ab2hnd_2.wav",
+      "source_audio": "ref/ape2/ab2hnd_2.wav",
+      "duration_s": 3.874,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs] My blood is for the Lord, not you.",
+      "annotated_text": "[laughs] My blood is for the Lord, not you.",
+      "word_count": 8,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.06,
+          "end": 1.18
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 1.18
+        },
+        {
+          "text": "My",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.38
+        },
+        {
+          "text": "blood",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.62
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 1.66,
+          "end": 1.78
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.82,
+          "end": 1.92
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.04
+        },
+        {
+          "text": "Lord,",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.5
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 2.58,
+          "end": 2.74
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 3.08,
+          "end": 3.4
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:23+00:00"
+    },
+    "AB2HND_3": {
+      "filename": "ab2hnd_3.wav",
+      "source_audio": "ref/ape2/ab2hnd_3.wav",
+      "duration_s": 1.983,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hurt me not.",
+      "annotated_text": "Hurt me not.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hurt",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.44
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.96
+        },
+        {
+          "text": "not.",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.64
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:23+00:00"
+    },
+    "AB2LAR_1": {
+      "filename": "ab2lar_1.wav",
+      "source_audio": "ref/ape2/ab2lar_1.wav",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Yeah, fix who does this.",
+      "annotated_text": "Yeah, fix who does this.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Yeah,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.42
+        },
+        {
+          "text": "fix",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.86
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.04
+        },
+        {
+          "text": "does",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.34
+        },
+        {
+          "text": "this.",
+          "type": "word",
+          "start": 1.4,
+          "end": 1.84
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:24+00:00"
+    },
+    "AB2LAR_2": {
+      "filename": "ab2lar_2.wav",
+      "source_audio": "ref/ape2/ab2lar_2.wav",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who then does this over here?",
+      "annotated_text": "Who then does this over here?",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.34
+        },
+        {
+          "text": "then",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.7
+        },
+        {
+          "text": "does",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.06
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.46
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.82,
+          "end": 2.16
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:25+00:00"
+    },
+    "AB2LOS_1": {
+      "filename": "ab2los_1.wav",
+      "source_audio": "ref/ape2/ab2los_1.wav",
+      "duration_s": 5.212,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Shadow Sneaker on your trail.",
+      "annotated_text": "Shadow Sneaker [pause 0.60s] on your trail.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Sneaker",
+          "before_word": "on",
+          "start": 1.86,
+          "end": 2.46,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Shadow",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.82
+        },
+        {
+          "text": "Sneaker",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.86
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.92
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 3.0,
+          "end": 3.48
+        },
+        {
+          "text": "trail.",
+          "type": "word",
+          "start": 3.62,
+          "end": 4.54
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:26+00:00"
+    },
+    "AB2LOS_2": {
+      "filename": "ab2los_2.wav",
+      "source_audio": "ref/ape2/ab2los_2.wav",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, come back.",
+      "annotated_text": "Hey, [pause 0.42s] come back.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "come",
+          "start": 0.48,
+          "end": 0.9,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.48
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "text": "back.",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.94
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:26+00:00"
+    },
+    "AB2LOS_3": {
+      "filename": "ab2los_3.wav",
+      "source_audio": "ref/ape2/ab2los_3.wav",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Connect you.",
+      "annotated_text": "Connect you.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Connect",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.52
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:27+00:00"
+    },
+    "AB2LOS_4": {
+      "filename": "ab2los_4.wav",
+      "source_audio": "ref/ape2/ab2los_4.wav",
+      "duration_s": 2.214,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Not lost me yet.",
+      "annotated_text": "Not lost me yet.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Not",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.28
+        },
+        {
+          "text": "lost",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.78
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.02
+        },
+        {
+          "text": "yet.",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.54
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:27+00:00"
+    },
+    "AB2LOS_5": {
+      "filename": "ab2los_5.wav",
+      "source_audio": "ref/ape2/ab2los_5.wav",
+      "duration_s": 3.136,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Run, mousey. I still catches you.",
+      "annotated_text": "Run, mousey. I still catches you.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Run,",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.36
+        },
+        {
+          "text": "mousey.",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.92
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.38
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "text": "catches",
+          "type": "word",
+          "start": 1.76,
+          "end": 2.12
+        },
+        {
+          "text": "you.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.54
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:28+00:00"
+    },
+    "AB2MIS_1": {
+      "filename": "ab2mis_1.wav",
+      "source_audio": "ref/ape2/ab2mis_1.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[growling]",
+      "annotated_text": "[event: growling]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[growling]",
+          "v3_tag": "[event: growling]",
+          "start": 1.1,
+          "end": 1.78
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: growling]",
+          "raw": "[growling]",
+          "type": "audio_event",
+          "start": 1.1,
+          "end": 1.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:29+00:00"
+    },
+    "AB2MIS_2": {
+      "filename": "ab2mis_2.wav",
+      "source_audio": "ref/ape2/ab2mis_2.wav",
+      "duration_s": 3.644,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Where's that bee? Thief! Thief!",
+      "annotated_text": "Where's that bee? Thief! [pause 0.44s] Thief!",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Thief!",
+          "before_word": "Thief!",
+          "start": 2.06,
+          "end": 2.5,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Where's",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.66
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "text": "bee?",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.42
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 1.7,
+          "end": 2.06
+        },
+        {
+          "text": "Thief!",
+          "type": "word",
+          "start": 2.5,
+          "end": 3.0
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:30+00:00"
+    },
+    "AB2MIS_3": {
+      "filename": "ab2mis_3.wav",
+      "source_audio": "ref/ape2/ab2mis_3.wav",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hmm, should be here.",
+      "annotated_text": "Hmm, [pause 1.02s] should be here.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hmm,",
+          "before_word": "should",
+          "start": 0.46,
+          "end": 1.48,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hmm,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.46
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 1.48,
+          "end": 1.9
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 2.02,
+          "end": 2.3
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.42,
+          "end": 2.72
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:30+00:00"
+    },
+    "AB2RBOD1": {
+      "filename": "ab2rbod1.wav",
+      "source_audio": "ref/ape2/ab2rbod1.wav",
+      "duration_s": 3.09,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Watches for marauding manfleshers.",
+      "annotated_text": "Watches for marauding manfleshers.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Watches",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.56
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.64,
+          "end": 0.78
+        },
+        {
+          "text": "marauding",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.46
+        },
+        {
+          "text": "manfleshers.",
+          "type": "word",
+          "start": 1.54,
+          "end": 2.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:31+00:00"
+    },
+    "AB2RBOD2": {
+      "filename": "ab2rbod2.wav",
+      "source_audio": "ref/ape2/ab2rbod2.wav",
+      "duration_s": 3.136,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "A slayer walks with us.",
+      "annotated_text": "A slayer walks with us.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.22
+        },
+        {
+          "text": "slayer",
+          "type": "word",
+          "start": 0.46,
+          "end": 1.16
+        },
+        {
+          "text": "walks",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.7
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 1.78,
+          "end": 1.98
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.48
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:32+00:00"
+    },
+    "AB2RBOD3": {
+      "filename": "ab2rbod3.wav",
+      "source_audio": "ref/ape2/ab2rbod3.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The human takes our lives.",
+      "annotated_text": "The human takes our lives.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.18
+        },
+        {
+          "text": "human",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "text": "takes",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.08
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.42
+        },
+        {
+          "text": "lives.",
+          "type": "word",
+          "start": 1.48,
+          "end": 2.32
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:33+00:00"
+    },
+    "AB2RINT1": {
+      "filename": "ab2rint1.wav",
+      "source_audio": "ref/ape2/ab2rint1.wav",
+      "duration_s": 3.136,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Watch if those humans sneaky around here.",
+      "annotated_text": "Watch if those humans sneaky around here.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Watch",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.26
+        },
+        {
+          "text": "if",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.42
+        },
+        {
+          "text": "those",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.76
+        },
+        {
+          "text": "humans",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.18
+        },
+        {
+          "text": "sneaky",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.7
+        },
+        {
+          "text": "around",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.18
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 2.26,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:33+00:00"
+    },
+    "AB2RINT2": {
+      "filename": "ab2rint2.wav",
+      "source_audio": "ref/ape2/ab2rint2.wav",
+      "duration_s": 3.551,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Seize me, a man flesh. What you do?",
+      "annotated_text": "Seize me, a man flesh. What you do?",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Seize",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.54
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 0.62,
+          "end": 0.74
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.86
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.2
+        },
+        {
+          "text": "flesh.",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.62
+        },
+        {
+          "text": "What",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.1
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.42
+        },
+        {
+          "text": "do?",
+          "type": "word",
+          "start": 2.48,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:34+00:00"
+    },
+    "AB2RINT3": {
+      "filename": "ab2rint3.wav",
+      "source_audio": "ref/ape2/ab2rint3.wav",
+      "duration_s": 4.243,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Keeps you awake for the kin, and man flesh creeps by.",
+      "annotated_text": "Keeps you awake for the kin, and man flesh creeps by.",
+      "word_count": 11,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Keeps",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.3
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.44
+        },
+        {
+          "text": "awake",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.78
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.82,
+          "end": 0.94
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.06
+        },
+        {
+          "text": "kin,",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.38
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.26
+        },
+        {
+          "text": "flesh",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.64
+        },
+        {
+          "text": "creeps",
+          "type": "word",
+          "start": 2.72,
+          "end": 3.08
+        },
+        {
+          "text": "by.",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.68
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:35+00:00"
+    },
+    "AB2RMIS1": {
+      "filename": "ab2rmis1.wav",
+      "source_audio": "ref/ape2/ab2rmis1.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Finds a robber at us.",
+      "annotated_text": "Finds a robber at us.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Finds",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.68
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.86
+        },
+        {
+          "text": "robber",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.54
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:35+00:00"
+    },
+    "AB2RMIS2": {
+      "filename": "ab2rmis2.wav",
+      "source_audio": "ref/ape2/ab2rmis2.wav",
+      "duration_s": 3.874,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Watch it for those who carries our treasures.",
+      "annotated_text": "Watch it for those who carries our treasures.",
+      "word_count": 8,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Watch",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.42
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.56
+        },
+        {
+          "text": "those",
+          "type": "word",
+          "start": 0.62,
+          "end": 1.18
+        },
+        {
+          "text": "who",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "text": "carries",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.94
+        },
+        {
+          "text": "our",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.36
+        },
+        {
+          "text": "treasures.",
+          "type": "word",
+          "start": 2.44,
+          "end": 3.28
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:36+00:00"
+    },
+    "AB2RMIS3": {
+      "filename": "ab2rmis3.wav",
+      "source_audio": "ref/ape2/ab2rmis3.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Tell the brotherkin watch for a thief.",
+      "annotated_text": "Tell the brotherkin watch for a thief.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Tell",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.54
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.72
+        },
+        {
+          "text": "brotherkin",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.38
+        },
+        {
+          "text": "watch",
+          "type": "word",
+          "start": 1.46,
+          "end": 1.76
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.84,
+          "end": 2.04
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 2.1,
+          "end": 2.2
+        },
+        {
+          "text": "thief.",
+          "type": "word",
+          "start": 2.28,
+          "end": 2.76
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:37+00:00"
+    },
+    "AB2ROTH1": {
+      "filename": "ab2roth1.wav",
+      "source_audio": "ref/ape2/ab2roth1.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stays you awake. Something be up.",
+      "annotated_text": "Stays you awake. Something be up.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Stays",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.48
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "text": "awake.",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "text": "Something",
+          "type": "word",
+          "start": 1.5,
+          "end": 1.94
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 2.0,
+          "end": 2.12
+        },
+        {
+          "text": "up.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:38+00:00"
+    },
+    "AB2ROTH2": {
+      "filename": "ab2roth2.wav",
+      "source_audio": "ref/ape2/ab2roth2.wav",
+      "duration_s": 3.69,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Watches you how the man flesh intrudes.",
+      "annotated_text": "Watches you how the man flesh intrudes.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Watches",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.54
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.7
+        },
+        {
+          "text": "how",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.04
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.24
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.7
+        },
+        {
+          "text": "flesh",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.14
+        },
+        {
+          "text": "intrudes.",
+          "type": "word",
+          "start": 2.26,
+          "end": 3.16
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:39+00:00"
+    },
+    "AB2ROTH3": {
+      "filename": "ab2roth3.wav",
+      "source_audio": "ref/ape2/ab2roth3.wav",
+      "duration_s": 2.675,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Watches for strangenesses.",
+      "annotated_text": "Watches for strangenesses.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Watches",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.54
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.74
+        },
+        {
+          "text": "strangenesses.",
+          "type": "word",
+          "start": 0.84,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:40+00:00"
+    },
+    "AB2ROTH4": {
+      "filename": "ab2roth4.wav",
+      "source_audio": "ref/ape2/ab2roth4.wav",
+      "duration_s": 3.136,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Something's go on. Intruders sneak about.",
+      "annotated_text": "Something's go on. Intruders sneak about.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Something's",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.54
+        },
+        {
+          "text": "go",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.72
+        },
+        {
+          "text": "on.",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.02
+        },
+        {
+          "text": "Intruders",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.86
+        },
+        {
+          "text": "sneak",
+          "type": "word",
+          "start": 1.9,
+          "end": 2.14
+        },
+        {
+          "text": "about.",
+          "type": "word",
+          "start": 2.22,
+          "end": 2.68
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:41+00:00"
+    },
+    "AB2RUNA1": {
+      "filename": "ab2runa1.wav",
+      "source_audio": "ref/ape2/ab2runa1.wav",
+      "duration_s": 2.952,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Come here and help me.",
+      "annotated_text": "Come here and help me.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.36
+        },
+        {
+          "text": "here",
+          "type": "word",
+          "start": 0.48,
+          "end": 1.1
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.16
+        },
+        {
+          "text": "help",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.56
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 1.8,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:42+00:00"
+    },
+    "AB2RUNA2": {
+      "filename": "ab2runa2.wav",
+      "source_audio": "ref/ape2/ab2runa2.wav",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Man blows dragons.",
+      "annotated_text": "Man blows dragons.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Man",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.42
+        },
+        {
+          "text": "blows",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.88
+        },
+        {
+          "text": "dragons.",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:42+00:00"
+    },
+    "AB2RUNA3": {
+      "filename": "ab2runa3.wav",
+      "source_audio": "ref/ape2/ab2runa3.wav",
+      "duration_s": 2.444,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Here, Brother King. Here.",
+      "annotated_text": "Here, Brother King. [pause 0.40s] Here.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "King.",
+          "before_word": "Here.",
+          "start": 0.96,
+          "end": 1.36,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Here,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.34
+        },
+        {
+          "text": "Brother",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.66
+        },
+        {
+          "text": "King.",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "text": "Here.",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.88
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:44+00:00"
+    },
+    "AB2RUNA4": {
+      "filename": "ab2runa4.wav",
+      "source_audio": "ref/ape2/ab2runa4.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "How stay here?",
+      "annotated_text": "How stay here?",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "How",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.26
+        },
+        {
+          "text": "stay",
+          "type": "word",
+          "start": 0.38,
+          "end": 0.86
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.66
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:44+00:00"
+    },
+    "AB2SEC_1": {
+      "filename": "ab2sec_1.wav",
+      "source_audio": "ref/ape2/ab2sec_1.wav",
+      "duration_s": 2.352,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Stranger in with us.",
+      "annotated_text": "Stranger in with us.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Stranger",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.76
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 0.84,
+          "end": 1.02
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "text": "us.",
+          "type": "word",
+          "start": 1.34,
+          "end": 1.7
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:45+00:00"
+    },
+    "AB2SEC_2": {
+      "filename": "ab2sec_2.wav",
+      "source_audio": "ref/ape2/ab2sec_2.wav",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Trixie, sneak us over here.",
+      "annotated_text": "Trixie, sneak us over here.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Trixie,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.56
+        },
+        {
+          "text": "sneak",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.08
+        },
+        {
+          "text": "us",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.34
+        },
+        {
+          "text": "over",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.56
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.58,
+          "end": 2.2
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:45+00:00"
+    },
+    "AB2SEC_3": {
+      "filename": "ab2sec_3.wav",
+      "source_audio": "ref/ape2/ab2sec_3.wav",
+      "duration_s": 3.367,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, watch C for creepers.",
+      "annotated_text": "Hey, [pause 0.62s] watch C for creepers.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "watch",
+          "start": 0.36,
+          "end": 0.98,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "text": "watch",
+          "type": "word",
+          "start": 0.98,
+          "end": 1.28
+        },
+        {
+          "text": "C",
+          "type": "word",
+          "start": 1.38,
+          "end": 1.68
+        },
+        {
+          "text": "for",
+          "type": "word",
+          "start": 1.76,
+          "end": 1.94
+        },
+        {
+          "text": "creepers.",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.78
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:46+00:00"
+    },
+    "AB2SEC_4": {
+      "filename": "ab2sec_4.wav",
+      "source_audio": "ref/ape2/ab2sec_4.wav",
+      "duration_s": 2.26,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Alan Warnerbitch.",
+      "annotated_text": "Alan Warnerbitch.",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Alan",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.64
+        },
+        {
+          "text": "Warnerbitch.",
+          "type": "word",
+          "start": 0.74,
+          "end": 1.74
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:47+00:00"
+    },
+    "AB2SEC_5": {
+      "filename": "ab2sec_5.wav",
+      "source_audio": "ref/ape2/ab2sec_5.wav",
+      "duration_s": 3.136,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Got any weed, did you?",
+      "annotated_text": "Got any weed, did you?",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Got",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.5
+        },
+        {
+          "text": "any",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.96
+        },
+        {
+          "text": "weed,",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.58
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.92
+        },
+        {
+          "text": "you?",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.58
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:48+00:00"
+    },
+    "AB2SMA_1": {
+      "filename": "ab2sma_1.wav",
+      "source_audio": "ref/ape2/ab2sma_1.wav",
+      "duration_s": 2.398,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Who's going on here?",
+      "annotated_text": "Who's going on here?",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Who's",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.4
+        },
+        {
+          "text": "going",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.8
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 0.84,
+          "end": 0.96
+        },
+        {
+          "text": "here?",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.8
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:48+00:00"
+    },
+    "AB2SMA_2": {
+      "filename": "ab2sma_2.wav",
+      "source_audio": "ref/ape2/ab2sma_2.wav",
+      "duration_s": 2.352,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "This not right.",
+      "annotated_text": "This not right.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "This",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.42
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 0.64,
+          "end": 1.08
+        },
+        {
+          "text": "right.",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:49+00:00"
+    },
+    "AB2SMA_3": {
+      "filename": "ab2sma_3.wav",
+      "source_audio": "ref/ape2/ab2sma_3.wav",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Wormed his into places not should be.",
+      "annotated_text": "Wormed his into places not should be.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Wormed",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.48
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.7
+        },
+        {
+          "text": "into",
+          "type": "word",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "text": "places",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.7
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 1.78,
+          "end": 2.0
+        },
+        {
+          "text": "should",
+          "type": "word",
+          "start": 2.08,
+          "end": 2.34
+        },
+        {
+          "text": "be.",
+          "type": "word",
+          "start": 2.42,
+          "end": 2.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:50+00:00"
+    },
+    "AB2SNIF1": {
+      "filename": "ab2snif1.wav",
+      "source_audio": "ref/ape2/ab2snif1.wav",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[sniffing]",
+      "annotated_text": "[event: sniffing]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[sniffing]",
+          "v3_tag": "[event: sniffing]",
+          "start": 0.48,
+          "end": 3.16
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: sniffing]",
+          "raw": "[sniffing]",
+          "type": "audio_event",
+          "start": 0.48,
+          "end": 3.16
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:51+00:00"
+    },
+    "AB2SNRT1": {
+      "filename": "ab2snrt1.wav",
+      "source_audio": "ref/ape2/ab2snrt1.wav",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[snorts]",
+      "annotated_text": "[scoffs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[snorts]",
+          "v3_tag": "[scoffs]",
+          "start": 0.06,
+          "end": 0.42
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[scoffs]",
+          "raw": "[snorts]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.42
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:52+00:00"
+    },
+    "AB2SNRT2": {
+      "filename": "ab2snrt2.wav",
+      "source_audio": "ref/ape2/ab2snrt2.wav",
+      "duration_s": 1.522,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[snorts]",
+      "annotated_text": "[scoffs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[snorts]",
+          "v3_tag": "[scoffs]",
+          "start": 0.06,
+          "end": 0.7
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[scoffs]",
+          "raw": "[snorts]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.7
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:52+00:00"
+    },
+    "AB2SNRT3": {
+      "filename": "ab2snrt3.wav",
+      "source_audio": "ref/ape2/ab2snrt3.wav",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[snorts]",
+      "annotated_text": "[scoffs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[snorts]",
+          "v3_tag": "[scoffs]",
+          "start": 1.14,
+          "end": 1.82
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[scoffs]",
+          "raw": "[snorts]",
+          "type": "audio_event",
+          "start": 1.14,
+          "end": 1.82
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:53+00:00"
+    },
+    "AB2TELC1": {
+      "filename": "ab2telc1.wav",
+      "source_audio": "ref/ape2/ab2telc1.wav",
+      "duration_s": 2.444,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "There's Liam. There.",
+      "annotated_text": "There's Liam. There.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.46
+        },
+        {
+          "text": "Liam.",
+          "type": "word",
+          "start": 0.58,
+          "end": 1.08
+        },
+        {
+          "text": "There.",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.88
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:53+00:00"
+    },
+    "AB2TELC2": {
+      "filename": "ab2telc2.wav",
+      "source_audio": "ref/ape2/ab2telc2.wav",
+      "duration_s": 3.09,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Got the man flesh right here.",
+      "annotated_text": "Got the man flesh right here.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Got",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.28
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "text": "flesh",
+          "type": "word",
+          "start": 1.2,
+          "end": 1.54
+        },
+        {
+          "text": "right",
+          "type": "word",
+          "start": 1.64,
+          "end": 1.94
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.64
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:54+00:00"
+    },
+    "AB2TELC3": {
+      "filename": "ab2telc3.wav",
+      "source_audio": "ref/ape2/ab2telc3.wav",
+      "duration_s": 2.122,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Baldi.",
+      "annotated_text": "Baldi.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Baldi.",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.76
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:55+00:00"
+    },
+    "AB2TELC4": {
+      "filename": "ab2telc4.wav",
+      "source_audio": "ref/ape2/ab2telc4.wav",
+      "duration_s": 2.86,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "This way. Spot's a human.",
+      "annotated_text": "This way. [pause 0.46s] Spot's a human.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "way.",
+          "before_word": "Spot's",
+          "start": 0.68,
+          "end": 1.14,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "This",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "way.",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.68
+        },
+        {
+          "text": "Spot's",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.56
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "text": "human.",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.26
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:56+00:00"
+    },
+    "AB2TELC5": {
+      "filename": "ab2telc5.wav",
+      "source_audio": "ref/ape2/ab2telc5.wav",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "There's the inn. Get him.",
+      "annotated_text": "There's the inn. [pause 0.40s] Get him.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "inn.",
+          "before_word": "Get",
+          "start": 0.96,
+          "end": 1.36,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "There's",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.42
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.46,
+          "end": 0.58
+        },
+        {
+          "text": "inn.",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.96
+        },
+        {
+          "text": "Get",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.54
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.66,
+          "end": 2.06
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:56+00:00"
+    },
+    "AB2TELC6": {
+      "filename": "ab2telc6.wav",
+      "source_audio": "ref/ape2/ab2telc6.wav",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Seeing the human again.",
+      "annotated_text": "Seeing the human again.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Seeing",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.86
+        },
+        {
+          "text": "human",
+          "type": "word",
+          "start": 0.9,
+          "end": 1.38
+        },
+        {
+          "text": "again.",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.92
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:57+00:00"
+    },
+    "AB2TELR1": {
+      "filename": "ab2telr1.wav",
+      "source_audio": "ref/ape2/ab2telr1.wav",
+      "duration_s": 2.491,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Hey, Snoofy man here.",
+      "annotated_text": "Hey, Snoofy man here.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Hey,",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.44
+        },
+        {
+          "text": "Snoofy",
+          "type": "word",
+          "start": 0.56,
+          "end": 1.04
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 1.12,
+          "end": 1.38
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 1.42,
+          "end": 2.0
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:58+00:00"
+    },
+    "AB2TELR2": {
+      "filename": "ab2telr2.wav",
+      "source_audio": "ref/ape2/ab2telr2.wav",
+      "duration_s": 2.583,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Mind us the creeper there.",
+      "annotated_text": "Mind us the creeper there.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Mind",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.38
+        },
+        {
+          "text": "us",
+          "type": "word",
+          "start": 0.44,
+          "end": 0.54
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 0.58,
+          "end": 0.68
+        },
+        {
+          "text": "creeper",
+          "type": "word",
+          "start": 0.76,
+          "end": 1.38
+        },
+        {
+          "text": "there.",
+          "type": "word",
+          "start": 1.46,
+          "end": 2.04
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:59+00:00"
+    },
+    "AB2TELR3": {
+      "filename": "ab2telr3.wav",
+      "source_audio": "ref/ape2/ab2telr3.wav",
+      "duration_s": 2.906,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "A man chastises me by the linkages.",
+      "annotated_text": "A man chastises me by the linkages.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "A",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.2,
+          "end": 0.42
+        },
+        {
+          "text": "chastises",
+          "type": "word",
+          "start": 0.54,
+          "end": 1.18
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 1.24,
+          "end": 1.36
+        },
+        {
+          "text": "by",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.56
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "text": "linkages.",
+          "type": "word",
+          "start": 1.72,
+          "end": 2.32
+        }
+      ],
+      "updated_at": "2026-12-04T16:42:59+00:00"
+    },
+    "AB2TELR4": {
+      "filename": "ab2telr4.wav",
+      "source_audio": "ref/ape2/ab2telr4.wav",
+      "duration_s": 1.937,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Got an intruder.",
+      "annotated_text": "Got an intruder.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Got",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.28
+        },
+        {
+          "text": "an",
+          "type": "word",
+          "start": 0.32,
+          "end": 0.44
+        },
+        {
+          "text": "intruder.",
+          "type": "word",
+          "start": 0.52,
+          "end": 1.38
+        }
+      ],
+      "updated_at": "2026-12-04T16:43:00+00:00"
+    }
+  }
+}

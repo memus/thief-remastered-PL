@@ -1,0 +1,2067 @@
+{
+  "voice": "mage1",
+  "generated_at": "2026-12-04T18:59:46+00:00",
+  "stt_cache": "stt/mage1.json",
+  "summary": {
+    "total_files": 117,
+    "with_audio_events": 20,
+    "with_pauses": 29,
+    "with_discrepancies": 46
+  },
+  "items": {
+    "MG110400": {
+      "filename": "mg110400.wav",
+      "duration_s": 6.549,
+      "stt_en": "It's true he has returned. We must be ready. Rough waters lie ahead.",
+      "stt_en_annotated": "It's true he has returned. [pause 0.52s] We must be ready. [pause 0.50s] Rough waters lie ahead.",
+      "loc_en": "It's true he has returned. We must be ready. Rough waters lie ahead.",
+      "loc_pl": "To prawda, że powrócił. Musimy być gotowi. Niespokojne wody przed nami.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "returned.",
+          "before_word": "We",
+          "start": 2.4,
+          "end": 2.92,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "ready.",
+          "before_word": "Rough",
+          "start": 3.86,
+          "end": 4.36,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To prawda, że powrócił. Musimy być gotowi. Niespokojne wody przed nami."
+    },
+    "MG110402": {
+      "filename": "mg110402.wav",
+      "duration_s": 10.239,
+      "stt_en": "Try as we might to retrieve the talismans, the prophecy is an ocean returning to shore. Little we can do to prevent it, only prepare for its arrival.",
+      "stt_en_annotated": "Try as we might to retrieve the talismans, the prophecy is an ocean returning to shore. [pause 0.72s] Little we can do to prevent it, [pause 0.70s] only prepare for its arrival.",
+      "loc_en": "Try as we might to retrieve the Talismans, the Prophecy is an ocean returning to shore. Little we can do to prevent it... only prepare for its arrival.",
+      "loc_pl": "Choćbyśmy nie wiem jak starali się odzyskać Talizmany, Przepowiednia jest niczym ocean powracający na brzeg. Niewiele możemy uczynić, by jej zapobiec... możemy jedynie przygotować się na jej nadejście.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "shore.",
+          "before_word": "Little",
+          "start": 5.36,
+          "end": 6.08,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "it,",
+          "before_word": "only",
+          "start": 7.64,
+          "end": 8.34,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Choćbyśmy nie wiem jak starali się odzyskać Talizmany, Przepowiednia jest niczym ocean powracający na brzeg. Niewiele możemy uczynić, by jej zapobiec... możemy jedynie przygotować się na jej nadejście."
+    },
+    "MG110404": {
+      "filename": "mg110404.wav",
+      "duration_s": 7.057,
+      "stt_en": "It's the way of things. Civilizations will burn into the earth so that it may give life to the next.",
+      "stt_en_annotated": "It's the way of things. [pause 0.76s] Civilizations will burn into the earth so that it may give life to the next.",
+      "loc_en": "It's the way of things; civilizations will burn into the earth, so that it may give life to the next.",
+      "loc_pl": "Taka jest kolej rzeczy; cywilizacje obrócą się w popiół i użyźnią ziemię, by dać życie kolejnym.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "things.",
+          "before_word": "Civilizations",
+          "start": 1.6,
+          "end": 2.36,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Taka jest kolej rzeczy; cywilizacje obrócą się w popiół i użyźnią ziemię, by dać życie kolejnym."
+    },
+    "MG110406": {
+      "filename": "mg110406.wav",
+      "duration_s": 4.428,
+      "stt_en": "Soon, young apprentice, you shall grasp the truth of it.",
+      "stt_en_annotated": "Soon, young apprentice, [pause 0.54s] you shall grasp the truth of it.",
+      "loc_en": "Soon, young apprentice, you shall grasp the truth of it.",
+      "loc_pl": "Wkrótce, młody uczniu, pojmiesz tego prawdę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "apprentice,",
+          "before_word": "you",
+          "start": 1.74,
+          "end": 2.28,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wkrótce, młody uczniu, pojmiesz tego prawdę."
+    },
+    "MG110600": {
+      "filename": "mg110600.wav",
+      "duration_s": 5.581,
+      "stt_en": "Librarian, hold. I'm glad our paths have crossed this day.",
+      "stt_en_annotated": "Librarian, hold. [pause 0.76s] I'm glad our paths have crossed this day.",
+      "loc_en": "Librarian, hold! I'm glad our paths have crossed this day.",
+      "loc_pl": "Bibliotekarzu, stój! Rad jestem, że nasze ścieżki dziś się skrzyżowały.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "hold.",
+          "before_word": "I'm",
+          "start": 1.96,
+          "end": 2.72,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Bibliotekarzu, stój! Rad jestem, że nasze ścieżki dziś się skrzyżowały."
+    },
+    "MG110602": {
+      "filename": "mg110602.wav",
+      "duration_s": 6.688,
+      "stt_en": "Those of the Inner Circle have charged me with a minor mission, to find out your progress in the library.",
+      "stt_en_annotated": "Those of the Inner Circle have charged me with a minor mission, [pause 0.54s] to find out your progress in the library.",
+      "loc_en": "Those of the Inner Circle have charged me with a minor mission: find out your progress in the library.",
+      "loc_pl": "Ci z Wewnętrznego Kręgu powierzyli mi drobną misję: dowiedzieć się o twoich postępach w bibliotece.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "mission,",
+          "before_word": "to",
+          "start": 3.4,
+          "end": 3.94,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ci z Wewnętrznego Kręgu powierzyli mi drobną misję: dowiedzieć się o twoich postępach w bibliotece."
+    },
+    "MG110604": {
+      "filename": "mg110604.wav",
+      "duration_s": 8.118,
+      "stt_en": "Breath enough for a score of mages, as you surely know, but they are consumed of late with other matters.",
+      "stt_en_annotated": "Breath enough for a score of mages, as you surely know, [pause 0.42s] but they are consumed of late with other matters.",
+      "loc_en": "Breath enough for a score of mages, as you surely know, but they are consumed of late with other matters.",
+      "loc_pl": "Tchu mają dość dla dwudziestu magów, jak z pewnością wiesz, lecz ostatnio pochłaniają ich inne sprawy.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "know,",
+          "before_word": "but",
+          "start": 3.94,
+          "end": 4.36,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tchu mają dość dla dwudziestu magów, jak z pewnością wiesz, lecz ostatnio pochłaniają ich inne sprawy."
+    },
+    "MG110606": {
+      "filename": "mg110606.wav",
+      "duration_s": 3.92,
+      "stt_en": "I am impressed. You have done all this today?",
+      "stt_en_annotated": "I am impressed. [pause 0.44s] You have done all this today?",
+      "loc_en": "I am impressed! You have done all this today?",
+      "loc_pl": "Jestem pod wrażeniem! Dokonałeś tego wszystkiego dzisiaj?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "impressed.",
+          "before_word": "You",
+          "start": 1.54,
+          "end": 1.98,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jestem pod wrażeniem! Dokonałeś tego wszystkiego dzisiaj?"
+    },
+    "MG1A0CH1": {
+      "filename": "mg1a0ch1.wav",
+      "duration_s": 5.581,
+      "stt_en": "Wind blows, fire burns, water flows, earth shakes.",
+      "stt_en_annotated": "Wind blows, fire burns, water flows, [pause 0.58s] earth shakes.",
+      "loc_en": "Wind blows, fire burns, water flows, earth shakes.",
+      "loc_pl": "Wiatr wieje, ogień płonie, woda płynie, ziemia drży.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "flows,",
+          "before_word": "earth",
+          "start": 3.7,
+          "end": 4.28,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wiatr wieje, ogień płonie, woda płynie, ziemia drży."
+    },
+    "MG1A0CH2": {
+      "filename": "MG1A0CH2.WAV",
+      "duration_s": 5.027,
+      "stt_en": "I shall walk the path till my return to the eternal fire.",
+      "stt_en_annotated": "I shall walk the path till my return to the eternal fire.",
+      "loc_en": "I shall walk the path 'til my return to the Eternal Fire.",
+      "loc_pl": "Będę kroczył ścieżką aż do mego powrotu do Wiecznego Ognia.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Będę kroczył ścieżką aż do mego powrotu do Wiecznego Ognia."
+    },
+    "MG1A0CH3": {
+      "filename": "MG1A0CH3.WAV",
+      "duration_s": 8.625,
+      "stt_en": "I shall build shelters from the winds, feel the countless waters, see the vast earth, and burn in eternal fires.",
+      "stt_en_annotated": "I shall build shelters from the winds, feel the countless waters, [pause 0.64s] see the vast earth, and burn in eternal fires.",
+      "loc_en": "I shall build shelters from the Winds, feel the countless Waters, see the vast Earth, and burn in Eternal Fires.",
+      "loc_pl": "Zbuduję schronienia przed Wiatrami, poczuję niezliczone Wody, ujrzę bezkresną Ziemię i zapłonę w Wiecznych Ogniach.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "waters,",
+          "before_word": "see",
+          "start": 4.4,
+          "end": 5.04,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zbuduję schronienia przed Wiatrami, poczuję niezliczone Wody, ujrzę bezkresną Ziemię i zapłonę w Wiecznych Ogniach."
+    },
+    "MG1A0CO1": {
+      "filename": "mg1a0co1.wav",
+      "duration_s": 1.937,
+      "stt_en": "[kissing]",
+      "stt_en_annotated": "[event: kissing]",
+      "loc_en": "Tch... hmm...",
+      "loc_pl": "Tch... hmm...",
+      "detected_audio_events": [
+        "[event: kissing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Tch... hmm..."
+    },
+    "MG1A0CO2": {
+      "filename": "MG1A0CO2.WAV",
+      "duration_s": 1.522,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([clears throat])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "MG1A0CO3": {
+      "filename": "MG1A0CO3.WAV",
+      "duration_s": 1.107,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Clearing throat)",
+      "loc_pl": "(Odchrząkuje)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "MG1A0CO4": {
+      "filename": "mg1a0co4.wav",
+      "duration_s": 1.199,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Hmm...",
+      "loc_pl": "Hmm...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Hmm..."
+    },
+    "MG1A0HU1": {
+      "filename": "mg1a0hu1.wav",
+      "duration_s": 6.826,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "MG1A0HU2": {
+      "filename": "mg1a0hu2.wav",
+      "duration_s": 4.658,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "MG1A0HU3": {
+      "filename": "mg1a0hu3.wav",
+      "duration_s": 4.612,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "MG1A0HU4": {
+      "filename": "mg1a0hu4.wav",
+      "duration_s": 4.059,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Humming)",
+      "loc_pl": "(Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "MG1A1__1": {
+      "filename": "mg1a1__1.wav",
+      "duration_s": 2.583,
+      "stt_en": "All is not still.",
+      "stt_en_annotated": "All is not still.",
+      "loc_en": "All is not still...",
+      "loc_pl": "Nie wszystko jest nieruchome...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie wszystko jest nieruchome..."
+    },
+    "MG1A1__2": {
+      "filename": "MG1A1__2.WAV",
+      "duration_s": 2.721,
+      "stt_en": "There is a disturbance.",
+      "stt_en_annotated": "There [pause 0.70s] is a disturbance.",
+      "loc_en": "There is a disturbance...",
+      "loc_pl": "Czuję jakieś zakłócenie...",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "There",
+          "before_word": "is",
+          "start": 0.46,
+          "end": 1.16,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czuję jakieś zakłócenie..."
+    },
+    "MG1A1__3": {
+      "filename": "mg1a1__3.wav",
+      "duration_s": 2.952,
+      "stt_en": "A mystery presents itself.",
+      "stt_en_annotated": "A mystery presents itself.",
+      "loc_en": "A mystery presents itself...",
+      "loc_pl": "Tajemnica daje o sobie znać...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tajemnica daje o sobie znać..."
+    },
+    "MG1A1_W1": {
+      "filename": "MG1A1_W1.WAV",
+      "duration_s": 3.321,
+      "stt_en": "There, my friend, a disturbance.",
+      "stt_en_annotated": "There, my friend, a disturbance.",
+      "loc_en": "There, my friend! A disturbance.",
+      "loc_pl": "Tam, mój przyjacielu! Zakłócenie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tam, mój przyjacielu! Zakłócenie."
+    },
+    "MG1A1H_1": {
+      "filename": "mg1a1h_1.wav",
+      "duration_s": 2.86,
+      "stt_en": "The hair speaks to me.",
+      "stt_en_annotated": "The hair speaks to me.",
+      "loc_en": "The air... speaks to me.",
+      "loc_pl": "Powietrze... przemawia do mnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Powietrze... przemawia do mnie."
+    },
+    "MG1A1H_2": {
+      "filename": "mg1a1h_2.wav",
+      "duration_s": 3.136,
+      "stt_en": "Hmm. A noise.",
+      "stt_en_annotated": "Hmm. [pause 1.10s] A noise.",
+      "loc_en": "Hmm... A noise...",
+      "loc_pl": "Hmm... Jakiś dźwięk...",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "A",
+          "start": 0.68,
+          "end": 1.78,
+          "duration_s": 1.1,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.10s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Jakiś dźwięk..."
+    },
+    "MG1A1HW1": {
+      "filename": "MG1A1HW1.WAV",
+      "duration_s": 2.029,
+      "stt_en": "Do you hear that?",
+      "stt_en_annotated": "Do you hear that?",
+      "loc_en": "Do you hear that?",
+      "loc_pl": "Słyszysz to?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszysz to?"
+    },
+    "MG1A1HW2": {
+      "filename": "MG1A1HW2.WAV",
+      "duration_s": 2.352,
+      "stt_en": "Mysterious sounds.",
+      "stt_en_annotated": "Mysterious sounds.",
+      "loc_en": "Mysterious sounds...",
+      "loc_pl": "Tajemnicze dźwięki...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tajemnicze dźwięki..."
+    },
+    "MG1A1V_1": {
+      "filename": "MG1A1V_1.WAV",
+      "duration_s": 2.029,
+      "stt_en": "Is this a, is this a vision?",
+      "stt_en_annotated": "Is this a, is this a vision?",
+      "loc_en": "Is this a vision?",
+      "loc_pl": "Czy to wizja?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_longer_than_loc_en(stt=7,en=4)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy to wizja?"
+    },
+    "MG1A1VW1": {
+      "filename": "MG1A1VW1.WAV",
+      "duration_s": 3.321,
+      "stt_en": "Does the light reveal something to us?",
+      "stt_en_annotated": "Does the light reveal something to us?",
+      "loc_en": "Does the light reveal something to us?",
+      "loc_pl": "Czy światło nam coś objawia?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy światło nam coś objawia?"
+    },
+    "MG1A1VW2": {
+      "filename": "MG1A1VW2.WAV",
+      "duration_s": 1.891,
+      "stt_en": "Is it over there?",
+      "stt_en_annotated": "Is it over there?",
+      "loc_en": "Is it over there?",
+      "loc_pl": "Czy to tam?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy to tam?"
+    },
+    "MG1A2__1": {
+      "filename": "MG1A2__1.WAV",
+      "duration_s": 2.906,
+      "stt_en": "There is a false presence here.",
+      "stt_en_annotated": "There is a false presence here.",
+      "loc_en": "There is a false presence here.",
+      "loc_pl": "Jest tu fałszywa obecność.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jest tu fałszywa obecność."
+    },
+    "MG1A2__2": {
+      "filename": "MG1A2__2.WAV",
+      "duration_s": 2.444,
+      "stt_en": "What trouble is this?",
+      "stt_en_annotated": "What trouble is this?",
+      "loc_en": "What trouble is this?",
+      "loc_pl": "Cóż to za kłopoty?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż to za kłopoty?"
+    },
+    "MG1A2__3": {
+      "filename": "mg1a2__3.wav",
+      "duration_s": 2.721,
+      "stt_en": "The shadows hold a threat.",
+      "stt_en_annotated": "The shadows hold a threat.",
+      "loc_en": "The shadows hold a threat.",
+      "loc_pl": "Cienie kryją zagrożenie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cienie kryją zagrożenie."
+    },
+    "MG1A2H_1": {
+      "filename": "mg1a2h_1.wav",
+      "duration_s": 3.413,
+      "stt_en": "The air warns of an intruder.",
+      "stt_en_annotated": "The air warns of an intruder.",
+      "loc_en": "The air warns of an intruder.",
+      "loc_pl": "Powietrze ostrzega przed intruzem.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Powietrze ostrzega przed intruzem."
+    },
+    "MG1A2H_2": {
+      "filename": "MG1A2H_2.WAV",
+      "duration_s": 4.382,
+      "stt_en": "You betray yourself. Come out at once.",
+      "stt_en_annotated": "You betray yourself. [pause 0.68s] Come out at once.",
+      "loc_en": "You betray yourself! Come out at once!",
+      "loc_pl": "Zdradzasz się! Wyjdź natychmiast!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "yourself.",
+          "before_word": "Come",
+          "start": 1.84,
+          "end": 2.52,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zdradzasz się! Wyjdź natychmiast!"
+    },
+    "MG1A2SE1": {
+      "filename": "mg1a2se1.wav",
+      "duration_s": 4.935,
+      "stt_en": "To hide in the shadows is to reveal your fear, intruder.",
+      "stt_en_annotated": "To hide in the shadows is to reveal your fear, intruder.",
+      "loc_en": "To hide in the shadows is to reveal your fear, intruder.",
+      "loc_pl": "Krycie się w cieniu zdradza twój strach, intruzie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Krycie się w cieniu zdradza twój strach, intruzie."
+    },
+    "MG1A2SE2": {
+      "filename": "mg1a2se2.wav",
+      "duration_s": 2.998,
+      "stt_en": "You cannot hide from the inevitable.",
+      "stt_en_annotated": "You cannot hide from the inevitable.",
+      "loc_en": "You cannot hide from the inevitable.",
+      "loc_pl": "Nie ukryjesz się przed nieuniknionym.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie ukryjesz się przed nieuniknionym."
+    },
+    "MG1A2V_1": {
+      "filename": "mg1a2v_1.wav",
+      "duration_s": 3.92,
+      "stt_en": "I have seen you. Do not try to escape.",
+      "stt_en_annotated": "I have seen you. [pause 0.72s] Do not try to escape.",
+      "loc_en": "I have seen you! Do not try to escape.",
+      "loc_pl": "Widziałem cię! Nie próbuj uciekać.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "you.",
+          "before_word": "Do",
+          "start": 1.18,
+          "end": 1.9,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widziałem cię! Nie próbuj uciekać."
+    },
+    "MG1A3B_1": {
+      "filename": "MG1A3B_1.WAV",
+      "duration_s": 6.918,
+      "stt_en": "The blood of my brother stains your hands. Now your blood will stain mine.",
+      "stt_en_annotated": "The blood of my brother stains your hands. [pause 0.52s] Now your blood will stain mine.",
+      "loc_en": "The blood of my brother stains your hands. Now your blood will stain mine!",
+      "loc_pl": "Krew mojego brata plami twe dłonie. Teraz twoja krew splami moje!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "hands.",
+          "before_word": "Now",
+          "start": 3.42,
+          "end": 3.94,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Krew mojego brata plami twe dłonie. Teraz twoja krew splami moje!"
+    },
+    "MG1A3NA1": {
+      "filename": "mg1a3na1.wav",
+      "duration_s": 3.736,
+      "stt_en": "Do not take up arms against me, I warn you.",
+      "stt_en_annotated": "Do not take up arms against me, I warn you.",
+      "loc_en": "Do not take up arms against me, I warn you!",
+      "loc_pl": "Nie podnoś na mnie broni, ostrzegam cię!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie podnoś na mnie broni, ostrzegam cię!"
+    },
+    "MG1A3NA2": {
+      "filename": "mg1a3na2.wav",
+      "duration_s": 1.983,
+      "stt_en": "Be still.",
+      "stt_en_annotated": "Be still.",
+      "loc_en": "Be still.",
+      "loc_pl": "Stój spokojnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Stój spokojnie."
+    },
+    "MG1A3NA3": {
+      "filename": "MG1A3NA3.WAV",
+      "duration_s": 3.69,
+      "stt_en": "To attack will gain you nothing, man.",
+      "stt_en_annotated": "To attack will gain you nothing, man.",
+      "loc_en": "To attack will gain you nothing, man!",
+      "loc_pl": "Atak nic ci nie da, człowieku!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Atak nic ci nie da, człowieku!"
+    },
+    "MG1A3NA4": {
+      "filename": "mg1a3na4.wav",
+      "duration_s": 2.675,
+      "stt_en": "It would be wise to surrender.",
+      "stt_en_annotated": "It would be wise to surrender.",
+      "loc_en": "It would be wise to surrender.",
+      "loc_pl": "Mądrze byłoby się poddać.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Mądrze byłoby się poddać."
+    },
+    "MG1A3S_1": {
+      "filename": "mg1a3s_1.wav",
+      "duration_s": 2.029,
+      "stt_en": "Do not flee.",
+      "stt_en_annotated": "Do not flee.",
+      "loc_en": "Do not flee!",
+      "loc_pl": "Nie uciekaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie uciekaj!"
+    },
+    "MG1A3S_2": {
+      "filename": "mg1a3s_2.wav",
+      "duration_s": 2.26,
+      "stt_en": "Do not try to escape.",
+      "stt_en_annotated": "Do not try to escape.",
+      "loc_en": "Do not try to escape!",
+      "loc_pl": "Nie próbuj zbiec!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie próbuj zbiec!"
+    },
+    "MG1A3S_3": {
+      "filename": "mg1a3s_3.wav",
+      "duration_s": 2.952,
+      "stt_en": "You do not belong here.",
+      "stt_en_annotated": "You do not belong here.",
+      "loc_en": "You do not belong here!",
+      "loc_pl": "Nie należysz tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie należysz tutaj!"
+    },
+    "MG1A3SE1": {
+      "filename": "MG1A3SE1.WAV",
+      "duration_s": 5.166,
+      "stt_en": "Escape while you can. We wish to be left alone.",
+      "stt_en_annotated": "Escape while you can. [pause 0.64s] We wish to be left alone.",
+      "loc_en": "Escape while you can! We wish to be left alone.",
+      "loc_pl": "Uciekaj, póki możesz! Pragniemy pozostać sami.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "can.",
+          "before_word": "We",
+          "start": 1.72,
+          "end": 2.36,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Uciekaj, póki możesz! Pragniemy pozostać sami."
+    },
+    "MG1A3SE2": {
+      "filename": "MG1A3SE2.WAV",
+      "duration_s": 4.52,
+      "stt_en": "The darkness will not protect you for long.",
+      "stt_en_annotated": "The darkness will not protect you for long.",
+      "loc_en": "The darkness will not protect you for long!",
+      "loc_pl": "Ciemność nie ochroni cię na długo!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Ciemność nie ochroni cię na długo!"
+    },
+    "MG1A3SE3": {
+      "filename": "MG1A3SE3.WAV",
+      "duration_s": 3.413,
+      "stt_en": "You cannot run from your fate.",
+      "stt_en_annotated": "You cannot run from your fate.",
+      "loc_en": "You cannot run from your fate!",
+      "loc_pl": "Nie uciekniesz przed swym losem!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie uciekniesz przed swym losem!"
+    },
+    "MG1ALMA1": {
+      "filename": "MG1ALMA1.WAV",
+      "duration_s": 3.598,
+      "stt_en": "This alarm is your death knell.",
+      "stt_en_annotated": "This alarm is your death knell.",
+      "loc_en": "This alarm is your death knell!",
+      "loc_pl": "Ten alarm to twój dzwon pogrzebowy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Ten alarm to twój dzwon pogrzebowy!"
+    },
+    "MG1ALMW1": {
+      "filename": "MG1ALMW1.WAV",
+      "duration_s": 2.998,
+      "stt_en": "Alert the others, fellow mage.",
+      "stt_en_annotated": "Alert the others, fellow mage.",
+      "loc_en": "Alert the others, fellow mage!",
+      "loc_pl": "Ostrzeż pozostałych, bracie magu!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Ostrzeż pozostałych, bracie magu!"
+    },
+    "MG1AMB_1": {
+      "filename": "MG1AMB_1.WAV",
+      "duration_s": 3.92,
+      "stt_en": "Ah, I feel a sting from the darkness.",
+      "stt_en_annotated": "Ah, [pause 0.86s] I feel a sting from the darkness.",
+      "loc_en": "Uuaah! I feel a sting from the darkness!",
+      "loc_pl": "Uuaach! Czuję ukłucie z mroku!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "I",
+          "start": 0.28,
+          "end": 1.14,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[groans] Uuaach! Czuję ukłucie z mroku!"
+    },
+    "MG1AMB_2": {
+      "filename": "mg1amb_2.wav",
+      "duration_s": 3.09,
+      "stt_en": "Do not think you are safe from our wrath.",
+      "stt_en_annotated": "Do not think you are safe from our wrath.",
+      "loc_en": "Do not think you are safe from our wrath!",
+      "loc_pl": "Nie sądź, że jesteś bezpieczny przed naszym gniewem!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie sądź, że jesteś bezpieczny przed naszym gniewem!"
+    },
+    "MG1AMBW1": {
+      "filename": "MG1AMBW1.WAV",
+      "duration_s": 3.967,
+      "stt_en": "[sighs] My life's water spills from me.",
+      "stt_en_annotated": "[sighs] [pause 0.60s] My life's water spills from me.",
+      "loc_en": "Uugh! My lifes' water spills from me.",
+      "loc_pl": "Uuuch! Woda mego życia uchodzi ze mnie.",
+      "detected_audio_events": [
+        "[sighs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "[sighs]",
+          "before_word": "My",
+          "start": 0.54,
+          "end": 1.14,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([sighs])",
+        "pauses_detected(count=1,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[groans] Uuch! Woda mego życia uchodzi ze mnie."
+    },
+    "MG1ATB_1": {
+      "filename": "mg1atb_1.wav",
+      "duration_s": 3.551,
+      "stt_en": "Your corpse shall feed the earth.",
+      "stt_en_annotated": "Your corpse shall feed the earth.",
+      "loc_en": "Your corpse shall feed the earth!",
+      "loc_pl": "Twój trup nakarmi ziemię!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twój trup nakarmi ziemię!"
+    },
+    "MG1ATB_2": {
+      "filename": "MG1ATB_2.WAV",
+      "duration_s": 4.52,
+      "stt_en": "Return to the eternal fire, invader.",
+      "stt_en_annotated": "Return to the eternal fire, invader.",
+      "loc_en": "Return to the Eternal Fire, invader!",
+      "loc_pl": "Wracaj do Wiecznego Ognia, najeźdźco!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wracaj do Wiecznego Ognia, najeźdźco!"
+    },
+    "MG1ATB_3": {
+      "filename": "MG1ATB_3.WAV",
+      "duration_s": 3.044,
+      "stt_en": "Let the darkness take you.",
+      "stt_en_annotated": "Let the darkness take you.",
+      "loc_en": "Let the darkness take you!",
+      "loc_pl": "Niech pochłonie cię ciemność!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Niech pochłonie cię ciemność!"
+    },
+    "MG1BAK_1": {
+      "filename": "mg1bak_1.wav",
+      "duration_s": 3.92,
+      "stt_en": "The wind plays tricks with my senses.",
+      "stt_en_annotated": "The wind plays tricks with my senses.",
+      "loc_en": "The wind plays tricks with my senses.",
+      "loc_pl": "Wiatr płata figle moim zmysłom.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wiatr płata figle moim zmysłom."
+    },
+    "MG1BAK_2": {
+      "filename": "mg1bak_2.wav",
+      "duration_s": 2.444,
+      "stt_en": "All is still.",
+      "stt_en_annotated": "All is still.",
+      "loc_en": "All is still.",
+      "loc_pl": "Wszystko znieruchomiało.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wszystko znieruchomiało."
+    },
+    "MG1BAK_3": {
+      "filename": "MG1BAK_3.WAV",
+      "duration_s": 2.491,
+      "stt_en": "Sweet silence returns.",
+      "stt_en_annotated": "Sweet silence returns.",
+      "loc_en": "Sweet silence returns.",
+      "loc_pl": "Powraca słodka cisza.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Powraca słodka cisza."
+    },
+    "MG1BAK_4": {
+      "filename": "MG1BAK_4.WAV",
+      "duration_s": 2.629,
+      "stt_en": "'Twas a false vision.",
+      "stt_en_annotated": "'Twas a false vision.",
+      "loc_en": "Twas a false vision.",
+      "loc_pl": "To była fałszywa wizja.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "To była fałszywa wizja."
+    },
+    "MG1BAK_5": {
+      "filename": "mg1bak_5.wav",
+      "duration_s": 2.076,
+      "stt_en": "Nothing.",
+      "stt_en_annotated": "Nothing.",
+      "loc_en": "Hmm... Nothing.",
+      "loc_pl": "Hmm... Nic.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Nic."
+    },
+    "MG1BAK_6": {
+      "filename": "mg1bak_6.wav",
+      "duration_s": 2.537,
+      "stt_en": "There is no spoon.",
+      "stt_en_annotated": "There is no spoon.",
+      "loc_en": "There is no spoon.",
+      "loc_pl": "Łyżka nie istnieje.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Łyżka nie istnieje."
+    },
+    "MG1BOD_1": {
+      "filename": "MG1BOD_1.WAV",
+      "duration_s": 4.658,
+      "stt_en": "May wisdom guide you on your journey, fallen one.",
+      "stt_en_annotated": "May wisdom guide you on your journey, [pause 0.46s] fallen one.",
+      "loc_en": "May wisdom guide you on your journey, fallen one.",
+      "loc_pl": "Niech mądrość prowadzi cię w twej podróży, poległy.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "journey,",
+          "before_word": "fallen",
+          "start": 3.14,
+          "end": 3.6,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Niech mądrość prowadzi cię w twej podróży, poległy."
+    },
+    "MG1CHGA1": {
+      "filename": "mg1chga1.wav",
+      "duration_s": 3.644,
+      "stt_en": "I shall return you to ashes, rogue.",
+      "stt_en_annotated": "I shall return you to ashes, rogue.",
+      "loc_en": "I shall turn you to ashes, rogue!",
+      "loc_pl": "Obrócę cię w popiół, łotrze!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Obrócę cię w popiół, łotrze!"
+    },
+    "MG1CHGA2": {
+      "filename": "MG1CHGA2.WAV",
+      "duration_s": 3.459,
+      "stt_en": "I will see you bleed, thief.",
+      "stt_en_annotated": "I will see you bleed, thief.",
+      "loc_en": "I will see you bleed, thief!",
+      "loc_pl": "Zobaczę, jak krwawisz, złodzieju!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zobaczę, jak krwawisz, złodzieju!"
+    },
+    "MG1CHGW1": {
+      "filename": "MG1CHGW1.WAV",
+      "duration_s": 3.551,
+      "stt_en": "We must subdue this intruder.",
+      "stt_en_annotated": "We must subdue this intruder.",
+      "loc_en": "We must subdue this intruder!",
+      "loc_pl": "Musimy obezwładnić tego intruza!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Musimy obezwładnić tego intruza!"
+    },
+    "MG1CHGW2": {
+      "filename": "mg1chgw2.wav",
+      "duration_s": 4.704,
+      "stt_en": "We will send you to the next path, false one.",
+      "stt_en_annotated": "We will send you to the next path, [pause 0.46s] false one.",
+      "loc_en": "We will send you to the next path, false one!",
+      "loc_pl": "Wyślemy cię na następną ścieżkę, fałszywy!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "path,",
+          "before_word": "false",
+          "start": 3.02,
+          "end": 3.48,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wyślemy cię na następną ścieżkę, fałszywy!"
+    },
+    "MG1DIEA1": {
+      "filename": "mg1diea1.wav",
+      "duration_s": 0.738,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "Ugh...",
+      "loc_pl": "Ech...",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ech..."
+    },
+    "MG1DIEA2": {
+      "filename": "mg1diea2.wav",
+      "duration_s": 0.83,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Oof...",
+      "loc_pl": "Uff...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Uff..."
+    },
+    "MG1DIEA3": {
+      "filename": "mg1diea3.wav",
+      "duration_s": 0.646,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Aah...",
+      "loc_pl": "Aach...",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aach..."
+    },
+    "MG1DIEC1": {
+      "filename": "MG1DIEC1.WAV",
+      "duration_s": 4.243,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "Aaargh!",
+      "loc_pl": "Aaargh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaargh!"
+    },
+    "MG1DIEC2": {
+      "filename": "MG1DIEC2.WAV",
+      "duration_s": 4.566,
+      "stt_en": "No!",
+      "stt_en_annotated": "No!",
+      "loc_en": "Noooo!",
+      "loc_pl": "Nieeee!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[screams] Nieeee!"
+    },
+    "MG1DIEC3": {
+      "filename": "MG1DIEC3.WAV",
+      "duration_s": 5.12,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Aaargh... urrr....",
+      "loc_pl": "Aaargh... urrr....",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaargh... urrr...."
+    },
+    "MG1HHI_1": {
+      "filename": "mg1hhi_1.wav",
+      "duration_s": 0.738,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Uugh!",
+      "loc_pl": "Uugh!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Uugh!"
+    },
+    "MG1HHI_2": {
+      "filename": "mg1hhi_2.wav",
+      "duration_s": 0.876,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Uugh!",
+      "loc_pl": "Uugh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Uugh!"
+    },
+    "MG1HHI_3": {
+      "filename": "mg1hhi_3.wav",
+      "duration_s": 0.692,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Hmgh!",
+      "loc_pl": "Hmgh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Hmgh!"
+    },
+    "MG1HHI_4": {
+      "filename": "mg1hhi_4.wav",
+      "duration_s": 1.291,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Daaa!",
+      "loc_pl": "Daaa!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Daaa!"
+    },
+    "MG1HHI_5": {
+      "filename": "mg1hhi_5.wav",
+      "duration_s": 0.738,
+      "stt_en": "[chuckles]",
+      "stt_en_annotated": "[chuckles]",
+      "loc_en": "Mmff!",
+      "loc_pl": "Mmff!",
+      "detected_audio_events": [
+        "[chuckles]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([chuckles])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Mmff!"
+    },
+    "MG1HIT_1": {
+      "filename": "mg1hit_1.wav",
+      "duration_s": 3.321,
+      "stt_en": "Your suffering shall end shortly.",
+      "stt_en_annotated": "Your suffering shall end shortly.",
+      "loc_en": "Your suffering shall end shortly.",
+      "loc_pl": "Twe cierpienie wkrótce dobiegnie końca.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Twe cierpienie wkrótce dobiegnie końca."
+    },
+    "MG1HIT_2": {
+      "filename": "mg1hit_2.wav",
+      "duration_s": 4.289,
+      "stt_en": "[laughs] Do not fear your death.",
+      "stt_en_annotated": "[laughs] Do not fear your death.",
+      "loc_en": "Ha ha ha! Do not fear your death!",
+      "loc_pl": "Ha ha ha! Nie lękaj się swej śmierci!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=5,en=8)",
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[laughs] Ha ha ha! Nie lękaj się swej śmierci!"
+    },
+    "MG1HITW1": {
+      "filename": "MG1HITW1.WAV",
+      "duration_s": 2.398,
+      "stt_en": "Strike the foe together.",
+      "stt_en_annotated": "Strike the foe together.",
+      "loc_en": "Strike the foe together!",
+      "loc_pl": "Uderzmy we wroga razem!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Uderzmy we wroga razem!"
+    },
+    "MG1HLO_1": {
+      "filename": "mg1hlo_1.wav",
+      "duration_s": 1.799,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Aa-aargh!",
+      "loc_pl": "Aa-aargh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aa-aargh!"
+    },
+    "MG1HLO_2": {
+      "filename": "mg1hlo_2.wav",
+      "duration_s": 2.491,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Aaargh!",
+      "loc_pl": "Aaargh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaargh!"
+    },
+    "MG1HLO_3": {
+      "filename": "mg1hlo_3.wav",
+      "duration_s": 2.029,
+      "stt_en": "No!",
+      "stt_en_annotated": "No!",
+      "loc_en": "Ooorrgh!",
+      "loc_pl": "Ooorrgh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ooorrgh!"
+    },
+    "MG1HLOW1": {
+      "filename": "MG1HLOW1.WAV",
+      "duration_s": 3.874,
+      "stt_en": "[groaning] I fade.",
+      "stt_en_annotated": "[groans] I [pause 0.86s] fade.",
+      "loc_en": "Aaaagh! I fade!",
+      "loc_pl": "Aaaach! Gasnę!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "I",
+          "before_word": "fade.",
+          "start": 1.98,
+          "end": 2.84,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])",
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[groans] Aach! Gasnę!"
+    },
+    "MG1HND_1": {
+      "filename": "MG1HND_1.WAV",
+      "duration_s": 4.243,
+      "stt_en": "You cannot change my destiny, thief.",
+      "stt_en_annotated": "You cannot change my destiny, [pause 0.50s] thief.",
+      "loc_en": "You cannot change my destiny, thief!",
+      "loc_pl": "Nie zmienisz mego przeznaczenia, złodzieju!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "destiny,",
+          "before_word": "thief.",
+          "start": 2.82,
+          "end": 3.32,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie zmienisz mego przeznaczenia, złodzieju!"
+    },
+    "MG1LAR_1": {
+      "filename": "mg1lar_1.wav",
+      "duration_s": 2.906,
+      "stt_en": "A great sign of conflict.",
+      "stt_en_annotated": "A great sign of conflict.",
+      "loc_en": "A great sign of conflict.",
+      "loc_pl": "Wielki znak konfliktu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wielki znak konfliktu."
+    },
+    "MG1LAR_2": {
+      "filename": "MG1LAR_2.WAV",
+      "duration_s": 3.967,
+      "stt_en": "This is not the work of mages.",
+      "stt_en_annotated": "This is not the work of mages.",
+      "loc_en": "This is not the work of mages!",
+      "loc_pl": "To nie jest dzieło magów!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] To nie jest dzieło magów!"
+    },
+    "MG1LOS_1": {
+      "filename": "mg1los_1.wav",
+      "duration_s": 3.275,
+      "stt_en": "He has returned to the shadows.",
+      "stt_en_annotated": "He has returned to the shadows.",
+      "loc_en": "He has returned to the shadows.",
+      "loc_pl": "Powrócił do cieni.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Powrócił do cieni."
+    },
+    "MG1LOS_2": {
+      "filename": "MG1LOS_2.WAV",
+      "duration_s": 3.136,
+      "stt_en": "I failed to find the intruder.",
+      "stt_en_annotated": "I [pause 0.64s] failed to find the intruder.",
+      "loc_en": "I failed to find the intruder.",
+      "loc_pl": "Nie udało mi się odnaleźć intruza.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "I",
+          "before_word": "failed",
+          "start": 0.16,
+          "end": 0.8,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie udało mi się odnaleźć intruza."
+    },
+    "MG1M1601": {
+      "filename": "mg1m1601.wav",
+      "duration_s": 3.459,
+      "stt_en": "Resistance is futile.",
+      "stt_en_annotated": "Resistance is futile.",
+      "loc_en": "Resistance is futile.",
+      "loc_pl": "Opór jest daremny.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Opór jest daremny."
+    },
+    "MG1M1602": {
+      "filename": "mg1m1602.wav",
+      "duration_s": 4.013,
+      "stt_en": "You cannot escape the inevitable.",
+      "stt_en_annotated": "You cannot escape the inevitable.",
+      "loc_en": "You cannot escape the inevitable!",
+      "loc_pl": "Nie uciekniesz przed nieuniknionym!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie uciekniesz przed nieuniknionym!"
+    },
+    "MG1M1606": {
+      "filename": "mg1m1606.wav",
+      "duration_s": 2.906,
+      "stt_en": "His winds blow quickly.",
+      "stt_en_annotated": "His winds blow quickly.",
+      "loc_en": "His winds blow quickly.",
+      "loc_pl": "Jego wiatry wieją szybko.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jego wiatry wieją szybko."
+    },
+    "MG1MIS_1": {
+      "filename": "mg1mis_1.wav",
+      "duration_s": 5.258,
+      "stt_en": "He has taken our possessions and our peace of mind.",
+      "stt_en_annotated": "He has taken our possessions [pause 0.50s] and our peace of mind.",
+      "loc_en": "He has taken our possessions and our peace of mind.",
+      "loc_pl": "Zabrał naszą własność i nasz spokój ducha.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "possessions",
+          "before_word": "and",
+          "start": 2.42,
+          "end": 2.92,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zabrał naszą własność i nasz spokój ducha."
+    },
+    "MG1MIS_2": {
+      "filename": "mg1mis_2.wav",
+      "duration_s": 2.998,
+      "stt_en": "Something is missing.",
+      "stt_en_annotated": "Something [pause 0.48s] is missing.",
+      "loc_en": "Something is missing.",
+      "loc_pl": "Czegoś brakuje.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Something",
+          "before_word": "is",
+          "start": 1.18,
+          "end": 1.66,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Czegoś brakuje."
+    },
+    "MG1RBOD1": {
+      "filename": "MG1RBOD1.WAV",
+      "duration_s": 4.289,
+      "stt_en": "Another has returned to the eternal fire.",
+      "stt_en_annotated": "Another has returned to the eternal fire.",
+      "loc_en": "Another has returned to the Eternal Fire.",
+      "loc_pl": "Kolejny powrócił do Wiecznego Ognia.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kolejny powrócił do Wiecznego Ognia."
+    },
+    "MG1RBOD2": {
+      "filename": "MG1RBOD2.WAV",
+      "duration_s": 3.044,
+      "stt_en": "We have lost a brother.",
+      "stt_en_annotated": "We have lost a brother.",
+      "loc_en": "We have lost a brother!",
+      "loc_pl": "Straciliśmy brata!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Straciliśmy brata!"
+    },
+    "MG1RINT1": {
+      "filename": "MG1RINT1.WAV",
+      "duration_s": 2.813,
+      "stt_en": "I saw the intruder.",
+      "stt_en_annotated": "I saw the intruder.",
+      "loc_en": "I saw the intruder.",
+      "loc_pl": "Widziałem intruza.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widziałem intruza."
+    },
+    "MG1RINT2": {
+      "filename": "mg1rint2.wav",
+      "duration_s": 4.474,
+      "stt_en": "The thief lurks in the darkness. I have seen him.",
+      "stt_en_annotated": "The thief lurks in the darkness. [pause 0.82s] I have seen him.",
+      "loc_en": "The thief lurks in the darkness. I have seen him.",
+      "loc_pl": "Złodziej czai się w mroku. Widziałem go.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "darkness.",
+          "before_word": "I",
+          "start": 2.16,
+          "end": 2.98,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.82s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Złodziej czai się w mroku. Widziałem go."
+    },
+    "MG1RMIS1": {
+      "filename": "mg1rmis1.wav",
+      "duration_s": 1.983,
+      "stt_en": "Where has it gone?",
+      "stt_en_annotated": "Where has it gone?",
+      "loc_en": "Where has it gone?",
+      "loc_pl": "Gdzie to się podziało?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Gdzie to się podziało?"
+    },
+    "MG1RMIS2": {
+      "filename": "MG1RMIS2.WAV",
+      "duration_s": 2.583,
+      "stt_en": "We have been robbed.",
+      "stt_en_annotated": "We have been robbed.",
+      "loc_en": "We have been robbed!",
+      "loc_pl": "Zostaliśmy okradzeni!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zostaliśmy okradzeni!"
+    },
+    "MG1RMIS3": {
+      "filename": "MG1RMIS3.WAV",
+      "duration_s": 3.275,
+      "stt_en": "Someone has taken our possessions.",
+      "stt_en_annotated": "Someone has taken our possessions.",
+      "loc_en": "Someone has taken our possessions!",
+      "loc_pl": "Ktoś zabrał naszą własność!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ktoś zabrał naszą własność!"
+    },
+    "MG1ROTH1": {
+      "filename": "mg1roth1.wav",
+      "duration_s": 4.013,
+      "stt_en": "One walks among us that does not belong.",
+      "stt_en_annotated": "One walks among us that does not belong.",
+      "loc_en": "One walks among us that does not belong.",
+      "loc_pl": "Pośród nas kroczy ktoś, kto tu nie należy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Pośród nas kroczy ktoś, kto tu nie należy."
+    },
+    "MG1ROTH2": {
+      "filename": "mg1roth2.wav",
+      "duration_s": 3.505,
+      "stt_en": "The towers contain an intruder.",
+      "stt_en_annotated": "The towers contain an intruder.",
+      "loc_en": "The towers contain... an intruder!",
+      "loc_pl": "W wieżach jest... intruz!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "W wieżach jest... intruz!"
+    },
+    "MG1RUNA1": {
+      "filename": "mg1runa1.wav",
+      "duration_s": 4.059,
+      "stt_en": "I shall return in larger numbers, intruder.",
+      "stt_en_annotated": "I shall return in larger numbers, intruder.",
+      "loc_en": "I shall return in larger numbers, intruder!",
+      "loc_pl": "Wrócę z większą liczbą braci, intruzie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wrócę z większą liczbą braci, intruzie!"
+    },
+    "MG1RUNA2": {
+      "filename": "MG1RUNA2.WAV",
+      "duration_s": 3.92,
+      "stt_en": "Mages, unite against this threat.",
+      "stt_en_annotated": "Mages, [pause 0.40s] unite against this threat.",
+      "loc_en": "Mages! Unite against this threat!",
+      "loc_pl": "Magowie! Zjednoczcie się przeciw temu zagrożeniu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Mages,",
+          "before_word": "unite",
+          "start": 1.26,
+          "end": 1.66,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Magowie! Zjednoczcie się przeciw temu zagrożeniu!"
+    },
+    "MG1SEC_1": {
+      "filename": "MG1SEC_1.WAV",
+      "duration_s": 2.86,
+      "stt_en": "Our sanctum is invaded.",
+      "stt_en_annotated": "Our sanctum is invaded.",
+      "loc_en": "Our sanctum is invaded!",
+      "loc_pl": "Nasze sanktuarium zostało najechane!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nasze sanktuarium zostało najechane!"
+    },
+    "MG1SEC_2": {
+      "filename": "MG1SEC_2.WAV",
+      "duration_s": 2.537,
+      "stt_en": "The walls have been breached.",
+      "stt_en_annotated": "The walls have been breached.",
+      "loc_en": "The walls have been breached!",
+      "loc_pl": "Mury zostały sforsowane!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Mury zostały sforsowane!"
+    },
+    "MG1SMA_1": {
+      "filename": "MG1SMA_1.WAV",
+      "duration_s": 3.551,
+      "stt_en": "The balance is uneven here.",
+      "stt_en_annotated": "The balance is uneven here.",
+      "loc_en": "The balance is uneven here.",
+      "loc_pl": "Równowaga została tu zachwiana.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Równowaga została tu zachwiana."
+    },
+    "MG1SMA_2": {
+      "filename": "mg1sma_2.wav",
+      "duration_s": 2.675,
+      "stt_en": "I see disharmony.",
+      "stt_en_annotated": "I see disharmony.",
+      "loc_en": "I see disharmony.",
+      "loc_pl": "Widzę dysharmonię.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widzę dysharmonię."
+    },
+    "MG1TELC1": {
+      "filename": "MG1TELC1.WAV",
+      "duration_s": 2.952,
+      "stt_en": "The intruder is revealed.",
+      "stt_en_annotated": "The intruder is revealed.",
+      "loc_en": "The intruder is revealed!",
+      "loc_pl": "Intruz został ujawniony!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Intruz został ujawniony!"
+    },
+    "MG1TELC2": {
+      "filename": "MG1TELC2.WAV",
+      "duration_s": 4.52,
+      "stt_en": "My search is ended. I have seen the intruder.",
+      "stt_en_annotated": "My search is ended. [pause 0.42s] I have seen the intruder.",
+      "loc_en": "My search is ended! I have seen the intruder.",
+      "loc_pl": "Me poszukiwania dobiegły końca! Widziałem intruza.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "ended.",
+          "before_word": "I",
+          "start": 1.82,
+          "end": 2.24,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Me poszukiwania dobiegły końca! Widziałem intruza."
+    },
+    "MG1TELC3": {
+      "filename": "mg1telc3.wav",
+      "duration_s": 2.998,
+      "stt_en": "The thief has come into the light.",
+      "stt_en_annotated": "The thief has come into the light.",
+      "loc_en": "The thief has come into the light.",
+      "loc_pl": "Złodziej wyszedł na światło.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Złodziej wyszedł na światło."
+    },
+    "MG1TELR1": {
+      "filename": "mg1telr1.wav",
+      "duration_s": 3.321,
+      "stt_en": "I have found an intruder among us.",
+      "stt_en_annotated": "I [pause 0.54s] have found an intruder among us.",
+      "loc_en": "I have found an intruder among us.",
+      "loc_pl": "Znalazłem pośród nas intruza.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "I",
+          "before_word": "have",
+          "start": 0.14,
+          "end": 0.68,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Znalazłem pośród nas intruza."
+    },
+    "MG1TELR2": {
+      "filename": "MG1TELR2.WAV",
+      "duration_s": 3.92,
+      "stt_en": "Gather round, mages, to end this threat.",
+      "stt_en_annotated": "Gather round, mages, to end this threat.",
+      "loc_en": "Gather round, mages, to end this threat!",
+      "loc_pl": "Zbierzcie się, magowie, by zakończyć to zagrożenie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zbierzcie się, magowie, by zakończyć to zagrożenie!"
+    },
+    "MG1TELR3": {
+      "filename": "MG1TELR3.WAV",
+      "duration_s": 3.09,
+      "stt_en": "A visitor threatens our peace.",
+      "stt_en_annotated": "A visitor threatens our peace.",
+      "loc_en": "A visitor threatens our peace!",
+      "loc_pl": "Intruz zagraża naszemu spokojowi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Intruz zagraża naszemu spokojowi!"
+    }
+  }
+}

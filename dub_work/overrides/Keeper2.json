@@ -1,0 +1,91 @@
+{
+  "voice": "Keeper2",
+  "generated_at": "2026-12-04T12:49:41+00:00",
+  "stt_cache": "stt/Keeper2.json",
+  "summary": {
+    "total_files": 4,
+    "with_audio_events": 0,
+    "with_pauses": 2,
+    "with_discrepancies": 2
+  },
+  "items": {
+    "KE2M0101": {
+      "filename": "KE2M0101.WAV",
+      "duration_s": 1.863,
+      "stt_en": "I see you there, lad.",
+      "stt_en_annotated": "I see you there, lad.",
+      "loc_en": "I see you there, lad.",
+      "loc_pl": "Widzę cię tam, chłopcze.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widzę cię tam, chłopcze."
+    },
+    "KE2M0102": {
+      "filename": "KE2M0102.WAV",
+      "duration_s": 3.229,
+      "stt_en": "Well done. I did not see you approach.",
+      "stt_en_annotated": "Well done. [pause 0.58s] I did not see you approach.",
+      "loc_en": "Well done. I did not see you approach.",
+      "loc_pl": "Znakomicie. Nie zauważyłem, jak się zbliżasz.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "done.",
+          "before_word": "I",
+          "start": 0.8,
+          "end": 1.38,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Znakomicie... Nie zauważyłem, jak się zbliżasz."
+    },
+    "KE2M0103": {
+      "filename": "KE2M0103.WAV",
+      "duration_s": 1.291,
+      "stt_en": "I could hear that.",
+      "stt_en_annotated": "I could hear that.",
+      "loc_en": "I could hear that.",
+      "loc_pl": "Słyszałem to.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszałem to."
+    },
+    "KE2M0104": {
+      "filename": "KE2M0104.WAV",
+      "duration_s": 3.505,
+      "stt_en": "Very good. I did not hear you traverse the room.",
+      "stt_en_annotated": "Very good. [pause 0.74s] I did not hear you traverse the room.",
+      "loc_en": "Very good. I did not hear you traverse the room.",
+      "loc_pl": "Bardzo dobrze. Nie słyszałem, jak przemierzasz salę.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "good.",
+          "before_word": "I",
+          "start": 0.7,
+          "end": 1.44,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.74s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Bardzo dobrze... Nie słyszałem, jak przemierzasz salę."
+    }
+  }
+}

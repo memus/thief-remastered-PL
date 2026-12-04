@@ -1,0 +1,1333 @@
+{
+  "voice": "Hermit",
+  "generated_at": "2026-12-04T16:41:04+00:00",
+  "stt_cache": "stt/Hermit.json",
+  "summary": {
+    "total_files": 50,
+    "with_audio_events": 29,
+    "with_pauses": 24,
+    "with_discrepancies": 36
+  },
+  "items": {
+    "HMA12100": {
+      "filename": "hmA12100.wav",
+      "duration_s": 9.894,
+      "stt_en": "[singing] I go away into the opera house. Must be as quiet as a weed in the mouse.",
+      "stt_en_annotated": "[event: singing] I go away into the opera house. Must be as quiet as a [pause 0.50s] weed in the mouse.",
+      "loc_en": "(Distantly Singing) I know a way into the opera house! Must be as quiet as a wee little mouse.",
+      "loc_pl": "(Śpiewa w oddali) Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią.",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "a",
+          "before_word": "weed",
+          "start": 5.58,
+          "end": 6.08,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią."
+    },
+    "HMA12101": {
+      "filename": "hmA12101.wav",
+      "duration_s": 11.176,
+      "stt_en": "[singing] Oh, lady, don't answer yet. Foolish, don't ever fret. Who you think you have been to me?",
+      "stt_en_annotated": "[event: singing] Oh, lady, don't answer yet. Foolish, don't ever fret. Who you think you have been [pause 0.40s] to me?",
+      "loc_en": "(Distantly Singing) Oh Lady Valerius, cruel and carnivorous, do you think you have beaten me?",
+      "loc_pl": "(Śpiewa w oddali) Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnieeee?",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "been",
+          "before_word": "to",
+          "start": 5.92,
+          "end": 6.32,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "stt_longer_than_loc_en(stt=17,en=13)",
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnie?"
+    },
+    "HMA12102": {
+      "filename": "hmA12102.wav",
+      "duration_s": 13.009,
+      "stt_en": "Take a left at the sewer, go the right by the pier. Take a left at the sewer and you're in. Yes, you're in.",
+      "stt_en_annotated": "Take a left at the sewer, go the right by the pier. Take a left at the sewer and you're in. [pause 0.48s] Yes, you're in.",
+      "loc_en": "(Distantly Singing) Take a left at the sewer, though the right might look newer. Take a left at the sewer and you're in! Yes, you'rrrrre iiiiiin!",
+      "loc_pl": "(Śpiewa w oddali) Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w śrooooodkuuuu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "in.",
+          "before_word": "Yes,",
+          "start": 6.32,
+          "end": 6.8,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w środku!"
+    },
+    "HMA12103": {
+      "filename": "hmA12103.wav",
+      "duration_s": 7.466,
+      "stt_en": "[singing]",
+      "stt_en_annotated": "[event: singing]",
+      "loc_en": "(Distantly Singing) La la la la loo! Haha haha, hooo!",
+      "loc_pl": "(Śpiewa w oddali) La la la la lu! Haha haha, huuu!",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=8)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] La la la la lu! Haha haha, huuu!"
+    },
+    "HMA12104": {
+      "filename": "hmA12104.wav",
+      "duration_s": 17.085,
+      "stt_en": "Oh, cruelest lady, you can take the treasure from the old shepherd's shrine. But evil, evil lady, why, oh, why did you take everything that was mine?",
+      "stt_en_annotated": "Oh, [pause 0.52s] cruelest lady, [pause 0.82s] you can take the treasure from the old shepherd's shrine. But evil, evil lady, why, oh, why did you take everything that was mine?",
+      "loc_en": "(Distantly Singing) Oh, cruelest Lady! You can take the treasure from the old Keeper's shrine, but evil, evil Lady, why, oh why did you take everything that was miiiiine?",
+      "loc_pl": "(Śpiewa w oddali) Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było mooojeeee?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "cruelest",
+          "start": 0.7,
+          "end": 1.22,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lady,",
+          "before_word": "you",
+          "start": 2.58,
+          "end": 3.4,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.82s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
+    },
+    "HMAA0CO1": {
+      "filename": "hmAa0co1.wav",
+      "duration_s": 4.855,
+      "stt_en": "[coughing] [heartbeat]",
+      "stt_en_annotated": "[cough] [pause 0.68s] [event: heartbeat]",
+      "loc_en": "(Distant Coughing)",
+      "loc_pl": "(Kaszle w oddali)",
+      "detected_audio_events": [
+        "[cough]",
+        "[event: heartbeat]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "[cough]",
+          "before_word": "[heartbeat]",
+          "start": 0.52,
+          "end": 1.2,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMAA0CO2": {
+      "filename": "hmAa0co2.wav",
+      "duration_s": 5.451,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Distant Coughing)",
+      "loc_pl": "(Kaszle w oddali)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMAA0CO3": {
+      "filename": "hmAa0co3.wav",
+      "duration_s": 4.031,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Distant Throat Clearing)",
+      "loc_pl": "(Odchrząkuje w oddali)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "HMAA0CO4": {
+      "filename": "hmAa0co4.wav",
+      "duration_s": 4.855,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Distant Coughing)",
+      "loc_pl": "(Kaszle w oddali)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMAA0CO5": {
+      "filename": "hmAa0co5.wav",
+      "duration_s": 4.855,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "(Distant Coughing)",
+      "loc_pl": "(Kaszle w oddali)",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMAA0HU1": {
+      "filename": "HmAa0hu1.wav",
+      "duration_s": 12.642,
+      "stt_en": "[humming] Oh, yes. These are good. Yes. Ah, yes. [humming]",
+      "stt_en_annotated": "[event: humming] Oh, yes. These are good. [pause 0.42s] Yes. Ah, [pause 0.56s] yes. [event: humming]",
+      "loc_en": "(Distant Humming) ...Oh yes, that is very good isn't it? Yes hahaha yes...",
+      "loc_pl": "(Nuci w oddali) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...",
+      "detected_audio_events": [
+        "[event: humming]",
+        "[event: humming]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "good.",
+          "before_word": "Yes.",
+          "start": 3.48,
+          "end": 3.9,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Ah,",
+          "before_word": "yes.",
+          "start": 4.4,
+          "end": 4.96,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=8,en=11)",
+        "pauses_detected(count=2,max=0.56s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "...O tak, to bardzo dobre, prawda? Tak, [laughs] tak..."
+    },
+    "HMAA0HU2": {
+      "filename": "hmAa0hu2.wav",
+      "duration_s": 20.337,
+      "stt_en": "[humming] [mumbling] [humming]",
+      "stt_en_annotated": "[event: humming] [pause 1.18s] [event: mumbling] [event: humming]",
+      "loc_en": "(Distant Humming) ...Oh yes, my throat is a bit dry today... down here in the damp...",
+      "loc_pl": "(Nuci w oddali) ...O tak, mam dziś trochę suche gardło... tu na dole, w tej wilgoci...",
+      "detected_audio_events": [
+        "[event: humming]",
+        "[event: mumbling]",
+        "[event: humming]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "[event: humming]",
+          "before_word": "[mumbling]",
+          "start": 1.64,
+          "end": 2.82,
+          "duration_s": 1.18,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=14)",
+        "pauses_detected(count=1,max=1.18s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "...O tak, mam dziś trochę suche gardło... tu na dole, w tej wilgoci..."
+    },
+    "HMAA0HU3": {
+      "filename": "HmAa0hu3.wav",
+      "duration_s": 14.062,
+      "stt_en": "[laughs] Oh, you didn't hear that bingo picture that I had. I was saying, \"Oh, the money.\" I was talking. [laughs]",
+      "stt_en_annotated": "[laughs] Oh, you didn't hear that bingo picture that I had. I was saying, \"Oh, the money.\" I was talking. [laughs]",
+      "loc_en": "(Distant Humming) ...Oh you won't hear Rodrigo hit those low notes will you? Oh no, not him, never hahaha...",
+      "loc_pl": "(Nuci w oddali) ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, hahaha...",
+      "detected_audio_events": [
+        "[laughs]",
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[laughs] ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, [laughs]"
+    },
+    "HMAA0SI1": {
+      "filename": "hmAa0si1.wav",
+      "duration_s": 16.856,
+      "stt_en": "I am singing a terrible story, but it doesn't mean my glory. For they were just singing my song. [humming] I got nothing to say. Words just don't flow at all. And I've got nothing, I have nothing, glory, nothing.",
+      "stt_en_annotated": "I am singing a terrible story, but it doesn't mean my glory. For they were just singing my song. [pause 0.84s] [event: humming] I got nothing to say. [pause 0.66s] Words just don't flow at all. And I've got nothing, I have nothing, glory, [pause 0.64s] nothing.",
+      "loc_en": "(Distant Ramblings) ...I am telling a terrible story, but it doesn't diminish my glory, for they would've taken my daughters over the... I can't remember the rest of the words it's been so long now... but uh... I had such glory, such fame...",
+      "loc_pl": "(Bredzi w oddali) ...Opowiadam straszną historię, lecz nie umniejsza to mej chwały, bo zabraliby me córki przez... Nie pamiętam reszty słów, tyle czasu minęło... ale ech... miałem taką chwałę, taką sławę...",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "song.",
+          "before_word": "[humming]",
+          "start": 6.16,
+          "end": 7.0,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "say.",
+          "before_word": "Words",
+          "start": 8.26,
+          "end": 8.92,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "glory,",
+          "before_word": "nothing.",
+          "start": 12.84,
+          "end": 13.48,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.84s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "...Opowiadam straszną historię, lecz nie umniejsza to mej chwały, bo zabraliby me córki przez... Nie pamiętam reszty słów, tyle czasu minęło... ale ech... miałem taką chwałę, taką sławę..."
+    },
+    "HMAA0SI2": {
+      "filename": "hmAa0si2.wav",
+      "duration_s": 7.329,
+      "stt_en": "[singing]",
+      "stt_en_annotated": "[event: singing]",
+      "loc_en": "(Distant Singing) A British tar is a soaring... hmm what? A bridge? A soaring...",
+      "loc_pl": "(Śpiewa w oddali) Dzielny marynarz to wzbijający się... hmm, co? Most? Wzbijający się...",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=12)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Dzielny marynarz to wzbijający się... hmm, co? Most? Wzbijający się..."
+    },
+    "HMAA0SI3": {
+      "filename": "hmAa0si3.wav",
+      "duration_s": 11.68,
+      "stt_en": "[singing] And the ancestors in the heavens.",
+      "stt_en_annotated": "[event: singing] And [pause 1.44s] the [pause 0.72s] ancestors in the heavens.",
+      "loc_en": "(Distant Singing) ...Oh yes, that's good isn't it? Huhuh...",
+      "loc_pl": "(Śpiewa w oddali) ...O tak, to dobre, prawda? Huhuh...",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "And",
+          "before_word": "the",
+          "start": 0.48,
+          "end": 1.92,
+          "duration_s": 1.44,
+          "severity": "long"
+        },
+        {
+          "after_word": "the",
+          "before_word": "ancestors",
+          "start": 1.96,
+          "end": 2.68,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.44s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "...O tak, to dobre, prawda? Huhuh..."
+    },
+    "HMT12100": {
+      "filename": "HMT12100.WAV",
+      "duration_s": 7.887,
+      "stt_en": "I know a way into the opera house. Must be as quiet as a wee little mouse.",
+      "stt_en_annotated": "I know a way into the opera house. Must be as quiet as a wee little mouse.",
+      "loc_en": "(Singing) I know a way into the opera house! Must be as quiet as a wee little mouse.",
+      "loc_pl": "(Śpiewa) Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[singing] Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią."
+    },
+    "HMT12101": {
+      "filename": "HMT12101.WAV",
+      "duration_s": 8.164,
+      "stt_en": "Oh, Lady Balerius, cruel and carnivorous, do you think you have beaten me?",
+      "stt_en_annotated": "Oh, Lady Balerius, cruel and carnivorous, do you think you have beaten me?",
+      "loc_en": "(Singing) Oh Lady Valerius, cruel and carnivorous, do you think you have beaten meeee?",
+      "loc_pl": "(Śpiewa) Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnieeee?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[singing] Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnie?"
+    },
+    "HMT12102": {
+      "filename": "HMT12102.WAV",
+      "duration_s": 11.023,
+      "stt_en": "Take a left at the sewer, though the right might look nearer. Take a left at the sewer and you're in. Yes, you're in.",
+      "stt_en_annotated": "Take a left at the sewer, though the right might look nearer. Take a left at the sewer and you're in. [pause 0.52s] Yes, you're in.",
+      "loc_en": "(Singing) Take a left at the sewer, though the right might look newer. Take a left at the sewer and you're in! Yes, you'rrrrre iiiiiin!",
+      "loc_pl": "(Śpiewa) Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w śrooooodkuuuu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "in.",
+          "before_word": "Yes,",
+          "start": 6.34,
+          "end": 6.86,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w środku!"
+    },
+    "HMT12103": {
+      "filename": "HMT12103.WAV",
+      "duration_s": 4.474,
+      "stt_en": "La-la-la-la-loo. Ha-ha-ha-ha-hoo.",
+      "stt_en_annotated": "La-la-la-la-loo. [pause 0.62s] Ha-ha-ha-ha-hoo.",
+      "loc_en": "(Singing) La la la la loo! Haha haha, hooo!",
+      "loc_pl": "(Śpiewa) La la la la lu! Haha haha, huuu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "La-la-la-la-loo.",
+          "before_word": "Ha-ha-ha-ha-hoo.",
+          "start": 1.6,
+          "end": 2.22,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=2,en=8)",
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] La la la la lu! Haha haha, huuu!"
+    },
+    "HMT12104": {
+      "filename": "HMT12104.WAV",
+      "duration_s": 15.082,
+      "stt_en": "Oh, cruelest lady, you can take the treasure from the old keeper's shrine. But evil, evil lady, why, oh why, did you take everything that was mine?",
+      "stt_en_annotated": "Oh, cruelest lady, [pause 0.68s] you can take the treasure from the old keeper's shrine. But evil, evil lady, [pause 0.48s] why, oh why, did you take everything that was mine?",
+      "loc_en": "(Singing) Oh, cruelest Lady! You can take the treasure from the old Keeper's shrine, but evil, evil Lady, why, oh why did you take everything that was miiiiine?",
+      "loc_pl": "(Śpiewa) Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było mooojeeee?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "lady,",
+          "before_word": "you",
+          "start": 2.72,
+          "end": 3.4,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "lady,",
+          "before_word": "why,",
+          "start": 9.18,
+          "end": 9.66,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.68s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
+    },
+    "HMT12201": {
+      "filename": "HMT12201.WAV",
+      "duration_s": 23.107,
+      "stt_en": "I spy you, little fish. Oh no, it's a big fish, rather. Are you here to sing too? We'll reenact the memorable scene between Raoul and Valerius at the bridge. I'll begin. The city at night. Raoul, the handsome young opera house owner, sings to the lady Valerius. \"I, Raoul, do accuse you of using treachery to obtain your wealth.\"",
+      "stt_en_annotated": "I spy you, little fish. [pause 0.74s] Oh no, it's a big fish, rather. [pause 0.42s] Are you here to sing too? We'll reenact the memorable scene between Raoul and Valerius at the bridge. I'll begin. The city at night. Raoul, [pause 0.46s] the handsome young opera house owner, sings to the lady Valerius. \"I, Raoul, do accuse you of using treachery to obtain your wealth.\"",
+      "loc_en": "I spy you little fish! Oh no, it's a big fish, rather. Are you here to sing too? We'll reenact the memorable scene between Raoul and Valerius at the bridge. I'll begin! The city at night: Raoul, the handsome young opera house owner, sings to the Lady Valerius, 'I, Raoul, do accuse you of using treachery to obtain your wealth!'",
+      "loc_pl": "Widzę cię, mała rybko! O nie, to raczej duża ryba. Przyszedłeś tu także pośpiewać? Odegramy pamiętną scenę między Raoulem i Valerius na moście. Ja zacznę! Miasto nocą: Raoul, przystojny młody właściciel opery, śpiewa do Lady Valerius: „Ja, Raoul, oskarżam cię o zdobycie bogactwa zdradą!”",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "fish.",
+          "before_word": "Oh",
+          "start": 2.12,
+          "end": 2.86,
+          "duration_s": 0.74,
+          "severity": "medium"
+        },
+        {
+          "after_word": "rather.",
+          "before_word": "Are",
+          "start": 4.82,
+          "end": 5.24,
+          "duration_s": 0.42,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Raoul,",
+          "before_word": "the",
+          "start": 13.24,
+          "end": 13.7,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.74s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Widzę cię, mała rybko! O nie, to raczej duża ryba. Przyszedłeś tu także pośpiewać? Odegramy pamiętną scenę między Raoulem i Valerius na moście. Ja zacznę! Miasto nocą: Raoul, przystojny młody właściciel opery, śpiewa do Lady Valerius: „Ja, Raoul, oskarżam cię o zdobycie bogactwa zdradą!”"
+    },
+    "HMT12202": {
+      "filename": "HMT12202.WAV",
+      "duration_s": 24.86,
+      "stt_en": "Then Lady Valerius sings. I, Lady Valerius, have obtained the opera house. Yes, right from under your nose. You must kiss the ground underneath my toes. Now, I live here under the opera, but I go back, stealing food and such as I need. She can't kick me out, not Raoul. [laughs] Then they come down looking for spiders, but they found the treasure from the shrine instead.",
+      "stt_en_annotated": "Then Lady Valerius sings. [pause 0.82s] I, Lady Valerius, have obtained the opera house. Yes, [pause 0.60s] right from under your nose. You must kiss the ground underneath my toes. Now, I live here under the opera, but I go back, stealing food and such as I need. She can't kick me out, not Raoul. [laughs] Then they come down [pause 0.44s] looking for spiders, but they found the treasure from the shrine instead.",
+      "loc_en": "Then Lady Valerius sings, 'I, Lady Valerius, have obtained the opera house, yes! Right from under your nose; you must kiss the ground underneath my toes!' I live here, under the opera, but I go back! Stealing food and such as I need. She can't kick me out, not Raoul haha... then they come down, looking for spiders... but they found the treasure from the shrine instead...",
+      "loc_pl": "Wtedy Lady Valerius śpiewa: „Ja, Lady Valerius, zdobyłam operę, tak! Sprzed samego twego nosa; musisz całować ziemię u mych stóp!” Mieszkam tu, pod operą, ale wracam! Kradnę jedzenie i co mi potrzebne. Nie może mnie wyrzucić, nie Raoula haha... Potem zeszli na dół, szukając pająków... ale zamiast nich znaleźli skarb z kapliczki...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "sings.",
+          "before_word": "I,",
+          "start": 1.8,
+          "end": 2.62,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "Yes,",
+          "before_word": "right",
+          "start": 5.98,
+          "end": 6.58,
+          "duration_s": 0.6,
+          "severity": "medium"
+        },
+        {
+          "after_word": "down",
+          "before_word": "looking",
+          "start": 19.84,
+          "end": 20.28,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])",
+        "pauses_detected(count=3,max=0.82s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Wtedy Lady Valerius śpiewa: „Ja, Lady Valerius, zdobyłam operę, tak! Sprzed samego twego nosa; musisz całować ziemię u mych stóp!” Mieszkam tu, pod operą, ale wracam! Kradnę jedzenie i co mi potrzebne. Nie może mnie wyrzucić, nie Raoula [laughs]... Potem zeszli na dół, szukając pająków... ale zamiast nich znaleźli skarb z kapliczki..."
+    },
+    "HMT12203": {
+      "filename": "HMT12203.WAV",
+      "duration_s": 16.189,
+      "stt_en": "Now she has that too. I've seen her with it. It has powers. You, you could steal it from her. Yes. That would make her sad. Let's see. What would she sing?",
+      "stt_en_annotated": "Now she has that too. [pause 0.82s] I've seen her with it. [pause 0.52s] It has powers. You, [pause 1.00s] you could steal it from her. Yes. [pause 1.02s] That would make her sad. [pause 0.76s] Let's see. [pause 0.90s] What would she sing?",
+      "loc_en": "Now she has that too! I've seen her with it. It has powers! You... you could steal it from her! Yes! That would make her sad! Let's see... what would she sing?",
+      "loc_pl": "Teraz i to ma! Widziałem ją z tym. To ma moc! Ty... mógłbyś jej to ukraść! Tak! To by ją zasmuciło! Zobaczmy... co by wtedy zaśpiewała?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "too.",
+          "before_word": "I've",
+          "start": 2.02,
+          "end": 2.84,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "it.",
+          "before_word": "It",
+          "start": 3.84,
+          "end": 4.36,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "You,",
+          "before_word": "you",
+          "start": 6.02,
+          "end": 7.02,
+          "duration_s": 1.0,
+          "severity": "long"
+        },
+        {
+          "after_word": "Yes.",
+          "before_word": "That",
+          "start": 9.08,
+          "end": 10.1,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "sad.",
+          "before_word": "Let's",
+          "start": 11.84,
+          "end": 12.6,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "see.",
+          "before_word": "What",
+          "start": 13.26,
+          "end": 14.16,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=6,max=1.02s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Teraz i to ma! Widziałem ją z tym. To ma moc! Ty... mógłbyś jej to ukraść! Tak! To by ją zasmuciło! Zobaczmy... co by wtedy zaśpiewała?"
+    },
+    "HMT12204": {
+      "filename": "HMT12204.WAV",
+      "duration_s": 20.663,
+      "stt_en": "Ah, I know. Lady Valerius weeping in her chamber, uh, sings, \"I, Lady Valerius, am so, so sad. Where has the treasure gone that once made me glad?\"",
+      "stt_en_annotated": "Ah, I know. [pause 1.02s] Lady Valerius weeping in her chamber, [pause 0.82s] uh, sings, \"I, [pause 0.44s] Lady Valerius, am so, [pause 0.62s] so [pause 0.66s] sad. [pause 0.48s] Where has the treasure gone that once made me glad?\"",
+      "loc_en": "Ahh... I know! Lady Valerius weeping in her chamber... sings, 'I, Lady Valerius, am so so sad! Where has the treasure gone, that once made me glad?'",
+      "loc_pl": "Ach... wiem! Lady Valerius szlochająca w swej komnacie... śpiewa: „Ja, Lady Valerius, jestem tak bardzo smutna! Gdzie podział się skarb, co niegdyś mnie cieszył?”",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "know.",
+          "before_word": "Lady",
+          "start": 2.32,
+          "end": 3.34,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "chamber,",
+          "before_word": "uh,",
+          "start": 5.38,
+          "end": 6.2,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "\"I,",
+          "before_word": "Lady",
+          "start": 8.52,
+          "end": 8.96,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "so,",
+          "before_word": "so",
+          "start": 11.64,
+          "end": 12.26,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "so",
+          "before_word": "sad.",
+          "start": 12.6,
+          "end": 13.26,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "sad.",
+          "before_word": "Where",
+          "start": 13.98,
+          "end": 14.46,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=6,max=1.02s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Ach... wiem! Lady Valerius szlochająca w swej komnacie... śpiewa: „Ja, Lady Valerius, jestem tak bardzo smutna! Gdzie podział się skarb, co niegdyś mnie cieszył?”"
+    },
+    "HMT12205": {
+      "filename": "HMT12205.WAV",
+      "duration_s": 34.407,
+      "stt_en": "You need a map? Raoul has a map. You need a key? You can get that too from me. Remember, left at the sewer, though the right might look newer. That's the secret of the way in. Now go, go, go. Up, up the rope you go. Why do you move so slow? Let us reenact the memorable scene again between Raoul and Valerius at the bridge. I'll begin. [humming]",
+      "stt_en_annotated": "You need a map? [pause 1.02s] Raoul has a map. [pause 0.70s] You need a key? [pause 1.18s] You can get that too from me. [pause 1.14s] Remember, [pause 1.00s] left at the sewer, [pause 0.64s] though the right might look newer. That's the secret of the way in. Now go, go, go. [pause 0.50s] Up, up the rope you go. Why do you move so slow? [pause 2.76s] Let us reenact the memorable scene again between Raoul and Valerius at the bridge. [pause 0.40s] I'll begin. [event: humming]",
+      "loc_en": "You need a map? Raoul has a map. You need a key? You can get that too from me. Remember, 'A left at the sewer, though the right might look newer.' That's the secret of the way in. Now go, go, go! Up, up the rope you go, why do you move so slooooooow...? Let us reenact the memorable scene again between Raoul and Valerius at the bridge. I'll beginnnnnn! (Hums)",
+      "loc_pl": "Potrzebujesz mapy? Raoul ma mapę. Potrzebujesz klucza? To też możesz dostać ode mnie. Pamiętaj: „W lewo w kanałach, choć w prawo nowsza zdaje się ścieżka.” Oto sekret wejścia. Teraz idź, idź, idź! W górę, w górę po linie idź, czemu poruszasz się tak woooooolno...? Odegramy znów pamiętną scenę między Raoulem i Valerius na moście. Ja zacznaaaaam! (Nuci)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "map?",
+          "before_word": "Raoul",
+          "start": 1.06,
+          "end": 2.08,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "map.",
+          "before_word": "You",
+          "start": 3.06,
+          "end": 3.76,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "key?",
+          "before_word": "You",
+          "start": 4.46,
+          "end": 5.64,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "me.",
+          "before_word": "Remember,",
+          "start": 7.5,
+          "end": 8.64,
+          "duration_s": 1.14,
+          "severity": "long"
+        },
+        {
+          "after_word": "Remember,",
+          "before_word": "left",
+          "start": 9.18,
+          "end": 10.18,
+          "duration_s": 1.0,
+          "severity": "long"
+        },
+        {
+          "after_word": "sewer,",
+          "before_word": "though",
+          "start": 11.18,
+          "end": 11.82,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "go.",
+          "before_word": "Up,",
+          "start": 17.42,
+          "end": 17.92,
+          "duration_s": 0.5,
+          "severity": "medium"
+        },
+        {
+          "after_word": "slow?",
+          "before_word": "Let",
+          "start": 20.92,
+          "end": 23.68,
+          "duration_s": 2.76,
+          "severity": "long"
+        },
+        {
+          "after_word": "bridge.",
+          "before_word": "I'll",
+          "start": 27.6,
+          "end": 28.0,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=9,max=2.76s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Potrzebujesz mapy? Raoul ma mapę. Potrzebujesz klucza? To też możesz dostać ode mnie. Pamiętaj: „W lewo w kanałach, choć w prawo nowsza zdaje się ścieżka.” Oto sekret wejścia. Teraz idź, idź, idź! W górę, w górę po linie idź, czemu poruszasz się tak wolno...? Odegramy znów pamiętną scenę między Raoulem i Valerius na moście. Ja zaczynam!"
+    },
+    "HMTA0CO1": {
+      "filename": "HMTA0CO1.WAV",
+      "duration_s": 1.845,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMTA0CO2": {
+      "filename": "HMTA0CO2.WAV",
+      "duration_s": 3.413,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMTA0CO3": {
+      "filename": "HMTA0CO3.WAV",
+      "duration_s": 2.029,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Throat Clearing)",
+      "loc_pl": "(Odchrząkuje)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "HMTA0CO4": {
+      "filename": "HMTA0CO4.WAV",
+      "duration_s": 2.86,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HMTA0CO5": {
+      "filename": "HMTA0CO5.WAV",
+      "duration_s": 2.86,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Throat Clearing, Coughing)",
+      "loc_pl": "(Odchrząkuje, kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat] [cough]"
+    },
+    "HMTA0HU1": {
+      "filename": "HMTA0HU1.WAV",
+      "duration_s": 9.64,
+      "stt_en": "[humming] Oh, yes, it is very good, isn't it? Yes. Ah, yes. [humming]",
+      "stt_en_annotated": "[event: humming] Oh, yes, it is very good, isn't it? Yes. Ah, yes. [event: humming]",
+      "loc_en": "(Humming) ...Oh yes, that is very good isn't it? Yes hahaha yes...",
+      "loc_pl": "(Nuci) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...",
+      "detected_audio_events": [
+        "[event: humming]",
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "...O tak, to bardzo dobre, prawda? Tak, [laughs] tak..."
+    },
+    "HMTA0HU2": {
+      "filename": "HMTA0HU2.WAV",
+      "duration_s": 17.342,
+      "stt_en": "[humming] Oh, yeah. [clears throat] My throat is a bit dry, uh, down here in the dams. [humming]",
+      "stt_en_annotated": "[event: humming] Oh, yeah. [clears throat] My throat is a bit dry, uh, [pause 1.16s] down here in the dams. [pause 0.54s] [event: humming]",
+      "loc_en": "(Humming) ...Oh yes, my throat is a bit dry today... down here in the damp...",
+      "loc_pl": "(Nuci) ...O tak, mam dziś trochę suche gardło... tu na dole, w tej wilgoci...",
+      "detected_audio_events": [
+        "[event: humming]",
+        "[clears throat]",
+        "[event: humming]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "uh,",
+          "before_word": "down",
+          "start": 7.86,
+          "end": 9.02,
+          "duration_s": 1.16,
+          "severity": "long"
+        },
+        {
+          "after_word": "dams.",
+          "before_word": "[humming]",
+          "start": 10.1,
+          "end": 10.64,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([clears throat])",
+        "pauses_detected(count=2,max=1.16s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "...O tak, [clears throat] mam dziś trochę suche gardło... tu na dole, w tej wilgoci..."
+    },
+    "HMTA0HU3": {
+      "filename": "HMTA0HU3.WAV",
+      "duration_s": 12.084,
+      "stt_en": "[laughing] Oh, you won't hear Rodrigo hit those low notes for you. No, not him ever. [humming]",
+      "stt_en_annotated": "[laughs] [pause 0.76s] Oh, you won't hear Rodrigo hit those low notes for you. No, not him ever. [event: humming]",
+      "loc_en": "(Humming) ...Oh you won't hear Rodrigo hit those low notes will you? Oh no, not him, never hahaha...",
+      "loc_pl": "(Nuci) ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, hahaha...",
+      "detected_audio_events": [
+        "[laughs]",
+        "[event: humming]"
+      ],
+      "detected_pauses": [
+        {
+          "after_word": "[laughs]",
+          "before_word": "Oh,",
+          "start": 2.32,
+          "end": 3.08,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])",
+        "pauses_detected(count=1,max=0.76s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[laughs] ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, [chuckles]"
+    },
+    "HMTA0SI1": {
+      "filename": "HMTA0SI1.WAV",
+      "duration_s": 14.851,
+      "stt_en": "I am telling a terrible story, but it doesn't diminish my glory, for they would have taken my daughters over the... I can't remember the rest of the words. It's been so long now, but I had such glory, such fame.",
+      "stt_en_annotated": "I am telling a terrible story, but it doesn't diminish my glory, for they would have taken my daughters over the... [pause 0.54s] I can't remember the rest of the words. It's been so long now, but [pause 0.54s] I had such glory, such fame.",
+      "loc_en": null,
+      "loc_pl": null,
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "the...",
+          "before_word": "I",
+          "start": 6.86,
+          "end": 7.4,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "but",
+          "before_word": "I",
+          "start": 11.0,
+          "end": 11.54,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=2,max=0.54s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Opowiadam straszną historię, lecz nie umniejsza to mej chwały, bo zabraliby me córki przez... Nie pamiętam reszty słów, tyle czasu minęło... ale ech... miałem taką chwałę, taką sławę..."
+    },
+    "HMTA0SI2": {
+      "filename": "HMTA0SI2.WAV",
+      "duration_s": 12.038,
+      "stt_en": "A British tar is a soaring... What? A soaring bird, a soaring fish. I, I can't remember. Hmm. Oh, dear.",
+      "stt_en_annotated": "A British tar is a soaring... [pause 0.84s] What? A soaring bird, a soaring [pause 1.06s] fish. I, I can't remember. Hmm. Oh, dear.",
+      "loc_en": "(Singing) A British tar is a soaring... hmm what? A bridge? A soaring... bird, a soaring... fish? I-I can't remember. Hmhm, oh dear.",
+      "loc_pl": "(Śpiewa) Dzielny marynarz to wzbijający się... hmm, co? Most? Wzbijający się... ptak, wzbijająca się... ryba? N-nie pamiętam. Hmhm, o rety.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "soaring...",
+          "before_word": "What?",
+          "start": 3.2,
+          "end": 4.04,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "soaring",
+          "before_word": "fish.",
+          "start": 7.7,
+          "end": 8.76,
+          "duration_s": 1.06,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.06s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Dzielny marynarz to wzbijający się... hmm, co? Most? Wzbijający się... ptak, wzbijająca się... ryba? N-nie pamiętam. Hmhm, o rety."
+    },
+    "HMTA0SI3": {
+      "filename": "HMTA0SI3.WAV",
+      "duration_s": 9.686,
+      "stt_en": "[singing] Yes, that's good, isn't it? [laughing]",
+      "stt_en_annotated": "[event: singing] Yes, that's good, isn't it? [laughs]",
+      "loc_en": "(Singing) ...Oh yes, that's good isn't it? Huhuh...",
+      "loc_pl": "(Śpiewa) ...O tak, to dobre, prawda? Huhuh...",
+      "detected_audio_events": [
+        "[event: singing]",
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "...O tak, to dobre, prawda? [chuckles]"
+    },
+    "HMTA1__1": {
+      "filename": "hmta1__1.wav",
+      "duration_s": 0.784,
+      "stt_en": "Huh?",
+      "stt_en_annotated": "Huh?",
+      "loc_en": "Huh?",
+      "loc_pl": "Hę?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hę?"
+    },
+    "HMTA1H_1": {
+      "filename": "hmta1h_1.wav",
+      "duration_s": 2.444,
+      "stt_en": "Noise. Noise.",
+      "stt_en_annotated": "Noise. [pause 0.54s] Noise.",
+      "loc_en": "Noise... noise?",
+      "loc_pl": "Hałas... hałas?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Noise.",
+          "before_word": "Noise.",
+          "start": 0.92,
+          "end": 1.46,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.54s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hałas... hałas?"
+    },
+    "HMTA1V_1": {
+      "filename": "hmta1v_1.wav",
+      "duration_s": 2.952,
+      "stt_en": "Hmm. Do mine eyes deceive?",
+      "stt_en_annotated": "Hmm. [pause 0.42s] Do mine eyes deceive?",
+      "loc_en": "Hmm... Do mine eyes deceive?",
+      "loc_pl": "Hmm... Czy oczy mnie mylą?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Do",
+          "start": 0.5,
+          "end": 0.92,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "Hmm... Czy oczy mnie mylą?"
+    },
+    "HMTA2__1": {
+      "filename": "hmta2__1.wav",
+      "duration_s": 1.43,
+      "stt_en": "Who's there?",
+      "stt_en_annotated": "Who's there?",
+      "loc_en": "Who's there?",
+      "loc_pl": "Kto tam?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kto tam?"
+    },
+    "HMTA3__1": {
+      "filename": "hmta3__1.wav",
+      "duration_s": 3.413,
+      "stt_en": "Don't hurt me, please.",
+      "stt_en_annotated": "Don't [pause 0.90s] hurt me, [pause 0.70s] please.",
+      "loc_en": "Don't... hurt me... please!",
+      "loc_pl": "Nie... krzywdź mnie... proszę!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Don't",
+          "before_word": "hurt",
+          "start": 0.3,
+          "end": 1.2,
+          "duration_s": 0.9,
+          "severity": "long"
+        },
+        {
+          "after_word": "me,",
+          "before_word": "please.",
+          "start": 1.64,
+          "end": 2.34,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.90s)"
+      ],
+      "needs_review": true,
+      "skip": false,
+      "text_tts": "[panicked] Nie... krzywdź mnie... proszę!"
+    },
+    "HMTBAK_1": {
+      "filename": "hmtbak_1.wav",
+      "duration_s": 0.83,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Oh!",
+      "loc_pl": "Och!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Och!"
+    },
+    "HMTDIE": {
+      "filename": "hmtdie.wav",
+      "duration_s": 0.784,
+      "stt_en": "Hmm.",
+      "stt_en_annotated": "Hmm.",
+      "loc_en": "Ugh!",
+      "loc_pl": "Ech!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ech!"
+    },
+    "HMTHHI_1": {
+      "filename": "hmthhi_1.wav",
+      "duration_s": 0.738,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Oof!",
+      "loc_pl": "Uff!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Uff!"
+    },
+    "HMTHHI_2": {
+      "filename": "hmthhi_2.wav",
+      "duration_s": 1.061,
+      "stt_en": "Hmm.",
+      "stt_en_annotated": "Hmm.",
+      "loc_en": "Oooh!",
+      "loc_pl": "Oooh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Oooh!"
+    },
+    "HMTHLO_1": {
+      "filename": "hmthlo_1.wav",
+      "duration_s": 1.707,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Aaaaah!",
+      "loc_pl": "Aaaaah!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Aaaaah!"
+    },
+    "HMTHLO_2": {
+      "filename": "hmthlo_2.wav",
+      "duration_s": 1.384,
+      "stt_en": "Oh.",
+      "stt_en_annotated": "Oh.",
+      "loc_en": "Oooh!",
+      "loc_pl": "Oooh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Oooh!"
+    },
+    "HMTHLO_3": {
+      "filename": "hmthlo_3.wav",
+      "duration_s": 1.43,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Aaaaah!",
+      "loc_pl": "Aaaaah!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
+      "skip": true,
+      "text_tts": "Aaaaah!"
+    },
+    "HMTHLO_4": {
+      "filename": "hmthlo_4.wav",
+      "duration_s": 1.799,
+      "stt_en": "[trumpet sounds]",
+      "stt_en_annotated": "[event: trumpet sounds]",
+      "loc_en": "Aaaaah!",
+      "loc_pl": "Aaaaah!",
+      "detected_audio_events": [
+        "[event: trumpet sounds]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaah!"
+    }
+  }
+}

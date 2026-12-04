@@ -1,0 +1,759 @@
+{
+  "voice": "Ramirez",
+  "generated_at": "2026-12-04T12:51:01+00:00",
+  "stt_cache": "stt/Ramirez.json",
+  "summary": {
+    "total_files": 33,
+    "with_audio_events": 9,
+    "with_pauses": 17,
+    "with_discrepancies": 24
+  },
+  "items": {
+    "RMZA0MU1": {
+      "filename": "RMZA0MU1.WAV",
+      "duration_s": 10.793,
+      "stt_en": "Maybe I should send some muscle after the Stone Group. Think the taxes will get covered from the fund. Need to get Geoff's leg broken. Can't defy me like that.",
+      "stt_en_annotated": "Maybe I should send some muscle after the Stone Group. [pause 1.18s] Think the taxes will get covered from the fund. [pause 1.72s] Need to get Geoff's leg broken. Can't defy me like that.",
+      "loc_en": "Maybe I should send some muscle after the Stone Group. Think the taxes will get covered from the fund. Need to get Joff's leg broken; can't defy me like that.",
+      "loc_pl": "Może powinienem posłać paru osiłków do Grupy Stone. Chyba podatki pokryje się z funduszu. Trzeba połamać Joffowi nogę; nie będzie mi się tak stawiał.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Group.",
+          "before_word": "Think",
+          "start": 2.2,
+          "end": 3.38,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "fund.",
+          "before_word": "Need",
+          "start": 5.44,
+          "end": 7.16,
+          "duration_s": 1.72,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[whispers] Może powinienem posłać paru osiłków do Grupy Stone... Chyba podatki pokryje się z funduszu... Trzeba połamać Joffowi nogę. Nie będzie mi się tak stawiał."
+    },
+    "RMZA0WH1": {
+      "filename": "RMZA0WH1.WAV",
+      "duration_s": 5.858,
+      "stt_en": "[whistling]",
+      "stt_en_annotated": "[event: whistling]",
+      "loc_en": "(Whistling)",
+      "loc_pl": "(Gwiżdże)",
+      "detected_audio_events": [
+        "[event: whistling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZA0WH2": {
+      "filename": "RMZA0WH2.WAV",
+      "duration_s": 7.149,
+      "stt_en": "[whistling]",
+      "stt_en_annotated": "[event: whistling]",
+      "loc_en": "(Whistling)",
+      "loc_pl": "(Gwiżdże)",
+      "detected_audio_events": [
+        "[event: whistling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZA1__1": {
+      "filename": "rmza1__1.wav",
+      "duration_s": 1.015,
+      "stt_en": "What was that?",
+      "stt_en_annotated": "What was that?",
+      "loc_en": "What was that?",
+      "loc_pl": "Co to było?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to było?"
+    },
+    "RMZA1_W1": {
+      "filename": "RMZA1_W1.WAV",
+      "duration_s": 1.199,
+      "stt_en": "What was that there?",
+      "stt_en_annotated": "What was that there?",
+      "loc_en": "What was that, there?",
+      "loc_pl": "Co to tam było?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co to tam było?"
+    },
+    "RMZA1H_1": {
+      "filename": "RMZA1H_1.WAV",
+      "duration_s": 1.476,
+      "stt_en": "Odd noise there.",
+      "stt_en_annotated": "Odd noise there.",
+      "loc_en": "Odd noise, there.",
+      "loc_pl": "Dziwny dźwięk.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dziwny dźwięk."
+    },
+    "RMZA1HW1": {
+      "filename": "rmza1hw1.wav",
+      "duration_s": 1.153,
+      "stt_en": "What did you say?",
+      "stt_en_annotated": "What did you say?",
+      "loc_en": "What did you say?",
+      "loc_pl": "Co powiedziałeś?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co powiedziałeś?"
+    },
+    "RMZA1V_1": {
+      "filename": "rmza1v_1.wav",
+      "duration_s": 3.367,
+      "stt_en": "Hmm. Would have sworn I saw something.",
+      "stt_en_annotated": "Hmm. [pause 1.10s] Would have sworn I saw something.",
+      "loc_en": "Hmm... Would've sworn I saw something.",
+      "loc_pl": "Hmm... Przysiągłbym, że coś widziałem.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "Would",
+          "start": 0.38,
+          "end": 1.48,
+          "duration_s": 1.1,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.10s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Przysiągłbym, że coś widziałem."
+    },
+    "RMZA1VW1": {
+      "filename": "rmza1vw1.wav",
+      "duration_s": 1.43,
+      "stt_en": "Did you see that there?",
+      "stt_en_annotated": "Did you see that there?",
+      "loc_en": "Did you see that there?",
+      "loc_pl": "Widziałeś to tam?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widziałeś to tam?"
+    },
+    "RMZA2__1": {
+      "filename": "rmza2__1.wav",
+      "duration_s": 2.076,
+      "stt_en": "Hey, show yourself.",
+      "stt_en_annotated": "Hey, [pause 0.64s] show yourself.",
+      "loc_en": "Hey! Show yourself!",
+      "loc_pl": "Hej! Pokaż się!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "show",
+          "start": 0.28,
+          "end": 0.92,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Hej... pokaż się!"
+    },
+    "RMZA2H_1": {
+      "filename": "rmza2h_1.wav",
+      "duration_s": 5.12,
+      "stt_en": "Look, you, stop lurking back there. I won't have any servants lurking.",
+      "stt_en_annotated": "Look, you, [pause 0.58s] stop lurking back there. [pause 0.90s] I won't have any servants lurking.",
+      "loc_en": "Look you, stop lurking back there! I won't have any servants lurking.",
+      "loc_pl": "Słuchaj no, przestań się tam czaić! Nie będę tolerował czającej się służby.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "you,",
+          "before_word": "stop",
+          "start": 0.54,
+          "end": 1.12,
+          "duration_s": 0.58,
+          "severity": "medium"
+        },
+        {
+          "after_word": "there.",
+          "before_word": "I",
+          "start": 2.24,
+          "end": 3.14,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.90s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Słuchaj no — przestań się tam czaić... Nie będę tolerował czającej się służby."
+    },
+    "RMZA2V_1": {
+      "filename": "rmza2v_1.wav",
+      "duration_s": 3.69,
+      "stt_en": "Who's that there? Come out of the shadows, you.",
+      "stt_en_annotated": "Who's that there? [pause 1.50s] Come out of the shadows, you.",
+      "loc_en": "Who's that there? Come out of the shadows, you!",
+      "loc_pl": "Kto tam jest? Wyjdź z cienia, ty!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "Come",
+          "start": 0.68,
+          "end": 2.18,
+          "duration_s": 1.5,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kto tam jest?... Wyjdź z cienia, ty!"
+    },
+    "RMZA3NA1": {
+      "filename": "rmza3na1.wav",
+      "duration_s": 6.688,
+      "stt_en": "Ah! Look, who- whoever you are, I, I can make it well worth your while to cause no trouble.",
+      "stt_en_annotated": "Ah! [pause 0.86s] Look, who- whoever you are, [pause 0.68s] I, [pause 0.44s] I can make it well worth your while to cause no trouble.",
+      "loc_en": "Aaah! Look, who-whoever you are, I-I can make it well worth your while to cause no trouble!",
+      "loc_pl": "Aaach! Słuchaj, k-kimkolwiek jesteś, m-mogę ci się sowicie odwdzięczyć, jeśli nie narobisz kłopotów!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Look,",
+          "start": 0.38,
+          "end": 1.24,
+          "duration_s": 0.86,
+          "severity": "long"
+        },
+        {
+          "after_word": "are,",
+          "before_word": "I,",
+          "start": 2.7,
+          "end": 3.38,
+          "duration_s": 0.68,
+          "severity": "medium"
+        },
+        {
+          "after_word": "I,",
+          "before_word": "I",
+          "start": 3.44,
+          "end": 3.88,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked, shouts] Ach!... Słuchaj, k-kimkolwiek jesteś... ja — mogę ci się sowicie odwdzięczyć, jeśli nie narobisz kłopotów!"
+    },
+    "RMZA3S_1": {
+      "filename": "rmza3s_1.wav",
+      "duration_s": 2.998,
+      "stt_en": "Ah! Who are you and how did you get in here?",
+      "stt_en_annotated": "Ah! [pause 0.78s] Who are you and how did you get in here?",
+      "loc_en": "Aaah! Who are you and how did you get in here?",
+      "loc_pl": "Aaach! Kim jesteś i jak tu wszedłeś?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah!",
+          "before_word": "Who",
+          "start": 0.38,
+          "end": 1.16,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked, shouts] Ach!... Kim jesteś i jak tu wszedłeś?"
+    },
+    "RMZALMA1": {
+      "filename": "rmzalma1.wav",
+      "duration_s": 2.537,
+      "stt_en": "You won't look so smug when my guards get here.",
+      "stt_en_annotated": "You won't look so smug when my guards get here.",
+      "loc_en": "You won't look so smug when my guards get here!",
+      "loc_pl": "Nie będziesz miał takiej bezczelnej miny, gdy zjawią się moi strażnicy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry, shouts] Nie będziesz miał takiej bezczelnej miny, gdy zjawią się moi strażnicy!"
+    },
+    "RMZBAK_1": {
+      "filename": "rmzbak_1.wav",
+      "duration_s": 3.229,
+      "stt_en": "Should have known. Nothing could get in here.",
+      "stt_en_annotated": "Should have known. [pause 0.86s] Nothing could get in here.",
+      "loc_en": "Should've known. Nothing could get in here.",
+      "loc_pl": "Mogłem się domyślić. Nikt by się tu nie dostał.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "known.",
+          "before_word": "Nothing",
+          "start": 0.82,
+          "end": 1.68,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Mogłem się domyślić... Nikt by się tu nie dostał."
+    },
+    "RMZBOD_1": {
+      "filename": "rmzbod_1.wav",
+      "duration_s": 4.751,
+      "stt_en": "Builder's gold. An assassin. Guards! Guards!",
+      "stt_en_annotated": "Builder's gold. [pause 0.64s] An assassin. [pause 0.56s] Guards! [pause 0.42s] Guards!",
+      "loc_en": "Builder's Gold! An assassin! Guards, guards!",
+      "loc_pl": "Na złoto Budowniczego! Zabójca! Straże, straże!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "gold.",
+          "before_word": "An",
+          "start": 0.92,
+          "end": 1.56,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "assassin.",
+          "before_word": "Guards!",
+          "start": 2.22,
+          "end": 2.78,
+          "duration_s": 0.56,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Guards!",
+          "before_word": "Guards!",
+          "start": 3.28,
+          "end": 3.7,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked, shouts] Na złoto Budowniczego... Zabójca... Straże! — Straże!"
+    },
+    "RMZCHG_1": {
+      "filename": "RMZCHG_1.WAV",
+      "duration_s": 4.336,
+      "stt_en": "So it's you, is it then? I'll finish you myself, you thieving jackal.",
+      "stt_en_annotated": "So it's you, is it then? [pause 0.76s] I'll finish you myself, you thieving jackal.",
+      "loc_en": "So it's you, is it then? I'll finish you myself, you thieving jackal!",
+      "loc_pl": "Więc to ty, tak? Sam cię wykończę, złodziejski szakalu!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "then?",
+          "before_word": "I'll",
+          "start": 1.16,
+          "end": 1.92,
+          "duration_s": 0.76,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry, shouts] Więc to ty, tak?... Sam cię wykończę, złodziejski szakalu!"
+    },
+    "RMZDIEA1": {
+      "filename": "RMZDIEA1.WAV",
+      "duration_s": 0.876,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "Uughh!",
+      "loc_pl": "Uughh!",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZDIEC1": {
+      "filename": "rmzdiec1.wav",
+      "duration_s": 4.428,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Haaa-aah...! Aaaaah...",
+      "loc_pl": "Haaa-aach...! Aaaaach...",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "stt_shorter_than_loc_en(stt=0,en=3)"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHHI_1": {
+      "filename": "RMZHHI_1.WAV",
+      "duration_s": 0.6,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Urgh!",
+      "loc_pl": "Urgh!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHHI_2": {
+      "filename": "RMZHHI_2.WAV",
+      "duration_s": 0.738,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Urgh!",
+      "loc_pl": "Urgh!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHHI_3": {
+      "filename": "RMZHHI_3.WAV",
+      "duration_s": 0.646,
+      "stt_en": "[coughing]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "Urgh!",
+      "loc_pl": "Urgh!",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHLO_1": {
+      "filename": "rmzhlo_1.wav",
+      "duration_s": 0.969,
+      "stt_en": "Duh.",
+      "stt_en_annotated": "Duh.",
+      "loc_en": "Duuuh!",
+      "loc_pl": "Duuuh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHLO_2": {
+      "filename": "rmzhlo_2.wav",
+      "duration_s": 1.199,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Aaaah!",
+      "loc_pl": "Aaaah!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHLO_3": {
+      "filename": "rmzhlo_3.wav",
+      "duration_s": 0.969,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Huurgh!",
+      "loc_pl": "Huurgh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "RMZHLOW1": {
+      "filename": "rmzhlow1.wav",
+      "duration_s": 3.321,
+      "stt_en": "Oh, oh, help me, you idiot.",
+      "stt_en_annotated": "Oh, [pause 0.72s] oh, help me, you idiot.",
+      "loc_en": "Uughh, ohhh! Help me, you idiot!",
+      "loc_pl": "Uuchh, ochhh! Pomóż mi, idioto!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Oh,",
+          "before_word": "oh,",
+          "start": 0.44,
+          "end": 1.16,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked, shouts] Och... och, pomóż mi, idioto!"
+    },
+    "RMZLAR_1": {
+      "filename": "rmzlar_1.wav",
+      "duration_s": 4.059,
+      "stt_en": "Guards, seat him at once. Search for an intruder.",
+      "stt_en_annotated": "Guards, seat him at once. [pause 0.72s] Search for an intruder.",
+      "loc_en": "Guards, see to this at once! search for an intruder!",
+      "loc_pl": "Straże, zajmijcie się tym natychmiast! Szukajcie intruza!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "once.",
+          "before_word": "Search",
+          "start": 1.64,
+          "end": 2.36,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry, shouts] Straże, zajmijcie się tym natychmiast... Szukajcie intruza!"
+    },
+    "RMZLOS_1": {
+      "filename": "rmzlos_1.wav",
+      "duration_s": 2.813,
+      "stt_en": "Damn. Where did he go?",
+      "stt_en_annotated": "Damn. [pause 1.02s] Where did he go?",
+      "loc_en": "Damn. Where did he go?",
+      "loc_pl": "Cholera. Gdzie on poszedł?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Damn.",
+          "before_word": "Where",
+          "start": 0.4,
+          "end": 1.42,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[sighs] Cholera... Gdzie on poszedł?"
+    },
+    "RMZMIS_1": {
+      "filename": "rmzmis_1.wav",
+      "duration_s": 3.598,
+      "stt_en": "Who took this? I'll see him buried alive.",
+      "stt_en_annotated": "Who took this? [pause 0.82s] I'll see him buried alive.",
+      "loc_en": "Who took this? I'll see him buried alive!",
+      "loc_pl": "Kto to zabrał? Każę go zakopać żywcem!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "this?",
+          "before_word": "I'll",
+          "start": 0.8,
+          "end": 1.62,
+          "duration_s": 0.82,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.82s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kto to zabrał?... Każę go zakopać żywcem!"
+    },
+    "RMZRUNA1": {
+      "filename": "rmzruna1.wav",
+      "duration_s": 4.889,
+      "stt_en": "Guards, guards, over here. I want this man dead.",
+      "stt_en_annotated": "Guards, guards, [pause 0.46s] over here. [pause 0.54s] I want this man dead.",
+      "loc_en": "Guards! Guards! Over here! I want this man dead!",
+      "loc_pl": "Straże! Straże! Tutaj! Chcę, żeby ten człowiek był martwy!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "guards,",
+          "before_word": "over",
+          "start": 1.4,
+          "end": 1.86,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "here.",
+          "before_word": "I",
+          "start": 2.4,
+          "end": 2.94,
+          "duration_s": 0.54,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.54s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[panicked, shouts] Straże, straże — tutaj... Chcę, żeby ten człowiek był martwy!"
+    },
+    "RMZSEC_1": {
+      "filename": "rmzsec_1.wav",
+      "duration_s": 3.92,
+      "stt_en": "Guards, there's an intruder in the house. Look here.",
+      "stt_en_annotated": "Guards, [pause 0.62s] there's an intruder in the house. [pause 0.42s] Look here.",
+      "loc_en": "Guards, there's an intruder in the house! Look here!",
+      "loc_pl": "Straże, w domu jest intruz! Sprawdźcie tutaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Guards,",
+          "before_word": "there's",
+          "start": 0.46,
+          "end": 1.08,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "house.",
+          "before_word": "Look",
+          "start": 2.32,
+          "end": 2.74,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Straże... w domu jest intruz — sprawdźcie tutaj!"
+    },
+    "RMZSMA_1": {
+      "filename": "rmzsma_1.wav",
+      "duration_s": 2.813,
+      "stt_en": "Hey, what's going on here?",
+      "stt_en_annotated": "Hey, [pause 0.90s] what's going on here?",
+      "loc_en": "Hey... What's going on here?",
+      "loc_pl": "Hej... Co tu się dzieje?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hey,",
+          "before_word": "what's",
+          "start": 0.36,
+          "end": 1.26,
+          "duration_s": 0.9,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.90s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hej... Co tu się dzieje?"
+    }
+  }
+}

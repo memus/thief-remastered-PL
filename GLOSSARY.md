@@ -1,0 +1,212 @@
+# Thief: The Dark Project Remastered (PL)
+
+Kanoniczny słownik terminologii i stylu dla polskiego spolszczenia gry *Thief: The Dark Project Remastered* (`mods/thief_pl.kpf`), obowiązujący w `localization/loc_polish.txt` oraz w napisach filmowych `.srt`.
+
+## Language
+
+### Frakcje i bóstwa
+
+**Młotowcy** *(Hammerites)*:
+Członkowie Zakonu Młota, fanatycznego bractwa czczącego Budowniczego, prawo i porządek.
+_Avoid_: Młotodzierżcy, Hammerici, Młociarze
+
+**Zakon Młota** *(Order of the Hammer)*:
+Oficjalna nazwa zgromadzenia Młotowców.
+_Avoid_: Bractwo Młotowców (jako nazwa własna)
+
+**Strażnicy** *(Keepers)*:
+Tajne bractwo kronikarzy i obserwatorów czuwające nad równowagą w Mieście.
+_Avoid_: Opiekunowie, Kustosze, Keeperzy
+
+**Poganie** *(Pagans)*:
+Wyznawcy Oszusta, dzikiej natury i chaosu, wrodzy cywilizacji oraz Młotowcom.
+_Avoid_: Pogańscy, Leśni (jako główna nazwa frakcji)
+
+**Budowniczy** *(The Builder)*:
+Bóstwo Młotowców symbolizujące postęp, rzemiosło, kucie i porządek.
+_Avoid_: Stwórca, Konstruktor, Kreator
+
+**Oszust** *(The Trickster)*:
+Bóstwo Pogan uosabiające chaos, magię i dziką przyrodę.
+_Avoid_: Szalbierz, Krętacz, Kuglarz, Trickster
+
+**Leśny Pan** *(Woodsie Lord)*:
+Przydomek Oszusta używany przez Pogan w modlitwach i mowie potocznej.
+_Avoid_: Pan Lasu, Władca Lasu, Leśny Władca
+
+### Postacie i organizacje miejskie
+
+**Nazwy własne postaci** *(Garrett, Constantine, Viktoria, lord Bafford, Ramirez, Cutty, Quintus)*:
+Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Constantine’a*, *Viktorii*, *Róg Quintusa*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”**, żeby syntezator nie czytał podwojonego „tt” przed „c”.
+_Avoid_: Konstantyn, Wiktoria, Kwintus, nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”
+
+**Straż Miejska** *(The City Watch)*:
+Siły porządkowe patrolujące ulice Miasta.
+_Avoid_: Warta Miejska, Policja Miejska
+
+### Lokacje i artefakty
+
+**Miasto** *(The City)*:
+Główna metropolia świata gry, pisana wielką literą jako nazwa własna.
+_Avoid_: miasto (małą literą w odniesieniu do nazwy własnej)
+
+**Stara Dzielnica** *(Old Quarter)*:
+Opuszczona, odgrodzona murem część Miasta opanowana przez nieumarłych.
+_Avoid_: Old Quarter, Stare Miasto
+
+**Zaginione Miasto** *(Lost City)*:
+Starożytne podziemne ruiny pod Miastem.
+_Avoid_: Lost City, Zapomniane Miasto
+
+**Kościany Skarbiec** *(Bonehoard)*:
+Rozległe katakumby i grobowce, w których ukryto Róg Quintusa.
+_Avoid_: Bonehoard, Skarbiec Kości
+
+**Paszcza Chaosu** *(Maw of Chaos)*:
+Mroczna, zniekształcona siedziba Oszusta w zaświatach.
+_Avoid_: Maw of Chaos, Gardziel Chaosu
+
+**Cragscleft** *(Cragscleft)*:
+Więzienie i kopalnia Młotowców; nazwa własna pozostaje nieprzetłumaczona.
+_Avoid_: Rozpadlina, Skalne Urwisko
+
+**Dayport** *(Dayport)*:
+Dzielnica portowa Miasta; nazwa własna pozostaje nieprzetłumaczona.
+_Avoid_: Dzienny Port
+
+**Oko** *(The Eye)*:
+Kluczowy magiczny artefakt poszukiwany przez Constantine’a i Oszusta.
+_Avoid_: The Eye, Oko Oszusta (jako domyślna nazwa)
+
+**Róg Quintusa** *(The Horn of Quintus)*:
+Starożytny artefakt ukryty w Kościanym Skarbcu.
+_Avoid_: Róg Kwintusa
+
+**Talizman** *(Talisman — Ziemi, Wody, Ognia, Powietrza)*:
+Cztery artefakty żywiołów otwierające pieczęć katedry.
+_Avoid_: Amulet
+
+### Potwory i istoty
+
+**Nazwy gatunkowe potworów** *(burriki, craymeni, haunty, ape beasty, bugbeasty, ratmeni)*:
+Zachowują oryginalne rdzenie angielskie ze spolszczoną odmianą w liczbie pojedynczej i mnogiej (np. *burrik / burriki*, *craymen / craymeni*, *haunt / haunty*, *ape beast / ape beasty*, *bugbeast / bugbeasty*).
+_Avoid_: rakoludzie, zjawy Młotowców, małpoludy, owadzie bestie, szczuroludzie
+
+### Broń, strzały i ekwipunek
+
+**Blackjack** *(Blackjack)*:
+Podstawowa broń ogłuszająca Garretta; zachowuje oryginalną nazwę z polską odmianą (*blackjacka*, *blackjackiem*).
+_Avoid_: pałka, pałka ogłuszająca
+
+**Strzała bojowa** *(Broadhead Arrow)*:
+Standardowa strzała z szerokim grotem do walki.
+_Avoid_: strzała z szerokim grotem, strzała zwykła
+
+**Strzała wodna** *(Water Arrow)*:
+Strzała gasząca pochodnie i zmywająca ślady krwi (z wodą święconą skuteczna przeciw nieumarłym).
+_Avoid_: strzała z wodą
+
+**Strzała ognista** *(Fire Arrow)*:
+Strzała zapalająca i wybuchająca przy trafieniu.
+_Avoid_: strzała zapalająca
+
+**Strzała mchowa** *(Moss Arrow)*:
+Strzała pokrywająca podłoże wyciszającym mchem.
+_Avoid_: strzała z mchem
+
+**Strzała z liną** *(Rope Arrow)*:
+Strzała wbijająca się w drewno i rozwijająca linę do wspinaczki.
+_Avoid_: strzała linowa
+
+**Strzała hałasująca** *(Noisemaker Arrow)*:
+Strzała wydająca głośny dźwięk w celu odwrócenia uwagi strażników.
+_Avoid_: strzała dźwiękowa, strzała-grzechotka
+
+**Strzała gazowa** *(Gas Arrow)*:
+Strzała uwalniająca chmurę gazu usypiającego.
+_Avoid_: strzała z gazem
+
+**Mikstura** *(Potion — lecznicza, szybkości, oddechu, wolnego opadania, niewidzialności)*:
+Płyn użytkowy o działaniu magicznym lub alchemicznym.
+_Avoid_: eliksir, napój, wywar
+
+**Bomba błyskowa** *(Flash Bomb)*:
+Ładunek oślepiający przeciwników silnym rozbłyskiem światła.
+_Avoid_: granat błyskowy, flesz
+
+**Wytrych kwadratowy / wytrych trójkątny** *(Square-toothed / Triangle-toothed Lockpick)*:
+Dwa podstawowe narzędzia do otwierania zamków.
+_Avoid_: wytrych płaski, otwieracz
+
+**Mina / mina gazowa** *(Mine / Gas Mine)*:
+Ładunki zbliżeniowe (wybuchowy i usypiający).
+_Avoid_: pułapka wybuchowa
+
+**Woda święcona** *(Holy Water)*:
+Środek do uświęcania strzał wodnych przeciw nieumarłym.
+_Avoid_: święta woda
+
+### Terminy interfejsu (UI)
+
+**Poziomy trudności** *(Normal / Hard / Expert)*:
+**Normalny**, **Trudny**, **Ekspert**.
+_Avoid_: Zwykły, Mistrz
+
+**Łup** *(Loot)*:
+Wartość skradzionych kosztowności, złota i klejnotów w misji.
+_Avoid_: Zdobycz, Skarby (jako nazwa licznika UI)
+
+**Cele** *(Objectives)*:
+Lista zadań wymaganych do ukończenia misji.
+_Avoid_: Zadania (jako główna zakładka UI)
+
+**Sekrety** *(Secrets)*:
+Ukryte pomieszczenia i schowki odnalezione na mapie.
+_Avoid_: Tajemnice
+
+**Kieszonkostwo** *(Pickpockets)*:
+Liczba przedmiotów i sakiewek skradzionych bezpośrednio z pasów postaci.
+_Avoid_: Kradzieże kieszonkowe
+
+### Rejestr językowy frakcji i postaci
+
+**Styl Młotowców**:
+Umiarkowanie archaiczny, biblijno-kaznodziejski rejestr (*„Zaprawdę”*, *„W imię Budowniczego”*, *„heretyku”*, *„plugawe”*, *„niegodziwcu”*), zachowujący pełną czytelność w napisach podczas rozgrywki.
+_Avoid_: Ciężka staropolszczyzna z szykiem przestawnym utrudniającym szybkie czytanie, współczesny styl potoczny
+
+**Styl Pogan**:
+Wyraźna stylizacja na polską gwarę wiejską / regionalną (*„ino”*, *„dyć”*, *„cłek”*, *„cłekogłupki”*, *„leśne”*) oddająca charakterystyczną, połamaną mowę z oryginału (*woodsies*, *manfools*, *t'be*).
+_Avoid_: Poprawna polszczyzna literacka, stylizacja podniosła lub kaznodziejska
+
+**Styl Strażników**:
+Lakoniczny, kronikarski, powściągliwy i lekko podniosły.
+_Avoid_: Ton kaznodziejski Młotowców, potoczny slang
+
+**Styl Garretta**:
+Współczesny, cyniczny, potoczny język z suchym humorem (bez dodawania wulgaryzmów nieobecnych w oryginale).
+_Avoid_: Archaizmy, przesadny slang uliczny
+
+### Zasady fonetyczne i didaskalia w dubbingu (TTS)
+
+**Didaskalia i odgłosy w nawiasach** *(`(Kaszel)`, `(Mamrocze)`, `(Wzdycha)`, `(Odchrząkuje)`, `(Śmieje się)` itp.)*:
+Syntezator mowy **nie może** odczytywać na głos treści nawiasów jako słów (np. mówić słowa „kaszel” albo „mamrocze”). W skrypcie [dub_voices.py](scripts/dub_voices.py) (`apply_phonetic_rules`):
+- Odgłosy ludzkie wplecione w wypowiedź zamieniamy na natywne tagi audio modelu `eleven_v3` (np. `(Kaszel)` / `(Kaszle)` → `[cough]`, `(Odchrząkuje)` → `[clears throat]`, `(Wzdycha)` → `[sighs]`, `(Śmieje się)` → `[laughs]`, `(Ziewa)` → `[yawn]`, `(Prycha)` → `[scoffs]`, `(Jęczy)` / `(Stęknięcie)` → `[groans]`), a linie z takimi tagami generujemy modelem `eleven_v3`. Przy `eleven_multilingual_v2` nawiasy są usuwane (`...`).
+- Określenia sposobu mówienia lub kontekstu (np. `(Mamrocze)`, `(Kpiąco)`, `(Pijany)`) usuwamy z tekstu przekazywanego do TTS, zachowując je w napisach `loc_polish.txt`.
+_Avoid_: Dosłowne czytanie didaskaliów przez lektora TTS
+
+**Spójność głosu i wymowa w TTS (`eleven_v3` / `dub_voices.py`)**:
+- Wołacz *Garrettcie* w tekście przekazywanym do TTS podajemy fonetycznie jako **„Garecie”** (wymowa bez „t-c”); przy poprawkach należy usunąć stare surowe `.mp3` z `dub_work/raw/`, aby `--force` faktycznie wygenerował plik na nowo.
+- Dla głosów wymagających mocniejszej ekspresji/emocji (np. `Ramirez`) oraz linii z tagami audio (`[cough]` itp.) preferujemy model `eleven_v3` (`stability=0.5` dla ekspresji, `stability=1.0` przy długich kwestiach z tagami, `similarity_boost=0.85–0.9`). Przy długich kwestiach z wieloma tagami dzielimy wypowiedź na krótsze segmenty łączone w `ffmpeg`, aby uniknąć zmiany barwy głosu między zdaniami.
+_Avoid_: Łączenie wielu tagów `[cough]` z wielokropkami w jednej długiej linii `eleven_v3`
+
+**Limit czasu trwania plików WAV (`duration_pl <= duration_en`)**:
+- Czas trwania każdego wygenerowanego polskiego pliku `.wav` **nie może przekraczać** czasu trwania oryginalnego angielskiego pliku `.wav` (silnik gry / skrypty rozmów polegają na długości oryginału — dłuższe nagrania mogą zostać ucięte w połowie lub nakładać się na kolejne kwestie).
+- W razie przekroczenia czasu należy skrócić/zagęścić tekst TTS (lub zrezygnować ze zbędnych pauz) albo bezpiecznie przyspieszyć nagranie w post-processingu (`ffmpeg atempo`) bez słyszalnych artefaktów.
+_Avoid_: Wdrażanie plików WAV PL dłuższych niż odpowiadający im oryginał EN
+
+**Weryfikacja ekspresji, intonacji i kontekstu z oryginałem EN (zakaz dubbingu i tłumaczenia „na ślepo”)**:
+- Przed syntezą TTS (i przy korekcie tłumaczenia dialogów) **zawsze sprawdzamy oryginalne nagranie EN** (`dub_work/src/<Głos>/`, transkrypcję `stt_en` oraz głośność/dynamikę i kod pliku, np. `A2`/`A3` dla alarmów bojowych, `MU` dla mamrotania, `SI` dla westchnień).
+- Jeżeli w oryginale kwestia jest krzyczana (np. okrzyk wykrycia/walki `A3` z `max_volume ~ 0 dB`), szeptana, śpiewana lub wypowiadana z wyraźną emocją/pauzą, w `text_tts` obowiązkowo dodajemy odpowiednie tagi `eleven_v3` (`[shouts]`, `[whispers]`, `[angry]`, `[sighs]`, `[laughs]` itd.) i dobieramy `stability` tak, aby oddać intencję oryginału.
+_Avoid_: Generowanie kwestii wyłącznie na podstawie suchego tekstu z `loc_polish.txt` bez sprawdzenia intonacji, głośności i kontekstu sceny w oryginale EN
+
+

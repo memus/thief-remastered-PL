@@ -1,0 +1,3757 @@
+{
+  "voice": "Hammer2",
+  "generated_at": "2026-12-04T14:55:08+00:00",
+  "stt_cache": "stt/Hammer2.json",
+  "summary": {
+    "total_files": 197,
+    "with_audio_events": 34,
+    "with_pauses": 64,
+    "with_discrepancies": 86
+  },
+  "items": {
+    "HM2A0CH1": {
+      "filename": "hm2a0ch1.wav",
+      "duration_s": 14.39,
+      "stt_en": "And the builder said, \"If the foundation is weak, do you wail and gnash your teeth? Do you ask it to repour itself? Nay, you tear it down and begin anew. So shall it be with all my children, whether they be stone or flesh.\"",
+      "stt_en_annotated": "And the builder said, [pause 0.46s] \"If the foundation is weak, do you wail and gnash your teeth? [pause 0.46s] Do you ask it to repour itself? [pause 0.62s] Nay, you tear it down and begin anew. [pause 0.84s] So shall it be with all my children, [pause 0.52s] whether they be stone or flesh.\"",
+      "loc_en": "And The Builder said, 'If the foundation is weak, do you wail and gnash your teeth? Do you ask it to repour itself? Nay, you tear it down and begin anew. So shall it be with with all My Children, whether they be Stone or Flesh.'",
+      "loc_pl": "I rzekł Budowniczy: «Jeśli fundament jest słaby, czyż biadacie i zgrzytacie zębami? Czy prosicie, by sam się odlał na nowo? Nie, burzycie go i zaczynacie od nowa. Tak samo będzie ze wszystkimi Mymi Dziećmi, czy są z Kamienia, czy z Ciała».",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "said,",
+          "before_word": "\"If",
+          "start": 0.9,
+          "end": 1.36,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "teeth?",
+          "before_word": "Do",
+          "start": 4.28,
+          "end": 4.74,
+          "duration_s": 0.46,
+          "severity": "medium"
+        },
+        {
+          "after_word": "itself?",
+          "before_word": "Nay,",
+          "start": 6.28,
+          "end": 6.9,
+          "duration_s": 0.62,
+          "severity": "medium"
+        },
+        {
+          "after_word": "anew.",
+          "before_word": "So",
+          "start": 8.74,
+          "end": 9.58,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "children,",
+          "before_word": "whether",
+          "start": 11.3,
+          "end": 11.82,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=5,max=0.84s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "I rzekł Budowniczy: \"Jeśli fundament jest słaby, czyż biadacie i zgrzytacie zębami? Czy prosicie, by sam się odlał na nowo? Nie, burzycie go i zaczynacie od nowa. Tak samo będzie ze wszystkimi Mymi Dziećmi, czy są z Kamienia, czy z Ciała.\""
+    },
+    "HM2A0CH2": {
+      "filename": "hm2a0ch2.wav",
+      "duration_s": 14.344,
+      "stt_en": "And the faithful spoke, saying, \"Lo, with the scepter of righteousness has justice been forged. If thou wilt hearken to the designs the Builder has made and keep his statutes, thou wilt share in his triumphs.\"",
+      "stt_en_annotated": "And the faithful spoke, saying, \"Lo, [pause 0.54s] with the scepter of righteousness has justice been forged. [pause 0.44s] If thou wilt hearken to the designs the Builder has made and keep his statutes, [pause 0.60s] thou wilt share in his triumphs.\"",
+      "loc_en": "And the faithful spoke, saying 'Lo, with the scepter of righteousness has justice been forged. If thou wilt hearken to the designs The Builder has made and keep his statutes, thou wilt share in his triumphs.'",
+      "loc_pl": "I rzekli wierni: «Oto berłem prawości wykuto sprawiedliwość. Jeśli usłuchasz zamysłów, które uczynił Budowniczy, i zachowasz Jego prawa, będziesz miał udział w Jego triumfach».",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "\"Lo,",
+          "before_word": "with",
+          "start": 2.12,
+          "end": 2.66,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "forged.",
+          "before_word": "If",
+          "start": 5.98,
+          "end": 6.42,
+          "duration_s": 0.44,
+          "severity": "medium"
+        },
+        {
+          "after_word": "statutes,",
+          "before_word": "thou",
+          "start": 11.02,
+          "end": 11.62,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=0.60s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "I rzekli wierni: \"Oto berłem prawości wykuto sprawiedliwość. Jeśli usłuchasz zamysłów, które uczynił Budowniczy, i zachowasz Jego prawa, będziesz miał udział w Jego triumfach.\""
+    },
+    "HM2A0CH3": {
+      "filename": "hm2a0ch3.wav",
+      "duration_s": 9.962,
+      "stt_en": "Vigilance is our shield that protects us from the squalid past. Knowledge is our weapon with which we carve a path to an enlightened future.",
+      "stt_en_annotated": "Vigilance is our shield that protects us from the squalid past. [pause 0.80s] Knowledge is our weapon [pause 0.44s] with which we carve a path to an enlightened future.",
+      "loc_en": "Vigilance is our shield, that protects us from the squalid past. Knowledge is our weapon, with which we carve a path to an enlightened future.",
+      "loc_pl": "Czujność jest naszą tarczą, co chroni nas przed plugawą przeszłością. Wiedza jest naszym orężem, którym wykuwamy ścieżkę ku oświeconej przyszłości.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "past.",
+          "before_word": "Knowledge",
+          "start": 4.16,
+          "end": 4.96,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "weapon",
+          "before_word": "with",
+          "start": 6.08,
+          "end": 6.52,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czujność jest naszą tarczą, co chroni nas przed plugawą przeszłością. Wiedza jest naszym orężem, którym wykuwamy ścieżkę ku oświeconej przyszłości."
+    },
+    "HM2A0CO1": {
+      "filename": "hm2a0co1.wav",
+      "duration_s": 1.338,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HM2A0CO2": {
+      "filename": "hm2a0co2.wav",
+      "duration_s": 1.153,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HM2A0CO3": {
+      "filename": "hm2a0co3.wav",
+      "duration_s": 1.384,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[cough]"
+    },
+    "HM2A0HU1": {
+      "filename": "hm2a0hu1.wav",
+      "duration_s": 8.21,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Chanting)",
+      "loc_pl": "(Inkantuje)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0HU2": {
+      "filename": "hm2a0hu2.wav",
+      "duration_s": 8.856,
+      "stt_en": "[singing]",
+      "stt_en_annotated": "[event: singing]",
+      "loc_en": "(Chanting)",
+      "loc_pl": "(Inkantuje)",
+      "detected_audio_events": [
+        "[event: singing]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0HU3": {
+      "filename": "hm2a0hu3.wav",
+      "duration_s": 7.333,
+      "stt_en": "[humming]",
+      "stt_en_annotated": "[event: humming]",
+      "loc_en": "(Chanting)",
+      "loc_pl": "(Inkantuje)",
+      "detected_audio_events": [
+        "[event: humming]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0MU1": {
+      "filename": "hm2a0mu1.wav",
+      "duration_s": 4.52,
+      "stt_en": "[mumbling] Observance is not the-- I'm bored with the righteous man.",
+      "stt_en_annotated": "[event: mumbling] Observance is not the-- I'm bored with the righteous man.",
+      "loc_en": "(Muttering)",
+      "loc_pl": "(Mamrocze)",
+      "detected_audio_events": [
+        "[event: mumbling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[whispers] [muttering softly to himself] Przestrzeganie reguł nie jest... Zaprawdę, znużył mnie już ten prawy żywot..."
+    },
+    "HM2A0MU2": {
+      "filename": "hm2a0mu2.wav",
+      "duration_s": 5.765,
+      "stt_en": "Maybe we'll just make them to stumble, stumble the path.",
+      "stt_en_annotated": "Maybe we'll just make them to stumble, [pause 0.94s] stumble the path.",
+      "loc_en": "(Muttering)",
+      "loc_pl": "(Mamrocze)",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "stumble,",
+          "before_word": "stumble",
+          "start": 3.08,
+          "end": 4.019,
+          "duration_s": 0.939,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[whispers] [muttering softly to himself] Może sprawimy jeno, by się potknęli... zboczyli ze ścieżki..."
+    },
+    "HM2A0MU3": {
+      "filename": "hm2a0mu3.wav",
+      "duration_s": 6.18,
+      "stt_en": "They don't understand us. They don't know obedience is the core of the righteous man.",
+      "stt_en_annotated": "They don't understand us. They don't [pause 0.48s] know obedience is the core of the righteous man.",
+      "loc_en": "(Muttering)",
+      "loc_pl": "(Mamrocze)",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "don't",
+          "before_word": "know",
+          "start": 1.46,
+          "end": 1.94,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "spoken_missing_in_subtitles",
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[whispers] [muttering softly to himself] Nie pojmują nas... Nie wiedzą, że posłuszeństwo jest sednem prawego męża..."
+    },
+    "HM2A0SN1": {
+      "filename": "hm2a0sn1.wav",
+      "duration_s": 2.675,
+      "stt_en": "[snoring]",
+      "stt_en_annotated": "[event: snoring]",
+      "loc_en": "(Snoring)",
+      "loc_pl": "(Chrapie)",
+      "detected_audio_events": [
+        "[event: snoring]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0SN2": {
+      "filename": "hm2a0sn2.wav",
+      "duration_s": 2.398,
+      "stt_en": "[snoring]",
+      "stt_en_annotated": "[event: snoring]",
+      "loc_en": "(Snoring)",
+      "loc_pl": "(Chrapie)",
+      "detected_audio_events": [
+        "[event: snoring]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0SN3": {
+      "filename": "hm2a0sn3.wav",
+      "duration_s": 2.675,
+      "stt_en": "[growling]",
+      "stt_en_annotated": "[event: growling]",
+      "loc_en": "(Snoring)",
+      "loc_pl": "(Chrapie)",
+      "detected_audio_events": [
+        "[event: growling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0TH1": {
+      "filename": "hm2a0th1.wav",
+      "duration_s": 1.153,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Clearing throat)",
+      "loc_pl": "(Odchrząkuje)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "HM2A0TH2": {
+      "filename": "hm2a0th2.wav",
+      "duration_s": 1.522,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Clearing throat)",
+      "loc_pl": "(Odchrząkuje)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "HM2A0TH3": {
+      "filename": "hm2a0th3.wav",
+      "duration_s": 0.969,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "(Clearing throat)",
+      "loc_pl": "(Odchrząkuje)",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "[clears throat]"
+    },
+    "HM2A0WH1": {
+      "filename": "hm2a0wh1.wav",
+      "duration_s": 5.765,
+      "stt_en": "[whistling]",
+      "stt_en_annotated": "[event: whistling]",
+      "loc_en": "(Whistling)",
+      "loc_pl": "(Gwiżdże)",
+      "detected_audio_events": [
+        "[event: whistling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0WH2": {
+      "filename": "hm2a0wh2.wav",
+      "duration_s": 7.011,
+      "stt_en": "[whistling]",
+      "stt_en_annotated": "[event: whistling]",
+      "loc_en": "(Whistling)",
+      "loc_pl": "(Gwiżdże)",
+      "detected_audio_events": [
+        "[event: whistling]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A0WH3": {
+      "filename": "hm2a0wh3.wav",
+      "duration_s": 6.457,
+      "stt_en": "[whistling music]",
+      "stt_en_annotated": "[event: whistling music]",
+      "loc_en": "(Whistling)",
+      "loc_pl": "(Gwiżdże)",
+      "detected_audio_events": [
+        "[event: whistling music]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
+    },
+    "HM2A1__1": {
+      "filename": "HM2A1__1.WAV",
+      "duration_s": 2.26,
+      "stt_en": "Yay. Who comes unto me?",
+      "stt_en_annotated": "Yay. [pause 0.50s] Who comes unto me?",
+      "loc_en": "Hey, who comes unto me?",
+      "loc_pl": "Hej, kto tu idzie?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Yay.",
+          "before_word": "Who",
+          "start": 0.46,
+          "end": 0.96,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.50s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hej, kto tu idzie?"
+    },
+    "HM2A1__2": {
+      "filename": "HM2A1__2.WAV",
+      "duration_s": 1.384,
+      "stt_en": "Who passes there?",
+      "stt_en_annotated": "Who passes there?",
+      "loc_en": "Who passes there?",
+      "loc_pl": "Kto tam przechodzi?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto tam przechodzi?"
+    },
+    "HM2A1__3": {
+      "filename": "HM2A1__3.WAV",
+      "duration_s": 1.199,
+      "stt_en": "Is that the...",
+      "stt_en_annotated": "Is that the...",
+      "loc_en": "Is that thee?",
+      "loc_pl": "Czy to ty?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy to ty?"
+    },
+    "HM2A1__4": {
+      "filename": "HM2A1__4.WAV",
+      "duration_s": 2.721,
+      "stt_en": "What is that? Who goes?",
+      "stt_en_annotated": "What is that? [pause 1.08s] Who goes?",
+      "loc_en": "What is that? Who goes?",
+      "loc_pl": "Cóż to? Kto idzie?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "that?",
+          "before_word": "Who",
+          "start": 0.56,
+          "end": 1.64,
+          "duration_s": 1.08,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.08s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż to? Kto idzie?"
+    },
+    "HM2A1_W1": {
+      "filename": "HM2A1_W1.WAV",
+      "duration_s": 1.338,
+      "stt_en": "Was something there?",
+      "stt_en_annotated": "Was something there?",
+      "loc_en": "Was something there?",
+      "loc_pl": "Czy coś tam było?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy coś tam było?"
+    },
+    "HM2A1H_1": {
+      "filename": "HM2A1H_1.WAV",
+      "duration_s": 1.614,
+      "stt_en": "What was that I heard?",
+      "stt_en_annotated": "What was that I heard?",
+      "loc_en": "What was that I heard?",
+      "loc_pl": "Cóżem to usłyszał?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóżem to usłyszał?"
+    },
+    "HM2A1H_2": {
+      "filename": "HM2A1H_2.WAV",
+      "duration_s": 1.522,
+      "stt_en": "Who made that noise?",
+      "stt_en_annotated": "Who made that noise?",
+      "loc_en": "Who made that noise?",
+      "loc_pl": "Kto uczynił ten hałas?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto uczynił ten hałas?"
+    },
+    "HM2A1HW1": {
+      "filename": "HM2A1HW1.WAV",
+      "duration_s": 2.721,
+      "stt_en": "Something made a noise. Listen.",
+      "stt_en_annotated": "Something made a noise. [pause 0.94s] Listen.",
+      "loc_en": "Something made a noise. Listen...",
+      "loc_pl": "Coś wydało dźwięk. Słuchaj...",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "noise.",
+          "before_word": "Listen.",
+          "start": 0.98,
+          "end": 1.92,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Coś wydało dźwięk. Słuchaj..."
+    },
+    "HM2A1HW2": {
+      "filename": "hm2a1hw2.wav",
+      "duration_s": 3.459,
+      "stt_en": "Didst thou hear that too? I think there is someone.",
+      "stt_en_annotated": "Didst thou hear that too? [pause 1.32s] I think there is someone.",
+      "loc_en": "Didst thou hear that too? I think there is someone.",
+      "loc_pl": "Też to słyszałeś? Chyba ktoś tam jest.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "too?",
+          "before_word": "I",
+          "start": 0.96,
+          "end": 2.28,
+          "duration_s": 1.32,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.32s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Też to słyszałeś? Chyba ktoś tam jest."
+    },
+    "HM2A1HW3": {
+      "filename": "hm2a1hw3.wav",
+      "duration_s": 3.182,
+      "stt_en": "Didst thou hear something? What was that?",
+      "stt_en_annotated": "Didst thou hear something? [pause 1.18s] What was that?",
+      "loc_en": "Didst thou hear something? What was that?",
+      "loc_pl": "Słyszałeś coś? Cóż to było?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "something?",
+          "before_word": "What",
+          "start": 0.94,
+          "end": 2.12,
+          "duration_s": 1.18,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.18s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Słyszałeś coś? Cóż to było?"
+    },
+    "HM2A1V_1": {
+      "filename": "HM2A1V_1.WAV",
+      "duration_s": 1.845,
+      "stt_en": "Do my eyes show me her right?",
+      "stt_en_annotated": "Do my eyes show me her right?",
+      "loc_en": "Do my eyes show me aright?",
+      "loc_pl": "Czyżby me oczy ukazały mi prawdę?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czyżby me oczy ukazały mi prawdę?"
+    },
+    "HM2A1VW1": {
+      "filename": "HM2A1VW1.WAV",
+      "duration_s": 2.767,
+      "stt_en": "What was that? Didst thou see it?",
+      "stt_en_annotated": "What was that? [pause 0.94s] Didst thou see it?",
+      "loc_en": "What was that? Didst thou see it?",
+      "loc_pl": "Cóż to było? Widziałeś to?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "that?",
+          "before_word": "Didst",
+          "start": 0.56,
+          "end": 1.5,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Cóż to było? Widziałeś to?"
+    },
+    "HM2A1VW2": {
+      "filename": "HM2A1VW2.WAV",
+      "duration_s": 2.537,
+      "stt_en": "Over there. Didst thou see anything?",
+      "stt_en_annotated": "Over there. [pause 0.72s] Didst thou see anything?",
+      "loc_en": "Over there... Didst thou see anything?",
+      "loc_pl": "Tam... Czyś widział cokolwiek?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there.",
+          "before_word": "Didst",
+          "start": 0.42,
+          "end": 1.14,
+          "duration_s": 0.72,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tam... Czyś widział cokolwiek?"
+    },
+    "HM2A1VW3": {
+      "filename": "hm2a1vw3.wav",
+      "duration_s": 1.891,
+      "stt_en": "I think I saw something over there.",
+      "stt_en_annotated": "I think I saw something over there.",
+      "loc_en": "I think I saw something over there.",
+      "loc_pl": "Zdaje mi się, żem coś tam ujrzał.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zdaje mi się, żem coś tam ujrzał."
+    },
+    "HM2A2__1": {
+      "filename": "hm2a2__1.wav",
+      "duration_s": 3.736,
+      "stt_en": "At the... No, wait. Who is that?",
+      "stt_en_annotated": "At the... [pause 1.12s] No, wait. [pause 0.48s] Who is that?",
+      "loc_en": "Art thee...No, wait... Who is that?",
+      "loc_pl": "Czyś ty... Nie, czekaj... Kto to?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "the...",
+          "before_word": "No,",
+          "start": 0.76,
+          "end": 1.88,
+          "duration_s": 1.12,
+          "severity": "long"
+        },
+        {
+          "after_word": "wait.",
+          "before_word": "Who",
+          "start": 2.28,
+          "end": 2.76,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.12s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czyś ty... Nie, czekaj... Kto to?"
+    },
+    "HM2A2__2": {
+      "filename": "hm2a2__2.wav",
+      "duration_s": 3.136,
+      "stt_en": "Thinkest thou to make muck of me? Show thyself.",
+      "stt_en_annotated": "Thinkest thou to make muck of me? [pause 0.64s] Show thyself.",
+      "loc_en": "Thinkest thou to make mock of me? Show thyself!",
+      "loc_pl": "Czyżbyś chciał drwić ze mnie? Ukaż się!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me?",
+          "before_word": "Show",
+          "start": 1.36,
+          "end": 2.0,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Czyżbyś chciał drwić ze mnie? Ukaż się!"
+    },
+    "HM2A2__3": {
+      "filename": "hm2a2__3.wav",
+      "duration_s": 3.505,
+      "stt_en": "Who goes there? Halt and show thy face.",
+      "stt_en_annotated": "Who goes there? [pause 1.02s] Halt and show thy face.",
+      "loc_en": "Who goes there? Halt and show thy face.",
+      "loc_pl": "Kto tam idzie? Stój i ukaż swą twarz.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "Halt",
+          "start": 0.8,
+          "end": 1.82,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kto tam idzie? Stój i ukaż swą twarz."
+    },
+    "HM2A2__4": {
+      "filename": "hm2a2__4.wav",
+      "duration_s": 1.845,
+      "stt_en": "What is going on over there?",
+      "stt_en_annotated": "What is going on over there?",
+      "loc_en": "What is going on over there?",
+      "loc_pl": "Co się tam dzieje?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Co się tam dzieje?"
+    },
+    "HM2A2H_1": {
+      "filename": "hm2a2h_1.wav",
+      "duration_s": 3.505,
+      "stt_en": "I heard that. Show thyself or face the consequences.",
+      "stt_en_annotated": "I heard that. [pause 0.62s] Show thyself or face the consequences.",
+      "loc_en": "I heard that! Show thyself or face the consequences!",
+      "loc_pl": "Słyszałem to! Ukaż się, albo poniesiesz karę!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "that.",
+          "before_word": "Show",
+          "start": 0.68,
+          "end": 1.3,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Słyszałem to! Ukaż się, albo poniesiesz karę!"
+    },
+    "HM2A2H_2": {
+      "filename": "hm2a2h_2.wav",
+      "duration_s": 2.998,
+      "stt_en": "Who goes there? Who made that noise?",
+      "stt_en_annotated": "Who goes there? [pause 0.94s] Who made that noise?",
+      "loc_en": "Who goes there? Who made that noise?",
+      "loc_pl": "Kto tam idzie? Kto uczynił ten hałas?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there?",
+          "before_word": "Who",
+          "start": 0.64,
+          "end": 1.58,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kto tam idzie? Kto uczynił ten hałas?"
+    },
+    "HM2A2SE1": {
+      "filename": "hm2a2se1.wav",
+      "duration_s": 2.583,
+      "stt_en": "The builder shall spy thee if I cannot.",
+      "stt_en_annotated": "The builder shall spy thee if I cannot.",
+      "loc_en": "The Builder shalt spy thee if I cannot.",
+      "loc_pl": "Budowniczy cię wypatrzy, jeśli ja nie zdołam.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Budowniczy cię wypatrzy, jeśli ja nie zdołam."
+    },
+    "HM2A2SE2": {
+      "filename": "hm2a2se2.wav",
+      "duration_s": 2.306,
+      "stt_en": "Thy trickery shall not last.",
+      "stt_en_annotated": "Thy trickery shall not last.",
+      "loc_en": "Thy trickery shall not last.",
+      "loc_pl": "Twe fortelowe sztuczki nie potrwają długo.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Twe fortelowe sztuczki nie potrwają długo."
+    },
+    "HM2A2SE3": {
+      "filename": "hm2a2se3.wav",
+      "duration_s": 2.491,
+      "stt_en": "Thy shadow shall not cloak thee forever.",
+      "stt_en_annotated": "Thy shadow shall not cloak thee forever.",
+      "loc_en": "Thy shadow shall not cloak thee forever!",
+      "loc_pl": "Twój cień nie będzie cię krył po wieczność!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Twój cień nie będzie cię krył po wieczność!"
+    },
+    "HM2A2SE4": {
+      "filename": "hm2a2se4.wav",
+      "duration_s": 2.168,
+      "stt_en": "Come out again, whoever thou be.",
+      "stt_en_annotated": "Come out again, whoever thou be.",
+      "loc_en": "Come out again, whoever thou be!",
+      "loc_pl": "Wyjdź znów, ktokolwiek jesteś!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Wyjdź znów, ktokolwiek jesteś!"
+    },
+    "HM2A2V_1": {
+      "filename": "hm2a2v_1.wav",
+      "duration_s": 2.629,
+      "stt_en": "I see thee there. Who art thou?",
+      "stt_en_annotated": "I see thee there. [pause 0.78s] Who art thou?",
+      "loc_en": "I see thee there. Who art thou?",
+      "loc_pl": "Widzę cię tam. Kim jesteś?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "there.",
+          "before_word": "Who",
+          "start": 0.74,
+          "end": 1.52,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Widzę cię tam. Kim jesteś?"
+    },
+    "HM2A3B_1": {
+      "filename": "hm2a3b_1.wav",
+      "duration_s": 3.413,
+      "stt_en": "What has thee done? Murder! Murder!",
+      "stt_en_annotated": "What has thee done? [pause 0.76s] Murder! [pause 0.42s] Murder!",
+      "loc_en": "What has thee done? Murder! Murder!",
+      "loc_pl": "Cóżeś uczynił? Morderstwo! Morderstwo!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "done?",
+          "before_word": "Murder!",
+          "start": 0.86,
+          "end": 1.62,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Murder!",
+          "before_word": "Murder!",
+          "start": 2.0,
+          "end": 2.42,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Cóżeś uczynił? Morderstwo! Morderstwo!"
+    },
+    "HM2A3B_2": {
+      "filename": "hm2a3b_2.wav",
+      "duration_s": 3.229,
+      "stt_en": "You've killed a brother. Murderer.",
+      "stt_en_annotated": "You've killed a brother. [pause 1.02s] Murderer.",
+      "loc_en": "You've killed a Brother. Murderer!",
+      "loc_pl": "Zabiłeś Brata. Morderco!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "brother.",
+          "before_word": "Murderer.",
+          "start": 1.06,
+          "end": 2.08,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zabiłeś Brata. Morderco!"
+    },
+    "HM2A3NA1": {
+      "filename": "hm2a3na1.wav",
+      "duration_s": 2.352,
+      "stt_en": "Thou shalt regret having troubled me.",
+      "stt_en_annotated": "Thou shalt regret having troubled me.",
+      "loc_en": "Thou shalt regret having troubled me!",
+      "loc_pl": "Pożałujesz, żeś mnie niepokoił!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Pożałujesz, żeś mnie niepokoił!"
+    },
+    "HM2A3NA2": {
+      "filename": "hm2a3na2.wav",
+      "duration_s": 3.644,
+      "stt_en": "Think not that thou shalt vanish now. I see thee there.",
+      "stt_en_annotated": "Think not that thou shalt vanish now. [pause 0.58s] I see thee there.",
+      "loc_en": "Think not that thou shalt vanish, now! I see thee there.",
+      "loc_pl": "Nie myśl, że teraz znikniesz! Widzę cię tam.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "now.",
+          "before_word": "I",
+          "start": 1.76,
+          "end": 2.34,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie myśl, że teraz znikniesz! Widzę cię tam!"
+    },
+    "HM2A3NA3": {
+      "filename": "hm2a3na3.wav",
+      "duration_s": 3.459,
+      "stt_en": "Come closer, and thou shalt feel my edge.",
+      "stt_en_annotated": "Come closer, [pause 0.48s] and thou shalt feel my edge.",
+      "loc_en": "Come closer, and thou shalt feel my edge.",
+      "loc_pl": "Podejdź bliżej, a poczujesz me ostrze.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "closer,",
+          "before_word": "and",
+          "start": 0.7,
+          "end": 1.18,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Podejdź bliżej, a poczujesz me ostrze."
+    },
+    "HM2A3S_1": {
+      "filename": "hm2a3s_1.wav",
+      "duration_s": 2.26,
+      "stt_en": "Stop. Who art thou?",
+      "stt_en_annotated": "Stop. [pause 0.66s] Who art thou?",
+      "loc_en": "Stop! Who art thou?",
+      "loc_pl": "Stój! Kim jesteś?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Stop.",
+          "before_word": "Who",
+          "start": 0.38,
+          "end": 1.04,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Stój! Kim jesteś?"
+    },
+    "HM2A3S_2": {
+      "filename": "hm2a3s_2.wav",
+      "duration_s": 2.306,
+      "stt_en": "Ha! Where cameest thou?",
+      "stt_en_annotated": "Ha! [pause 0.74s] Where cameest thou?",
+      "loc_en": "Hah! Where camest thou?",
+      "loc_pl": "Ha! Skądżeś się wziął?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "Where",
+          "start": 0.2,
+          "end": 0.94,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.74s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Ha! Skądżeś się wziął?"
+    },
+    "HM2A3S_3": {
+      "filename": "hm2a3s_3.wav",
+      "duration_s": 2.952,
+      "stt_en": "Halt! Thou art not granted this place.",
+      "stt_en_annotated": "Halt! [pause 0.66s] Thou art not granted this place.",
+      "loc_en": "Halt! Thou art not granted this place.",
+      "loc_pl": "Stój! Nie masz tu wstępu.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Halt!",
+          "before_word": "Thou",
+          "start": 0.34,
+          "end": 1.0,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Stój! Nie masz tu wstępu."
+    },
+    "HM2A3SE1": {
+      "filename": "hm2a3se1.wav",
+      "duration_s": 2.122,
+      "stt_en": "I shall find thee and crush thee.",
+      "stt_en_annotated": "I shall find thee and crush thee.",
+      "loc_en": "I shall find thee and crush thee!",
+      "loc_pl": "Znajdę cię i zmiażdżę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Znajdę cię i zmiażdżę!"
+    },
+    "HM2A3SE2": {
+      "filename": "hm2a3se2.wav",
+      "duration_s": 2.214,
+      "stt_en": "Cease thy games and face me.",
+      "stt_en_annotated": "Cease thy games and face me.",
+      "loc_en": "Cease thy games and face me!",
+      "loc_pl": "Porzuć te gry i zmierz się ze mną!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Porzuć te gry i zmierz się ze mną!"
+    },
+    "HM2A3SE3": {
+      "filename": "hm2a3se3.wav",
+      "duration_s": 1.845,
+      "stt_en": "Thou shalt not hide forever.",
+      "stt_en_annotated": "Thou shalt not hide forever.",
+      "loc_en": "Thou shalt not hide forever!",
+      "loc_pl": "Nie będziesz się ukrywać po wieczność!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie będziesz się ukrywać po wieczność!"
+    },
+    "HM2A3SE4": {
+      "filename": "hm2a3se4.wav",
+      "duration_s": 2.306,
+      "stt_en": "The builder shall guide me to thee.",
+      "stt_en_annotated": "The builder shall guide me to thee.",
+      "loc_en": "The Builder shalt guide me to thee!",
+      "loc_pl": "Budowniczy poprowadzi mnie ku tobie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Budowniczy poprowadzi mnie ku tobie!"
+    },
+    "HM2ALMA1": {
+      "filename": "hm2alma1.wav",
+      "duration_s": 1.476,
+      "stt_en": "Send up the alarm.",
+      "stt_en_annotated": "Send up the alarm.",
+      "loc_en": "Send up the alarm!",
+      "loc_pl": "Podnieść alarm!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Podnieść alarm!"
+    },
+    "HM2ALMA2": {
+      "filename": "hm2alma2.wav",
+      "duration_s": 4.013,
+      "stt_en": "Cry villain! Cry escape! Let the alarm sound!",
+      "stt_en_annotated": "Cry villain! Cry escape! Let the alarm sound!",
+      "loc_en": "Cry 'Villain!' Cry 'Escape!' Let the alarm sound!",
+      "loc_pl": "Wołajcie «Niegodziwiec!» Wołajcie «Ucieczka!» Niech zabrzmi alarm!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wołajcie \"Niegodziwiec!\" Wołajcie \"Ucieczka!\" Niech zabrzmi alarm!"
+    },
+    "HM2ALMA3": {
+      "filename": "hm2alma3.wav",
+      "duration_s": 3.782,
+      "stt_en": "Cry thief, cry villain. Let the alarum sound.",
+      "stt_en_annotated": "Cry thief, cry villain. [pause 0.48s] Let the alarum sound.",
+      "loc_en": "Cry 'Thief!' Cry 'Villain!' Let the alarm sound!",
+      "loc_pl": "Wołajcie «Złodziej!» Wołajcie «Niegodziwiec!» Niech zabrzmi alarm!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "villain.",
+          "before_word": "Let",
+          "start": 1.6,
+          "end": 2.08,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wołajcie \"Złodziej!\" Wołajcie \"Niegodziwiec!\" Niech zabrzmi alarm!"
+    },
+    "HM2ALMW1": {
+      "filename": "hm2almw1.wav",
+      "duration_s": 2.675,
+      "stt_en": "Take thyself to the alarm. I hold the line.",
+      "stt_en_annotated": "Take thyself to the alarm. [pause 0.40s] I hold the line.",
+      "loc_en": "Take thyself to the alarm. I hold the line!",
+      "loc_pl": "Biegnij do alarmu. Ja utrzymam linię!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "alarm.",
+          "before_word": "I",
+          "start": 1.14,
+          "end": 1.54,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Biegnij do alarmu. Ja utrzymam linię!"
+    },
+    "HM2AMB_1": {
+      "filename": "hm2amb_1.wav",
+      "duration_s": 2.537,
+      "stt_en": "Come from the shadows and face my wrath.",
+      "stt_en_annotated": "Come from the shadows and face my wrath.",
+      "loc_en": "Come from the shadows and face my wrath!",
+      "loc_pl": "Wyjdź z cienia i staw czoła memu gniewowi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wyjdź z cienia i staw czoła memu gniewowi!"
+    },
+    "HM2AMB_2": {
+      "filename": "hm2amb_2.wav",
+      "duration_s": 2.444,
+      "stt_en": "Coward. Bring thyself out.",
+      "stt_en_annotated": "Coward. [pause 0.70s] Bring thyself out.",
+      "loc_en": "Coward! Bring thyself out!",
+      "loc_pl": "Tchórzu! Wyjdź z ukrycia!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Coward.",
+          "before_word": "Bring",
+          "start": 0.5,
+          "end": 1.2,
+          "duration_s": 0.7,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.70s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Tchórzu! Wyjdź z ukrycia!"
+    },
+    "HM2AMB_3": {
+      "filename": "hm2amb_3.wav",
+      "duration_s": 2.952,
+      "stt_en": "Art thou feared to face me man-to-man?",
+      "stt_en_annotated": "Art thou feared to face me man-to-man?",
+      "loc_en": "Art thou feared to face me man-to-man?",
+      "loc_pl": "Czyżbyś bał się stanąć ze mną jak mąż z mężem?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Czyżbyś bał się stanąć ze mną jak mąż z mężem?"
+    },
+    "HM2AMB_4": {
+      "filename": "hm2amb_4.wav",
+      "duration_s": 2.444,
+      "stt_en": "Step from thy hiding place, villain.",
+      "stt_en_annotated": "Step from thy hiding place, villain.",
+      "loc_en": "Step from thy hiding place villain!",
+      "loc_pl": "Wystąp ze swej kryjówki, łotrze!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wystąp ze swej kryjówki, łotrze!"
+    },
+    "HM2AMBW1": {
+      "filename": "hm2ambw1.wav",
+      "duration_s": 2.813,
+      "stt_en": "I am wounded. Seize the other man.",
+      "stt_en_annotated": "I am wounded. [pause 0.58s] Seize the other man.",
+      "loc_en": "I am wounded! Sees thou the man?",
+      "loc_pl": "Jestem ranny! Czy widzisz tego człowieka?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "wounded.",
+          "before_word": "Seize",
+          "start": 0.72,
+          "end": 1.3,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Jestem ranny! Czy widzisz tego człowieka?"
+    },
+    "HM2AMBW2": {
+      "filename": "hm2ambw2.wav",
+      "duration_s": 1.937,
+      "stt_en": "Help me. I'm beset.",
+      "stt_en_annotated": "Help me. [pause 0.42s] I'm beset.",
+      "loc_en": "Help me! I am beset!",
+      "loc_pl": "Na pomoc! Jestem osaczony!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me.",
+          "before_word": "I'm",
+          "start": 0.44,
+          "end": 0.86,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Na pomoc! Jestem osaczony!"
+    },
+    "HM2AMBW3": {
+      "filename": "hm2ambw3.wav",
+      "duration_s": 2.214,
+      "stt_en": "Beware an archer in the shadows.",
+      "stt_en_annotated": "Beware an archer in the shadows.",
+      "loc_en": "Beware an archer in the shadows.",
+      "loc_pl": "Strzeż się łucznika w cieniach.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Strzeż się łucznika w cieniach."
+    },
+    "HM2ATL_1": {
+      "filename": "hm2atl_1.wav",
+      "duration_s": 1.937,
+      "stt_en": "Builder, guide my hand.",
+      "stt_en_annotated": "Builder, [pause 0.48s] guide my hand.",
+      "loc_en": "Builder, guide my hand!",
+      "loc_pl": "Budowniczy, prowadź mą dłoń!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Builder,",
+          "before_word": "guide",
+          "start": 0.34,
+          "end": 0.82,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Budowniczy, prowadź mą dłoń!"
+    },
+    "HM2ATL_2": {
+      "filename": "hm2atl_2.wav",
+      "duration_s": 2.168,
+      "stt_en": "Builder, aid thy servant.",
+      "stt_en_annotated": "Builder, [pause 0.42s] aid thy servant.",
+      "loc_en": "Builder, aid thy servant!",
+      "loc_pl": "Budowniczy, wspomóż swego sługę!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Builder,",
+          "before_word": "aid",
+          "start": 0.34,
+          "end": 0.76,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Budowniczy, wspomóż swego sługę!"
+    },
+    "HM2ATL_3": {
+      "filename": "hm2atl_3.wav",
+      "duration_s": 1.153,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Urrrgh!",
+      "loc_pl": "Urrrgh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Urrrgh!"
+    },
+    "HM2ATL_4": {
+      "filename": "hm2atl_4.wav",
+      "duration_s": 1.015,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Aaaaa!",
+      "loc_pl": "Aaaaa!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaa!"
+    },
+    "HM2ATL_5": {
+      "filename": "hm2atl_5.wav",
+      "duration_s": 1.153,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Urrrrrh!",
+      "loc_pl": "Urrrrrh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Urrrrrh!"
+    },
+    "HM2ATN_1": {
+      "filename": "hm2atn_1.wav",
+      "duration_s": 2.537,
+      "stt_en": "Thy trail of sin ends here, thief.",
+      "stt_en_annotated": "Thy trail of sin ends here, thief.",
+      "loc_en": "Thy trail of sin ends here, thief.",
+      "loc_pl": "Twoja ścieżka grzechu kończy się tutaj, złodzieju.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Twoja ścieżka grzechu kończy się tutaj, złodzieju."
+    },
+    "HM2ATN_2": {
+      "filename": "hm2atn_2.wav",
+      "duration_s": 2.952,
+      "stt_en": "The hammer of righteousness shall fall heavily upon thee.",
+      "stt_en_annotated": "The hammer of righteousness shall fall heavily upon thee.",
+      "loc_en": "The Hammer of Righteousness shalt fall heavily upon thee!",
+      "loc_pl": "Młot Prawości spadnie na ciebie z całą mocą!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Młot Prawości spadnie na ciebie z całą mocą!"
+    },
+    "HM2ATN_3": {
+      "filename": "hm2atn_3.wav",
+      "duration_s": 1.245,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Haaaa!",
+      "loc_pl": "Haaaa!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Haaaa!"
+    },
+    "HM2ATN_4": {
+      "filename": "hm2atn_4.wav",
+      "duration_s": 1.199,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "Aaaaa!",
+      "loc_pl": "Aaaaa!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaa!"
+    },
+    "HM2ATN_5": {
+      "filename": "hm2atn_5.wav",
+      "duration_s": 1.061,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Haaaa!",
+      "loc_pl": "Haaaa!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Haaaa!"
+    },
+    "HM2ATN_6": {
+      "filename": "hm2atn_6.wav",
+      "duration_s": 1.983,
+      "stt_en": "Thy sin has brought thy death.",
+      "stt_en_annotated": "Thy sin has brought thy death.",
+      "loc_en": "Thy sin has brought thy death!",
+      "loc_pl": "Twój grzech sprowadził twą śmierć!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twój grzech sprowadził twą śmierć!"
+    },
+    "HM2ATN_7": {
+      "filename": "hm2atn_7.wav",
+      "duration_s": 2.076,
+      "stt_en": "I build thy retribution.",
+      "stt_en_annotated": "I build thy retribution.",
+      "loc_en": "I build thy retribution!",
+      "loc_pl": "Wykuwam twą odpłatę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wykuwam twą odpłatę!"
+    },
+    "HM2ATN_8": {
+      "filename": "hm2atn_8.wav",
+      "duration_s": 2.214,
+      "stt_en": "Was thy life worth this thief?",
+      "stt_en_annotated": "Was thy life worth this thief?",
+      "loc_en": "Was thy life worth this, thief?",
+      "loc_pl": "Czy twe życie było tego warte, złodzieju?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Czy twe życie było tego warte, złodzieju?"
+    },
+    "HM2ATN_9": {
+      "filename": "HM2ATN_9.WAV",
+      "duration_s": 2.168,
+      "stt_en": "Thy fate is written in the book.",
+      "stt_en_annotated": "Thy fate is written in the book.",
+      "loc_en": "Thy fate is written in The Book!",
+      "loc_pl": "Twój los jest zapisany w Księdze!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twój los jest zapisany w Księdze!"
+    },
+    "HM2ATP_1": {
+      "filename": "hm2atp_1.wav",
+      "duration_s": 1.753,
+      "stt_en": "See thy doom approach.",
+      "stt_en_annotated": "See thy doom approach.",
+      "loc_en": "See thy doom approach!",
+      "loc_pl": "Patrz, jak zbliża się twa zguba!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Patrz, jak zbliża się twa zguba!"
+    },
+    "HM2ATP_2": {
+      "filename": "hm2atp_2.wav",
+      "duration_s": 2.675,
+      "stt_en": "Thou shalt not escape the builder's hammer.",
+      "stt_en_annotated": "Thou shalt not escape the builder's hammer.",
+      "loc_en": "Thou shalt not escape The Builder's Hammer!",
+      "loc_pl": "Nie ujdziesz Młotowi Budowniczego!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie ujdziesz Młotowi Budowniczego!"
+    },
+    "HM2ATP_3": {
+      "filename": "hm2atp_3.wav",
+      "duration_s": 1.753,
+      "stt_en": "Fly swift and true.",
+      "stt_en_annotated": "Fly swift and true.",
+      "loc_en": "Fly swift and true!",
+      "loc_pl": "Leć chyżo i celnie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Leć chyżo i celnie!"
+    },
+    "HM2ATW_1": {
+      "filename": "hm2atw_1.wav",
+      "duration_s": 2.029,
+      "stt_en": "Thy death is at hand now.",
+      "stt_en_annotated": "Thy death is at hand now.",
+      "loc_en": "Thy death is at hand, now!",
+      "loc_pl": "Twa śmierć jest już blisko!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twa śmierć jest już blisko!"
+    },
+    "HM2ATW_2": {
+      "filename": "hm2atw_2.wav",
+      "duration_s": 2.168,
+      "stt_en": "Thy doom falls upon thee.",
+      "stt_en_annotated": "Thy doom falls upon thee.",
+      "loc_en": "Thy doom falls upon thee!",
+      "loc_pl": "Twa zguba spada na ciebie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twa zguba spada na ciebie!"
+    },
+    "HM2ATWW1": {
+      "filename": "hm2atww1.wav",
+      "duration_s": 2.767,
+      "stt_en": "Swing with me and end this villain's life.",
+      "stt_en_annotated": "Swing with me and end this villain's life.",
+      "loc_en": "Swing with me and end this villain's life!",
+      "loc_pl": "Uderz ze mną i zakończ życie tego łotra!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Uderz ze mną i zakończ życie tego łotra!"
+    },
+    "HM2BAK_1": {
+      "filename": "hm2bak_1.wav",
+      "duration_s": 1.937,
+      "stt_en": "It is the builder's piece now.",
+      "stt_en_annotated": "It is the builder's piece now.",
+      "loc_en": "Tis The Builder's Peace, now.",
+      "loc_pl": "Teraz panuje tu Pokój Budowniczego.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Teraz panuje tu Pokój Budowniczego."
+    },
+    "HM2BAK_2": {
+      "filename": "hm2bak_2.wav",
+      "duration_s": 2.214,
+      "stt_en": "Needs must I comb my nose.",
+      "stt_en_annotated": "Needs must I comb my nose.",
+      "loc_en": "Needs must I calm my nerves.",
+      "loc_pl": "Muszę uspokoić swe nerwy.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Muszę uspokoić swe nerwy."
+    },
+    "HM2BAK_3": {
+      "filename": "hm2bak_3.wav",
+      "duration_s": 2.998,
+      "stt_en": "All is at rest now. 'Twas nothing.",
+      "stt_en_annotated": "All is at rest now. 'Twas nothing.",
+      "loc_en": "All is at rest now. 'Twas nothing.",
+      "loc_pl": "Wszystko już w spokoju. To było nic.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wszystko już w spokoju. To było nic."
+    },
+    "HM2BAK_4": {
+      "filename": "hm2bak_4.wav",
+      "duration_s": 5.673,
+      "stt_en": "Hmm. I would not have thought that rats would dare their teeth against the builder's house.",
+      "stt_en_annotated": "Hmm. [pause 1.44s] I would not have thought that rats would dare their teeth against the builder's house.",
+      "loc_en": "Hmm... I would not have thought that rats would bare their teeth against The Builder's House.",
+      "loc_pl": "Hmm... Nie pomyślałbym, że szczury ośmielą się szczerzyć kły w Domu Budowniczego.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Hmm.",
+          "before_word": "I",
+          "start": 0.36,
+          "end": 1.8,
+          "duration_s": 1.44,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Hmm... Nie pomyślałbym, że szczury ośmielą się szczerzyć kły w Domu Budowniczego."
+    },
+    "HM2BAK_5": {
+      "filename": "hm2bak_5.wav",
+      "duration_s": 1.614,
+      "stt_en": "A plague on these rats.",
+      "stt_en_annotated": "A plague on these rats.",
+      "loc_en": "A plague on these rats!",
+      "loc_pl": "Zaraza na te szczury!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Zaraza na te szczury!"
+    },
+    "HM2BAK_6": {
+      "filename": "hm2bak_6.wav",
+      "duration_s": 1.845,
+      "stt_en": "Nothing to see now, I fear.",
+      "stt_en_annotated": "Nothing to see now, I fear.",
+      "loc_en": "Nothing to see now, I fear.",
+      "loc_pl": "Obawiam się, że nic tu już nie widać.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Obawiam się, że nic tu już nie widać."
+    },
+    "HM2BKD_1": {
+      "filename": "hm2bkd_1.wav",
+      "duration_s": 1.983,
+      "stt_en": "Thou shalt bleed yet, villain.",
+      "stt_en_annotated": "Thou shalt bleed yet, villain.",
+      "loc_en": "Thou shalt bleed yet, villain!",
+      "loc_pl": "Jeszcze zakrwawisz, niegodziwcze!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Jeszcze zakrwawisz, niegodziwcze!"
+    },
+    "HM2BKD_2": {
+      "filename": "hm2bkd_2.wav",
+      "duration_s": 1.799,
+      "stt_en": "That shall not save you long.",
+      "stt_en_annotated": "That shall not save you long.",
+      "loc_en": "That shall not save you long!",
+      "loc_pl": "To nie ocali cię na długo!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] To nie ocali cię na długo!"
+    },
+    "HM2BKD_3": {
+      "filename": "hm2bkd_3.wav",
+      "duration_s": 2.029,
+      "stt_en": "Shalt thou flee next?",
+      "stt_en_annotated": "Shalt thou flee next?",
+      "loc_en": "Shalt thou flee next?",
+      "loc_pl": "Czy teraz zbiegniesz?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Czy teraz zbiegniesz?"
+    },
+    "HM2BKDW1": {
+      "filename": "hm2bkdw1.wav",
+      "duration_s": 2.537,
+      "stt_en": "The villain is quick, but we shall prevail.",
+      "stt_en_annotated": "The villain is quick, but we shall prevail.",
+      "loc_en": "The villain is quick, but we shall prevail!",
+      "loc_pl": "Łotr jest zwinny, lecz my zwyciężymy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Łotr jest zwinny, lecz my zwyciężymy!"
+    },
+    "HM2BLK_1": {
+      "filename": "hm2blk_1.wav",
+      "duration_s": 1.799,
+      "stt_en": "Thou art too slow.",
+      "stt_en_annotated": "Thou art too slow.",
+      "loc_en": "Thou art too slow!",
+      "loc_pl": "Jesteś zbyt powolny!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Jesteś zbyt powolny!"
+    },
+    "HM2BLK_2": {
+      "filename": "hm2blk_2.wav",
+      "duration_s": 1.614,
+      "stt_en": "Thy arms cannot reach me.",
+      "stt_en_annotated": "Thy arms cannot reach me.",
+      "loc_en": "Thy arms cannot reach me!",
+      "loc_pl": "Twe ramiona nie dosięgną mnie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twe ramiona nie dosięgną mnie!"
+    },
+    "HM2BLKW1": {
+      "filename": "hm2blkw1.wav",
+      "duration_s": 2.168,
+      "stt_en": "Ha, his blows are weak, brother.",
+      "stt_en_annotated": "Ha, his blows are weak, brother.",
+      "loc_en": "Heh, his blows are weak, Brother!",
+      "loc_pl": "He, jego ciosy są słabe, Bracie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] He, jego ciosy są słabe, Bracie!"
+    },
+    "HM2BOD_1": {
+      "filename": "hm2bod_1.wav",
+      "duration_s": 2.122,
+      "stt_en": "You shall be avenged.",
+      "stt_en_annotated": "You [pause 0.62s] shall be avenged.",
+      "loc_en": "You... shall be avenged!",
+      "loc_pl": "Zostaniesz... pomszczony!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "You",
+          "before_word": "shall",
+          "start": 0.26,
+          "end": 0.88,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.62s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Zostaniesz... pomszczony!"
+    },
+    "HM2BOD_2": {
+      "filename": "hm2bod_2.wav",
+      "duration_s": 3.275,
+      "stt_en": "Call down the wrath of the Builder on thee who has done this.",
+      "stt_en_annotated": "Call down the wrath of the Builder on thee who has done this.",
+      "loc_en": "Call down the wrath of The Builder on thee who has done this!",
+      "loc_pl": "Spuść gniew Budowniczego na tego, kto tego dokonał!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Spuść gniew Budowniczego na tego, kto tego dokonał!"
+    },
+    "HM2BOD_3": {
+      "filename": "hm2bod_3.wav",
+      "duration_s": 5.442,
+      "stt_en": "A body, a murder. The steel of vengeance is unsheathed and awake.",
+      "stt_en_annotated": "A body, [pause 0.76s] a murder. [pause 0.78s] The steel of vengeance is unsheathed and awake.",
+      "loc_en": "A body... A murder! The Steel of Vengeance is unsheathed and awake!",
+      "loc_pl": "Ciało... Morderstwo! Stal Pomsty została dobyta i zbudzona!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "body,",
+          "before_word": "a",
+          "start": 0.46,
+          "end": 1.22,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "murder.",
+          "before_word": "The",
+          "start": 1.66,
+          "end": 2.44,
+          "duration_s": 0.78,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.78s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Ciało... Morderstwo! Stal Pomsty została dobyta i zbudzona!"
+    },
+    "HM2C0702": {
+      "filename": "hm2c0702.wav",
+      "duration_s": 1.891,
+      "stt_en": "It has been this way since the renovation.",
+      "stt_en_annotated": "It has been this way since the renovation.",
+      "loc_en": "Tis been this way since the renovation.",
+      "loc_pl": "Tak już jest od czasu renowacji.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Tak już jest od czasu renowacji."
+    },
+    "HM2C0704": {
+      "filename": "hm2c0704.wav",
+      "duration_s": 1.799,
+      "stt_en": "Come the rains, 'twill pass.",
+      "stt_en_annotated": "Come the rains, 'twill pass.",
+      "loc_en": "Come the rains 'twill pass.",
+      "loc_pl": "Przyjdą deszcze, to minie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Przyjdą deszcze, to minie."
+    },
+    "HM2C0901": {
+      "filename": "hm2c0901.wav",
+      "duration_s": 4.889,
+      "stt_en": "Even the barren will finally act against evil when prodded with enough vigor.",
+      "stt_en_annotated": "Even the barren will finally act against evil [pause 1.14s] when prodded with enough vigor.",
+      "loc_en": "Even the Baron doth finally act against evil... when prodded with enough vigor.",
+      "loc_pl": "Nawet Baron wreszcie występuje przeciw złu... gdy się go dostatecznie mocno przynagli.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "evil",
+          "before_word": "when",
+          "start": 2.18,
+          "end": 3.32,
+          "duration_s": 1.14,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.14s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nawet Baron wreszcie występuje przeciw złu... gdy się go dostatecznie mocno przynagli."
+    },
+    "HM2C0903": {
+      "filename": "hm2c0903.wav",
+      "duration_s": 5.073,
+      "stt_en": "Verily. Some have told me it was his own brethren who, in sin, did turn him in.",
+      "stt_en_annotated": "Verily. [pause 1.02s] Some have told me it was his own brethren who, in sin, did turn him in.",
+      "loc_en": "Verily. Some have told me it was his own brethren who, in sin, didst turn him in.",
+      "loc_pl": "Zaprawdę. Niektórzy powiadali mi, że to jego właśni kamraci, w grzechu swym, go wydali.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Verily.",
+          "before_word": "Some",
+          "start": 0.46,
+          "end": 1.48,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Zaprawdę. Niektórzy powiadali mi, że to jego właśni kamraci, w grzechu swym, go wydali."
+    },
+    "HM2C1101": {
+      "filename": "hm2c1101.wav",
+      "duration_s": 2.721,
+      "stt_en": "Yet another sewer overflow, I heard yesterday.",
+      "stt_en_annotated": "Yet another sewer overflow, I heard yesterday.",
+      "loc_en": "Yet another sewer overflow, I heard yesterday.",
+      "loc_pl": "Kolejne zalanie kanałów, słyszałem wczoraj.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Kolejne zalanie kanałów, słyszałem wczoraj."
+    },
+    "HM2C1103": {
+      "filename": "hm2c1103.wav",
+      "duration_s": 4.889,
+      "stt_en": "Thinkest thou that we should take their burden? There is naught strange in a pump or gear to us.",
+      "stt_en_annotated": "Thinkest thou that we should take their burden? [pause 0.94s] There is naught strange in a pump or gear to us.",
+      "loc_en": "Thinkest thou that we should take their burden? There is naught strange in a pump or gear to us.",
+      "loc_pl": "Czy sądzisz, że winniśmy przejąć ich brzemię? Pompy i tryby nie są nam obce.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "burden?",
+          "before_word": "There",
+          "start": 1.58,
+          "end": 2.52,
+          "duration_s": 0.94,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.94s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy sądzisz, że winniśmy przejąć ich brzemię? Pompy i tryby nie są nam obce."
+    },
+    "HM2C1202": {
+      "filename": "hm2c1202.wav",
+      "duration_s": 3.413,
+      "stt_en": "Our strength and resolve, 'tis not what it once was.",
+      "stt_en_annotated": "Our strength and resolve, [pause 0.86s] 'tis not what it once was.",
+      "loc_en": "Our strength and resolve, 'tis not what it once was.",
+      "loc_pl": "Nasza siła i stanowczość nie są już takie jak dawniej.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "resolve,",
+          "before_word": "'tis",
+          "start": 0.94,
+          "end": 1.8,
+          "duration_s": 0.86,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.86s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nasza siła i stanowczość — nie są już takie jak dawniej."
+    },
+    "HM2C1302": {
+      "filename": "hm2c1302.wav",
+      "duration_s": 2.444,
+      "stt_en": "How durst he? Had he no shame?",
+      "stt_en_annotated": "How durst he? [pause 0.52s] Had he no shame?",
+      "loc_en": "How durst he! Had he no shame?",
+      "loc_pl": "Jakże on śmiał! Czy nie miał za grosz wstydu?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "he?",
+          "before_word": "Had",
+          "start": 0.84,
+          "end": 1.36,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.52s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Jakże on śmiał! Czy nie miał za grosz wstydu?"
+    },
+    "HM2C1304": {
+      "filename": "hm2c1304.wav",
+      "duration_s": 5.212,
+      "stt_en": "Ha! The Shamanov are shoddy craftsmen, and Tarius is well learnt on it.",
+      "stt_en_annotated": "Ha! [pause 0.82s] The Shamanov are shoddy craftsmen, [pause 0.80s] and Tarius is well learnt on it.",
+      "loc_en": "Hah. The Shemenov are shoddy craftsmen, and Tarius is well learnt on it.",
+      "loc_pl": "Ha. Shemenovowie to partacze, a Tarius dobrze się o tym przekonał.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ha!",
+          "before_word": "The",
+          "start": 0.22,
+          "end": 1.04,
+          "duration_s": 0.82,
+          "severity": "long"
+        },
+        {
+          "after_word": "craftsmen,",
+          "before_word": "and",
+          "start": 2.58,
+          "end": 3.38,
+          "duration_s": 0.8,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.82s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ha. Shemenovowie to partacze — a Tarius dobrze się o tym przekonał."
+    },
+    "HM2C1501": {
+      "filename": "hm2c1501.wav",
+      "duration_s": 5.489,
+      "stt_en": "Dolan hath told me that his new apprentice had released the cap upon the steam jar and scalded himself.",
+      "stt_en_annotated": "Dolan hath told me that his new apprentice had released the cap upon the steam jar [pause 0.42s] and scalded himself.",
+      "loc_en": "Dolan hath told me that his new apprentice had released the cap upon the steam gyr and scalded himself.",
+      "loc_pl": "Dolan rzekł mi, że jego nowy uczeń odkręcił pokrywę parowej przekładni i się poparzył.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "jar",
+          "before_word": "and",
+          "start": 3.68,
+          "end": 4.1,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dolan rzekł mi, że jego nowy uczeń odkręcił pokrywę parowej przekładni i się poparzył."
+    },
+    "HM2C1503": {
+      "filename": "hm2c1503.wav",
+      "duration_s": 3.275,
+      "stt_en": "Tell him say if the boy shall live, but may leave the order.",
+      "stt_en_annotated": "Tell him say if the boy shall live, [pause 0.64s] but may leave the order.",
+      "loc_en": "Dolan sayeth the boy shall live, but may leave The Order.",
+      "loc_pl": "Dolan powiada, że chłopak przeżyje, lecz może opuścić Zakon.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "live,",
+          "before_word": "but",
+          "start": 1.38,
+          "end": 2.02,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.64s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dolan powiada, że chłopak przeżyje, lecz może opuścić Zakon."
+    },
+    "HM2C1702": {
+      "filename": "hm2c1702.wav",
+      "duration_s": 0.922,
+      "stt_en": "Andy.",
+      "stt_en_annotated": "Andy.",
+      "loc_en": "And thee.",
+      "loc_pl": "I z tobą.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "I z tobą."
+    },
+    "HM2C1802": {
+      "filename": "hm2c1802.wav",
+      "duration_s": 0.969,
+      "stt_en": "Good evening.",
+      "stt_en_annotated": "Good evening.",
+      "loc_en": "Good even.",
+      "loc_pl": "Dobry wieczór.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobry wieczór."
+    },
+    "HM2C1901": {
+      "filename": "hm2c1901.wav",
+      "duration_s": 1.199,
+      "stt_en": "Praise the builder.",
+      "stt_en_annotated": "Praise the builder.",
+      "loc_en": "Praise The Builder.",
+      "loc_pl": "Chwała Budowniczemu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Chwała Budowniczemu."
+    },
+    "HM2C2001": {
+      "filename": "hm2c2001.wav",
+      "duration_s": 1.522,
+      "stt_en": "May thy hammer swing true.",
+      "stt_en_annotated": "May thy hammer swing true.",
+      "loc_en": "May thy Hammer swing true.",
+      "loc_pl": "Niech twój Młot uderza celnie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niech twój Młot uderza celnie."
+    },
+    "HM2C2101": {
+      "filename": "hm2c2101.wav",
+      "duration_s": 0.876,
+      "stt_en": "Hey, old brother.",
+      "stt_en_annotated": "Hey, old brother.",
+      "loc_en": "Hail Brother.",
+      "loc_pl": "Bądź pozdrowiony, Bracie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Bądź pozdrowiony, Bracie."
+    },
+    "HM2C2202": {
+      "filename": "hm2c2202.wav",
+      "duration_s": 1.107,
+      "stt_en": "My thanks, brother.",
+      "stt_en_annotated": "My thanks, brother.",
+      "loc_en": "My thanks, Brother.",
+      "loc_pl": "Dzięki ci, Bracie.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dzięki ci, Bracie."
+    },
+    "HM2CHGA1": {
+      "filename": "hm2chga1.wav",
+      "duration_s": 3.09,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "Aaaaaaaaaaaargh!",
+      "loc_pl": "Aaaaaaaaaaaargh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaaaaaaaaargh!"
+    },
+    "HM2CHGA2": {
+      "filename": "hm2chga2.wav",
+      "duration_s": 1.799,
+      "stt_en": "'Twas your last warning.",
+      "stt_en_annotated": "'Twas your last warning.",
+      "loc_en": "Twas your last warning!",
+      "loc_pl": "To było twe ostatnie ostrzeżenie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] To było twe ostatnie ostrzeżenie!"
+    },
+    "HM2CHGA3": {
+      "filename": "hm2chga3.wav",
+      "duration_s": 2.352,
+      "stt_en": "Ah!",
+      "stt_en_annotated": "Ah!",
+      "loc_en": "Aaaaaaaaaaaargh!",
+      "loc_pl": "Aaaaaaaaaaaargh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaaaaaaaaargh!"
+    },
+    "HM2CHGW1": {
+      "filename": "hm2chgw1.wav",
+      "duration_s": 3.828,
+      "stt_en": "Bringest thou thy hammer of righteousness against this intruder?",
+      "stt_en_annotated": "Bringest thou thy hammer of righteousness against this intruder?",
+      "loc_en": "Bringest thou thy Hammer of Righteousness against this intruder!",
+      "loc_pl": "Wznieś swój Młot Prawości przeciw temu intruzowi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wznieś swój Młot Prawości przeciw temu intruzowi!"
+    },
+    "HM2CHGW2": {
+      "filename": "hm2chgw2.wav",
+      "duration_s": 1.753,
+      "stt_en": "Strike with me, my brother.",
+      "stt_en_annotated": "Strike with me, my brother.",
+      "loc_en": "Strike with me, my brother!",
+      "loc_pl": "Uderz ze mną, mój bracie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Uderz ze mną, mój bracie!"
+    },
+    "HM2CHGW3": {
+      "filename": "hm2chgw3.wav",
+      "duration_s": 1.799,
+      "stt_en": "Swing, brother, swing.",
+      "stt_en_annotated": "Swing, brother, swing.",
+      "loc_en": "Swing, Brother! Swing!",
+      "loc_pl": "Zamachnij się, Bracie! Uderzaj!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Zamachnij się, Bracie! Uderzaj!"
+    },
+    "HM2DET_1": {
+      "filename": "hm2det_1.wav",
+      "duration_s": 1.753,
+      "stt_en": "Be thou afeared, villain?",
+      "stt_en_annotated": "Be thou afeared, villain?",
+      "loc_en": "Be thou afeared villain?!",
+      "loc_pl": "Czyżbyś się lękał, łotrze?!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Czyżbyś się lękał, łotrze?!"
+    },
+    "HM2DET_2": {
+      "filename": "hm2det_2.wav",
+      "duration_s": 2.398,
+      "stt_en": "Thou dost only prolong thy fate.",
+      "stt_en_annotated": "Thou dost only prolong thy fate.",
+      "loc_en": "Thou dost only prolong thy fate!",
+      "loc_pl": "Przedłużasz jeno swój los!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Przedłużasz jeno swój los!"
+    },
+    "HM2DET_3": {
+      "filename": "hm2det_3.wav",
+      "duration_s": 1.937,
+      "stt_en": "Thy attempts shall avail you not.",
+      "stt_en_annotated": "Thy attempts shall avail you not.",
+      "loc_en": "Thy attempt shall avail you not!",
+      "loc_pl": "Twe starania na nic się nie zdadzą!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twe starania na nic się nie zdadzą!"
+    },
+    "HM2DETW1": {
+      "filename": "hm2detw1.wav",
+      "duration_s": 1.891,
+      "stt_en": "The villain does take to defense.",
+      "stt_en_annotated": "The villain does take to defense.",
+      "loc_en": "The villain dost take to defense!",
+      "loc_pl": "Niegodziwiec przechodzi do obrony!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Niegodziwiec przechodzi do obrony!"
+    },
+    "HM2DIEA1": {
+      "filename": "hm2diea1.wav",
+      "duration_s": 0.738,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Uurck...",
+      "loc_pl": "Uurck...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Uurck..."
+    },
+    "HM2DIEA2": {
+      "filename": "hm2diea2.wav",
+      "duration_s": 0.738,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "Haaack...",
+      "loc_pl": "Haaack...",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Haaack..."
+    },
+    "HM2DIEA3": {
+      "filename": "hm2diea3.wav",
+      "duration_s": 0.83,
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
+      "loc_en": "Hyuh... Ack...",
+      "loc_pl": "Hyuh... Ack...",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Hyuh... Ack..."
+    },
+    "HM2DIEC1": {
+      "filename": "hm2diec1.wav",
+      "duration_s": 1.614,
+      "stt_en": "[gags]",
+      "stt_en_annotated": "[event: gags]",
+      "loc_en": "Urgh!",
+      "loc_pl": "Urgh!",
+      "detected_audio_events": [
+        "[event: gags]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Urgh!"
+    },
+    "HM2DIEC2": {
+      "filename": "hm2diec2.wav",
+      "duration_s": 2.352,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Aaaar!",
+      "loc_pl": "Aaaar!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaar!"
+    },
+    "HM2DIEC3": {
+      "filename": "hm2diec3.wav",
+      "duration_s": 1.799,
+      "stt_en": "[screams]",
+      "stt_en_annotated": "[event: screams]",
+      "loc_en": "Urrraagh!",
+      "loc_pl": "Urrraagh!",
+      "detected_audio_events": [
+        "[event: screams]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Urrraagh!"
+    },
+    "HM2HHI_1": {
+      "filename": "hm2hhi_1.wav",
+      "duration_s": 0.738,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Aaaf!",
+      "loc_pl": "Aaaf!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaf!"
+    },
+    "HM2HHI_2": {
+      "filename": "hm2hhi_2.wav",
+      "duration_s": 1.061,
+      "stt_en": "[clears throat]",
+      "stt_en_annotated": "[clears throat]",
+      "loc_en": "Ahh!",
+      "loc_pl": "Ach!",
+      "detected_audio_events": [
+        "[clears throat]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([clears throat])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Ach!"
+    },
+    "HM2HHI_3": {
+      "filename": "hm2hhi_3.wav",
+      "duration_s": 0.876,
+      "stt_en": "[grunts]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Sss..Urrgh!",
+      "loc_pl": "Sss..Urrgh!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Sss..Urrgh!"
+    },
+    "HM2HIT_1": {
+      "filename": "hm2hit_1.wav",
+      "duration_s": 2.906,
+      "stt_en": "[laughs] One nail more in thy coffin.",
+      "stt_en_annotated": "[laughs] One nail more in thy coffin.",
+      "loc_en": "Heh! One nail more in thy coffin!",
+      "loc_pl": "He! Kolejny gwóźdź do twej trumny!",
+      "detected_audio_events": [
+        "[laughs]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[laughs] Kolejny gwóźdź do twej trumny!"
+    },
+    "HM2HIT_2": {
+      "filename": "hm2hit_2.wav",
+      "duration_s": 1.799,
+      "stt_en": "Give in to thy pain.",
+      "stt_en_annotated": "Give in to thy pain.",
+      "loc_en": "Give in to thy pain!",
+      "loc_pl": "Poddaj się swemu bólowi!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Poddaj się swemu bólowi!"
+    },
+    "HM2HIT_3": {
+      "filename": "hm2hit_3.wav",
+      "duration_s": 2.352,
+      "stt_en": "Thy blood spills ere stronger.",
+      "stt_en_annotated": "Thy blood spills ere stronger.",
+      "loc_en": "Thy blood spills e'er stronger!",
+      "loc_pl": "Twa krew płynie coraz obficiej!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twa krew płynie coraz obficiej!"
+    },
+    "HM2HIT_4": {
+      "filename": "hm2hit_4.wav",
+      "duration_s": 1.66,
+      "stt_en": "Let that show thee.",
+      "stt_en_annotated": "Let that show thee.",
+      "loc_en": "Let that show thee!",
+      "loc_pl": "Niech to da ci nauczkę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Niech to da ci nauczkę!"
+    },
+    "HM2HITW1": {
+      "filename": "hm2hitw1.wav",
+      "duration_s": 1.845,
+      "stt_en": "Strike thee the foe as well.",
+      "stt_en_annotated": "Strike thee the foe as well.",
+      "loc_en": "Strike thee the foe as well!",
+      "loc_pl": "Uderz i ty we wroga!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Uderz i ty we wroga!"
+    },
+    "HM2HITW2": {
+      "filename": "hm2hitw2.wav",
+      "duration_s": 1.753,
+      "stt_en": "It cannot stand against us.",
+      "stt_en_annotated": "It cannot stand against us.",
+      "loc_en": "He cannot stand against us!",
+      "loc_pl": "Nie ostoi się przeciw nam!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie ostoi się przeciw nam!"
+    },
+    "HM2HLO_1": {
+      "filename": "hm2hlo_1.wav",
+      "duration_s": 2.629,
+      "stt_en": "[groans] Builder, guard me.",
+      "stt_en_annotated": "[groans] Builder, guard me.",
+      "loc_en": "Arrggh! Builder guard me!",
+      "loc_pl": "Arrgch! Budowniczy, chroń mnie!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[groans] Budowniczy, chroń mnie!"
+    },
+    "HM2HLO_2": {
+      "filename": "hm2hlo_2.wav",
+      "duration_s": 1.522,
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Haaa-uuur!",
+      "loc_pl": "Haaa-uuur!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Haaa-uuur!"
+    },
+    "HM2HLO_3": {
+      "filename": "hm2hlo_3.wav",
+      "duration_s": 1.66,
+      "stt_en": "Ah.",
+      "stt_en_annotated": "Ah.",
+      "loc_en": "Aaaahhh!",
+      "loc_pl": "Aaaahhh!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [
+        "spoken_missing_in_subtitles"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaahhh!"
+    },
+    "HM2HLO_4": {
+      "filename": "hm2hlo_4.wav",
+      "duration_s": 1.707,
+      "stt_en": "[groaning]",
+      "stt_en_annotated": "[groans]",
+      "loc_en": "Aaaaaarr!",
+      "loc_pl": "Aaaaaarr!",
+      "detected_audio_events": [
+        "[groans]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "untranslated_pl",
+        "audio_events_missing_in_pl([groans])"
+      ],
+      "needs_review": false,
+      "skip": true,
+      "text_tts": "Aaaaaarr!"
+    },
+    "HM2HLOW1": {
+      "filename": "hm2hlow1.wav",
+      "duration_s": 1.522,
+      "stt_en": "Builder, help us.",
+      "stt_en_annotated": "Builder, help us.",
+      "loc_en": "Builder, help us!",
+      "loc_pl": "Budowniczy, wspomóż nas!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Budowniczy, wspomóż nas!"
+    },
+    "HM2HND_1": {
+      "filename": "hm2hnd_1.wav",
+      "duration_s": 2.352,
+      "stt_en": "Thy arm must be strong to attack me.",
+      "stt_en_annotated": "Thy arm must be strong to attack me.",
+      "loc_en": "Thy arm must be stronger to touch me!",
+      "loc_pl": "Twe ramię musi być silniejsze, by mnie dosięgnąć!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Twe ramię musi być silniejsze, by mnie dosięgnąć!"
+    },
+    "HM2HND_2": {
+      "filename": "hm2hnd_2.wav",
+      "duration_s": 1.983,
+      "stt_en": "Thinkest thou that harmed me?",
+      "stt_en_annotated": "Thinkest thou that harmed me?",
+      "loc_en": "Thinkest thou that harmed me?",
+      "loc_pl": "Sądzisz, że to mnie zraniło?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Sądzisz, że to mnie zraniło?"
+    },
+    "HM2HND_3": {
+      "filename": "hm2hnd_3.wav",
+      "duration_s": 2.214,
+      "stt_en": "My armor is proof against the likes of thee.",
+      "stt_en_annotated": "My armor is proof against the likes of thee.",
+      "loc_en": "My armor is proof against the likes of thee!",
+      "loc_pl": "Moja zbroja jest odporna na takich jak ty!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Moja zbroja jest odporna na takich jak ty!"
+    },
+    "HM2LAR_1": {
+      "filename": "hm2lar_1.wav",
+      "duration_s": 3.044,
+      "stt_en": "The Builder curse whoever called down this destruction.",
+      "stt_en_annotated": "The Builder curse whoever called down this destruction.",
+      "loc_en": "The Builder curse whoever called down this destruction!",
+      "loc_pl": "Niech Budowniczy przeklnie tego, kto sprowadził to zniszczenie!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Niech Budowniczy przeklnie tego, kto sprowadził to zniszczenie!"
+    },
+    "HM2LAR_2": {
+      "filename": "hm2lar_2.wav",
+      "duration_s": 5.535,
+      "stt_en": "A broken beam may be reforged, but a twisted soul must be uprooted.",
+      "stt_en_annotated": "A broken beam may be reforged, [pause 0.58s] but a twisted soul must be uprooted.",
+      "loc_en": "A broken beam may be reforged, but a twisted soul must be uprooted.",
+      "loc_pl": "Złamaną belkę można na nowo wykuć, lecz skrzywioną duszę trzeba wyrwać z korzeniami.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "reforged,",
+          "before_word": "but",
+          "start": 2.06,
+          "end": 2.64,
+          "duration_s": 0.58,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.58s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Złamaną belkę można na nowo wykuć, lecz skrzywioną duszę trzeba wyrwać z korzeniami."
+    },
+    "HM2LOS_1": {
+      "filename": "hm2los_1.wav",
+      "duration_s": 2.076,
+      "stt_en": "Step back where I can mug thee, villain.",
+      "stt_en_annotated": "Step back where I can mug thee, villain.",
+      "loc_en": "Step back where I can mock thee, villain.",
+      "loc_pl": "Wróć tam, gdzie będę mógł z ciebie drwić, łotrze.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wróć tam, gdzie będę mógł z ciebie drwić, łotrze."
+    },
+    "HM2LOS_2": {
+      "filename": "hm2los_2.wav",
+      "duration_s": 1.799,
+      "stt_en": "Where did he hide?",
+      "stt_en_annotated": "Where did he hide?",
+      "loc_en": "Where did he hide?",
+      "loc_pl": "Gdzie on się skrył?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Gdzie on się skrył?"
+    },
+    "HM2LOS_3": {
+      "filename": "hm2los_3.wav",
+      "duration_s": 1.891,
+      "stt_en": "Thou shalt not hide forever.",
+      "stt_en_annotated": "Thou shalt not hide forever.",
+      "loc_en": "Thou shalt not hide forever.",
+      "loc_pl": "Nie będziesz się ukrywać po wieczność.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nie będziesz się ukrywać po wieczność."
+    },
+    "HM2M1001": {
+      "filename": "hm2m1001.wav",
+      "duration_s": 5.811,
+      "stt_en": "Who art thou? Thou art no novice. Alarm! An intruder!",
+      "stt_en_annotated": "Who art thou? [pause 0.76s] Thou art no novice. [pause 0.66s] Alarm! An intruder!",
+      "loc_en": "Who art thou? Thou art no novice...! Alarm, an intruder!",
+      "loc_pl": "Kim jesteś? Nie jesteś żadnym nowicjuszem...! Alarm, intruz!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "thou?",
+          "before_word": "Thou",
+          "start": 0.54,
+          "end": 1.3,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "novice.",
+          "before_word": "Alarm!",
+          "start": 2.74,
+          "end": 3.4,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.76s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Kim jesteś? Nie jesteś żadnym nowicjuszem...! Alarm, intruz!"
+    },
+    "HM2M1002": {
+      "filename": "hm2m1002.wav",
+      "duration_s": 2.122,
+      "stt_en": "Dost thou not have some work to do, novice?",
+      "stt_en_annotated": "Dost thou not have some work to do, novice?",
+      "loc_en": "Dost thou not have some work to do, novice?",
+      "loc_pl": "Czy nie masz jakiejś pracy do wykonania, nowicjuszu?",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy nie masz jakiejś pracy do wykonania, nowicjuszu?"
+    },
+    "HM2M1003": {
+      "filename": "hm2m1003.wav",
+      "duration_s": 5.166,
+      "stt_en": "Novices are not permitted here, brother. Best that thou depart before the master forgers take note.",
+      "stt_en_annotated": "Novices are not permitted here, brother. [pause 0.66s] Best that thou depart before the master forgers take note.",
+      "loc_en": "Novices are not permitted here, Brother. Best that thou depart before the Master Forgers take note.",
+      "loc_pl": "Nowicjuszom nie wolno tu przebywać, Bracie. Lepiej odejdź, nim dostrzegą cię Mistrzowie Kuźni.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "brother.",
+          "before_word": "Best",
+          "start": 1.62,
+          "end": 2.28,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nowicjuszom nie wolno tu przebywać, Bracie. Lepiej odejdź, nim dostrzegą cię Mistrzowie Kuźni."
+    },
+    "HM2M1004": {
+      "filename": "hm2m1004.wav",
+      "duration_s": 10.793,
+      "stt_en": "Novice, wilt thou do an errand for me? Your brother carried a silver candlestick from the altar here to the dining room, and I suspect forgot it there. Please make haste and bring it to me.",
+      "stt_en_annotated": "Novice, [pause 0.70s] wilt thou do an errand for me? [pause 0.80s] Your brother carried a silver candlestick from the altar here to the dining room, [pause 0.66s] and I suspect forgot it there. [pause 0.60s] Please make haste and bring it to me.",
+      "loc_en": "Novice, wilt thou do an errand for me? Your Brother carried a silver candlestick from the altar here to the dining room, and I suspect forgot it there. Please, make haste and bring it to me.",
+      "loc_pl": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z ołtarza tutaj do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Novice,",
+          "before_word": "wilt",
+          "start": 0.4,
+          "end": 1.1,
+          "duration_s": 0.7,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me?",
+          "before_word": "Your",
+          "start": 2.14,
+          "end": 2.94,
+          "duration_s": 0.8,
+          "severity": "long"
+        },
+        {
+          "after_word": "room,",
+          "before_word": "and",
+          "start": 6.38,
+          "end": 7.04,
+          "duration_s": 0.66,
+          "severity": "medium"
+        },
+        {
+          "after_word": "there.",
+          "before_word": "Please",
+          "start": 8.42,
+          "end": 9.02,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=4,max=0.80s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z ołtarza tutaj do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go."
+    },
+    "HM2M1005": {
+      "filename": "hm2m1005.wav",
+      "duration_s": 6.549,
+      "stt_en": "Ah, my thanks, novice. Thou mayst leave it on the floor by the altar, so I may consecrate it again.",
+      "stt_en_annotated": "Ah, [pause 1.14s] my thanks, novice. [pause 0.96s] Thou mayst leave it on the floor by the altar, so I may consecrate it again.",
+      "loc_en": "Ahh. My thanks, novice. Thou mayest leave it on the floor by the altar so I may consecrate it again.",
+      "loc_pl": "Ach. Dzięki ci, nowicjuszu. Możesz położyć go na posadzce przy ołtarzu, bym mógł go ponownie poświęcić.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Ah,",
+          "before_word": "my",
+          "start": 0.2,
+          "end": 1.34,
+          "duration_s": 1.14,
+          "severity": "long"
+        },
+        {
+          "after_word": "novice.",
+          "before_word": "Thou",
+          "start": 2.04,
+          "end": 3.0,
+          "duration_s": 0.96,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=1.14s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ach. Dzięki ci, nowicjuszu. Możesz położyć go na posadzce przy ołtarzu, bym mógł go ponownie poświęcić."
+    },
+    "HM2M1006": {
+      "filename": "hm2m1006.wav",
+      "duration_s": 4.474,
+      "stt_en": "Thy speed is unseemly, novice. Set thy heels at a more dignified pace.",
+      "stt_en_annotated": "Thy speed is unseemly, novice. [pause 0.46s] Set thy heels at a more dignified pace.",
+      "loc_en": "Thy speed is unseemly, novice. Set thy heels at a more dignified pace.",
+      "loc_pl": "Twój pośpiech jest nieprzystojny, nowicjuszu. Nadaj swym krokom bardziej godny rytm.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "novice.",
+          "before_word": "Set",
+          "start": 1.5,
+          "end": 1.96,
+          "duration_s": 0.46,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.46s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Twój pośpiech jest nieprzystojny, nowicjuszu. Nadaj swym krokom bardziej godny rytm."
+    },
+    "HM2M1007": {
+      "filename": "hm2m1007.wav",
+      "duration_s": 1.245,
+      "stt_en": "Good day, novice.",
+      "stt_en_annotated": "Good day, novice.",
+      "loc_en": "Good day, novice.",
+      "loc_pl": "Dobrego dnia, nowicjuszu.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Dobrego dnia, nowicjuszu."
+    },
+    "HM2M1008": {
+      "filename": "hm2m1008.wav",
+      "duration_s": 2.168,
+      "stt_en": "Builder grant thee his wisdom, youngster.",
+      "stt_en_annotated": "Builder grant thee his wisdom, youngster.",
+      "loc_en": "Builder grant thee His wisdom, youngster.",
+      "loc_pl": "Niech Budowniczy obdarzy cię Swą mądrością, młodzieńcze.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Niech Budowniczy obdarzy cię Swą mądrością, młodzieńcze."
+    },
+    "HM2M1009": {
+      "filename": "hm2m1009.wav",
+      "duration_s": 1.476,
+      "stt_en": "Raise the gate.",
+      "stt_en_annotated": "Raise the gate.",
+      "loc_en": "Raise the gate!",
+      "loc_pl": "Podnieść bramę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Podnieść bramę!"
+    },
+    "HM2M1010": {
+      "filename": "hm2m1010.wav",
+      "duration_s": 2.168,
+      "stt_en": "Present thy credentials, lad.",
+      "stt_en_annotated": "Present thy credentials, lad.",
+      "loc_en": "Present thy credentials, lad.",
+      "loc_pl": "Okaż swe listy polecające, chłopcze.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Okaż swe listy polecające, chłopcze."
+    },
+    "HM2M1011": {
+      "filename": "hm2m1011.wav",
+      "duration_s": 6.78,
+      "stt_en": "Thou art not permitted to... Wait. Thou art an imposter. Sound the alarm!",
+      "stt_en_annotated": "Thou art not permitted to... [pause 1.02s] Wait. [pause 0.92s] Thou art an imposter. [pause 1.00s] Sound the alarm!",
+      "loc_en": "Thou art not permitted to-- Wait! Thou art an imposter! Sound the alarm!",
+      "loc_pl": "Nie wolno ci tu... Czekaj! Jesteś oszustem! Podnieść alarm!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "to...",
+          "before_word": "Wait.",
+          "start": 1.08,
+          "end": 2.1,
+          "duration_s": 1.02,
+          "severity": "long"
+        },
+        {
+          "after_word": "Wait.",
+          "before_word": "Thou",
+          "start": 2.38,
+          "end": 3.3,
+          "duration_s": 0.92,
+          "severity": "long"
+        },
+        {
+          "after_word": "imposter.",
+          "before_word": "Sound",
+          "start": 4.3,
+          "end": 5.3,
+          "duration_s": 1.0,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=3,max=1.02s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Nie wolno ci tu... Czekaj! Jesteś oszustem! Podnieść alarm!"
+    },
+    "HM2MIS_1": {
+      "filename": "hm2mis_1.wav",
+      "duration_s": 2.721,
+      "stt_en": "Ye shalt not rob from the house of the builder.",
+      "stt_en_annotated": "Ye shalt not rob from the house of the builder.",
+      "loc_en": "Ye shalt not rob from the House of The Builder!",
+      "loc_pl": "Nie będziesz grabić Domu Budowniczego!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nie będziesz grabić Domu Budowniczego!"
+    },
+    "HM2MIS_2": {
+      "filename": "hm2mis_2.wav",
+      "duration_s": 3.828,
+      "stt_en": "The land of the heathen shall consume he who has stolen.",
+      "stt_en_annotated": "The land of the heathen shall consume he who has stolen.",
+      "loc_en": "The land of the heathen shall consume he who has stolen!",
+      "loc_pl": "Ziemia pogan pochłonie tego, kto ukradł!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Ziemia pogan pochłonie tego, kto ukradł!"
+    },
+    "HM2RBOD1": {
+      "filename": "hm2rbod1.wav",
+      "duration_s": 4.382,
+      "stt_en": "Raise your steel in bloody vengeance, my brother. The thief has slain.",
+      "stt_en_annotated": "Raise your steel in bloody vengeance, my brother. The thief has slain.",
+      "loc_en": "Raise your steel in bloody vengeance, my brother! The thief has slain!",
+      "loc_pl": "Wznieś swą stal w krwawej pomście, mój bracie! Złodziej zabił!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Wznieś swą stal w krwawej pomście, mój bracie! Złodziej zabił!"
+    },
+    "HM2RBOD2": {
+      "filename": "hm2rbod2.wav",
+      "duration_s": 4.243,
+      "stt_en": "Ready your arm for bloody vengeance. A killer stalks these halls.",
+      "stt_en_annotated": "Ready your arm for bloody vengeance. [pause 0.68s] A killer stalks these halls.",
+      "loc_en": "Ready your arm for bloody vengeance. A killer stalks these halls.",
+      "loc_pl": "Szykuj ramię na krwawą pomstę. Zabójca krąży po tych salach.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "vengeance.",
+          "before_word": "A",
+          "start": 1.64,
+          "end": 2.32,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Szykuj ramię na krwawą pomstę. Zabójca krąży po tych salach."
+    },
+    "HM2RINT1": {
+      "filename": "hm2rint1.wav",
+      "duration_s": 3.598,
+      "stt_en": "There is an intruder among us. Let him not pass by thee.",
+      "stt_en_annotated": "There is an intruder among us. [pause 0.68s] Let him not pass by thee.",
+      "loc_en": "There is an intruder among us. Let him not pass by thee.",
+      "loc_pl": "Jest wśród nas intruz. Nie pozwól mu przejść obok siebie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "us.",
+          "before_word": "Let",
+          "start": 1.38,
+          "end": 2.06,
+          "duration_s": 0.68,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.68s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jest wśród nas intruz. Nie pozwól mu przejść obok siebie."
+    },
+    "HM2RINT2": {
+      "filename": "hm2rint2.wav",
+      "duration_s": 3.413,
+      "stt_en": "Some miscreant has been through here. Keep alert.",
+      "stt_en_annotated": "Some miscreant has been through here. [pause 0.84s] Keep alert.",
+      "loc_en": "Some miscreant has been through here. Keep alert.",
+      "loc_pl": "Jakiś złoczyńca tędy przechodził. Zachowaj czujność.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "here.",
+          "before_word": "Keep",
+          "start": 1.78,
+          "end": 2.62,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.84s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jakiś złoczyńca tędy przechodził. Zachowaj czujność."
+    },
+    "HM2RINT3": {
+      "filename": "hm2rint3.wav",
+      "duration_s": 4.52,
+      "stt_en": "Did the thief come by this way? Be thou careful, for he bears weapons.",
+      "stt_en_annotated": "Did the thief come by this way? [pause 0.40s] Be thou careful, [pause 0.48s] for he bears weapons.",
+      "loc_en": "Did the thief come by this way? Be thou careful, for he bears weapons.",
+      "loc_pl": "Czy złodziej szedł tą drogą? Bądź ostrożny, albowiem nosi broń.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "way?",
+          "before_word": "Be",
+          "start": 1.3,
+          "end": 1.7,
+          "duration_s": 0.4,
+          "severity": "medium"
+        },
+        {
+          "after_word": "careful,",
+          "before_word": "for",
+          "start": 2.36,
+          "end": 2.84,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.48s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Czy złodziej szedł tą drogą? Bądź ostrożny, albowiem nosi broń."
+    },
+    "HM2RMIS2": {
+      "filename": "hm2rmis2.wav",
+      "duration_s": 3.874,
+      "stt_en": "Watch for a thief, 'twill profit him little enough in the end.",
+      "stt_en_annotated": "Watch for a thief, 'twill profit him little enough in the end.",
+      "loc_en": "Watch for a thief. 'Twill profit him little enough in the end.",
+      "loc_pl": "Wypatruj złodzieja. Niewiele na tym zyska w ostatecznym rozrachunku.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wypatruj złodzieja. Niewiele na tym zyska w ostatecznym rozrachunku."
+    },
+    "HM2ROTH1": {
+      "filename": "hm2roth1.wav",
+      "duration_s": 4.151,
+      "stt_en": "Stay awake. I worry there is something going on.",
+      "stt_en_annotated": "Stay awake. [pause 1.12s] I worry there is something going on.",
+      "loc_en": "Stay awake! I worry there is something going on.",
+      "loc_pl": "Nie śpij! Obawiam się, że coś się tu dzieje.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "awake.",
+          "before_word": "I",
+          "start": 0.88,
+          "end": 2.0,
+          "duration_s": 1.12,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=1.12s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[angry] Nie śpij! Obawiam się, że coś się tu dzieje."
+    },
+    "HM2ROTH2": {
+      "filename": "hm2roth2.wav",
+      "duration_s": 3.182,
+      "stt_en": "Careful. Watch for anything out of the ordinary.",
+      "stt_en_annotated": "Careful. [pause 0.88s] Watch for anything out of the ordinary.",
+      "loc_en": "Careful. Watch for anything out of the ordinary.",
+      "loc_pl": "Ostrożnie. Wypatruj wszystkiego, co odbiega od normy.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Careful.",
+          "before_word": "Watch",
+          "start": 0.48,
+          "end": 1.36,
+          "duration_s": 0.88,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.88s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Ostrożnie. Wypatruj wszystkiego, co odbiega od normy."
+    },
+    "HM2ROTH3": {
+      "filename": "hm2roth3.wav",
+      "duration_s": 4.935,
+      "stt_en": "Wake up, you laggard. I saw something strange a little while ago. Keep watch.",
+      "stt_en_annotated": "Wake up, you laggard. [pause 0.72s] I saw something strange a little while ago. [pause 0.50s] Keep watch.",
+      "loc_en": "Wake up, you laggard. I saw something strange, a little while ago. Keep watch.",
+      "loc_pl": "Obudź się, leniu. Widziałem przed chwilą coś dziwnego. Miej baczenie.",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "laggard.",
+          "before_word": "I",
+          "start": 1.02,
+          "end": 1.74,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "ago.",
+          "before_word": "Keep",
+          "start": 3.42,
+          "end": 3.92,
+          "duration_s": 0.5,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=2,max=0.72s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Obudź się, leniu. Widziałem przed chwilą coś dziwnego. Miej baczenie."
+    },
+    "HM2RUNA1": {
+      "filename": "hm2runa1.wav",
+      "duration_s": 1.937,
+      "stt_en": "Bring thine arms to mine aid.",
+      "stt_en_annotated": "Bring thine arms to mine aid.",
+      "loc_en": "Bring thine arms to mine aid!",
+      "loc_pl": "Przybądźcie mi z pomocą orężną!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Przybądźcie mi z pomocą orężną!"
+    },
+    "HM2RUNA2": {
+      "filename": "hm2runa2.wav",
+      "duration_s": 2.214,
+      "stt_en": "Comest thou to me? I am beset.",
+      "stt_en_annotated": "Comest thou to me? [pause 0.44s] I am beset.",
+      "loc_en": "Comest thou to me! I am beset!",
+      "loc_pl": "Przybądźcie do mnie! Jestem osaczony!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "me?",
+          "before_word": "I",
+          "start": 0.82,
+          "end": 1.26,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Przybądźcie do mnie! Jestem osaczony!"
+    },
+    "HM2RUNA3": {
+      "filename": "hm2runa3.wav",
+      "duration_s": 2.906,
+      "stt_en": "My brothers, come strengthen thy beleaguered comrade.",
+      "stt_en_annotated": "My brothers, [pause 0.40s] come strengthen thy beleaguered comrade.",
+      "loc_en": "Mine brothers, come strengthen thy beleaguered comrade!",
+      "loc_pl": "Bracia moi, przybądźcie wesprzeć osaczonego towarzysza!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "brothers,",
+          "before_word": "come",
+          "start": 0.58,
+          "end": 0.98,
+          "duration_s": 0.4,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.40s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Bracia moi, przybądźcie wesprzeć osaczonego towarzysza!"
+    },
+    "HM2SEC_1": {
+      "filename": "hm2sec_1.wav",
+      "duration_s": 1.845,
+      "stt_en": "Our sanctum is violet.",
+      "stt_en_annotated": "Our sanctum is violet.",
+      "loc_en": "Our sanctum is violate!",
+      "loc_pl": "Nasze sanktuarium zostało zbezczeszczone!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Nasze sanktuarium zostało zbezczeszczone!"
+    },
+    "HM2SEC_2": {
+      "filename": "hm2sec_2.wav",
+      "duration_s": 2.26,
+      "stt_en": "There's one among us who should not be.",
+      "stt_en_annotated": "There's one among us who should not be.",
+      "loc_en": "Tis one among us who should not be.",
+      "loc_pl": "Jest wśród nas ktoś, kogo tu być nie powinno.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Jest wśród nas ktoś, kogo tu być nie powinno."
+    },
+    "HM2SEC_3": {
+      "filename": "hm2sec_3.wav",
+      "duration_s": 1.707,
+      "stt_en": "Watch for an intruder.",
+      "stt_en_annotated": "Watch for an intruder.",
+      "loc_en": "Watch for an intruder.",
+      "loc_pl": "Wypatruj intruza.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Wypatruj intruza."
+    },
+    "HM2SMA_1": {
+      "filename": "hm2sma_1.wav",
+      "duration_s": 1.753,
+      "stt_en": "Something here speaks warnings.",
+      "stt_en_annotated": "Something here speaks warnings.",
+      "loc_en": "Something here speaks warnings.",
+      "loc_pl": "Coś tutaj budzi niepokój.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Coś tutaj budzi niepokój."
+    },
+    "HM2SMA_2": {
+      "filename": "hm2sma_2.wav",
+      "duration_s": 2.721,
+      "stt_en": "What? Has someone been about here?",
+      "stt_en_annotated": "What? [pause 0.96s] Has someone been about here?",
+      "loc_en": "What? Has someone been about here?",
+      "loc_pl": "Co? Czy ktoś się tu kręcił?",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "What?",
+          "before_word": "Has",
+          "start": 0.32,
+          "end": 1.28,
+          "duration_s": 0.96,
+          "severity": "long"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.96s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "Co? Czy ktoś się tu kręcił?"
+    },
+    "HM2TELC1": {
+      "filename": "hm2telc1.wav",
+      "duration_s": 2.813,
+      "stt_en": "The thief is at hand. Do not let him escape.",
+      "stt_en_annotated": "The thief is at hand. [pause 0.44s] Do not let him escape.",
+      "loc_en": "The thief is at hand. Do not let him escape!",
+      "loc_pl": "Złodziej jest w pobliżu. Nie pozwól mu ujść!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "hand.",
+          "before_word": "Do",
+          "start": 0.86,
+          "end": 1.3,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.44s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Złodziej jest w pobliżu. Nie pozwól mu ujść!"
+    },
+    "HM2TELC2": {
+      "filename": "hm2telc2.wav",
+      "duration_s": 1.66,
+      "stt_en": "I see him. This way.",
+      "stt_en_annotated": "I see him. This way.",
+      "loc_en": "I see him. This way!",
+      "loc_pl": "Widzę go. Tędy!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Widzę go. Tędy!"
+    },
+    "HM2TELC3": {
+      "filename": "hm2telc3.wav",
+      "duration_s": 2.214,
+      "stt_en": "Help me pay this sinner his wages.",
+      "stt_en_annotated": "Help me pay this sinner his wages.",
+      "loc_en": "Help me pay this sinner his wages!",
+      "loc_pl": "Pomóżcie mi wypłacić temu grzesznikowi jego zapłatę!",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Pomóżcie mi wypłacić temu grzesznikowi jego zapłatę!"
+    },
+    "HM2TELR1": {
+      "filename": "hm2telr1.wav",
+      "duration_s": 2.813,
+      "stt_en": "Lend thy strength to mine to catch this man.",
+      "stt_en_annotated": "Lend thy strength to mine to catch this man.",
+      "loc_en": "Lend thy strength to mine to catch this man.",
+      "loc_pl": "Użycz mi swej siły, by pojmać tego człowieka.",
+      "detected_audio_events": [],
+      "detected_pauses": [],
+      "discrepancies": [],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Użycz mi swej siły, by pojmać tego człowieka."
+    },
+    "HM2TELR2": {
+      "filename": "hm2telr2.wav",
+      "duration_s": 2.629,
+      "stt_en": "Thief! Thief! After him!",
+      "stt_en_annotated": "Thief! Thief! [pause 0.56s] After him!",
+      "loc_en": "Thief! Thief! After him!",
+      "loc_pl": "Złodziej! Złodziej! Za nim!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "Thief!",
+          "before_word": "After",
+          "start": 1.28,
+          "end": 1.84,
+          "duration_s": 0.56,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.56s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Złodziej! Złodziej! Za nim!"
+    },
+    "HM2TELR3": {
+      "filename": "hm2telr3.wav",
+      "duration_s": 2.306,
+      "stt_en": "A prisoner escapes us. This way.",
+      "stt_en_annotated": "A prisoner escapes us. [pause 0.42s] This way.",
+      "loc_en": "A prisoner escapes us! This way!",
+      "loc_pl": "Więzień nam ucieka! Tędy!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "us.",
+          "before_word": "This",
+          "start": 1.16,
+          "end": 1.58,
+          "duration_s": 0.42,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.42s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Więzień nam ucieka! Tędy!"
+    },
+    "HM2TELR4": {
+      "filename": "hm2telr4.wav",
+      "duration_s": 2.491,
+      "stt_en": "An intruder. Fall thee upon him.",
+      "stt_en_annotated": "An intruder. [pause 0.66s] Fall thee upon him.",
+      "loc_en": "An intruder! Fall thee upon him!",
+      "loc_pl": "Intruz! Rzućcie się na niego!",
+      "detected_audio_events": [],
+      "detected_pauses": [
+        {
+          "after_word": "intruder.",
+          "before_word": "Fall",
+          "start": 0.62,
+          "end": 1.28,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "discrepancies": [
+        "pauses_detected(count=1,max=0.66s)"
+      ],
+      "needs_review": false,
+      "skip": false,
+      "text_tts": "[shouts] Intruz! Rzućcie się na niego!"
+    }
+  }
+}

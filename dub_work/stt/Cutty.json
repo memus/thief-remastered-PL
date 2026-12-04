@@ -1,0 +1,787 @@
+{
+  "voice": "Cutty",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:45:17+00:00",
+  "items": {
+    "CUTC0102": {
+      "filename": "CUTC0102.WAV",
+      "source_audio": "ref/Cutty/CUTC0102.WAV",
+      "duration_s": 4.133,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughs] Afraid you're gonna be disappointed.",
+      "annotated_text": "[cough] Afraid you're gonna be disappointed.",
+      "word_count": 5,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 0.0,
+          "end": 1.82
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 1.82
+        },
+        {
+          "text": "Afraid",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.32
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.44
+        },
+        {
+          "text": "gonna",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.7
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 2.74,
+          "end": 2.84
+        },
+        {
+          "text": "disappointed.",
+          "type": "word",
+          "start": 2.9,
+          "end": 3.6
+        }
+      ],
+      "updated_at": "2026-12-04T12:43:54+00:00"
+    },
+    "CUTC0104": {
+      "filename": "CUTC0104.WAV",
+      "source_audio": "ref/Cutty/CUTC0104.WAV",
+      "duration_s": 12.11,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Snap, snap, puppy. [coughs] But I owe you, so [coughs] Felix went after the Horn of Quintus down at Bonehoard, left me his notes.",
+      "annotated_text": "Snap, snap, puppy. [cough] But I owe you, [pause 0.54s] so [cough] Felix went after the Horn of Quintus [pause 0.48s] down at Bonehoard, [pause 0.60s] left me his notes.",
+      "word_count": 22,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 1.76,
+          "end": 3.28
+        },
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 4.86,
+          "end": 6.68
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "you,",
+          "before_word": "so",
+          "start": 4.0,
+          "end": 4.54,
+          "duration_s": 0.54,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Quintus",
+          "before_word": "down",
+          "start": 8.78,
+          "end": 9.26,
+          "duration_s": 0.48,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Bonehoard,",
+          "before_word": "left",
+          "start": 10.26,
+          "end": 10.86,
+          "duration_s": 0.6,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Snap,",
+          "type": "word",
+          "start": 0.26,
+          "end": 0.62
+        },
+        {
+          "text": "snap,",
+          "type": "word",
+          "start": 0.82,
+          "end": 1.16
+        },
+        {
+          "text": "puppy.",
+          "type": "word",
+          "start": 1.36,
+          "end": 1.76
+        },
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 1.76,
+          "end": 3.28
+        },
+        {
+          "text": "But",
+          "type": "word",
+          "start": 3.36,
+          "end": 3.48
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.56,
+          "end": 3.62
+        },
+        {
+          "text": "owe",
+          "type": "word",
+          "start": 3.68,
+          "end": 3.82
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 3.88,
+          "end": 4.0
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.72
+        },
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 4.86,
+          "end": 6.68
+        },
+        {
+          "text": "Felix",
+          "type": "word",
+          "start": 6.72,
+          "end": 7.12
+        },
+        {
+          "text": "went",
+          "type": "word",
+          "start": 7.16,
+          "end": 7.32
+        },
+        {
+          "text": "after",
+          "type": "word",
+          "start": 7.4,
+          "end": 7.66
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 7.72,
+          "end": 7.8
+        },
+        {
+          "text": "Horn",
+          "type": "word",
+          "start": 7.88,
+          "end": 8.14
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 8.18,
+          "end": 8.26
+        },
+        {
+          "text": "Quintus",
+          "type": "word",
+          "start": 8.34,
+          "end": 8.78
+        },
+        {
+          "text": "down",
+          "type": "word",
+          "start": 9.26,
+          "end": 9.48
+        },
+        {
+          "text": "at",
+          "type": "word",
+          "start": 9.5,
+          "end": 9.6
+        },
+        {
+          "text": "Bonehoard,",
+          "type": "word",
+          "start": 9.66,
+          "end": 10.26
+        },
+        {
+          "text": "left",
+          "type": "word",
+          "start": 10.86,
+          "end": 11.06
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 11.1,
+          "end": 11.18
+        },
+        {
+          "text": "his",
+          "type": "word",
+          "start": 11.22,
+          "end": 11.36
+        },
+        {
+          "text": "notes.",
+          "type": "word",
+          "start": 11.46,
+          "end": 11.86
+        }
+      ],
+      "updated_at": "2026-12-04T12:43:55+00:00"
+    },
+    "CUTC0105": {
+      "filename": "CUTC0105.WAV",
+      "source_audio": "ref/Cutty/CUTC0105.WAV",
+      "duration_s": 4.922,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "The hammer's got him. Put him in the evidence box.",
+      "annotated_text": "The hammer's got him. Put him in the [pause 0.66s] evidence box.",
+      "word_count": 10,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "the",
+          "before_word": "evidence",
+          "start": 2.92,
+          "end": 3.58,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "The",
+          "type": "word",
+          "start": 0.86,
+          "end": 0.96
+        },
+        {
+          "text": "hammer's",
+          "type": "word",
+          "start": 1.02,
+          "end": 1.38
+        },
+        {
+          "text": "got",
+          "type": "word",
+          "start": 1.72,
+          "end": 1.88
+        },
+        {
+          "text": "him.",
+          "type": "word",
+          "start": 1.92,
+          "end": 2.04
+        },
+        {
+          "text": "Put",
+          "type": "word",
+          "start": 2.36,
+          "end": 2.5
+        },
+        {
+          "text": "him",
+          "type": "word",
+          "start": 2.52,
+          "end": 2.64
+        },
+        {
+          "text": "in",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.78
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.82,
+          "end": 2.92
+        },
+        {
+          "text": "evidence",
+          "type": "word",
+          "start": 3.58,
+          "end": 4.019
+        },
+        {
+          "text": "box.",
+          "type": "word",
+          "start": 4.16,
+          "end": 4.58
+        }
+      ],
+      "updated_at": "2026-12-04T12:43:56+00:00"
+    },
+    "CUTC0106": {
+      "filename": "CUTC0106.WAV",
+      "source_audio": "ref/Cutty/CUTC0106.WAV",
+      "duration_s": 5.48,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Loot collection, more like. Upstairs, officer's quarters.",
+      "annotated_text": "Loot collection, more like. [pause 0.52s] Upstairs, [pause 1.20s] officer's quarters.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "like.",
+          "before_word": "Upstairs,",
+          "start": 1.86,
+          "end": 2.38,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Upstairs,",
+          "before_word": "officer's",
+          "start": 2.96,
+          "end": 4.16,
+          "duration_s": 1.2,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Loot",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.64
+        },
+        {
+          "text": "collection,",
+          "type": "word",
+          "start": 0.7,
+          "end": 1.16
+        },
+        {
+          "text": "more",
+          "type": "word",
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "text": "like.",
+          "type": "word",
+          "start": 1.56,
+          "end": 1.86
+        },
+        {
+          "text": "Upstairs,",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.96
+        },
+        {
+          "text": "officer's",
+          "type": "word",
+          "start": 4.16,
+          "end": 4.58
+        },
+        {
+          "text": "quarters.",
+          "type": "word",
+          "start": 4.64,
+          "end": 5.16
+        }
+      ],
+      "updated_at": "2026-12-04T12:43:58+00:00"
+    },
+    "CUTC0107": {
+      "filename": "CUTC0107.WAV",
+      "source_audio": "ref/Cutty/CUTC0107.WAV",
+      "duration_s": 9.251,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Once you're up there, [coughing] hidden passage. If damp hadn't rotted my lungs. [coughing]",
+      "annotated_text": "Once you're up there, [cough] hidden passage. [pause 0.98s] If damp hadn't rotted my lungs. [cough]",
+      "word_count": 12,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 1.34,
+          "end": 2.34
+        },
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 6.4,
+          "end": 9.18
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "passage.",
+          "before_word": "If",
+          "start": 3.28,
+          "end": 4.26,
+          "duration_s": 0.98,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Once",
+          "type": "word",
+          "start": 0.6,
+          "end": 0.74
+        },
+        {
+          "text": "you're",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.92
+        },
+        {
+          "text": "up",
+          "type": "word",
+          "start": 0.96,
+          "end": 1.08
+        },
+        {
+          "text": "there,",
+          "type": "word",
+          "start": 1.16,
+          "end": 1.34
+        },
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 1.34,
+          "end": 2.34
+        },
+        {
+          "text": "hidden",
+          "type": "word",
+          "start": 2.4,
+          "end": 2.7
+        },
+        {
+          "text": "passage.",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.28
+        },
+        {
+          "text": "If",
+          "type": "word",
+          "start": 4.26,
+          "end": 4.36
+        },
+        {
+          "text": "damp",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.84
+        },
+        {
+          "text": "hadn't",
+          "type": "word",
+          "start": 4.9,
+          "end": 5.26
+        },
+        {
+          "text": "rotted",
+          "type": "word",
+          "start": 5.32,
+          "end": 5.64
+        },
+        {
+          "text": "my",
+          "type": "word",
+          "start": 5.68,
+          "end": 5.84
+        },
+        {
+          "text": "lungs.",
+          "type": "word",
+          "start": 5.96,
+          "end": 6.4
+        },
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 6.4,
+          "end": 9.18
+        }
+      ],
+      "updated_at": "2026-12-04T12:43:59+00:00"
+    },
+    "CUTC0108": {
+      "filename": "CUTC0108.WAV",
+      "source_audio": "ref/Cutty/CUTC0108.WAV",
+      "duration_s": 3.301,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 2.04,
+          "end": 2.76
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 2.04,
+          "end": 2.76
+        }
+      ],
+      "updated_at": "2026-12-04T12:43:59+00:00"
+    },
+    "CUTM0301": {
+      "filename": "CUTM0301.WAV",
+      "source_audio": "ref/Cutty/CUTM0301.WAV",
+      "duration_s": 8.651,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Garrett, [coughs] is that you? In here. Come on, puppy.",
+      "annotated_text": "Garrett, [cough] is that you? [pause 2.12s] In here. [pause 0.84s] Come on, puppy.",
+      "word_count": 9,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 0.52,
+          "end": 2.96
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "you?",
+          "before_word": "In",
+          "start": 3.66,
+          "end": 5.78,
+          "duration_s": 2.12,
+          "severity": "long"
+        },
+        {
+          "after_word": "here.",
+          "before_word": "Come",
+          "start": 6.34,
+          "end": 7.18,
+          "duration_s": 0.84,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Garrett,",
+          "type": "word",
+          "start": 0.1,
+          "end": 0.5
+        },
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 0.52,
+          "end": 2.96
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 3.02,
+          "end": 3.12
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 3.16,
+          "end": 3.32
+        },
+        {
+          "text": "you?",
+          "type": "word",
+          "start": 3.42,
+          "end": 3.66
+        },
+        {
+          "text": "In",
+          "type": "word",
+          "start": 5.78,
+          "end": 5.94
+        },
+        {
+          "text": "here.",
+          "type": "word",
+          "start": 6.02,
+          "end": 6.34
+        },
+        {
+          "text": "Come",
+          "type": "word",
+          "start": 7.18,
+          "end": 7.34
+        },
+        {
+          "text": "on,",
+          "type": "word",
+          "start": 7.38,
+          "end": 7.52
+        },
+        {
+          "text": "puppy.",
+          "type": "word",
+          "start": 7.66,
+          "end": 8.039
+        }
+      ],
+      "updated_at": "2026-12-04T12:44:00+00:00"
+    },
+    "CUTM0302": {
+      "filename": "CUTM0302.WAV",
+      "source_audio": "ref/Cutty/CUTM0302.WAV",
+      "duration_s": 8.467,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Garrett, stop tapping around. [coughs] Your sneaksy tricks won't fool old Cutty.",
+      "annotated_text": "Garrett, [pause 1.18s] stop tapping around. [cough] Your sneaksy tricks [pause 0.44s] won't fool old Cutty.",
+      "word_count": 11,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 2.94,
+          "end": 5.02
+        }
+      ],
+      "pauses": [
+        {
+          "after_word": "Garrett,",
+          "before_word": "stop",
+          "start": 0.52,
+          "end": 1.7,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "tricks",
+          "before_word": "won't",
+          "start": 6.28,
+          "end": 6.72,
+          "duration_s": 0.44,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Garrett,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.52
+        },
+        {
+          "text": "stop",
+          "type": "word",
+          "start": 1.7,
+          "end": 1.96
+        },
+        {
+          "text": "tapping",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.38
+        },
+        {
+          "text": "around.",
+          "type": "word",
+          "start": 2.46,
+          "end": 2.94
+        },
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 2.94,
+          "end": 5.02
+        },
+        {
+          "text": "Your",
+          "type": "word",
+          "start": 5.14,
+          "end": 5.3
+        },
+        {
+          "text": "sneaksy",
+          "type": "word",
+          "start": 5.42,
+          "end": 5.84
+        },
+        {
+          "text": "tricks",
+          "type": "word",
+          "start": 5.94,
+          "end": 6.28
+        },
+        {
+          "text": "won't",
+          "type": "word",
+          "start": 6.72,
+          "end": 6.98
+        },
+        {
+          "text": "fool",
+          "type": "word",
+          "start": 7.08,
+          "end": 7.3
+        },
+        {
+          "text": "old",
+          "type": "word",
+          "start": 7.38,
+          "end": 7.56
+        },
+        {
+          "text": "Cutty.",
+          "type": "word",
+          "start": 7.62,
+          "end": 8.0
+        }
+      ],
+      "updated_at": "2026-12-04T12:44:02+00:00"
+    }
+  }
+}

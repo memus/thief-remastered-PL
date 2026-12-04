@@ -1,0 +1,1541 @@
+{
+  "voice": "EYE",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T12:49:59+00:00",
+  "items": {
+    "EYE01": {
+      "filename": "EYE01.WAV",
+      "source_audio": "src/EYE/EYE01.WAV",
+      "duration_s": 39.586,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Comes a man to rescue me. Poor man. The keepers have sealed the door, and only they know how to open them. Cross you the bridge to the grotto of the keeper's sentinel. Stand you on the pedestal and illuminate the statue with fire. Then will you discover the secret of the talisman.",
+      "annotated_text": "Comes a man to rescue me. [pause 1.34s] Poor man. [pause 1.28s] The keepers have sealed the door, [pause 1.62s] and only they know how to open them. [pause 1.40s] Cross you the bridge to the grotto of the keeper's sentinel. [pause 1.70s] Stand you on the pedestal [pause 1.06s] and illuminate the statue with fire. [pause 1.84s] Then will you discover [pause 1.18s] the secret [pause 0.66s] of the talisman.",
+      "word_count": 53,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "me.",
+          "before_word": "Poor",
+          "start": 2.34,
+          "end": 3.68,
+          "duration_s": 1.34,
+          "severity": "long"
+        },
+        {
+          "after_word": "man.",
+          "before_word": "The",
+          "start": 4.92,
+          "end": 6.2,
+          "duration_s": 1.28,
+          "severity": "long"
+        },
+        {
+          "after_word": "door,",
+          "before_word": "and",
+          "start": 8.98,
+          "end": 10.6,
+          "duration_s": 1.62,
+          "severity": "long"
+        },
+        {
+          "after_word": "them.",
+          "before_word": "Cross",
+          "start": 13.52,
+          "end": 14.92,
+          "duration_s": 1.4,
+          "severity": "long"
+        },
+        {
+          "after_word": "sentinel.",
+          "before_word": "Stand",
+          "start": 20.34,
+          "end": 22.04,
+          "duration_s": 1.7,
+          "severity": "long"
+        },
+        {
+          "after_word": "pedestal",
+          "before_word": "and",
+          "start": 24.22,
+          "end": 25.28,
+          "duration_s": 1.06,
+          "severity": "long"
+        },
+        {
+          "after_word": "fire.",
+          "before_word": "Then",
+          "start": 28.46,
+          "end": 30.3,
+          "duration_s": 1.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "discover",
+          "before_word": "the",
+          "start": 32.4,
+          "end": 33.58,
+          "duration_s": 1.18,
+          "severity": "long"
+        },
+        {
+          "after_word": "secret",
+          "before_word": "of",
+          "start": 34.5,
+          "end": 35.16,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Comes",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.66
+        },
+        {
+          "text": "a",
+          "type": "word",
+          "start": 0.7,
+          "end": 0.78
+        },
+        {
+          "text": "man",
+          "type": "word",
+          "start": 0.86,
+          "end": 1.2
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.38
+        },
+        {
+          "text": "rescue",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.96
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 2.04,
+          "end": 2.34
+        },
+        {
+          "text": "Poor",
+          "type": "word",
+          "start": 3.68,
+          "end": 4.16
+        },
+        {
+          "text": "man.",
+          "type": "word",
+          "start": 4.32,
+          "end": 4.92
+        },
+        {
+          "text": "The",
+          "type": "word",
+          "start": 6.2,
+          "end": 6.32
+        },
+        {
+          "text": "keepers",
+          "type": "word",
+          "start": 6.44,
+          "end": 7.36
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 7.48,
+          "end": 7.66
+        },
+        {
+          "text": "sealed",
+          "type": "word",
+          "start": 7.76,
+          "end": 8.22
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 8.26,
+          "end": 8.34
+        },
+        {
+          "text": "door,",
+          "type": "word",
+          "start": 8.4,
+          "end": 8.98
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.8
+        },
+        {
+          "text": "only",
+          "type": "word",
+          "start": 10.9,
+          "end": 11.2
+        },
+        {
+          "text": "they",
+          "type": "word",
+          "start": 11.28,
+          "end": 11.7
+        },
+        {
+          "text": "know",
+          "type": "word",
+          "start": 11.8,
+          "end": 12.02
+        },
+        {
+          "text": "how",
+          "type": "word",
+          "start": 12.16,
+          "end": 12.4
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 12.48,
+          "end": 12.6
+        },
+        {
+          "text": "open",
+          "type": "word",
+          "start": 12.7,
+          "end": 13.04
+        },
+        {
+          "text": "them.",
+          "type": "word",
+          "start": 13.1,
+          "end": 13.52
+        },
+        {
+          "text": "Cross",
+          "type": "word",
+          "start": 14.92,
+          "end": 15.58
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 15.72,
+          "end": 15.98
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 16.12,
+          "end": 16.2
+        },
+        {
+          "text": "bridge",
+          "type": "word",
+          "start": 16.239,
+          "end": 16.9
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 17.0,
+          "end": 17.12
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 17.16,
+          "end": 17.22
+        },
+        {
+          "text": "grotto",
+          "type": "word",
+          "start": 17.28,
+          "end": 18.08
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 18.36,
+          "end": 18.46
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 18.5,
+          "end": 18.6
+        },
+        {
+          "text": "keeper's",
+          "type": "word",
+          "start": 18.74,
+          "end": 19.42
+        },
+        {
+          "text": "sentinel.",
+          "type": "word",
+          "start": 19.48,
+          "end": 20.34
+        },
+        {
+          "text": "Stand",
+          "type": "word",
+          "start": 22.04,
+          "end": 22.56
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 22.64,
+          "end": 22.86
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 22.96,
+          "end": 23.1
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 23.16,
+          "end": 23.24
+        },
+        {
+          "text": "pedestal",
+          "type": "word",
+          "start": 23.32,
+          "end": 24.22
+        },
+        {
+          "text": "and",
+          "type": "word",
+          "start": 25.28,
+          "end": 25.52
+        },
+        {
+          "text": "illuminate",
+          "type": "word",
+          "start": 25.56,
+          "end": 26.32
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 26.4,
+          "end": 26.54
+        },
+        {
+          "text": "statue",
+          "type": "word",
+          "start": 26.68,
+          "end": 27.32
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 27.54,
+          "end": 27.74
+        },
+        {
+          "text": "fire.",
+          "type": "word",
+          "start": 27.82,
+          "end": 28.46
+        },
+        {
+          "text": "Then",
+          "type": "word",
+          "start": 30.3,
+          "end": 30.72
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 30.76,
+          "end": 30.94
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 31.08,
+          "end": 31.24
+        },
+        {
+          "text": "discover",
+          "type": "word",
+          "start": 31.48,
+          "end": 32.4
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 33.58,
+          "end": 33.72
+        },
+        {
+          "text": "secret",
+          "type": "word",
+          "start": 33.86,
+          "end": 34.5
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 35.16,
+          "end": 35.24
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 35.32,
+          "end": 35.58
+        },
+        {
+          "text": "talisman.",
+          "type": "word",
+          "start": 35.64,
+          "end": 36.4
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:51+00:00"
+    },
+    "EYE02": {
+      "filename": "EYE02.WAV",
+      "source_audio": "src/EYE/EYE02.WAV",
+      "duration_s": 13.276,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "So, you have returned with the talismans, you clever man. I did not think it likely that you would succeed.",
+      "annotated_text": "So, [pause 1.48s] you have returned with the talismans, you clever man. [pause 1.26s] I did not think it likely [pause 0.66s] that you would succeed.",
+      "word_count": 20,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "So,",
+          "before_word": "you",
+          "start": 0.9,
+          "end": 2.38,
+          "duration_s": 1.48,
+          "severity": "long"
+        },
+        {
+          "after_word": "man.",
+          "before_word": "I",
+          "start": 6.18,
+          "end": 7.44,
+          "duration_s": 1.26,
+          "severity": "long"
+        },
+        {
+          "after_word": "likely",
+          "before_word": "that",
+          "start": 9.18,
+          "end": 9.84,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "So,",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.9
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.38,
+          "end": 2.54
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "text": "returned",
+          "type": "word",
+          "start": 2.82,
+          "end": 3.6
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 3.7,
+          "end": 3.82
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 3.86,
+          "end": 3.94
+        },
+        {
+          "text": "talismans,",
+          "type": "word",
+          "start": 4.019,
+          "end": 5.06
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 5.12,
+          "end": 5.26
+        },
+        {
+          "text": "clever",
+          "type": "word",
+          "start": 5.34,
+          "end": 5.64
+        },
+        {
+          "text": "man.",
+          "type": "word",
+          "start": 5.74,
+          "end": 6.18
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 7.44,
+          "end": 7.58
+        },
+        {
+          "text": "did",
+          "type": "word",
+          "start": 7.68,
+          "end": 7.86
+        },
+        {
+          "text": "not",
+          "type": "word",
+          "start": 7.92,
+          "end": 8.18
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 8.22,
+          "end": 8.4
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 8.44,
+          "end": 8.54
+        },
+        {
+          "text": "likely",
+          "type": "word",
+          "start": 8.62,
+          "end": 9.18
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 9.84,
+          "end": 10.04
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 10.14,
+          "end": 10.36
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 10.6,
+          "end": 10.86
+        },
+        {
+          "text": "succeed.",
+          "type": "word",
+          "start": 10.96,
+          "end": 11.82
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:52+00:00"
+    },
+    "EYE03": {
+      "filename": "EYE03.WAV",
+      "source_audio": "src/EYE/EYE03.WAV",
+      "duration_s": 17.536,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I am the Eye, trapped on this altar these many years. Can you reach me, or will you fail, having come so far?",
+      "annotated_text": "I am [pause 0.76s] the Eye, [pause 0.98s] trapped on this altar these many years. [pause 1.04s] Can you reach me, [pause 1.30s] or will you fail, having come so far?",
+      "word_count": 23,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "am",
+          "before_word": "the",
+          "start": 1.56,
+          "end": 2.32,
+          "duration_s": 0.76,
+          "severity": "medium"
+        },
+        {
+          "after_word": "Eye,",
+          "before_word": "trapped",
+          "start": 3.32,
+          "end": 4.3,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "years.",
+          "before_word": "Can",
+          "start": 8.28,
+          "end": 9.32,
+          "duration_s": 1.04,
+          "severity": "long"
+        },
+        {
+          "after_word": "me,",
+          "before_word": "or",
+          "start": 10.54,
+          "end": 11.84,
+          "duration_s": 1.3,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.14,
+          "end": 1.26
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 1.26,
+          "end": 1.56
+        },
+        {
+          "text": "the",
+          "type": "word",
+          "start": 2.32,
+          "end": 2.58
+        },
+        {
+          "text": "Eye,",
+          "type": "word",
+          "start": 2.78,
+          "end": 3.32
+        },
+        {
+          "text": "trapped",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.92
+        },
+        {
+          "text": "on",
+          "type": "word",
+          "start": 5.0,
+          "end": 5.16
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 5.2,
+          "end": 5.38
+        },
+        {
+          "text": "altar",
+          "type": "word",
+          "start": 5.48,
+          "end": 5.92
+        },
+        {
+          "text": "these",
+          "type": "word",
+          "start": 6.26,
+          "end": 6.52
+        },
+        {
+          "text": "many",
+          "type": "word",
+          "start": 6.68,
+          "end": 6.92
+        },
+        {
+          "text": "years.",
+          "type": "word",
+          "start": 7.24,
+          "end": 8.28
+        },
+        {
+          "text": "Can",
+          "type": "word",
+          "start": 9.32,
+          "end": 9.58
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 9.64,
+          "end": 9.78
+        },
+        {
+          "text": "reach",
+          "type": "word",
+          "start": 9.86,
+          "end": 10.2
+        },
+        {
+          "text": "me,",
+          "type": "word",
+          "start": 10.28,
+          "end": 10.54
+        },
+        {
+          "text": "or",
+          "type": "word",
+          "start": 11.84,
+          "end": 12.04
+        },
+        {
+          "text": "will",
+          "type": "word",
+          "start": 12.04,
+          "end": 12.06
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 12.18,
+          "end": 12.32
+        },
+        {
+          "text": "fail,",
+          "type": "word",
+          "start": 12.48,
+          "end": 13.08
+        },
+        {
+          "text": "having",
+          "type": "word",
+          "start": 13.2,
+          "end": 13.64
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 13.72,
+          "end": 14.12
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 14.26,
+          "end": 14.52
+        },
+        {
+          "text": "far?",
+          "type": "word",
+          "start": 14.64,
+          "end": 14.9
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:53+00:00"
+    },
+    "EYE04": {
+      "filename": "EYE04.WAV",
+      "source_audio": "src/EYE/EYE04.WAV",
+      "duration_s": 12.24,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Well done, thief. Now that you have attained your prize, can you escape with your skin?",
+      "annotated_text": "Well done, [pause 0.72s] thief. [pause 1.24s] Now that you have attained your prize, [pause 1.06s] can you escape with your skin?",
+      "word_count": 16,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "done,",
+          "before_word": "thief.",
+          "start": 1.02,
+          "end": 1.74,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "thief.",
+          "before_word": "Now",
+          "start": 2.28,
+          "end": 3.52,
+          "duration_s": 1.24,
+          "severity": "long"
+        },
+        {
+          "after_word": "prize,",
+          "before_word": "can",
+          "start": 6.8,
+          "end": 7.86,
+          "duration_s": 1.06,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Well",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.5
+        },
+        {
+          "text": "done,",
+          "type": "word",
+          "start": 0.6,
+          "end": 1.02
+        },
+        {
+          "text": "thief.",
+          "type": "word",
+          "start": 1.74,
+          "end": 2.28
+        },
+        {
+          "text": "Now",
+          "type": "word",
+          "start": 3.52,
+          "end": 3.86
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.1
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 4.18,
+          "end": 4.34
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 4.44,
+          "end": 4.7
+        },
+        {
+          "text": "attained",
+          "type": "word",
+          "start": 4.74,
+          "end": 5.5
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 5.56,
+          "end": 5.74
+        },
+        {
+          "text": "prize,",
+          "type": "word",
+          "start": 5.8,
+          "end": 6.8
+        },
+        {
+          "text": "can",
+          "type": "word",
+          "start": 7.86,
+          "end": 8.0
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 8.06,
+          "end": 8.16
+        },
+        {
+          "text": "escape",
+          "type": "word",
+          "start": 8.22,
+          "end": 8.84
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 8.88,
+          "end": 9.04
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 9.08,
+          "end": 9.22
+        },
+        {
+          "text": "skin?",
+          "type": "word",
+          "start": 9.32,
+          "end": 9.78
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:54+00:00"
+    },
+    "EYE05": {
+      "filename": "EYE05.WAV",
+      "source_audio": "src/EYE/EYE05.WAV",
+      "duration_s": 14.313,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Leaving so soon? I think that would be too easy. These doors I sealed once again. You have to find another way.",
+      "annotated_text": "Leaving so soon? [pause 1.30s] I think that would be too easy. [pause 0.98s] These doors I sealed once again. [pause 1.02s] You have to find another way.",
+      "word_count": 22,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "soon?",
+          "before_word": "I",
+          "start": 2.1,
+          "end": 3.4,
+          "duration_s": 1.3,
+          "severity": "long"
+        },
+        {
+          "after_word": "easy.",
+          "before_word": "These",
+          "start": 5.76,
+          "end": 6.74,
+          "duration_s": 0.98,
+          "severity": "long"
+        },
+        {
+          "after_word": "again.",
+          "before_word": "You",
+          "start": 9.78,
+          "end": 10.8,
+          "duration_s": 1.02,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Leaving",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.84
+        },
+        {
+          "text": "so",
+          "type": "word",
+          "start": 1.04,
+          "end": 1.24
+        },
+        {
+          "text": "soon?",
+          "type": "word",
+          "start": 1.36,
+          "end": 2.1
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 3.4,
+          "end": 3.5
+        },
+        {
+          "text": "think",
+          "type": "word",
+          "start": 3.56,
+          "end": 3.78
+        },
+        {
+          "text": "that",
+          "type": "word",
+          "start": 3.82,
+          "end": 4.0
+        },
+        {
+          "text": "would",
+          "type": "word",
+          "start": 4.04,
+          "end": 4.24
+        },
+        {
+          "text": "be",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.48
+        },
+        {
+          "text": "too",
+          "type": "word",
+          "start": 4.54,
+          "end": 4.76
+        },
+        {
+          "text": "easy.",
+          "type": "word",
+          "start": 4.92,
+          "end": 5.76
+        },
+        {
+          "text": "These",
+          "type": "word",
+          "start": 6.74,
+          "end": 7.08
+        },
+        {
+          "text": "doors",
+          "type": "word",
+          "start": 7.14,
+          "end": 8.039
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 8.18,
+          "end": 8.28
+        },
+        {
+          "text": "sealed",
+          "type": "word",
+          "start": 8.46,
+          "end": 8.94
+        },
+        {
+          "text": "once",
+          "type": "word",
+          "start": 9.0,
+          "end": 9.22
+        },
+        {
+          "text": "again.",
+          "type": "word",
+          "start": 9.28,
+          "end": 9.78
+        },
+        {
+          "text": "You",
+          "type": "word",
+          "start": 10.8,
+          "end": 10.92
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 11.02,
+          "end": 11.32
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 11.38,
+          "end": 11.46
+        },
+        {
+          "text": "find",
+          "type": "word",
+          "start": 11.56,
+          "end": 12.08
+        },
+        {
+          "text": "another",
+          "type": "word",
+          "start": 12.1,
+          "end": 12.52
+        },
+        {
+          "text": "way.",
+          "type": "word",
+          "start": 12.64,
+          "end": 13.02
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:55+00:00"
+    },
+    "EYE06": {
+      "filename": "EYE06.WAV",
+      "source_audio": "src/EYE/EYE06.WAV",
+      "duration_s": 10.23,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Where are you going? Have you come all this way only to leave me as I fall within your grasp?",
+      "annotated_text": "Where are you going? [pause 1.30s] Have you come all this way [pause 0.64s] only to leave me [pause 0.64s] as I fall within your grasp?",
+      "word_count": 20,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "going?",
+          "before_word": "Have",
+          "start": 1.12,
+          "end": 2.42,
+          "duration_s": 1.3,
+          "severity": "long"
+        },
+        {
+          "after_word": "way",
+          "before_word": "only",
+          "start": 4.22,
+          "end": 4.86,
+          "duration_s": 0.64,
+          "severity": "medium"
+        },
+        {
+          "after_word": "me",
+          "before_word": "as",
+          "start": 6.24,
+          "end": 6.88,
+          "duration_s": 0.64,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Where",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "are",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.5
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "going?",
+          "type": "word",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "text": "Have",
+          "type": "word",
+          "start": 2.42,
+          "end": 2.6
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 2.68,
+          "end": 2.78
+        },
+        {
+          "text": "come",
+          "type": "word",
+          "start": 2.86,
+          "end": 3.06
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.34
+        },
+        {
+          "text": "this",
+          "type": "word",
+          "start": 3.38,
+          "end": 3.62
+        },
+        {
+          "text": "way",
+          "type": "word",
+          "start": 3.74,
+          "end": 4.22
+        },
+        {
+          "text": "only",
+          "type": "word",
+          "start": 4.86,
+          "end": 5.24
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 5.32,
+          "end": 5.44
+        },
+        {
+          "text": "leave",
+          "type": "word",
+          "start": 5.5,
+          "end": 5.86
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 5.98,
+          "end": 6.24
+        },
+        {
+          "text": "as",
+          "type": "word",
+          "start": 6.88,
+          "end": 7.02
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 7.12,
+          "end": 7.2
+        },
+        {
+          "text": "fall",
+          "type": "word",
+          "start": 7.46,
+          "end": 7.82
+        },
+        {
+          "text": "within",
+          "type": "word",
+          "start": 7.86,
+          "end": 8.1
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 8.14,
+          "end": 8.28
+        },
+        {
+          "text": "grasp?",
+          "type": "word",
+          "start": 8.36,
+          "end": 8.88
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:56+00:00"
+    },
+    "EYE07": {
+      "filename": "EYE07.WAV",
+      "source_audio": "src/EYE/EYE07.WAV",
+      "duration_s": 12.038,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Poor Murus, still struggling against me all these years. He's gone quite mad, I hear.",
+      "annotated_text": "Poor Murus, [pause 1.08s] still struggling against me all these years. [pause 0.72s] He's gone [pause 0.48s] quite mad, I hear.",
+      "word_count": 15,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Murus,",
+          "before_word": "still",
+          "start": 1.68,
+          "end": 2.76,
+          "duration_s": 1.08,
+          "severity": "long"
+        },
+        {
+          "after_word": "years.",
+          "before_word": "He's",
+          "start": 6.78,
+          "end": 7.5,
+          "duration_s": 0.72,
+          "severity": "medium"
+        },
+        {
+          "after_word": "gone",
+          "before_word": "quite",
+          "start": 8.119,
+          "end": 8.6,
+          "duration_s": 0.481,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Poor",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.52
+        },
+        {
+          "text": "Murus,",
+          "type": "word",
+          "start": 0.68,
+          "end": 1.68
+        },
+        {
+          "text": "still",
+          "type": "word",
+          "start": 2.76,
+          "end": 3.04
+        },
+        {
+          "text": "struggling",
+          "type": "word",
+          "start": 3.3,
+          "end": 3.8
+        },
+        {
+          "text": "against",
+          "type": "word",
+          "start": 3.84,
+          "end": 4.28
+        },
+        {
+          "text": "me",
+          "type": "word",
+          "start": 4.34,
+          "end": 4.5
+        },
+        {
+          "text": "all",
+          "type": "word",
+          "start": 4.76,
+          "end": 5.3
+        },
+        {
+          "text": "these",
+          "type": "word",
+          "start": 5.38,
+          "end": 5.72
+        },
+        {
+          "text": "years.",
+          "type": "word",
+          "start": 5.8,
+          "end": 6.78
+        },
+        {
+          "text": "He's",
+          "type": "word",
+          "start": 7.5,
+          "end": 7.76
+        },
+        {
+          "text": "gone",
+          "type": "word",
+          "start": 7.86,
+          "end": 8.119
+        },
+        {
+          "text": "quite",
+          "type": "word",
+          "start": 8.6,
+          "end": 8.92
+        },
+        {
+          "text": "mad,",
+          "type": "word",
+          "start": 8.94,
+          "end": 9.58
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 9.7,
+          "end": 9.78
+        },
+        {
+          "text": "hear.",
+          "type": "word",
+          "start": 10.08,
+          "end": 10.4
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:57+00:00"
+    },
+    "EYE08": {
+      "filename": "EYE08.WAV",
+      "source_audio": "src/EYE/EYE08.WAV",
+      "duration_s": 6.527,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Now you have your precious eye. What do you hope to do with me?",
+      "annotated_text": "Now you have your precious eye. [pause 0.66s] What do you hope to do with me?",
+      "word_count": 14,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "eye.",
+          "before_word": "What",
+          "start": 2.16,
+          "end": 2.82,
+          "duration_s": 0.66,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Now",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.44
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.68,
+          "end": 0.84
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 0.88,
+          "end": 1.0
+        },
+        {
+          "text": "precious",
+          "type": "word",
+          "start": 1.1,
+          "end": 1.56
+        },
+        {
+          "text": "eye.",
+          "type": "word",
+          "start": 1.66,
+          "end": 2.16
+        },
+        {
+          "text": "What",
+          "type": "word",
+          "start": 2.82,
+          "end": 2.96
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 3.14,
+          "end": 3.2
+        },
+        {
+          "text": "you",
+          "type": "word",
+          "start": 3.28,
+          "end": 3.38
+        },
+        {
+          "text": "hope",
+          "type": "word",
+          "start": 3.44,
+          "end": 3.76
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 3.82,
+          "end": 3.92
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 4.0,
+          "end": 4.14
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 4.28,
+          "end": 4.44
+        },
+        {
+          "text": "me?",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.82
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:58+00:00"
+    },
+    "EYE09": {
+      "filename": "EYE09.WAV",
+      "source_audio": "src/EYE/EYE09.WAV",
+      "duration_s": 8.864,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Master, beware. Something is amiss. Master.",
+      "annotated_text": "Master, [pause 1.14s] beware. [pause 0.84s] Something is amiss. [pause 0.74s] Master.",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Master,",
+          "before_word": "beware.",
+          "start": 0.9,
+          "end": 2.04,
+          "duration_s": 1.14,
+          "severity": "long"
+        },
+        {
+          "after_word": "beware.",
+          "before_word": "Something",
+          "start": 3.04,
+          "end": 3.88,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "amiss.",
+          "before_word": "Master.",
+          "start": 5.3,
+          "end": 6.04,
+          "duration_s": 0.74,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "Master,",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.9
+        },
+        {
+          "text": "beware.",
+          "type": "word",
+          "start": 2.04,
+          "end": 3.04
+        },
+        {
+          "text": "Something",
+          "type": "word",
+          "start": 3.88,
+          "end": 4.46
+        },
+        {
+          "text": "is",
+          "type": "word",
+          "start": 4.5,
+          "end": 4.6
+        },
+        {
+          "text": "amiss.",
+          "type": "word",
+          "start": 4.64,
+          "end": 5.3
+        },
+        {
+          "text": "Master.",
+          "type": "word",
+          "start": 6.04,
+          "end": 6.72
+        }
+      ],
+      "updated_at": "2026-12-04T12:49:59+00:00"
+    }
+  }
+}

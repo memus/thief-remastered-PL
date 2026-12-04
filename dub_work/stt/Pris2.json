@@ -1,0 +1,942 @@
+{
+  "voice": "Pris2",
+  "model_id": "scribe_v1",
+  "updated_at": "2026-12-04T18:58:27+00:00",
+  "items": {
+    "PR2A0CO1": {
+      "filename": "pr2a0co1.wav",
+      "source_audio": "ref/Pris2/pr2a0co1.wav",
+      "duration_s": 3.367,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.06,
+          "end": 0.84
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 0.84
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:09+00:00"
+    },
+    "PR2A0CO2": {
+      "filename": "pr2a0co2.wav",
+      "source_audio": "ref/Pris2/pr2a0co2.wav",
+      "duration_s": 3.782,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.58,
+          "end": 0.94
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.58,
+          "end": 0.94
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:10+00:00"
+    },
+    "PR2A0CO3": {
+      "filename": "pr2a0co3.wav",
+      "source_audio": "ref/Pris2/pr2a0co3.wav",
+      "duration_s": 3.182,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughing]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughing]",
+          "v3_tag": "[cough]",
+          "start": 0.06,
+          "end": 3.16
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughing]",
+          "type": "audio_event",
+          "start": 0.06,
+          "end": 3.16
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:11+00:00"
+    },
+    "PR2A0CO4": {
+      "filename": "pr2a0co4.wav",
+      "source_audio": "ref/Pris2/pr2a0co4.wav",
+      "duration_s": 1.384,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughs]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 0.26,
+          "end": 0.62
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 0.26,
+          "end": 0.62
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:11+00:00"
+    },
+    "PR2A0MO1": {
+      "filename": "pr2a0mo1.wav",
+      "source_audio": "ref/Pris2/pr2a0mo1.wav",
+      "duration_s": 2.813,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 0.1,
+          "end": 2.08
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 0.1,
+          "end": 2.08
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:12+00:00"
+    },
+    "PR2A0MO2": {
+      "filename": "pr2a0mo2.wav",
+      "source_audio": "ref/Pris2/pr2a0mo2.wav",
+      "duration_s": 3.505,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 0.08,
+          "end": 3.44
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 0.08,
+          "end": 3.44
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:13+00:00"
+    },
+    "PR2A0MO3": {
+      "filename": "pr2a0mo3.wav",
+      "source_audio": "ref/Pris2/pr2a0mo3.wav",
+      "duration_s": 3.782,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[groaning]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groaning]",
+          "v3_tag": "[groans]",
+          "start": 0.0,
+          "end": 2.3
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[groans]",
+          "raw": "[groaning]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 2.3
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:13+00:00"
+    },
+    "PR2A0MU1": {
+      "filename": "pr2a0mu1.wav",
+      "source_audio": "ref/Pris2/pr2a0mu1.wav",
+      "duration_s": 6.134,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, Doc, there's something wrong with me.",
+      "annotated_text": "Oh, Doc, [pause 0.52s] there's something [pause 1.60s] wrong with me.",
+      "word_count": 7,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "Doc,",
+          "before_word": "there's",
+          "start": 1.1,
+          "end": 1.62,
+          "duration_s": 0.52,
+          "severity": "medium"
+        },
+        {
+          "after_word": "something",
+          "before_word": "wrong",
+          "start": 2.32,
+          "end": 3.92,
+          "duration_s": 1.6,
+          "severity": "long"
+        }
+      ],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.36
+        },
+        {
+          "text": "Doc,",
+          "type": "word",
+          "start": 0.64,
+          "end": 1.1
+        },
+        {
+          "text": "there's",
+          "type": "word",
+          "start": 1.62,
+          "end": 2.04
+        },
+        {
+          "text": "something",
+          "type": "word",
+          "start": 2.06,
+          "end": 2.32
+        },
+        {
+          "text": "wrong",
+          "type": "word",
+          "start": 3.92,
+          "end": 4.22
+        },
+        {
+          "text": "with",
+          "type": "word",
+          "start": 4.3,
+          "end": 4.8
+        },
+        {
+          "text": "me.",
+          "type": "word",
+          "start": 4.82,
+          "end": 5.28
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:14+00:00"
+    },
+    "PR2A0MU2": {
+      "filename": "pr2a0mu2.wav",
+      "source_audio": "ref/Pris2/pr2a0mu2.wav",
+      "duration_s": 3.782,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "What have I done? I just...",
+      "annotated_text": "What have I done? I just...",
+      "word_count": 6,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "What",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.28
+        },
+        {
+          "text": "have",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.48
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "text": "done?",
+          "type": "word",
+          "start": 0.66,
+          "end": 0.82
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 1.18,
+          "end": 1.26
+        },
+        {
+          "text": "just...",
+          "type": "word",
+          "start": 1.28,
+          "end": 1.4
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:15+00:00"
+    },
+    "PR2A0MU3": {
+      "filename": "pr2a0mu3.wav",
+      "source_audio": "ref/Pris2/pr2a0mu3.wav",
+      "duration_s": 4.889,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I stand before you, Lord.",
+      "annotated_text": "I stand before [pause 0.84s] you, [pause 0.52s] Lord.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "before",
+          "before_word": "you,",
+          "start": 1.6,
+          "end": 2.44,
+          "duration_s": 0.84,
+          "severity": "long"
+        },
+        {
+          "after_word": "you,",
+          "before_word": "Lord.",
+          "start": 2.54,
+          "end": 3.06,
+          "duration_s": 0.52,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "stand",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.9
+        },
+        {
+          "text": "before",
+          "type": "word",
+          "start": 1.0,
+          "end": 1.6
+        },
+        {
+          "text": "you,",
+          "type": "word",
+          "start": 2.44,
+          "end": 2.54
+        },
+        {
+          "text": "Lord.",
+          "type": "word",
+          "start": 3.06,
+          "end": 4.059
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:16+00:00"
+    },
+    "PR2A0SO1": {
+      "filename": "pr2a0so1.wav",
+      "source_audio": "ref/Pris2/pr2a0so1.wav",
+      "duration_s": 5.489,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[crying]",
+      "annotated_text": "[event: crying]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[crying]",
+          "v3_tag": "[event: crying]",
+          "start": 3.64,
+          "end": 4.58
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: crying]",
+          "raw": "[crying]",
+          "type": "audio_event",
+          "start": 3.64,
+          "end": 4.58
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:17+00:00"
+    },
+    "PR2A0SO2": {
+      "filename": "pr2a0so2.wav",
+      "source_audio": "ref/Pris2/pr2a0so2.wav",
+      "duration_s": 5.212,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[crying]",
+      "annotated_text": "[event: crying]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[crying]",
+          "v3_tag": "[event: crying]",
+          "start": 3.94,
+          "end": 4.32
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: crying]",
+          "raw": "[crying]",
+          "type": "audio_event",
+          "start": 3.94,
+          "end": 4.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:17+00:00"
+    },
+    "PR2A0SO3": {
+      "filename": "pr2a0so3.wav",
+      "source_audio": "ref/Pris2/pr2a0so3.wav",
+      "duration_s": 5.858,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[crying]",
+      "annotated_text": "[event: crying]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[crying]",
+          "v3_tag": "[event: crying]",
+          "start": 3.4,
+          "end": 5.8
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: crying]",
+          "raw": "[crying]",
+          "type": "audio_event",
+          "start": 3.4,
+          "end": 5.8
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:18+00:00"
+    },
+    "PR2A1__1": {
+      "filename": "PR2A1__1.WAV",
+      "source_audio": "ref/Pris2/PR2A1__1.WAV",
+      "duration_s": 3.644,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh.",
+      "annotated_text": "Oh.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh.",
+          "type": "word",
+          "start": 0.14,
+          "end": 0.68
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:19+00:00"
+    },
+    "PR2A1__2": {
+      "filename": "PR2A1__2.WAV",
+      "source_audio": "ref/Pris2/PR2A1__2.WAV",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "No.",
+      "annotated_text": "No.",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "No.",
+          "type": "word",
+          "start": 0.3,
+          "end": 0.58
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:19+00:00"
+    },
+    "PR2A2__1": {
+      "filename": "pr2a2__1.wav",
+      "source_audio": "ref/Pris2/pr2a2__1.wav",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "No, I didn't do it.",
+      "annotated_text": "No, I didn't do it.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "No,",
+          "type": "word",
+          "start": 0.4,
+          "end": 0.5
+        },
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.8,
+          "end": 0.9
+        },
+        {
+          "text": "didn't",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.16
+        },
+        {
+          "text": "do",
+          "type": "word",
+          "start": 1.22,
+          "end": 1.34
+        },
+        {
+          "text": "it.",
+          "type": "word",
+          "start": 1.42,
+          "end": 1.62
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:20+00:00"
+    },
+    "PR2A2__2": {
+      "filename": "pr2a2__2.wav",
+      "source_audio": "ref/Pris2/pr2a2__2.wav",
+      "duration_s": 3.275,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "No, no, it wasn't mine.",
+      "annotated_text": "No, no, [pause 0.48s] it wasn't mine.",
+      "word_count": 5,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "no,",
+          "before_word": "it",
+          "start": 0.96,
+          "end": 1.44,
+          "duration_s": 0.48,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "No,",
+          "type": "word",
+          "start": 0.42,
+          "end": 0.54
+        },
+        {
+          "text": "no,",
+          "type": "word",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "text": "it",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.52
+        },
+        {
+          "text": "wasn't",
+          "type": "word",
+          "start": 1.62,
+          "end": 1.9
+        },
+        {
+          "text": "mine.",
+          "type": "word",
+          "start": 1.98,
+          "end": 2.42
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:21+00:00"
+    },
+    "PR2A3__1": {
+      "filename": "pr2a3__1.wav",
+      "source_audio": "ref/Pris2/pr2a3__1.wav",
+      "duration_s": 1.891,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "I am your shadow.",
+      "annotated_text": "I am your shadow.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "I",
+          "type": "word",
+          "start": 0.16,
+          "end": 0.24
+        },
+        {
+          "text": "am",
+          "type": "word",
+          "start": 0.34,
+          "end": 0.44
+        },
+        {
+          "text": "your",
+          "type": "word",
+          "start": 0.5,
+          "end": 0.62
+        },
+        {
+          "text": "shadow.",
+          "type": "word",
+          "start": 0.66,
+          "end": 1.22
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:22+00:00"
+    },
+    "PR2A3__2": {
+      "filename": "pr2a3__2.wav",
+      "source_audio": "ref/Pris2/pr2a3__2.wav",
+      "duration_s": 2.629,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Giyuu-don! Giyuu-dono!",
+      "annotated_text": "Giyuu-don! Giyuu-dono!",
+      "word_count": 2,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Giyuu-don!",
+          "type": "word",
+          "start": 0.06,
+          "end": 0.6
+        },
+        {
+          "text": "Giyuu-dono!",
+          "type": "word",
+          "start": 0.94,
+          "end": 1.86
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:23+00:00"
+    },
+    "PR2BAK_1": {
+      "filename": "pr2bak_1.wav",
+      "source_audio": "ref/Pris2/pr2bak_1.wav",
+      "duration_s": 2.721,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Oh, nothing again.",
+      "annotated_text": "Oh, nothing again.",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Oh,",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.4
+        },
+        {
+          "text": "nothing",
+          "type": "word",
+          "start": 0.56,
+          "end": 0.98
+        },
+        {
+          "text": "again.",
+          "type": "word",
+          "start": 1.06,
+          "end": 1.7
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:23+00:00"
+    },
+    "PR2BAK_2": {
+      "filename": "pr2bak_2.wav",
+      "source_audio": "ref/Pris2/pr2bak_2.wav",
+      "duration_s": 3.229,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "All gone. All gone.",
+      "annotated_text": "All gone. [pause 0.62s] All gone.",
+      "word_count": 4,
+      "audio_events": [],
+      "pauses": [
+        {
+          "after_word": "gone.",
+          "before_word": "All",
+          "start": 0.82,
+          "end": 1.44,
+          "duration_s": 0.62,
+          "severity": "medium"
+        }
+      ],
+      "words": [
+        {
+          "text": "All",
+          "type": "word",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "gone.",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.82
+        },
+        {
+          "text": "All",
+          "type": "word",
+          "start": 1.44,
+          "end": 1.74
+        },
+        {
+          "text": "gone.",
+          "type": "word",
+          "start": 1.88,
+          "end": 2.56
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:24+00:00"
+    },
+    "PR2DIEA1": {
+      "filename": "pr2diea1.wav",
+      "source_audio": "ref/Pris2/pr2diea1.wav",
+      "duration_s": 0.784,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Ooh!",
+      "annotated_text": "Ooh!",
+      "word_count": 1,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Ooh!",
+          "type": "word",
+          "start": 0.04,
+          "end": 0.18
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:25+00:00"
+    },
+    "PR2DIEC1": {
+      "filename": "pr2diec1.wav",
+      "source_audio": "ref/Pris2/pr2diec1.wav",
+      "duration_s": 0.922,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.0,
+          "end": 0.22
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.0,
+          "end": 0.22
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:25+00:00"
+    },
+    "PR2HHI_1": {
+      "filename": "pr2hhi_1.wav",
+      "source_audio": "ref/Pris2/pr2hhi_1.wav",
+      "duration_s": 0.969,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[laughs]",
+          "raw": "[laughs]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:26+00:00"
+    },
+    "PR2HHI_2": {
+      "filename": "PR2HHI_2.WAV",
+      "source_audio": "ref/Pris2/PR2HHI_2.WAV",
+      "duration_s": 0.922,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "Son of a...",
+      "annotated_text": "Son of a...",
+      "word_count": 3,
+      "audio_events": [],
+      "pauses": [],
+      "words": [
+        {
+          "text": "Son",
+          "type": "word",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "text": "of",
+          "type": "word",
+          "start": 0.36,
+          "end": 0.5
+        },
+        {
+          "text": "a...",
+          "type": "word",
+          "start": 0.54,
+          "end": 0.6
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:26+00:00"
+    },
+    "PR2HLO_1": {
+      "filename": "pr2hlo_1.wav",
+      "source_audio": "ref/Pris2/pr2hlo_1.wav",
+      "duration_s": 2.029,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.1,
+          "end": 1.96
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.1,
+          "end": 1.96
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:27+00:00"
+    },
+    "PR2HLO_2": {
+      "filename": "PR2HLO_2.WAV",
+      "source_audio": "ref/Pris2/PR2HLO_2.WAV",
+      "duration_s": 2.168,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[screams]",
+      "annotated_text": "[event: screams]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[screams]",
+          "v3_tag": "[event: screams]",
+          "start": 0.1,
+          "end": 1.44
+        }
+      ],
+      "pauses": [],
+      "words": [
+        {
+          "text": "[event: screams]",
+          "raw": "[screams]",
+          "type": "audio_event",
+          "start": 0.1,
+          "end": 1.44
+        }
+      ],
+      "updated_at": "2026-12-04T18:58:27+00:00"
+    }
+  }
+}
