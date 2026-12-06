@@ -19,26 +19,30 @@ Tajne bractwo kronikarzy i obserwatorów czuwające nad równowagą w Mieście.
 _Avoid_: Opiekunowie, Kustosze, Keeperzy
 
 **Poganie** *(Pagans)*:
-Wyznawcy Oszusta, dzikiej natury i chaosu, wrodzy cywilizacji oraz Młotowcom.
+Wyznawcy Szachraja, dzikiej natury i chaosu, wrodzy cywilizacji oraz Młotowcom.
 _Avoid_: Pogańscy, Leśni (jako główna nazwa frakcji)
 
-**Budowniczy** *(The Builder)*:
+**Budowniczy / Mistrz Budowniczy** *(The Builder / Master Builder)*:
 Bóstwo Młotowców symbolizujące postęp, rzemiosło, kucie i porządek.
 _Avoid_: Stwórca, Konstruktor, Kreator
 
-**Oszust** *(The Trickster)*:
+**Szachraj** *(The Trickster)*:
 Bóstwo Pogan uosabiające chaos, magię i dziką przyrodę.
-_Avoid_: Szalbierz, Krętacz, Kuglarz, Trickster
+_Avoid_: Oszust, Szalbierz, Krętacz, Kuglarz, Trickster
 
 **Leśny Pan** *(Woodsie Lord)*:
-Przydomek Oszusta używany przez Pogan w modlitwach i mowie potocznej.
+Przydomek Szachraja używany przez Pogan w modlitwach i mowie potocznej.
 _Avoid_: Pan Lasu, Władca Lasu, Leśny Władca
 
 ### Postacie i organizacje miejskie
 
-**Nazwy własne postaci** *(Garrett, Constantine, Viktoria, lord Bafford, Ramirez, Cutty, Quintus)*:
-Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Constantine’a*, *Viktorii*, *Róg Quintusa*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”**, żeby syntezator nie czytał podwojonego „tt” przed „c”.
-_Avoid_: Konstantyn, Wiktoria, Kwintus, nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”
+**Nazwy własne postaci — pisownia oryginalna** *(Garrett, lord Bafford, Ramirez, Cutty)*:
+Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Cutty’ego*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”**, żeby syntezator nie czytał podwojonego „tt” przed „c”.
+_Avoid_: nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”
+
+**Nazwy własne postaci — pisownia spolszczona (kanon pudełkowy)** *(Konstantyn, Wiktoria, Kwintus)*:
+Spolszczone imiona kluczowych postaci z oficjalnych wydań pudełkowych z naturalną polską odmianą (*Konstantyna*, *Wiktorii*, *Róg Kwintusa*).
+_Avoid_: Constantine, Viktoria, Quintus
 
 **Straż Miejska** *(The City Watch)*:
 Siły porządkowe patrolujące ulice Miasta.
@@ -75,12 +79,12 @@ Dzielnica portowa Miasta; nazwa własna pozostaje nieprzetłumaczona.
 _Avoid_: Dzienny Port
 
 **Oko** *(The Eye)*:
-Kluczowy magiczny artefakt poszukiwany przez Constantine’a i Oszusta.
-_Avoid_: The Eye, Oko Oszusta (jako domyślna nazwa)
+Kluczowy magiczny artefakt poszukiwany przez Konstantyna i Szachraja.
+_Avoid_: The Eye, Oko Szachraja (jako domyślna nazwa)
 
-**Róg Quintusa** *(The Horn of Quintus)*:
+**Róg Kwintusa** *(The Horn of Quintus)*:
 Starożytny artefakt ukryty w Kościanym Skarbcu.
-_Avoid_: Róg Kwintusa
+_Avoid_: Róg Quintusa
 
 **Talizman** *(Talisman — Ziemi, Wody, Ognia, Powietrza)*:
 Cztery artefakty żywiołów otwierające pieczęć katedry.
@@ -88,9 +92,9 @@ _Avoid_: Amulet
 
 ### Potwory i istoty
 
-**Nazwy gatunkowe potworów** *(burriki, craymeni, haunty, ape beasty, bugbeasty, ratmeni)*:
-Zachowują oryginalne rdzenie angielskie ze spolszczoną odmianą w liczbie pojedynczej i mnogiej (np. *burrik / burriki*, *craymen / craymeni*, *haunt / haunty*, *ape beast / ape beasty*, *bugbeast / bugbeasty*).
-_Avoid_: rakoludzie, zjawy Młotowców, małpoludy, owadzie bestie, szczuroludzie
+**Nazwy gatunkowe potworów** *(burricki, craymeni, haunty, ape beasty, bugbeasty, ratmeni)*:
+Zachowują oryginalne rdzenie angielskie ze spolszczoną odmianą w liczbie pojedynczej i mnogiej (np. *burrick / burricki*, *craymen / craymeni*, *haunt / haunty*, *ape beast / ape beasty*, *bugbeast / bugbeasty*).
+_Avoid_: burrik / burriki, rakoludzie, zjawy Młotowców, małpoludy, owadzie bestie, szczuroludzie
 
 ### Broń, strzały i ekwipunek
 
