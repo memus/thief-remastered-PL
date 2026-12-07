@@ -112,44 +112,44 @@
     "updated_at": "2026-12-04T10:57:03+00:00"
   },
   "Garrett": {
-    "voice_id": "0j76wlto6UEapss65VZB",
+    "voice_id": "nDcvwRS8zmYoq8HiMRz1",
+    "previous_voice_id": "0j76wlto6UEapss65VZB",
     "cloned_from": [
-      "GARM1003.WAV",
-      "GARM1110.WAV",
       "GARM0407.WAV",
       "GARM0501.WAV",
-      "GARM0302.WAV"
+      "GARM0507.WAV",
+      "GARM0101.WAV",
+      "GARM0701.WAV",
+      "garm0912.wav",
+      "gar06105.wav",
+      "Gar003.wav",
+      "GARM0318.WAV",
+      "Gar022.wav",
+      "GARM0309.WAV",
+      "Gar026.wav"
     ],
-    "updated_at": "2026-12-04T14:49:00+00:00",
+    "updated_at": "2026-12-07T18:46:30+00:00",
     "sound_profile": {
-      "preset_name": "clone_v3_lowkey_gravelly",
-      "ticket": "d04j",
-      "description": "Dojrzały mężczyzna (35-45 lat), kinowy niski baryton z naturalną chrypką i lekko szorstkim, dymnym zabarwieniem. Cyniczny, opanowany, pragmatyczny i lekko znużony; mówi chłodno, półgłosem, z dystansem i ironią, bez teatralnej przesady. Nagranie 100% suche, bardzo blisko mikrofonu (intymny efekt close-mic, zero pogłosu/modulacji/pitch-shiftu).",
+      "preset_name": "v2_tight_eleven_v4_clean",
+      "ticket": "#13 / #17",
+      "description": "IVC Garrett v2_tight (12 najspójniejszych kwestii monologowych EN, 72.14 s) na modelu eleven_v4 bez prefiksu stylistycznego; naturalna polska dykcja i czysta barwa bliska Stephenowi Russellowi.",
       "tts": {
-        "model_id": "eleven_v4_turbo",
+        "model_id": "eleven_v4",
         "language_code": "pl",
-        "output_format": "mp3_44100_192",
-        "tts_prefix": "[low gravelly husky voice, weary, half-voiced] ",
+        "output_format": "mp3_44100_128",
+        "tts_prefix": "",
         "voice_settings": {
-          "stability": 0.0,
+          "stability": 0.5,
           "similarity_boost": 0.85,
           "style": 0.0
         }
       },
       "fx_chain": {
-        "engine": "pedalboard + scipy (44100 Hz float32 -> polyphase 2:1 downsample)",
-        "script": "dub_work/prototypes/d04j_garrett/batch_regenerate_garrett.py",
-        "reverb": null,
-        "modulation": null,
-        "pitch_shift": null,
+        "engine": "ffmpeg (dub_voices.postprocess_audio)",
         "steps": [
-          "HighpassFilter(cutoff_frequency_hz=70.0)",
-          "LowShelfFilter(cutoff_frequency_hz=125.0, gain_db=1.5)",
-          "PeakFilter(cutoff_frequency_hz=2800.0, gain_db=1.5, q=1.0)",
-          "Compressor(threshold_db=-20.0, ratio=2.2, attack_ms=10.0, release_ms=120.0)",
-          "trim_dead_silence",
-          "rms_loudness_match_to_src (fallback -15.5 dB)",
-          "Limiter(threshold_db=-0.6)"
+          "silenceremove(start_threshold=-50dB)",
+          "rms_loudness_match_to_src",
+          "alimiter(limit=0.95)"
         ],
         "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
       }
