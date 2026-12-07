@@ -43,41 +43,41 @@ Klasyfikację oparto na mechanice silnika **Dark Engine** (Thief: The Dark Proje
    - **Wieloczęściowe sekwencje na timerze**: strofy rytuału Szachraja (`CONPOM1`–`CONPOM6`), odprawa Młotowca (`HM1M1306`–`HM1M1307`), ciągły monolog Raoula (`HMT12201`–`HMT12202`) oraz sprzężone pary instrukcji treningowych (`KE1M0104/05`, `110/111`, `128/129`, `132/133`, `141/142`, `KE2M0102/04`) → **`must-sync`**.
    - **Komentarze gracza i pojedyncze triggery**: `Gar001`–`Gar121`, `GARM0101`–`GARM1409`, `gar06100`–`gar12108`, `gar99*`, `garOT*`, `EYE*`, `MISC_VOS`, pojedyncze etapy zadań `murus`, reakcje `HM*M10*` (*Undercover*), barki śledzenia `SG1/2M05*` (*Assassins*) → **`free-duration`**.
 
-## 3. Rozkład według głosów
+## 3. Rozkład według głosów (finalny)
 
 | Głos | Razem | `free-duration` | `must-sync` | `borderline` | `reencode-free` | `keep-or-sync` | `tts-regenerate` |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `ConTrick` | 9 | 2 | 6 | 1 | 1 | 6 | 2 |
+| `ConTrick` | 9 | 4 | 5 | 0 | 2 | 5 | 2 |
 | `Cutty` | 3 | 0 | 3 | 0 | 0 | 2 | 1 |
 | `EYE` | 2 | 2 | 0 | 0 | 1 | 0 | 1 |
-| `GUARD1` | 152 | 100 | 52 | 0 | 93 | 48 | 11 |
-| `GUARD2` | 99 | 76 | 23 | 0 | 67 | 21 | 11 |
-| `GUARD3` | 70 | 51 | 19 | 0 | 44 | 17 | 9 |
-| `Garrett` | 205 | 203 | 2 | 0 | 185 | 2 | 18 |
-| `Hammer1` | 67 | 49 | 18 | 0 | 47 | 15 | 5 |
-| `Hammer2` | 134 | 117 | 17 | 0 | 114 | 17 | 3 |
-| `Hammer3` | 66 | 54 | 12 | 0 | 51 | 12 | 3 |
-| `Hermit` | 8 | 4 | 2 | 2 | 4 | 3 | 1 |
-| `KEEPER1` | 37 | 0 | 10 | 27 | 0 | 36 | 1 |
-| `Keeper2` | 2 | 0 | 2 | 0 | 0 | 2 | 0 |
+| `GUARD1` | 152 | 112 | 40 | 0 | 103 | 31 | 18 |
+| `GUARD2` | 99 | 82 | 17 | 0 | 72 | 13 | 14 |
+| `GUARD3` | 70 | 55 | 15 | 0 | 47 | 14 | 9 |
+| `Garrett` | 205 | 203 | 2 | 0 | 185 | 0 | 20 |
+| `Hammer1` | 67 | 53 | 14 | 0 | 51 | 11 | 5 |
+| `Hammer2` | 134 | 121 | 13 | 0 | 118 | 3 | 13 |
+| `Hammer3` | 66 | 59 | 7 | 0 | 56 | 6 | 4 |
+| `Hermit` | 8 | 6 | 2 | 0 | 5 | 2 | 1 |
+| `KEEPER1` | 37 | 37 | 0 | 0 | 36 | 0 | 1 |
+| `Keeper2` | 2 | 2 | 0 | 0 | 2 | 0 | 0 |
 | `MISC_VOS` | 3 | 3 | 0 | 0 | 3 | 0 | 0 |
 | `Opera1` | 12 | 12 | 0 | 0 | 12 | 0 | 0 |
 | `Opera2` | 15 | 11 | 4 | 0 | 10 | 2 | 3 |
 | `Ramirez` | 6 | 6 | 0 | 0 | 5 | 0 | 1 |
 | `Shrimp` | 54 | 54 | 0 | 0 | 52 | 0 | 2 |
-| `THIEF1` | 130 | 108 | 22 | 0 | 101 | 19 | 10 |
+| `THIEF1` | 130 | 113 | 17 | 0 | 106 | 9 | 15 |
 | `ape1` | 34 | 34 | 0 | 0 | 32 | 0 | 2 |
 | `ape2` | 36 | 36 | 0 | 0 | 32 | 0 | 4 |
 | `mage1` | 8 | 4 | 4 | 0 | 4 | 4 | 0 |
 | `mage2` | 9 | 9 | 0 | 0 | 9 | 0 | 0 |
-| `murus` | 32 | 27 | 0 | 5 | 24 | 5 | 3 |
-| `sv1` | 52 | 26 | 26 | 0 | 24 | 23 | 5 |
-| `sv2` | 64 | 30 | 32 | 2 | 28 | 33 | 3 |
-| `thief2` | 97 | 82 | 15 | 0 | 78 | 12 | 7 |
+| `murus` | 32 | 32 | 0 | 0 | 29 | 0 | 3 |
+| `sv1` | 52 | 34 | 18 | 0 | 31 | 13 | 8 |
+| `sv2` | 64 | 42 | 22 | 0 | 40 | 12 | 12 |
+| `thief2` | 97 | 83 | 14 | 0 | 78 | 8 | 11 |
 
-## 4. Przypadki graniczne (`borderline` — 37 plików do decyzji w #7)
+## 4. Przypadki graniczne (`borderline` — historyczne 37 plików, rozstrzygnięte w #7)
 
-Poniższe grupy nie są jednoznacznymi dialogami dwuosobowymi, ale mogą mieć krótkie opóźnienie między kolejnymi triggerami. Domyślnie oznaczone jako `keep-or-sync` (chyba że tekst uległ zmianie) — w ticketcie **#7** można je zbiorczo zwolnić do `reencode-free` lub utrzymać jako `must-sync`:
+Wszystkie **37** poniższych plików zostało zweryfikowanych w `.mis` i `dark.gam` w ramach **#7** i przeniesionych do `free-duration` (aktualnie `borderline = 0`). Pierwotna lista z **#6**:
 
 - **`ConTrick` (1)**: Kwestia kończąca rytuał Szachraja (możliwe sztywne opóźnienie przed przerywnikiem/zdarzeniem końcowym — do weryfikacji w #7).
   - Pliki: `CONDONE`
@@ -154,8 +154,8 @@ Audyt porównawczy `dub_work/stt/*.json` + `reference/loc_english.txt` vs `local
 
 Poza 38 niespójnościami `manifest` vs `overrides` (sekcja 5, gdzie `overrides` są już poprawne, ale audio nie zostało zregenerowane) oraz meta-żartem `Garrett/garOT06`, w aktualnych `dub_work/overrides/*.json` nie wykryto pozostałych zakazanych form ze słownika `GLOSSARY.md` (`taffer`, `łacher`, `Quintus`, `Constantine`, `Viktoria`, `Trickster`, `Pan Lasu`, `Bonehoard`, `Lost City`, `Old Quarter`, `Maw of Chaos`, `Garrettcie` w TTS, dosłowne didaskalia w nawiasach).
 
-## 7. Następne kroki (dla ticketu #7)
+## 7. Status wdrożenia i następne kroki (dla ticketu #4)
 
-1. Zatwierdzić regułę podziału `must-sync` (**269**) vs `free-duration` (**1100**) oraz podjąć decyzję dla **37** plików `borderline` (zwłaszcza `KEEPER1` — 27 linii z treningu, `murus` — 5 linii, `Hermit` — 2, `sv2` — 2, `ConTrick/CONDONE` — 1).
-2. Zatwierdzić dołączenie **38** pominiętych plików (sekcja 5) do listy `tts-regenerate` (łącznie **106** plików) oraz zatwierdzić poprawki **6** błędów STT/nazw własnych (sekcja 6) + literówki `SG3C1102` w `loc_polish.txt` i decyzję co do `Garrett/garOT06`.
-3. Po zatwierdzeniu w **#7** przejść do **#8** (aktualizacja polityki czasu w dokumentacji i `scripts/apply_atempo.py`) oraz **#4** (wykonanie `--postprocess-only` dla **1021** plików `reencode-free` i ponownej syntezy ElevenLabs dla **106** plików `tts-regenerate`).
+1. **Zakończone w #7 i #8**: zatwierdzono selektywną politykę `must-sync` (**197** plików w `dub_work/sync_policy.json`) vs `free-duration` (**1209** plików, w tym wszystkie **37** `borderline`, **60** ostatnich linii konwersacji oraz **12** linii treningowych `miss1.mis`).
+2. **Zakończone w #7 i audycie `> 1.35x`**: dołączono **38** pominiętych plików (sekcja 5), **6** poprawek STT/nazw własnych (sekcja 6) oraz **47** zoptymalizowanych kwestii `must-sync` (31 skróconych z Grupy B1 + 16 z natywnym `speed` z Grupy B2) do listy `tts-regenerate` (łącznie **150** plików).
+3. **Do wykonania w #4**: uruchomić `--postprocess-only` dla **1121** plików `reencode-free`, ponowną syntezę ElevenLabs dla **150** plików `tts-regenerate` oraz weryfikację `scripts/apply_atempo.py --all-voices --verify`.

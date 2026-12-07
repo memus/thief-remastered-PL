@@ -7,7 +7,7 @@ status: approved
 
 # Research: skrócenie i przyspieszenie dialogów `must-sync` (`atempo > 1.35x`)
 
-Analiza **269** kwestii `must-sync` z [`dub_work/sync_policy.json`](../../dub_work/sync_policy.json) pod kątem eliminacji nienaturalnie wysokiego przyspieszenia `ffmpeg atempo` przed uruchomieniem regeneracji w **#4**.
+Analiza początkowej puli **269** kwestii `must-sync` (po audycie i przeniesieniu 60 ostatnich linii oraz 12 linii `miss1.mis` zredukowanej do **197** w [`dub_work/sync_policy.json`](../../dub_work/sync_policy.json)) pod kątem eliminacji nienaturalnie wysokiego przyspieszenia `ffmpeg atempo` przed uruchomieniem regeneracji w **#4**.
 
 ## 1. Skala problemu
 
@@ -21,7 +21,7 @@ Analiza **269** kwestii `must-sync` z [`dub_work/sync_policy.json`](../../dub_wo
 
 Zakres `1.20x–1.35x` jest w większości przypadków akceptowalny odsłuchowo. Główny problem dotyczy **69 plików `> 1.35x`**, które rozpadają się na trzy odrębne grupy:
 - **20 ostatnich linii konwersacji** — potencjalnie w ogóle nie wymagają `must-sync` (0 kosztu TTS, bezstratny `--postprocess-only`),
-- **33 nie-ostatnie linie** — można je naturalnie skrócić lub usunąć sztuczne pauzy (`...`, `—`) w `dub_work/overrides/*.json` (z zachowaniem zasad [`GLOSSARY.md`](../../GLOSSARY.md)),
+- **31 nie-ostatnich linii** *(początkowo 33 przed przeniesieniem `KE1M0128`/`KE1M0129` do `free-duration`)* — można je naturalnie skrócić lub usunąć sztuczne pauzy (`...`, `—`) w `dub_work/overrides/*.json` (z zachowaniem zasad [`GLOSSARY.md`](../../GLOSSARY.md)),
 - **16 nie-ostatnich linii** — tekst jest już maksymalnie zwięzły; rozwiązaniem jest natywny parametr `speed` (`1.15–1.20`) w API ElevenLabs (`scripts/dub_voices.py`) zamiast samego `atempo`.
 
 ---
@@ -55,7 +55,7 @@ W `TrapConverse` ostatnia kwestia wymiany zdań nie ma po sobie kolejnego pliku 
 
 ---
 
-## 3. Grupa B1: Nie-ostatnie linie `> 1.35x` do skrócenia lub usunięcia pauz (33 pliki)
+## 3. Grupa B1: Nie-ostatnie linie `> 1.35x` do skrócenia lub usunięcia pauz (31 plików; 2 przeniesione do `free-duration`)
 
 Propozycje zachowują sens, rejestr frakcji i zasady [`GLOSSARY.md`](../../GLOSSARY.md). W przypadku akceptacji warto zaktualizować zarówno `dub_work/overrides/*.json`, jak i `local/localization/loc_polish.txt` (tam, gdzie zmienia się treść słów, nie tylko pauzy).
 
@@ -68,7 +68,7 @@ Propozycje zachowują sens, rejestr frakcji i zasady [`GLOSSARY.md`](../../GLOSS
 | `1.767x` | 1.71 | `thief2/TH206701` | We didn't pull that job, did we? | To nie my odwaliliśmy tę robotę, prawda? | To nie nasza robota, prawda? | -2 słowa, -5 sylab |
 | `1.748x` | 5.15 | `Garrett/GARC0103` | Good thing you're dying Cutty, or I'd have to kill you for stiffing me... again. | Dobrze, że umierasz, Cutty... inaczej musiałbym cię zabić za to, że mnie wystawiłeś — znowu. | Dobrze, że umierasz, Cutty, bo bym cię zabił za to, że znów mnie wystawiłeś. | Usunięcie `...` i `—`, -3 słowa |
 | `1.731x` | 1.84 | `Hammer3/HM3C0802` | Surely not for many years...? | Z pewnością nie przez wiele jeszcze lat...? | Chyba nie przez długie lata? | Usunięcie `...`, -3 sylaby |
-| `1.696x` | 2.44 | `Hammer2/HM2C1302` | How durst he! Had he no shame? | [angry] Jakże on śmiał! Czy nie miał za grosz wstydu? | [angry] Jak śmiał! Zero wstydu! | -5 słów, mocniejszy okrzyk |
+| `1.696x` | 2.44 | `Hammer2/HM2C1302` | How durst he! Had he no shame? | [angry] Jakże on śmiał! Czy nie miał za grosz wstydu? | [angry] Jak śmiał! Bez wstydu! | -5 słów, mocniejszy okrzyk |
 | `1.674x` | 1.25 | `THIEF1/TH106806` | His silver scepter! | Na jego srebrne berło! | Jego srebrne berło! | Poprawka błędu sensu + krócej |
 | `1.673x` | 1.94 | `sv2/SV2C1801` | You lose a button? I found one in the hall. | Zgubiłeś guzik? Znalazłam jeden w korytarzu. | Zgubiłeś guzik? Leżał w holu. | -4 sylaby |
 | `1.653x` | 3.27 | `Hammer2/HM2C1503` | Dolan sayeth the boy shall live, but may leave The Order. | Dolan powiada, że chłopak przeżyje, lecz może opuścić Zakon. | Dolan rzecze, że chłopak przeżyje, lecz może odejść z Zakonu. | Minimalnie krócej + wyższy `speed` |
@@ -79,7 +79,7 @@ Propozycje zachowują sens, rejestr frakcji i zasady [`GLOSSARY.md`](../../GLOSS
 | `1.574x` | 2.17 | `sv1/SV1C0103` | Where is he then? I haven't seen him tonight. | To gdzie on jest? Nie widziałem go dziś wieczorem. | Gdzie on jest? Nie widziałem go dziś. | -2 słowa, -4 sylaby |
 | `1.555x` | 3.18 | `sv2/SV206303` | Of course. At this rate I'll win all your tips for the night! | Oczywiście. W tym tempie wygram wszystkie twoje napiwki z całej nocy! | Jasne. Zaraz wygram wszystkie twoje napiwki tej nocy! | -3 słowa |
 | `1.543x` | 3.60 | `THIEF1/TH106702` | You taffer! If we pulled a job on one of Ramirez' people, it would be war! | Ty szujo! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę! | Ty szujo! Numer na ludziach Ramireza to byłaby wojna! | -3 słowa, -6 sylab *(już w `tts-regenerate`)* |
-| `1.532x` | 5.07 | `Hammer2/HM2C0903` | Verily. Some have told me it was his own brethren who, in sin, didst turn him in. | Zaprawdę. Niektórzy powiadali mi, że to jego właśni kamraci, w grzechu swym, go wydali. | Zaprawdę. Rzeczono mi, że własni bracia w grzechu go wydali. | -4 słowa, styl Młotowców |
+| `1.532x` | 5.07 | `Hammer2/HM2C0903` | Verily. Some have told me it was his own brethren who, in sin, didst turn him in. | Zaprawdę. Niektórzy powiadali mi, że to jego właśni kamraci, w grzechu swym, go wydali. | Zaprawdę. Rzeczono mi, że właśni bracia w grzechu go wydali. | -4 słowa, styl Młotowców |
 | `1.527x` | 2.77 | `GUARD1/SG1C1003` | What a crummy lot to draw with the master on vacation. | Ale nam się trafił marny przydział, skoro pan jest na wyjeździe. | Marny nam przypadł los, gdy pan wyjechał. | -4 słowa |
 | `1.488x` | 3.46 | `GUARD1/SG106203` | Well this vase situation might give you all the action you need. | Cóż, ta cała sprawa z wazą może ci dostarczyć aż nadto wrażeń. | Ta sprawa z wazą da ci aż nadto wrażeń. | -4 słowa |
 | `1.477x` | 3.27 | `sv1/SV106302` | Yeah yeah, taffer, just... deal me another hand. | Taa, taa, łajdaku, po prostu... rozdaj kolejną partię. | Taa, łajdaku, rozdaj kolejną partię. | Usunięcie `...`, -3 słowa *(już w `tts-regenerate`)* |
@@ -123,5 +123,5 @@ Dalsze skracanie tekstu zepsułoby sens lub brzmienie. Rozwiązaniem jest wygene
 ## 5. Rekomendowany plan przed `#4`
 
 1. **Zweryfikować w `.mis` 20 ostatnich linii `> 1.35x` (Grupa A)** — potwierdzone przenieść do `free-duration` (zysk: 0 kosztu TTS, znika najgorszy przypadek `3.51x`).
-2. **Zatwierdzić i wdrożyć skrócenia z Grupy B1 (33 pliki)** w `dub_work/overrides/*.json` oraz `local/localization/loc_polish.txt` (przy okazji naprawia błędne tłumaczenie `TH106806`: *„Na jego srebrne berło!”* → *„Jego srebrne berło!”*).
+2. **Zatwierdzić i wdrożyć skrócenia z Grupy B1 (31 plików)** w `dub_work/overrides/*.json` oraz `local/localization/loc_polish.txt` (przy okazji naprawia błędne tłumaczenie `TH106806`: *„Na jego srebrne berło!”* → *„Jego srebrne berło!”*; `KE1M0128`/`KE1M0129` przeniesione do `free-duration`).
 3. **Dodać obsługę `speed` (np. per-override lub CLI `--speed 1.15–1.20`) w `scripts/dub_voices.py`** dla kwestii z Grupy B1/B2, aby TTS generował je naturalnie szybciej i ograniczał `atempo` do bezpiecznego progu `<= 1.25x`.

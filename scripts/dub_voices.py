@@ -806,7 +806,7 @@ def build_merge_overrides(
         if discrepancies:
             with_discrepancies += 1
 
-        merged_items[stem] = {
+        merged_item: dict[str, Any] = {
             "filename": fname,
             "duration_s": stt_item.get("duration_s") if stt_item else None,
             "stt_en": stt_item.get("text") if stt_item else None,
@@ -820,6 +820,9 @@ def build_merge_overrides(
             "skip": skip_flag,
             "text_tts": text_tts,
         }
+        if isinstance(prev_entry, dict) and not force and prev_entry.get("speed") is not None:
+            merged_item["speed"] = prev_entry["speed"]
+        merged_items[stem] = merged_item
 
     doc = {
         "voice": exact_voice_dir,
@@ -852,6 +855,15 @@ def build_merge_overrides(
     return doc
 
 
+def validate_speed(speed: float, context: str) -> float:
+    """Validate ElevenLabs speed parameter is within API-supported range [0.7, 1.2]."""
+    if not (0.7 <= speed <= 1.2):
+        raise ValueError(
+            f"Invalid speed {speed} ({context}): ElevenLabs requires 0.7 <= speed <= 1.2"
+        )
+    return speed
+
+
 def load_overrides(path: Path) -> tuple[dict[str, str], set[str], dict[str, float]]:
     """Load either flat {STEM: text} or structured dub_work/overrides/<Voice>.json."""
     raw = load_json(path, {})
@@ -871,7 +883,9 @@ def load_overrides(path: Path) -> tuple[dict[str, str], set[str], dict[str, floa
                 elif entry.get("text_tts"):
                     text_map[key] = str(entry["text_tts"])
                 if entry.get("speed") is not None:
-                    speed_map[key] = float(entry["speed"])
+                    speed_map[key] = validate_speed(
+                        float(entry["speed"]), f"{path.name}:{key}"
+                    )
             elif isinstance(entry, str):
                 text_map[key] = entry
     else:
@@ -985,6 +999,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--force", action="store_true", help="Re-process items already marked done in manifest / STT cache")
     args = parser.parse_args(argv)
 
+    if args.speed is not None:
+        try:
+            validate_speed(args.speed, "--speed")
+        except ValueError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 2
+
     if args.voice.lower() in NON_HUMAN_VOICES:
         print(f"SKIP: '{args.voice}' is in NON_HUMAN_VOICES (remains original EN/SFX).")
         return 0
@@ -1027,7 +1048,11 @@ def main(argv: list[str] | None = None) -> int:
     override_skips: set[str] = set()
     override_speeds: dict[str, float] = {}
     if args.overrides:
-        overrides, override_skips, override_speeds = load_overrides(args.overrides)
+        try:
+            overrides, override_skips, override_speeds = load_overrides(args.overrides)
+        except ValueError as exc:
+            print(f"ERROR: {exc}", file=sys.stderr)
+            return 2
 
     glossary_keyterms = extract_glossary_keyterms(repo_dir / "GLOSSARY.md")
     ref_index = build_case_insensitive_index(ref_kpf_path)
@@ -1258,7 +1283,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.dry_run:
         for p in planned[:10]:
-            print(f"  [PLAN] {p['filename']} ({p['chars']} chars): {p['text_tts']}")
+            speed_info = f", speed={p['speed']}" if p.get("speed") is not None else ""
+            print(f"  [PLAN] {p['filename']} ({p['chars']} chars{speed_info}): {p['text_tts']}")
         if len(planned) > 10:
             print(f"  ... and {len(planned) - 10} more")
         return 0
@@ -1375,7 +1401,7 @@ def main(argv: list[str] | None = None) -> int:
                 game_out.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(repo_out, game_out)
 
-            manifest["items"][item["item_key"]] = {
+            item_record: dict[str, Any] = {
                 "status": "done",
                 "source_path": item["archive_path"],
                 "target_rel_path": item["target_rel"],
@@ -1388,6 +1414,9 @@ def main(argv: list[str] | None = None) -> int:
                 **metrics,
                 "updated_at": now_iso(),
             }
+            if item.get("speed") is not None:
+                item_record["speed"] = item["speed"]
+            manifest["items"][item["item_key"]] = item_record
             save_json(manifest_path, manifest)
             processed_count += 1
             print(

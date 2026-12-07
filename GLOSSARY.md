@@ -207,10 +207,11 @@ _Avoid_: Dosłowne czytanie didaskaliów przez lektora TTS
 - Dla głosów wymagających mocniejszej ekspresji/emocji (np. `Ramirez`) oraz linii z tagami audio (`[cough]` itp.) preferujemy model `eleven_v3` (`stability=0.5` dla ekspresji, `stability=1.0` przy długich kwestiach z tagami, `similarity_boost=0.85–0.9`). Przy długich kwestiach z wieloma tagami dzielimy wypowiedź na krótsze segmenty łączone w `ffmpeg`, aby uniknąć zmiany barwy głosu między zdaniami.
 _Avoid_: Łączenie wielu tagów `[cough]` z wielokropkami w jednej długiej linii `eleven_v3`
 
-**Limit czasu trwania plików WAV (`duration_pl <= duration_en`)**:
-- Czas trwania każdego wygenerowanego polskiego pliku `.wav` **nie może przekraczać** czasu trwania oryginalnego angielskiego pliku `.wav` (silnik gry / skrypty rozmów polegają na długości oryginału — dłuższe nagrania mogą zostać ucięte w połowie lub nakładać się na kolejne kwestie).
-- W razie przekroczenia czasu należy skrócić/zagęścić tekst TTS (lub zrezygnować ze zbędnych pauz) albo bezpiecznie przyspieszyć nagranie w post-processingu (`ffmpeg atempo`) bez słyszalnych artefaktów.
-_Avoid_: Wdrażanie plików WAV PL dłuższych niż odpowiadający im oryginał EN
+**Selektywny limit czasu trwania plików WAV (`must-sync` vs `free-duration`)**:
+- Wymóg `duration_pl <= duration_en` obowiązuje **wyłącznie** dla kwestii oznaczonych jako `must-sync` w `dub_work/sync_policy.json` (sekwencje dialogowe i timery, gdzie kolejny plik audio uruchamiany jest bezpośrednio po zakończeniu bieżącego — dłuższe nagranie mogłoby się nałożyć na kolejną kwestię lub zostać ucięte).
+- Pozostałe kwestie mają status `free-duration` i zachowują naturalne tempo bez przyspieszania `atempo`.
+- W razie przekroczenia czasu w kwestii `must-sync` należy skrócić/zagęścić tekst TTS (lub usunąć zbędne pauzy), zastosować natywny parametr `speed` w ElevenLabs (`0.7–1.2`) albo bezpiecznie przyspieszyć nagranie w post-processingu (`scripts/apply_atempo.py`).
+_Avoid_: Wdrażanie plików `must-sync` dłuższych niż oryginał EN oraz przyspieszanie plików `free-duration`
 
 **Weryfikacja ekspresji, intonacji i kontekstu z oryginałem EN (zakaz dubbingu i tłumaczenia „na ślepo”)**:
 - Przed syntezą TTS (i przy korekcie tłumaczenia dialogów) **zawsze sprawdzamy oryginalne nagranie EN** (`dub_work/src/<Głos>/`, transkrypcję `stt_en` oraz głośność/dynamikę i kod pliku, np. `A2`/`A3` dla alarmów bojowych, `MU` dla mamrotania, `SI` dla westchnień).

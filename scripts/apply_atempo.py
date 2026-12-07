@@ -23,6 +23,7 @@ class VoiceStats:
     fixed: int = 0
     free_over: int = 0
     must_sync_over: int = 0
+    missing_en: int = 0
     bad_format: int = 0
     max_factor: float = 1.0
     manifest_updated: int = 0
@@ -63,12 +64,18 @@ def load_must_sync_set(config_path: Path) -> set[tuple[str, str]]:
     if not config_path.is_file():
         raise FileNotFoundError(f"Sync policy config not found: {config_path}")
     data = json.loads(config_path.read_text(encoding="utf-8"))
-    entries = data.get("must_sync", [])
-    return {
-        (str(entry["voice"]).strip().lower(), str(entry["stem"]).strip().upper())
-        for entry in entries
-        if entry.get("voice") and entry.get("stem")
-    }
+    if not isinstance(data, dict) or not isinstance(data.get("must_sync"), list):
+        raise ValueError(
+            f"Invalid sync policy config {config_path}: expected JSON object with 'must_sync' list"
+        )
+    result: set[tuple[str, str]] = set()
+    for entry in data["must_sync"]:
+        if not isinstance(entry, dict) or not entry.get("voice") or not entry.get("stem"):
+            raise ValueError(
+                f"Invalid must_sync entry in {config_path}: expected object with 'voice' and 'stem'"
+            )
+        result.add((str(entry["voice"]).strip().lower(), str(entry["stem"]).strip().upper()))
+    return result
 
 
 def build_atempo_chain(factor: float) -> str:
@@ -86,28 +93,32 @@ def apply_atempo(wav_path: Path, factor: float) -> None:
     """Speed up wav_path in-place using ffmpeg atempo, preserving KEX format."""
     tmp_path = wav_path.with_suffix(".atempo.tmp.wav")
     af = build_atempo_chain(factor)
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-i",
-            str(wav_path),
-            "-af",
-            af,
-            "-ar",
-            "22050",
-            "-ac",
-            "1",
-            "-c:a",
-            "pcm_s16le",
-            str(tmp_path),
-        ],
-        check=True,
-    )
-    tmp_path.replace(wav_path)
+    try:
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-i",
+                str(wav_path),
+                "-af",
+                af,
+                "-ar",
+                "22050",
+                "-ac",
+                "1",
+                "-c:a",
+                "pcm_s16le",
+                str(tmp_path),
+            ],
+            check=True,
+        )
+        tmp_path.replace(wav_path)
+    except BaseException:
+        tmp_path.unlink(missing_ok=True)
+        raise
 
 
 def update_manifest(
@@ -188,13 +199,18 @@ def process_voice(
             stats.free_duration += 1
 
         pl_dur, codec, sr, ch = probe_wav(pl_path)
-        if not is_valid_kex_format(codec, sr, ch):
-            stats.bad_format += 1
-            print(f"BADFMT {voice}/{pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
+        initial_bad_format = not is_valid_kex_format(codec, sr, ch)
+
+        def report_initial_bad_format() -> None:
+            if initial_bad_format:
+                stats.bad_format += 1
+                print(f"BADFMT {voice}/{pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
 
         en_path = en_by_lower.get(pl_path.name.lower())
         if not en_path:
+            report_initial_bad_format()
             if is_must_sync:
+                stats.missing_en += 1
                 print(
                     f"WARN {voice}/{pl_path.name}: missing EN reference in {en_dir}",
                     file=sys.stderr,
@@ -205,10 +221,12 @@ def process_voice(
 
         en_dur, _, _, _ = probe_wav(en_path)
         if pl_dur <= en_dur:
+            report_initial_bad_format()
             stats.ok += 1
             continue
 
         if not is_must_sync:
+            report_initial_bad_format()
             stats.free_over += 1
             stats.ok += 1
             continue
@@ -220,6 +238,7 @@ def process_voice(
         stats.max_factor = max(stats.max_factor, factor)
 
         if verify_only:
+            report_initial_bad_format()
             stats.must_sync_over += 1
             print(
                 f"OVER {voice}/{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s "
@@ -229,6 +248,7 @@ def process_voice(
             continue
 
         if dry_run:
+            report_initial_bad_format()
             print(
                 f"{voice}/{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s "
                 f"factor={factor:.3f}"
@@ -265,8 +285,8 @@ def process_voice(
         f"voice={voice} total={stats.total} must_sync={stats.must_sync} "
         f"free_duration={stats.free_duration} ok={stats.ok} fixed={stats.fixed} "
         f"free_over={stats.free_over} must_sync_over={stats.must_sync_over} "
-        f"bad_format={stats.bad_format} max_factor={stats.max_factor:.3f} "
-        f"manifest_updated={stats.manifest_updated}"
+        f"missing_en={stats.missing_en} bad_format={stats.bad_format} "
+        f"max_factor={stats.max_factor:.3f} manifest_updated={stats.manifest_updated}"
     )
     return stats
 
@@ -327,7 +347,7 @@ def main() -> int:
     if not args.all:
         try:
             must_sync_set = load_must_sync_set(args.sync_config)
-        except (FileNotFoundError, json.JSONDecodeError, KeyError) as exc:
+        except (FileNotFoundError, json.JSONDecodeError, KeyError, ValueError) as exc:
             print(f"Failed to load sync config: {exc}", file=sys.stderr)
             return 1
 
@@ -350,7 +370,12 @@ def main() -> int:
             dry_run=args.dry_run,
             verify_only=args.verify,
         )
-        if stats is None or stats.must_sync_over > 0 or stats.bad_format > 0:
+        if (
+            stats is None
+            or stats.must_sync_over > 0
+            or stats.bad_format > 0
+            or (args.verify and stats.missing_en > 0)
+        ):
             has_error = True
 
     return 1 if has_error else 0

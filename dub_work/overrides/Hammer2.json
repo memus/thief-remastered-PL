@@ -2065,7 +2065,7 @@
       "stt_en": "Verily. Some have told me it was his own brethren who, in sin, did turn him in.",
       "stt_en_annotated": "Verily. [pause 1.02s] Some have told me it was his own brethren who, in sin, did turn him in.",
       "loc_en": "Verily. Some have told me it was his own brethren who, in sin, didst turn him in.",
-      "loc_pl": "Zaprawdę. Rzeczono mi, że własni bracia w grzechu go wydali.",
+      "loc_pl": "Zaprawdę. Rzeczono mi, że właśni bracia w grzechu go wydali.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2082,7 +2082,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zaprawdę. Rzeczono mi, że własni bracia w grzechu go wydali.",
+      "text_tts": "Zaprawdę. Rzeczono mi, że właśni bracia w grzechu go wydali.",
       "speed": 1.1
     },
     "HM2C1101": {
@@ -2156,7 +2156,7 @@
       "stt_en": "How durst he? Had he no shame?",
       "stt_en_annotated": "How durst he? [pause 0.52s] Had he no shame?",
       "loc_en": "How durst he! Had he no shame?",
-      "loc_pl": "Jak śmiał! Zero wstydu!",
+      "loc_pl": "Jak śmiał! Bez wstydu!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2173,7 +2173,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jak śmiał! Zero wstydu!",
+      "text_tts": "[angry] Jak śmiał! Bez wstydu!",
       "speed": 1.15
     },
     "HM2C1304": {
