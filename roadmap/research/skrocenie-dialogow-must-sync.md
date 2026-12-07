@@ -32,7 +32,7 @@ W `TrapConverse` ostatnia kwestia wymiany zdań nie ma po sobie kolejnego pliku 
 
 | `atempo` | EN (s) | Plik | Akcja | Obecny `text_tts` |
 | ---: | ---: | :--- | :--- | :--- |
-| `3.511x` | 0.92 | `Hammer2/HM2C1702` | `tts-regenerate` | Z tobą również. *(poprzednio: I z tobą.)* |
+| `3.511x` | 0.92 | `Hammer2/HM2C1702` | `tts-regenerate` | Niech i z tobą kroczy. *(poprzednio: I z tobą.)* |
 | `1.966x` | 2.21 | `Hammer3/HM3C2502` | `keep-or-sync` | Nie, jeszcze nie! |
 | `1.876x` | 1.52 | `sv2/SV2C1302` | `keep-or-sync` | Dziś wieczorem przez jakiś czas nie. |
 | `1.814x` | 1.11 | `Hammer2/HM2C2202` | `keep-or-sync` | Dzięki ci, Bracie. |
