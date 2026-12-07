@@ -732,9 +732,9 @@
         "spoken_missing_in_subtitles",
         "pauses_detected(count=1,max=0.54s)"
       ],
-      "needs_review": true,
-      "skip": false,
-      "text_tts": "Głupia mała petarda... Petarda, petarda."
+      "needs_review": false,
+      "skip": true,
+      "text_tts": ""
     },
     "TH1A0MU3": {
       "filename": "TH1A0MU3.WAV",
