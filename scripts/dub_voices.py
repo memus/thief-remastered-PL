@@ -901,7 +901,7 @@ def elevenlabs_tts(
     voice_id: str,
     text: str,
     out_mp3: Path,
-    model_id: str = "eleven_v4",
+    model_id: str = "eleven_v4_turbo",
     stability: float = 0.5,
     similarity_boost: float = 0.78,
     style: float = 0.0,
@@ -978,7 +978,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--clone-only", action="store_true", help="Extract ref samples, clone voice into voice_profiles.json if missing, and exit")
     parser.add_argument("--clone-samples", type=int, default=5, help="Number of longest clean reference samples for cloning")
     parser.add_argument("--manifest-path", type=Path, default=None, help="Custom manifest JSON path (for safe parallel runs)")
-    parser.add_argument("--model-id", default="eleven_v4", help="ElevenLabs TTS model (default: eleven_v4)")
+    parser.add_argument("--model-id", default="eleven_v4_turbo", help="ElevenLabs TTS model (default: eleven_v4_turbo)")
     parser.add_argument("--stability", type=float, default=0.5)
     parser.add_argument("--similarity-boost", type=float, default=0.78)
     parser.add_argument("--speed", type=float, default=None, help="Optional ElevenLabs speech speed (0.7-1.2); per-item 'speed' in overrides takes precedence")

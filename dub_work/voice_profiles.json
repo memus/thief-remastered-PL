@@ -9,7 +9,7 @@
       "CUTC0106.WAV"
     ],
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
     "updated_at": "2026-12-04T10:52:50+00:00"
@@ -73,7 +73,7 @@
       "ticket": "d04c",
       "description": "Duch Brata Murusa (Młotowiec): uroczysty, posępny głos z wyraźnym długim pogłosem kamiennej katedry, subtelnym widmowym pływaniem (flanger/chorus) i krótkim echem sylab wypełniającym pauzy między zdaniami.",
       "tts": {
-        "model_id": "eleven_v4",
+        "model_id": "eleven_v4_turbo",
         "language_code": "pl",
         "output_format": "mp3_44100_192",
         "notes": "Dla emocjonalnych kwestii jak MURBAD stosować tagi ekspresji i stability=0.0 (np. '[shocked] O nie! [sighs] ...')."
@@ -126,7 +126,7 @@
       "ticket": "d04j",
       "description": "Dojrzały mężczyzna (35-45 lat), kinowy niski baryton z naturalną chrypką i lekko szorstkim, dymnym zabarwieniem. Cyniczny, opanowany, pragmatyczny i lekko znużony; mówi chłodno, półgłosem, z dystansem i ironią, bez teatralnej przesady. Nagranie 100% suche, bardzo blisko mikrofonu (intymny efekt close-mic, zero pogłosu/modulacji/pitch-shiftu).",
       "tts": {
-        "model_id": "eleven_v4",
+        "model_id": "eleven_v4_turbo",
         "language_code": "pl",
         "output_format": "mp3_44100_192",
         "tts_prefix": "[low gravelly husky voice, weary, half-voiced] ",
@@ -175,7 +175,7 @@
       "sg1c1203.wav"
     ],
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
     "updated_at": "2026-12-04T14:57:01+00:00"
@@ -190,7 +190,7 @@
       "SG2C0110.WAV"
     ],
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
     "updated_at": "2026-12-04T14:57:29+00:00"
@@ -205,7 +205,7 @@
       "sg312303.wav"
     ],
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
     "updated_at": "2026-12-04T14:58:06+00:00"
@@ -220,7 +220,7 @@
       "HM1C0313.WAV"
     ],
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
     "updated_at": "2026-12-04T14:58:41+00:00"
@@ -230,7 +230,7 @@
     "source": "premade: Bill - Wise, Mature, Balanced",
     "tts_prefix": "[gruff, slow, dim-witted, slurred, heavy medieval guard voice]",
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0,
       "similarity_boost": 0.8
     },
@@ -241,7 +241,7 @@
     "source": "premade: Callum - Husky Trickster",
     "tts_prefix": "[gruff, slow, dim-witted, rough medieval zealot]",
     "voice_settings": {
-      "model_id": "eleven_v4",
+      "model_id": "eleven_v4_turbo",
       "stability": 0.0,
       "similarity_boost": 0.8
     },

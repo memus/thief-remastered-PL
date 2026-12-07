@@ -89,7 +89,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[sighs] Mam."
+      "text_tts": "Mam."
     },
     "GAR005": {
       "filename": "GAR005.WAV",
@@ -3579,7 +3579,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cholera! To podróbka!"
+      "text_tts": "Holera! To podróbka!"
     },
     "GARM0603": {
       "filename": "Garm0603.wav",
