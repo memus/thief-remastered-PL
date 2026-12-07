@@ -1,6 +1,6 @@
 # Thief: The Dark Project Remastered (PL)
 
-Kanoniczny słownik terminologii i stylu dla polskiego spolszczenia gry *Thief: The Dark Project Remastered* (`mods/thief_pl.kpf`), obowiązujący w `localization/loc_polish.txt` oraz w napisach filmowych `.srt`.
+Kanoniczny słownik terminologii i stylu dla polskiego spolszczenia gry *Thief: The Dark Project Remastered*, obowiązujący w `local/localization/loc_polish.txt` oraz w napisach filmowych `.srt`.
 
 ## Language
 

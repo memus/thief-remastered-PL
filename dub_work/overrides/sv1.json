@@ -2207,7 +2207,7 @@
       "stt_en": "Oh, no. We're in such taff.",
       "stt_en_annotated": "Oh, [pause 0.42s] no. [pause 0.90s] We're in such taff.",
       "loc_en": "Oh no! We're in such taff!",
-      "loc_pl": "O nie! Ale wpadliśmy w taff!",
+      "loc_pl": "O nie! Ale wpadliśmy w bagno!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2232,7 +2232,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "O nie! Ale wpadliśmy w taff!"
+      "text_tts": "O nie! Ale wpadliśmy w bagno!"
     },
     "SV1MIS_3": {
       "filename": "SV1MIS_3.WAV",
@@ -2637,7 +2637,7 @@
       "stt_en": "Oh, we'll be in taff if this isn't cleaned up.",
       "stt_en_annotated": "Oh, [pause 0.48s] we'll be in taff if this isn't cleaned up.",
       "loc_en": "Oh, we'll be in taff if this isn't cleaned up.",
-      "loc_pl": "Och, będziemy w taffie, jeśli tego nie posprzątamy.",
+      "loc_pl": "Och, będziemy mieć przechlapane, jeśli tego nie posprzątamy.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2654,7 +2654,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Och, będziemy w taffie, jeśli tego nie posprzątamy."
+      "text_tts": "Och, będziemy mieć przechlapane, jeśli tego nie posprzątamy."
     },
     "SV1TELC1": {
       "filename": "SV1TELC1.WAV",

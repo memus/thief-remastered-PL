@@ -15,7 +15,7 @@
       "stt_en": "These pressure doors, they're a bloody nuisance. You gotta go out of your way just to find the toppin' lever.",
       "stt_en_annotated": "These pressure doors, they're a bloody nuisance. [pause 0.84s] You gotta go out of your way just to find the toppin' lever.",
       "loc_en": "These pressure doors, they're a bloody nuissance. Ya gotta go outta your way just to find the taffin' lever.",
-      "loc_pl": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę szuja dźwignię.",
+      "loc_pl": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę przeklętą dźwignię.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -32,7 +32,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę szuja dźwignię."
+      "text_tts": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę przeklętą dźwignię."
     },
     "SG306202": {
       "filename": "SG306202.WAV",
@@ -126,7 +126,7 @@
       "stt_en": "Ain't doing me no good neither. That sapphire vase is worth more than the rest of the score from Randall's combined. I didn't become a Downwinder to work for free. I want my cut.",
       "stt_en_annotated": "Ain't doing me no good neither. [pause 0.44s] That sapphire vase is worth more than the rest of the score from Randall's combined. [pause 0.58s] I didn't become a Downwinder to work for free. [pause 0.88s] I want my cut.",
       "loc_en": "Ain't doin' me no good neither. That sapphire vase is worth more than the rest of the score from Randall's combined. I didn't become a Downwinder to work for free... I want my cut!",
-      "loc_pl": "Mnie też to nic nie daje. Ta szafirowa waza jest warta więcej niż reszta łupu od Randalla razem wzięta. Nie zostałem Downwinderem, żeby robić za darmo... chcę swoją dolę!",
+      "loc_pl": "Mnie też to nic nie daje. Ta szafirowa waza jest warta więcej niż reszta łupu od Randalla razem wzięta. Nie zostałem Zawietrznym, żeby robić za darmo... chcę swoją dolę!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -159,7 +159,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mnie też to nic nie daje. Ta szafirowa waza jest warta więcej niż reszta łupu od Randalla razem wzięta. Nie zostałem Downwinderem, żeby robić za darmo... chcę swoją dolę!"
+      "text_tts": "Mnie też to nic nie daje. Ta szafirowa waza jest warta więcej niż reszta łupu od Randalla razem wzięta. Nie zostałem Zawietrznym, żeby robić za darmo... chcę swoją dolę!"
     },
     "SG310100": {
       "filename": "SG310100.WAV",
@@ -4076,7 +4076,7 @@
       "stt_en": "Look at this calf. Hey, over here.",
       "stt_en_annotated": "Look at this calf. [pause 0.40s] Hey, [pause 0.54s] over here.",
       "loc_en": "Look at this taff! Hey, over here!",
-      "loc_pl": "Spójrzcie na ten taff! Hej, tutaj!",
+      "loc_pl": "Spójrzcie na ten bajzel! Hej, tutaj!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4101,7 +4101,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Spójrzcie na ten taff! Hej, tutaj!"
+      "text_tts": "[shouts] Spójrzcie na ten bajzel! Hej, tutaj!"
     },
     "SG3LAR_2": {
       "filename": "SG3LAR_2.WAV",

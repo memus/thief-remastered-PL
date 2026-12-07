@@ -322,13 +322,13 @@
       "stt_en": "Are you taffing me?",
       "stt_en_annotated": "Are you taffing me?",
       "loc_en": "Are you taffing me?",
-      "loc_pl": "Taffujesz sobie ze mną?",
+      "loc_pl": "Drwisz sobie ze mnie?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taffujesz sobie ze mną?"
+      "text_tts": "Drwisz sobie ze mnie?"
     },
     "TH207107": {
       "filename": "TH207107.WAV",

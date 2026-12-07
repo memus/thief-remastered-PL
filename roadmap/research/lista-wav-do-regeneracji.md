@@ -7,11 +7,11 @@ status: ready
 
 # Lista plików WAV do regeneracji (`audit-06` / #4)
 
-Poniższa lista zawiera **56 plików WAV** (stan `status == "done"` w `dub_work/manifest.json`), których treść `text_tts` w `dub_work/overrides/*.json` uległa zmianie brzmieniowej w ramach ticketu **#3** (`audit-05`).
+Poniższa lista zawiera **62 plików WAV** (stan `status == "done"` w `dub_work/manifest.json`), których treść `text_tts` w `dub_work/overrides/*.json` uległa zmianie brzmieniowej w ramach ticketu **#3** oraz audytu pre-release `v1.1`.
 
 > **Uwaga:** Dwa klucze ze statusem `done` (`$HM1RBOD2` — `Grassuje` → `Grasuje`, oraz `$HM3A0MU4` — usunięcie `\n` z tekstu napisów) nie zmieniły brzmienia `text_tts` i **nie wymagają** regeneracji audio.
 
-## Lista kluczy i ścieżek (`56` plików)
+## Lista kluczy i ścieżek (`62` plików)
 
 | Głos | Klucz | Ścieżka docelowa | Klucz manifestu |
 | :--- | :--- | :--- | :--- |
@@ -31,10 +31,12 @@ Poniższa lista zawiera **56 plików WAV** (stan `status == "done"` w `dub_work/
 | `GUARD2` | `$SG2RINT1` | `local/snd/GUARD2/Polish/SG2RINT1.WAV` | `thief.kpf:GUARD2/SG2RINT1.WAV` |
 | `GUARD2` | `$SG2TELR2` | `local/snd/GUARD2/Polish/SG2TELR2.WAV` | `thief.kpf:GUARD2/SG2TELR2.WAV` |
 | `GUARD3` | `$SG306200` | `local/snd/GUARD3/Polish/SG306200.WAV` | `thief.kpf:GUARD3/SG306200.WAV` |
+| `GUARD3` | `$SG306403` | `local/snd/GUARD3/Polish/SG306403.WAV` | `thief.kpf:GUARD3/SG306403.WAV` |
 | `GUARD3` | `$SG3ATN_1` | `local/snd/GUARD3/Polish/SG3ATN_1.WAV` | `thief.kpf:GUARD3/SG3ATN_1.WAV` |
 | `GUARD3` | `$SG3CHGW3` | `local/snd/GUARD3/Polish/SG3CHGW3.WAV` | `thief.kpf:GUARD3/SG3CHGW3.WAV` |
 | `GUARD3` | `$SG3DET_2` | `local/snd/GUARD3/Polish/SG3DET_2.WAV` | `thief.kpf:GUARD3/SG3DET_2.WAV` |
 | `GUARD3` | `$SG3HND_3` | `local/snd/GUARD3/Polish/SG3HND_3.WAV` | `thief.kpf:GUARD3/SG3HND_3.WAV` |
+| `GUARD3` | `$SG3LAR_1` | `local/snd/GUARD3/Polish/SG3LAR_1.WAV` | `thief.kpf:GUARD3/SG3LAR_1.WAV` |
 | `GUARD3` | `$SG3MIS_2` | `local/snd/GUARD3/Polish/SG3MIS_2.WAV` | `thief.kpf:GUARD3/SG3MIS_2.WAV` |
 | `GUARD3` | `$SG3SEC_3` | `local/snd/GUARD3/Polish/SG3SEC_3.WAV` | `thief.kpf:GUARD3/SG3SEC_3.WAV` |
 | `Garrett` | `$GARM0101` | `local/snd/Garrett/Polish/GARM0101.WAV` | `thief.kpf:Garrett/GARM0101.WAV` |
@@ -63,10 +65,14 @@ Poniższa lista zawiera **56 plików WAV** (stan `status == "done"` w `dub_work/
 | `THIEF1` | `$TH1SMA_3` | `local/snd/THIEF1/Polish/TH1SMA_3.WAV` | `thief.kpf:THIEF1/TH1SMA_3.WAV` |
 | `THIEF1` | `$TH1TELR5` | `local/snd/THIEF1/Polish/TH1TELR5.WAV` | `thief.kpf:THIEF1/TH1TELR5.WAV` |
 | `sv1` | `$SV1C0705` | `local/snd/sv1/Polish/SV1C0705.WAV` | `thief.kpf:sv1/SV1C0705.WAV` |
+| `sv1` | `$SV1MIS_2` | `local/snd/sv1/Polish/SV1MIS_2.WAV` | `thief.kpf:sv1/SV1MIS_2.WAV` |
+| `sv1` | `$SV1SMA_2` | `local/snd/sv1/Polish/SV1SMA_2.WAV` | `thief.kpf:sv1/SV1SMA_2.WAV` |
+| `sv2` | `$SV2A2__2` | `local/snd/sv2/Polish/SV2A2__2.WAV` | `thief.kpf:sv2/SV2A2__2.WAV` |
 | `sv2` | `$SV2C1005` | `local/snd/sv2/Polish/SV2C1005.WAV` | `thief.kpf:sv2/SV2C1005.WAV` |
 | `sv2` | `$SV2ROTH1` | `local/snd/sv2/Polish/SV2ROTH1.WAV` | `thief.kpf:sv2/SV2ROTH1.WAV` |
 | `thief2` | `$TH206103` | `local/snd/thief2/Polish/TH206103.WAV` | `thief.kpf:thief2/TH206103.WAV` |
 | `thief2` | `$TH206807` | `local/snd/thief2/Polish/TH206807.WAV` | `thief.kpf:thief2/TH206807.WAV` |
+| `thief2` | `$TH207105` | `local/snd/thief2/Polish/TH207105.WAV` | `thief.kpf:thief2/TH207105.WAV` |
 | `thief2` | `$TH2A1V_2` | `local/snd/thief2/Polish/TH2A1V_2.WAV` | `thief.kpf:thief2/TH2A1V_2.WAV` |
 | `thief2` | `$TH2BLK_3` | `local/snd/thief2/Polish/TH2BLK_3.WAV` | `thief.kpf:thief2/TH2BLK_3.WAV` |
 | `thief2` | `$TH2RBOD2` | `local/snd/thief2/Polish/TH2RBOD2.WAV` | `thief.kpf:thief2/TH2RBOD2.WAV` |

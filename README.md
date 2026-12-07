@@ -6,12 +6,12 @@ Mod działa całkowicie bezinwazyjnie za pomocą parametru uruchomieniowego `-lo
 
 ---
 
-## Pobieranie (Paczki v1.0)
+## Pobieranie (Paczki v1.1 / dubbing v1.0)
 
 Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz zainstalować samo spolszczenie tekstowe albo połączyć je z polskim dubbingiem:
 
-1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.0.zip`)**
-   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.0/thief_remastered_pl_v1.0.zip)
+1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.1.zip`)**
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.1/thief_remastered_pl_v1.1.zip)
    - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
 
 2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.0.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
@@ -19,12 +19,12 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
    - Zawiera: polskie kwestie mówione w formacie WAV (PCM 16-bit, 22050 Hz, mono).
 
 > [!NOTE]
-> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych).
+> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.0` jest w pełni kompatybilna z paczką tekstową `v1.1` (regeneracja zmienionych kwestii audio trafi do kolejnej aktualizacji dubbingu).
 
 > [!IMPORTANT]
 > **Stan prac nad dodatkiem *The Tarnished Mirror* (`thief-ttm`):**
-> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej v1.0.
-> **Brakuje jeszcze dubbingu audio dla *The Tarnished Mirror*** — kwestie mówione do tego dodatku są planowane w aktualizacji v1.1.
+> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej `v1.1`.
+> **Brakuje jeszcze dubbingu audio dla *The Tarnished Mirror*** — kwestie mówione do tego dodatku są planowane w kolejnej aktualizacji paczki dubbingowej.
 
 ---
 
@@ -40,7 +40,7 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
 ### Paczka 2: Polski dubbing (v1.0)
 - **27 zestawów głosów** (`local/snd/<Głos>/Polish/*.wav`) z podstawowej kampanii *Thief: The Dark Project* oraz misji *Thief Gold* (m.in. Garrett, postacie fabularne, Straż, Młotowcy, Poganie, Złodzieje, Służba, Magowie, Goście Opery, Pustelnik).
 - Dźwięki niewerbalne, śpiew operowy oraz głosy istot nieludzkich pozostają w oryginalnej angielskiej wersji językowej.
-- **Brak dubbingu dla dodatku *The Tarnished Mirror*** (planowane w v1.1).
+- **Brak dubbingu dla dodatku *The Tarnished Mirror*** (planowane w kolejnej aktualizacji dubbingu).
 
 ---
 
@@ -75,7 +75,7 @@ Repozytorium zawiera źródła tłumaczenia oraz narzędzia używane do budowy i
   - `dub_voices.py` — generowanie kwestii dubbingowych (ElevenLabs) i konwersja do formatu KEX WAV,
   - `apply_atempo.py` — dopasowanie długości wygenerowanego audio do czasu trwania oryginału (FFmpeg `atempo`).
 - `dub_work/` — metadane i konfiguracje dla poszczególnych głosów (manifesty, mapowania, nadpisania).
-- `roadmap/` — mapa projektu (`map.md`) i zadania (`tickets/`) opisujące architekturę, decyzje oraz plan prac dla kolejnych wydań.
+- `roadmap/` — mapa projektu (`map.md`), raporty badawcze (`research/`) oraz archiwum historycznych ticketów (`archive/tickets/`); bieżące zadania znajdują się w GitHub Issues.
 - `GLOSSARY.md` — słownik pojęć, nazw własnych, zasad fonetycznych oraz stylu frakcji w świecie *Thief*.
 - `AGENTS.md` — przewodnik dla agentów AI ze wskazówkami, gdzie szukać dokumentacji, słownika, skryptów i otwartych zadań.
 
@@ -98,7 +98,7 @@ Repozytorium jest przygotowane do pracy wspomaganej przez modele AI (zarówno pr
 
 ### Rola kluczowych plików i katalogów AI
 
-- **`GLOSSARY.md`** — kanoniczny słownik pojęć, nazw własnych, lokacji, artefaktów oraz stylu wypowiedzi poszczególnych frakcji (np. Młotowcy, Poganie, Strażnicy). Zawiera również listę form zakazanych (*Avoid*) oraz zasady zapisu fonetycznego dla syntezatora TTS (np. zapis *„Garecie”* w wołaczu zamiast *„Garrettcie”*, aby uniknąć nienaturalnej wymowy).
+- **`GLOSSARY.md`** — kanoniczny słownik pojęć, nazw własnych, lokacji, artefaktów oraz stylu wypowiedzi poszczególnych frakcji (np. Młotowcy, Poganie, Opiekunowie). Zawiera również listę form zakazanych (*Avoid*) oraz zasady zapisu fonetycznego dla syntezatora TTS (np. zapis *„Garecie”* w wołaczu zamiast *„Garrettcie”*, aby uniknąć nienaturalnej wymowy).
 - **`dub_work/`** — katalog roboczy i stanowy całego pipeline'u dubbingowego:
   - `voice_profiles.json` — mapa głosów powiązanych z `voice_id` w ElevenLabs, próbkami użytymi do klonowania i ustawieniami modelu;
   - `stt/` — pamięć podręczna (cache) wyników rozpoznawania mowy z oryginalnych nagrań EN;
@@ -107,7 +107,7 @@ Repozytorium jest przygotowane do pracy wspomaganej przez modele AI (zarówno pr
   - tymczasowe katalogi robocze (`raw/`, `src/`, `ref/`) są ignorowane przez Git (`.gitignore`).
 - **`roadmap/`** — katalog z dokumentacją planistyczną dla dalszego rozwoju projektu (w tym dla agentów AI):
   - `map.md` — główna mapa projektu opisująca cel końcowy, podjęte decyzje architektoniczne, ograniczenia techniczne (np. limit długości WAV) oraz zakres prac;
-  - `tickets/` — otwarte zadania dla kolejnych wersji (np. `v1.1-dubbing-thief-ttm.md` — planowany dubbing dodatku *The Tarnished Mirror* w v1.1).
+  - `archive/tickets/` — zarchiwizowane zadania historyczne (bieżące tickety prowadzone są w GitHub Issues).
 - **`AGENTS.md`** — punkt wejścia dla agentów AI wskazujący kluczowe pliki, skrypty oraz niezmienniki techniczne projektu.
 
 ---

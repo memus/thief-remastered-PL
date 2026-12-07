@@ -458,13 +458,13 @@
       "stt_en": "Stop taffing with me.",
       "stt_en_annotated": "Stop taffing with me.",
       "loc_en": "Stop taffing with me.",
-      "loc_pl": "Przestań sobie ze mną taffować.",
+      "loc_pl": "Przestań sobie ze mną pogrywać.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Przestań sobie ze mną taffować."
+      "text_tts": "Przestań sobie ze mną pogrywać."
     },
     "SV2A2__3": {
       "filename": "SV2A2__3.WAV",
