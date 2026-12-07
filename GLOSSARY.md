@@ -37,8 +37,8 @@ _Avoid_: Pan Lasu, Władca Lasu, Leśny Władca
 ### Postacie i organizacje miejskie
 
 **Nazwy własne postaci — pisownia oryginalna** *(Garrett, lord Bafford, Ramirez, Cutty)*:
-Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Cutty’ego*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”**, żeby syntezator nie czytał podwojonego „tt” przed „c”.
-_Avoid_: nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”
+Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Cutty’ego*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”** (żeby syntezator nie czytał podwojonego „tt” przed „c”), a *Cutty* jako **„Kati”** (*Cuttym* → **„Katim”**, żeby syntezator nie czytał go jako *„cari”*).
+_Avoid_: nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”, „Cutty” (czyt. „cari”)
 
 **Nazwy własne postaci — pisownia spolszczona (kanon pudełkowy)** *(Konstantyn, Wiktoria, Kwintus)*:
 Spolszczone imiona kluczowych postaci z oficjalnych wydań pudełkowych z naturalną polską odmianą (*Konstantyna*, *Wiktorii*, *Róg Kwintusa*).
