@@ -20,16 +20,16 @@ Raport badawczy dla ticketu **#6** (mapa **#5**), zatwierdzony i domknięty w **
 | Część wspólna (w obu zbiorach) | **42** |
 | **Zdeduplikowana unia (pula badawcza)** | **1406** |
 
-### Rozkład `sync_class` × `action` (finalny po #7 oraz skróceniu dialogów `> 1.35x`)
+### Rozkład `sync_class` × `action` (finalny po #7, #8 i audycie ostatnich linii / `miss1.mis`)
 
 | `sync_class` | `reencode-free` | `keep-or-sync` | `tts-regenerate` | **Razem** |
 | :--- | ---: | ---: | ---: | ---: |
-| `free-duration` | 1073 | 0 | 84 | **1157** |
-| `must-sync` | 0 | 181 | 68 | **249** |
+| `free-duration` | 1121 | 0 | 88 | **1209** |
+| `must-sync` | 0 | 135 | 62 | **197** |
 | `borderline` | 0 | 0 | 0 | **0** |
-| **Razem** | **1073** | **181** | **152** | **1406** |
+| **Razem** | **1121** | **135** | **150** | **1406** |
 
-> **Uwaga:** 20 ostatnich linii konwersacji `> 1.35x` (Grupa A z [`skrocenie-dialogow-must-sync.md`](skrocenie-dialogow-must-sync.md)) przeniesiono do `free-duration` (+18 `reencode-free`, 2 były już w `tts-regenerate`). 49 nie-ostatnich linii `> 1.35x` (33 skrócone w Grupie B1 + 16 z natywnym `speed` w Grupie B2) włączono do `tts-regenerate` (+46 nowych pozycji, 3 były już w `tts-regenerate`).
+> **Uwaga:** 60 ostatnich linii konwersacji (20 `> 1.35x` z Grupy A oraz 40 `<= 1.35x`) i 12 linii treningowych `KEEPER1`/`Keeper2` w `miss1.mis` (`VOTrap`/`SchemaDone`, `P$AI_Conver = 0 B` potwierdzone w #7) przeniesiono do `free-duration`. 47 pozostałych nie-ostatnich linii `> 1.35x` (31 skróconych z Grupy B1 + 16 z natywnym `speed` z Grupy B2) włączono do `tts-regenerate`.
 
 ## 2. Metodologia klasyfikacji (źródła pierwotne)
 

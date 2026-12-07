@@ -7,14 +7,14 @@
     "pool_overlap": 42,
     "pool_union": 1406,
     "sync_class_counts": {
-      "must-sync": 249,
-      "free-duration": 1157,
+      "must-sync": 197,
+      "free-duration": 1209,
       "borderline": 0
     },
     "action_counts": {
-      "reencode-free": 1073,
-      "keep-or-sync": 181,
-      "tts-regenerate": 152
+      "reencode-free": 1121,
+      "keep-or-sync": 135,
+      "tts-regenerate": 150
     },
     "missed_from_62_count": 38,
     "new_translation_issues_count": 8,
@@ -445,9 +445,9 @@
       "en_duration_s": 12.407,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -1069,9 +1069,9 @@
       "en_duration_s": 2.86,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -1173,9 +1173,9 @@
       "en_duration_s": 2.491,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -1225,9 +1225,9 @@
       "en_duration_s": 6.365,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -1329,9 +1329,9 @@
       "en_duration_s": 1.891,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -1368,9 +1368,9 @@
       "en_duration_s": 4.013,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -1459,9 +1459,9 @@
       "en_duration_s": 1.753,
       "in_62_changed": false,
       "missed_from_62_text_diff": true,
-      "sync_class": "must-sync",
+      "sync_class": "free-duration",
       "action": "tts-regenerate",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": "Niespójność manifest vs overrides (pominięty w liście 62): manifest='To ja, tafferze!' -> overrides='To ja, łajdaku!'."
     },
     {
@@ -2577,9 +2577,9 @@
       "en_duration_s": 2.26,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -3214,9 +3214,9 @@
       "en_duration_s": 3.136,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -3331,9 +3331,9 @@
       "en_duration_s": 2.675,
       "in_62_changed": false,
       "missed_from_62_text_diff": true,
-      "sync_class": "must-sync",
+      "sync_class": "free-duration",
       "action": "tts-regenerate",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": "Niespójność manifest vs overrides (pominięty w liście 62): manifest='Założę się, że wiem, z której jest grupy!' -> overrides='Założę się, że wiem, z których ona jest!'."
     },
     {
@@ -3357,9 +3357,9 @@
       "en_duration_s": 0.969,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -3487,9 +3487,9 @@
       "en_duration_s": 13.929,
       "in_62_changed": true,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
+      "sync_class": "free-duration",
       "action": "tts-regenerate",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -3838,9 +3838,9 @@
       "en_duration_s": 7.333,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": "Literówka w local/localization/loc_polish.txt: 'nie wszczynę alarmu' (overrides/text_tts ma już poprawnie 'nie wszcznę alarmu' — nie wymaga regeneracji audio)."
     },
     {
@@ -4241,9 +4241,9 @@
       "en_duration_s": 4.243,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -4293,9 +4293,9 @@
       "en_duration_s": 5.581,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -7777,9 +7777,9 @@
       "en_duration_s": 2.629,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -7803,9 +7803,9 @@
       "en_duration_s": 1.43,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -7842,9 +7842,9 @@
       "en_duration_s": 2.398,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -8830,9 +8830,9 @@
       "en_duration_s": 5.212,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10130,9 +10130,9 @@
       "en_duration_s": 6.78,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10156,9 +10156,9 @@
       "en_duration_s": 7.702,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10169,9 +10169,9 @@
       "en_duration_s": 2.629,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10182,9 +10182,9 @@
       "en_duration_s": 3.044,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10650,9 +10650,9 @@
       "en_duration_s": 13.007,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10663,9 +10663,9 @@
       "en_duration_s": 11.116,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10715,9 +10715,9 @@
       "en_duration_s": 2.26,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10728,9 +10728,9 @@
       "en_duration_s": 14.713,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10923,9 +10923,9 @@
       "en_duration_s": 2.86,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "tts-regenerate",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [Skrócony tekst TTS + speed].",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [Skrócony tekst TTS + speed] [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10936,9 +10936,9 @@
       "en_duration_s": 6.78,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "tts-regenerate",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [Skrócony tekst TTS + speed].",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [Skrócony tekst TTS + speed] [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10962,9 +10962,9 @@
       "en_duration_s": 2.491,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -10975,9 +10975,9 @@
       "en_duration_s": 2.26,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -11066,9 +11066,9 @@
       "en_duration_s": 5.212,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -11079,9 +11079,9 @@
       "en_duration_s": 10.7,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1) [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -11105,9 +11105,9 @@
       "en_duration_s": 3.229,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Kwestia Opiekuna w treningu (miss1), po której na timerze następuje kolejna instrukcja KEEPER1.",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Kwestia Opiekuna w treningu (miss1), po której na timerze następuje kolejna instrukcja KEEPER1 [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -11118,9 +11118,9 @@
       "en_duration_s": 3.505,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Kwestia Opiekuna w treningu (miss1), po której na timerze następuje kolejna instrukcja KEEPER1.",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Kwestia Opiekuna w treningu (miss1), po której na timerze następuje kolejna instrukcja KEEPER1 [miss1.mis VOTrap/SchemaDone (P$AI_Conver=0 B w #7) -> free-duration].",
       "translation_issue": null
     },
     {
@@ -12340,9 +12340,9 @@
       "en_duration_s": 2.122,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -12470,9 +12470,9 @@
       "en_duration_s": 3.413,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -12535,9 +12535,9 @@
       "en_duration_s": 6.688,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -12574,9 +12574,9 @@
       "en_duration_s": 8.025,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15720,9 +15720,9 @@
       "en_duration_s": 3.136,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15772,9 +15772,9 @@
       "en_duration_s": 3.92,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15798,9 +15798,9 @@
       "en_duration_s": 6.78,
       "in_62_changed": true,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
+      "sync_class": "free-duration",
       "action": "tts-regenerate",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15928,9 +15928,9 @@
       "en_duration_s": 3.505,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15941,9 +15941,9 @@
       "en_duration_s": 2.214,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15954,9 +15954,9 @@
       "en_duration_s": 1.568,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -15980,9 +15980,9 @@
       "en_duration_s": 2.721,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -16435,9 +16435,9 @@
       "en_duration_s": 4.52,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -16487,9 +16487,9 @@
       "en_duration_s": 1.384,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -16513,9 +16513,9 @@
       "en_duration_s": 6.042,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -16539,9 +16539,9 @@
       "en_duration_s": 4.704,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -16617,9 +16617,9 @@
       "en_duration_s": 5.765,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
@@ -16695,9 +16695,9 @@
       "en_duration_s": 1.338,
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
-      "sync_class": "must-sync",
-      "action": "keep-or-sync",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "sync_class": "free-duration",
+      "action": "reencode-free",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
       "translation_issue": null
     },
     {
