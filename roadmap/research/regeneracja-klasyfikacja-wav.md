@@ -24,10 +24,10 @@ Raport badawczy dla ticketu **#6** (mapa **#5**), zatwierdzony i domknięty w **
 
 | `sync_class` | `reencode-free` | `keep-or-sync` | `tts-regenerate` | **Razem** |
 | :--- | ---: | ---: | ---: | ---: |
-| `free-duration` | 1121 | 0 | 88 | **1209** |
+| `free-duration` | 1120 | 0 | 89 | **1209** |
 | `must-sync` | 0 | 135 | 62 | **197** |
 | `borderline` | 0 | 0 | 0 | **0** |
-| **Razem** | **1121** | **135** | **150** | **1406** |
+| **Razem** | **1120** | **135** | **151** | **1406** |
 
 > **Uwaga:** 60 ostatnich linii konwersacji (20 `> 1.35x` z Grupy A oraz 40 `<= 1.35x`) i 12 linii treningowych `KEEPER1`/`Keeper2` w `miss1.mis` (`VOTrap`/`SchemaDone`, `P$AI_Conver = 0 B` potwierdzone w #7) przeniesiono do `free-duration`. 47 pozostałych nie-ostatnich linii `> 1.35x` (31 skróconych z Grupy B1 + 16 z natywnym `speed` z Grupy B2) włączono do `tts-regenerate`.
 
@@ -55,7 +55,7 @@ Klasyfikację oparto na mechanice silnika **Dark Engine** (Thief: The Dark Proje
 | `GUARD3` | 70 | 55 | 15 | 0 | 47 | 14 | 9 |
 | `Garrett` | 205 | 203 | 2 | 0 | 185 | 0 | 20 |
 | `Hammer1` | 67 | 53 | 14 | 0 | 51 | 11 | 5 |
-| `Hammer2` | 134 | 121 | 13 | 0 | 118 | 3 | 13 |
+| `Hammer2` | 134 | 121 | 13 | 0 | 117 | 3 | 14 |
 | `Hammer3` | 66 | 59 | 7 | 0 | 56 | 6 | 4 |
 | `Hermit` | 8 | 6 | 2 | 0 | 5 | 2 | 1 |
 | `KEEPER1` | 37 | 37 | 0 | 0 | 36 | 0 | 1 |
@@ -157,5 +157,5 @@ Poza 38 niespójnościami `manifest` vs `overrides` (sekcja 5, gdzie `overrides`
 ## 7. Status wdrożenia i następne kroki (dla ticketu #4)
 
 1. **Zakończone w #7 i #8**: zatwierdzono selektywną politykę `must-sync` (**197** plików w `dub_work/sync_policy.json`) vs `free-duration` (**1209** plików, w tym wszystkie **37** `borderline`, **60** ostatnich linii konwersacji oraz **12** linii treningowych `miss1.mis`).
-2. **Zakończone w #7 i audycie `> 1.35x`**: dołączono **38** pominiętych plików (sekcja 5), **6** poprawek STT/nazw własnych (sekcja 6) oraz **47** zoptymalizowanych kwestii `must-sync` (31 skróconych z Grupy B1 + 16 z natywnym `speed` z Grupy B2) do listy `tts-regenerate` (łącznie **150** plików).
-3. **Do wykonania w #4**: uruchomić `--postprocess-only` dla **1121** plików `reencode-free`, ponowną syntezę ElevenLabs dla **150** plików `tts-regenerate` oraz weryfikację `scripts/apply_atempo.py --all-voices --verify`.
+2. **Zakończone w #7 i audycie `> 1.35x`**: dołączono **38** pominiętych plików (sekcja 5), **6** poprawek STT/nazw własnych (sekcja 6), **47** zoptymalizowanych kwestii `must-sync` (31 skróconych z Grupy B1 + 16 z natywnym `speed` z Grupy B2) oraz zmianę tekstu `Hammer2/HM2C1702` do listy `tts-regenerate` (łącznie **151** plików).
+3. **Do wykonania w #4**: uruchomić `--postprocess-only` dla **1120** plików `reencode-free`, ponowną syntezę ElevenLabs dla **151** plików `tts-regenerate` oraz weryfikację `scripts/apply_atempo.py --all-voices --verify`.

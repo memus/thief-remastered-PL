@@ -2266,13 +2266,13 @@
       "stt_en": "Andy.",
       "stt_en_annotated": "Andy.",
       "loc_en": "And thee.",
-      "loc_pl": "I z tobą.",
+      "loc_pl": "Z tobą również.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "I z tobą."
+      "text_tts": "Z tobą również."
     },
     "HM2C1802": {
       "filename": "hm2c1802.wav",

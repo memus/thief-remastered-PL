@@ -12,9 +12,9 @@
       "borderline": 0
     },
     "action_counts": {
-      "reencode-free": 1121,
+      "reencode-free": 1120,
       "keep-or-sync": 135,
-      "tts-regenerate": 150
+      "tts-regenerate": 151
     },
     "missed_from_62_count": 38,
     "new_translation_issues_count": 8,
@@ -8870,8 +8870,8 @@
       "in_62_changed": false,
       "missed_from_62_text_diff": false,
       "sync_class": "free-duration",
-      "action": "reencode-free",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration].",
+      "action": "tts-regenerate",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Ostatnia linia konwersacji -> free-duration; zmieniony tekst -> tts-regenerate].",
       "translation_issue": null
     },
     {
