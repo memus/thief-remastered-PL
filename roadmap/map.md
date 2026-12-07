@@ -16,7 +16,7 @@ Działające, czyste spolszczenie (katalog `local/` + flaga uruchomieniowa `-loc
 - **Stan prac**: wersja **v1.0** (tekst, czcionki, napisy `.srt` i dubbing podstawki + Thief Gold `D1`–`D6`) została ukończona. Pozostały zakres na **v1.1** to dubbing dodatku *The Tarnished Mirror* w [Dubbing v1.1: The Tarnished Mirror (thief-ttm)](./tickets/v1.1-dubbing-thief-ttm.md).
 - **Źródło tekstów gry**: `localization/loc_english.txt` wewnątrz `base.kpf` (~7413 linii; obejmuje UI, książki, przedmioty, cele i napisy dialogowe `.SUB`).
 - **Źródło audio głosów**: `thief.kpf` (`snd/<Głos>/English/*.wav`) oraz `fms/thief-ttm.kpf` (`snd/<Głos>/*.wav` — ~1388 plików WAV mowy NPC i Garretta).
-- **Limit czasu trwania WAV (`duration_pl <= duration_en`)**: każdy polski plik `.wav` musi mieścić się w czasie trwania oryginalnego pliku EN (nie może go przekraczać), aby uniknąć ucinania kwestii lub nakładania się dialogów w silniku gry.
+- **Selektywna synchronizacja czasu trwania WAV (`must-sync` vs `free-duration`)**: wymóg `duration_pl <= duration_en` obowiązuje wyłącznie dla kwestii oznaczonych jako `must-sync` w `dub_work/sync_policy.json` (konwersacje i sekwencje skryptowane, gdzie kolejny plik audio uruchamiany jest bezpośrednio po zakończeniu bieżącego). Pozostałe kwestie (`free-duration`) zachowują naturalne tempo bez przyspieszania.
 
 ## Decisions so far
 
@@ -25,7 +25,7 @@ Działające, czyste spolszczenie (katalog `local/` + flaga uruchomieniowa `-loc
 - **Czcionki ksiąg**: 7 definicji VFONT `local/books/<styl>/pl/TEXTFONT.FON` ze wbudowanymi czcionkami `Quintessential-Regular.ttf` (`size=15`) i `FuzzyBubbles-Bold.ttf` (`size=17`).
 - **Napisy filmowe `.srt`**: 27 plików `movies/*_pl.srt` i `movies/thief-ttm/*_pl.srt` w UTF-8 z BOM + CRLF.
 - **Synchronizacja po patchach**: 3-way diff z bazowym `reference/loc_english.txt` przez `scripts/sync_loc.py`.
-- **Pipeline dubbingu WAV**: `local/menu/options_game.rml` + `$voiceLanguagePolish` (`snd_voice_language = "polish"`), `local/snd/<Głos>/Polish/*.WAV` (`pcm_s16le`, 16-bit, `22050 Hz`, `mono`); klonowanie z `mods/t1rsfx.kpf`, STT `scribe_v1` (`dub_work/stt/`), merge z `loc_polish.txt` (`dub_work/overrides/`), TTS `eleven_v4` / `eleven_v4_turbo` oraz wyrównanie czasów `scripts/apply_atempo.py`.
+- **Pipeline dubbingu WAV**: `local/menu/options_game.rml` + `$voiceLanguagePolish` (`snd_voice_language = "polish"`), `local/snd/<Głos>/Polish/*.WAV` (`pcm_s16le`, 16-bit, `22050 Hz`, `mono`); klonowanie z `mods/t1rsfx.kpf`, STT `scribe_v1` (`dub_work/stt/`), merge z `loc_polish.txt` (`dub_work/overrides/`), TTS `eleven_v4` / `eleven_v4_turbo` oraz selektywne wyrównanie czasów `scripts/apply_atempo.py` na podstawie `dub_work/sync_policy.json`.
 
 ## Not yet specified
 

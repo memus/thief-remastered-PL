@@ -73,7 +73,7 @@ Repozytorium zawiera źródła tłumaczenia oraz narzędzia używane do budowy i
 - `scripts/` — skrypty narzędziowe:
   - `sync_loc.py` — synchronizacja i weryfikacja tłumaczenia tekstowego względem plików gry,
   - `dub_voices.py` — generowanie kwestii dubbingowych (ElevenLabs) i konwersja do formatu KEX WAV,
-  - `apply_atempo.py` — dopasowanie długości wygenerowanego audio do czasu trwania oryginału (FFmpeg `atempo`).
+  - `apply_atempo.py` — selektywne dopasowanie długości kwestii `must-sync` (FFmpeg `atempo`) oraz weryfikacja formatu i czasów WAV.
 - `dub_work/` — metadane i konfiguracje dla poszczególnych głosów (manifesty, mapowania, nadpisania).
 - `roadmap/` — mapa projektu (`map.md`), raporty badawcze (`research/`) oraz archiwum historycznych ticketów (`archive/tickets/`); bieżące zadania znajdują się w GitHub Issues.
 - `GLOSSARY.md` — słownik pojęć, nazw własnych, zasad fonetycznych oraz stylu frakcji w świecie *Thief*.
@@ -94,7 +94,7 @@ Repozytorium jest przygotowane do pracy wspomaganej przez modele AI (zarówno pr
    - **Analiza oryginału (STT):** oryginalne pliki `.wav` są transkrybowane przez ElevenLabs (`scribe_v1`) z oznaczeniem zdarzeń dźwiękowych (np. kaszel, śmiech, westchnienie) oraz pauz między słowami.
    - **Przygotowanie kwestii (Merge):** transkrypcja angielska jest łączona z polskimi napisami z `loc_polish.txt` i regułami fonetycznymi z `GLOSSARY.md`, tworząc edytowalne skrypty kwestii.
    - **Klonowanie i synteza (TTS):** głosy oryginalnych aktorów są klonowane w ElevenLabs, a następnie syntezowane po polsku.
-   - **Post-processing audio:** wygenerowane nagrania są normalizowane pod kątem głośności, konwertowane do formatu wymaganego przez silnik KEX (`PCM 16-bit, 22050 Hz, mono`) oraz w razie potrzeby przyspieszane (`apply_atempo.py`), aby czas trwania każdej polskiej kwestii nie przekraczał oryginału (`duration_pl <= duration_en`).
+   - **Post-processing audio:** wygenerowane nagrania są normalizowane pod kątem głośności, konwertowane do formatu wymaganego przez silnik KEX (`PCM 16-bit, 22050 Hz, mono`) oraz selektywnie przyspieszane (`apply_atempo.py` + `dub_work/sync_policy.json`) wyłącznie dla kwestii `must-sync`, w których kolejny plik audio uruchamiany jest bezpośrednio po zakończeniu bieżącego (`duration_pl <= duration_en`). Pozostałe kwestie (`free-duration`) zachowują naturalne tempo.
 
 ### Rola kluczowych plików i katalogów AI
 

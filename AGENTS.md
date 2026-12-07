@@ -13,7 +13,8 @@ Przewodnik po repozytorium dla agentów AI pracujących nad polskim spolszczenie
   - `scripts/sync_loc.py` — wykrywanie zmian po aktualizacji gry (`--help` pokazuje tryby `--apply`, `--prune`, `--update-baseline`).
 - **Pipeline dubbingu AI i jego stan**:
   - `scripts/dub_voices.py` — ekstrakcja WAV EN, STT (`scribe_v1`), merge z `loc_polish.txt`, klonowanie głosów i synteza TTS (ElevenLabs) oraz konwersja pod KEX.
-  - `scripts/apply_atempo.py` — przyspieszanie wygenerowanych plików WAV, które przekraczają czas oryginału EN.
+  - `scripts/apply_atempo.py` — selektywne przyspieszanie kwestii `must-sync` (z `dub_work/sync_policy.json`), które przekraczają czas oryginału EN, oraz weryfikacja formatu i czasów WAV.
+  - `dub_work/sync_policy.json` — zatwierdzona lista kwestii `must-sync` wymagających `duration_pl <= duration_en` (pozostałe kwestie mają status `free-duration`).
   - `dub_work/voice_profiles.json` — mapowanie głosów na `voice_id` w ElevenLabs i ustawienia modelu.
   - `dub_work/stt/` — cache transkrypcji EN (zdarzenia dźwiękowe i pauzy).
   - `dub_work/overrides/` — edytowalne skrypty kwestii PL (korekty tekstu, fonetyki i intonacji przed ponowną syntezą).
@@ -22,7 +23,7 @@ Przewodnik po repozytorium dla agentów AI pracujących nad polskim spolszczenie
 ## Niezmienniki techniczne
 
 - **Bezinwazyjna nakładka KEX**: wszystkie zasoby modyfikacji trafiają wyłącznie do `local/` i `movies/` (uruchamiane flagą `-local`). Oryginalne archiwa `base.kpf` i `thief.kpf` pozostają nietknięte.
-- **Format i czas trwania audio**: każdy polski plik w `local/snd/<Głos>/Polish/*.WAV` musi mieć format `pcm_s16le` (16-bit, `22050 Hz`, `mono`) oraz mieścić się w czasie oryginału (`duration_pl <= duration_en`).
+- **Format i czas trwania audio**: każdy polski plik w `local/snd/<Głos>/Polish/*.WAV` musi mieć format `pcm_s16le` (16-bit, `22050 Hz`, `mono`). Wymóg synchronizacji czasu (`duration_pl <= duration_en`) dotyczy wyłącznie kwestii oznaczonych jako `must-sync` w `dub_work/sync_policy.json` (sekwencje, gdzie kolejny plik audio uruchamiany jest bezpośrednio po zakończeniu bieżącego); pozostałe kwestie mają status `free-duration` (naturalne tempo bez przyspieszania).
 - **Kodowanie napisów `.srt`**: pliki `movies/*_pl.srt` i `movies/thief-ttm/*_pl.srt` zapisuj w **UTF-8 z BOM** oraz końcami linii **CRLF**.
 - **Higiena repozytorium**: wygenerowane pliki audio (`.wav`, `.mp3`), tymczasowe katalogi `dub_work/raw|src|ref/`, sekrety `.env` i paczki `.zip` pozostają poza Gitem (`.gitignore`).
 

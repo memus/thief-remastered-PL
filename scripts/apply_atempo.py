@@ -1,15 +1,31 @@
 #!/usr/bin/env python3
-"""Apply ffmpeg atempo speedup to Polish WAV files that exceed EN duration."""
+"""Selectively apply ffmpeg atempo speedup to must-sync Polish WAV files and verify KEX audio."""
 
 from __future__ import annotations
 
 import argparse
+from dataclasses import dataclass
 import json
 import subprocess
 import sys
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+DEFAULT_SYNC_CONFIG = REPO_DIR / "dub_work" / "sync_policy.json"
+
+
+@dataclass
+class VoiceStats:
+    total: int = 0
+    must_sync: int = 0
+    free_duration: int = 0
+    ok: int = 0
+    fixed: int = 0
+    free_over: int = 0
+    must_sync_over: int = 0
+    bad_format: int = 0
+    max_factor: float = 1.0
+    manifest_updated: int = 0
 
 
 def probe_wav(path: Path) -> tuple[float, str, int, int]:
@@ -40,6 +56,19 @@ def probe_wav(path: Path) -> tuple[float, str, int, int]:
         int(stream["sample_rate"]),
         int(stream["channels"]),
     )
+
+
+def load_must_sync_set(config_path: Path) -> set[tuple[str, str]]:
+    """Load (voice_lower, stem_upper) pairs from sync_policy.json."""
+    if not config_path.is_file():
+        raise FileNotFoundError(f"Sync policy config not found: {config_path}")
+    data = json.loads(config_path.read_text(encoding="utf-8"))
+    entries = data.get("must_sync", [])
+    return {
+        (str(entry["voice"]).strip().lower(), str(entry["stem"]).strip().upper())
+        for entry in entries
+        if entry.get("voice") and entry.get("stem")
+    }
 
 
 def build_atempo_chain(factor: float) -> str:
@@ -112,54 +141,99 @@ def update_manifest(
     return count
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--voice", required=True, help="Voice directory name (e.g. Cutty, Garrett)")
-    parser.add_argument("--files", default=None, help="Comma-separated list of file stems to process (e.g. HMA1201,HMA1202)")
-    parser.add_argument("--dry-run", action="store_true", help="Only report files needing atempo")
-    args = parser.parse_args()
+def is_valid_kex_format(codec: str, sample_rate: int, channels: int) -> bool:
+    """Return True if WAV stream matches KEX PCM 16-bit 22050 Hz mono."""
+    return codec == "pcm_s16le" and sample_rate == 22050 and channels == 1
 
-    pl_dir = REPO_DIR / "local" / "snd" / args.voice / "Polish"
-    en_dir = REPO_DIR / "dub_work" / "src" / args.voice
+
+def process_voice(
+    voice: str,
+    must_sync_set: set[tuple[str, str]] | None,
+    wanted_stems: set[str] | None,
+    dry_run: bool,
+    verify_only: bool,
+) -> VoiceStats | None:
+    """Process or verify all Polish WAV files for a single voice."""
+    pl_dir = REPO_DIR / "local" / "snd" / voice / "Polish"
+    en_dir = REPO_DIR / "dub_work" / "src" / voice
     manifest_path = REPO_DIR / "dub_work" / "manifest.json"
 
-    if not pl_dir.is_dir() or not en_dir.is_dir():
-        print(f"Missing directory: {pl_dir} or {en_dir}", file=sys.stderr)
-        return 1
+    if not pl_dir.is_dir():
+        print(f"Missing Polish audio directory: {pl_dir}", file=sys.stderr)
+        return None
 
-    en_by_lower = {p.name.lower(): p for p in en_dir.iterdir() if p.is_file()}
-    pl_files = sorted(p for p in pl_dir.iterdir() if p.is_file() and p.suffix.lower() == ".wav")
-    if args.files:
-        wanted = {s.strip().upper() for s in args.files.split(",") if s.strip()}
-        pl_files = [p for p in pl_files if p.stem.upper() in wanted]
+    en_by_lower = (
+        {p.name.lower(): p for p in en_dir.iterdir() if p.is_file()}
+        if en_dir.is_dir()
+        else {}
+    )
+    pl_files = sorted(
+        p for p in pl_dir.iterdir() if p.is_file() and p.suffix.lower() == ".wav"
+    )
+    if wanted_stems is not None:
+        pl_files = [p for p in pl_files if p.stem.upper() in wanted_stems]
 
-    ok_count = 0
-    fixed_count = 0
-    still_over = 0
-    bad_format = 0
-    max_factor = 1.0
+    stats = VoiceStats(total=len(pl_files))
     manifest_updates: dict[str, tuple[float, float]] = {}
+    voice_lower = voice.lower()
 
     for pl_path in pl_files:
+        is_must_sync = (
+            must_sync_set is None
+            or (voice_lower, pl_path.stem.upper()) in must_sync_set
+        )
+        if is_must_sync:
+            stats.must_sync += 1
+        else:
+            stats.free_duration += 1
+
+        pl_dur, codec, sr, ch = probe_wav(pl_path)
+        if not is_valid_kex_format(codec, sr, ch):
+            stats.bad_format += 1
+            print(f"BADFMT {voice}/{pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
+
         en_path = en_by_lower.get(pl_path.name.lower())
         if not en_path:
+            if is_must_sync:
+                print(
+                    f"WARN {voice}/{pl_path.name}: missing EN reference in {en_dir}",
+                    file=sys.stderr,
+                )
+            else:
+                stats.ok += 1
             continue
+
         en_dur, _, _, _ = probe_wav(en_path)
-        pl_dur, codec, sr, ch = probe_wav(pl_path)
-
         if pl_dur <= en_dur:
-            ok_count += 1
-            if codec != "pcm_s16le" or sr != 22050 or ch != 1:
-                bad_format += 1
+            stats.ok += 1
             continue
 
-        target_dur = min(en_dur - 0.03, en_dur * 0.985) if en_dur > 0.2 else en_dur * 0.96
-        factor = pl_dur / max(target_dur, 0.05)
-        max_factor = max(max_factor, factor)
+        if not is_must_sync:
+            stats.free_over += 1
+            stats.ok += 1
+            continue
 
-        if args.dry_run:
-            print(f"{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s factor={factor:.3f}")
-            fixed_count += 1
+        target_dur = (
+            min(en_dur - 0.03, en_dur * 0.985) if en_dur > 0.2 else en_dur * 0.96
+        )
+        factor = pl_dur / max(target_dur, 0.05)
+        stats.max_factor = max(stats.max_factor, factor)
+
+        if verify_only:
+            stats.must_sync_over += 1
+            print(
+                f"OVER {voice}/{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s "
+                f"(must-sync exceeded)",
+                file=sys.stderr,
+            )
+            continue
+
+        if dry_run:
+            print(
+                f"{voice}/{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s "
+                f"factor={factor:.3f}"
+            )
+            stats.fixed += 1
             continue
 
         apply_atempo(pl_path, factor)
@@ -172,25 +246,114 @@ def main() -> int:
             factor *= factor2
 
         if new_dur > en_dur:
-            still_over += 1
-            print(f"WARN {pl_path.name}: EN={en_dur:.3f}s NEW={new_dur:.3f}s", file=sys.stderr)
-        if codec != "pcm_s16le" or sr != 22050 or ch != 1:
-            bad_format += 1
-            print(f"BADFMT {pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
+            stats.must_sync_over += 1
+            print(
+                f"WARN {voice}/{pl_path.name}: EN={en_dur:.3f}s NEW={new_dur:.3f}s",
+                file=sys.stderr,
+            )
+        if not is_valid_kex_format(codec, sr, ch):
+            stats.bad_format += 1
+            print(f"BADFMT {voice}/{pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
 
         manifest_updates[pl_path.name.lower()] = (new_dur, factor)
-        fixed_count += 1
+        stats.fixed += 1
 
-    updated_manifest = 0
-    if not args.dry_run:
-        updated_manifest = update_manifest(manifest_path, args.voice, manifest_updates)
+    if not dry_run and not verify_only:
+        stats.manifest_updated = update_manifest(manifest_path, voice, manifest_updates)
 
     print(
-        f"voice={args.voice} total={len(pl_files)} ok={ok_count} fixed={fixed_count} "
-        f"still_over={still_over} bad_format={bad_format} max_factor={max_factor:.3f} "
-        f"manifest_updated={updated_manifest}"
+        f"voice={voice} total={stats.total} must_sync={stats.must_sync} "
+        f"free_duration={stats.free_duration} ok={stats.ok} fixed={stats.fixed} "
+        f"free_over={stats.free_over} must_sync_over={stats.must_sync_over} "
+        f"bad_format={stats.bad_format} max_factor={stats.max_factor:.3f} "
+        f"manifest_updated={stats.manifest_updated}"
     )
-    return 1 if (still_over > 0 or bad_format > 0) else 0
+    return stats
+
+
+def discover_voices() -> list[str]:
+    """Return sorted voice names under local/snd/ that contain a Polish/ directory."""
+    snd_dir = REPO_DIR / "local" / "snd"
+    if not snd_dir.is_dir():
+        return []
+    return sorted(
+        p.name
+        for p in snd_dir.iterdir()
+        if p.is_dir() and (p / "Polish").is_dir()
+    )
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    voice_group = parser.add_mutually_exclusive_group(required=True)
+    voice_group.add_argument(
+        "--voice",
+        help="Voice directory name (e.g. Cutty, Garrett)",
+    )
+    voice_group.add_argument(
+        "--all-voices",
+        action="store_true",
+        help="Process or verify all voices under local/snd/<Voice>/Polish",
+    )
+    parser.add_argument(
+        "--files",
+        default=None,
+        help="Comma-separated list of file stems to process (e.g. HMA1201,HMA1202)",
+    )
+    parser.add_argument(
+        "--sync-config",
+        type=Path,
+        default=DEFAULT_SYNC_CONFIG,
+        help=f"Path to must-sync policy JSON (default: {DEFAULT_SYNC_CONFIG})",
+    )
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="Ignore must-sync policy and apply atempo to all files exceeding EN duration",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Only report must-sync files needing atempo without modifying files",
+    )
+    parser.add_argument(
+        "--verify",
+        action="store_true",
+        help="Verify KEX format and must-sync duration constraints without modifying files",
+    )
+    args = parser.parse_args()
+
+    must_sync_set: set[tuple[str, str]] | None = None
+    if not args.all:
+        try:
+            must_sync_set = load_must_sync_set(args.sync_config)
+        except (FileNotFoundError, json.JSONDecodeError, KeyError) as exc:
+            print(f"Failed to load sync config: {exc}", file=sys.stderr)
+            return 1
+
+    wanted_stems = (
+        {s.strip().upper() for s in args.files.split(",") if s.strip()}
+        if args.files
+        else None
+    )
+    voices = discover_voices() if args.all_voices else [args.voice]
+    if not voices:
+        print("No voices found to process.", file=sys.stderr)
+        return 1
+
+    has_error = False
+    for voice in voices:
+        stats = process_voice(
+            voice=voice,
+            must_sync_set=must_sync_set,
+            wanted_stems=wanted_stems,
+            dry_run=args.dry_run,
+            verify_only=args.verify,
+        )
+        if stats is None or stats.must_sync_over > 0 or stats.bad_format > 0:
+            has_error = True
+
+    return 1 if has_error else 0
 
 
 if __name__ == "__main__":

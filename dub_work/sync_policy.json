@@ -1,0 +1,1627 @@
+{
+  "policy": "selective-must-sync",
+  "description": "Lista kwestii dubbingowych wymagających zachowania duration_pl <= duration_en (konwersacje wieloosobowe, sekwencje skryptowane na timerze Wait <ms> oraz sprzężone kwestie treningowe). Pozostałe kwestie mają status free-duration.",
+  "source_tickets": [
+    "#5",
+    "#6",
+    "#7",
+    "#8"
+  ],
+  "must_sync_count": 269,
+  "must_sync": [
+    {
+      "voice": "ConTrick",
+      "stem": "CONPOM1",
+      "manifest_key": "thief.kpf:ConTrick/CONPOM1.WAV",
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+    },
+    {
+      "voice": "ConTrick",
+      "stem": "CONPOM2",
+      "manifest_key": "thief.kpf:ConTrick/CONPOM2.WAV",
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+    },
+    {
+      "voice": "ConTrick",
+      "stem": "CONPOM3",
+      "manifest_key": "thief.kpf:ConTrick/CONPOM3.WAV",
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+    },
+    {
+      "voice": "ConTrick",
+      "stem": "CONPOM4",
+      "manifest_key": "thief.kpf:ConTrick/CONPOM4.WAV",
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+    },
+    {
+      "voice": "ConTrick",
+      "stem": "CONPOM5",
+      "manifest_key": "thief.kpf:ConTrick/CONPOM5.WAV",
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+    },
+    {
+      "voice": "ConTrick",
+      "stem": "CONPOM6",
+      "manifest_key": "thief.kpf:ConTrick/CONPOM6.WAV",
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+    },
+    {
+      "voice": "Cutty",
+      "stem": "CUTC0102",
+      "manifest_key": "thief.kpf:Cutty/CUTC0102.WAV",
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+    },
+    {
+      "voice": "Cutty",
+      "stem": "CUTC0104",
+      "manifest_key": "thief.kpf:Cutty/CUTC0104.WAV",
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+    },
+    {
+      "voice": "Cutty",
+      "stem": "CUTC0106",
+      "manifest_key": "thief.kpf:Cutty/CUTC0106.WAV",
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+    },
+    {
+      "voice": "Garrett",
+      "stem": "GARC0101",
+      "manifest_key": "thief.kpf:Garrett/GARC0101.WAV",
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+    },
+    {
+      "voice": "Garrett",
+      "stem": "GARC0103",
+      "manifest_key": "thief.kpf:Garrett/GARC0103.WAV",
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg106201",
+      "manifest_key": "thief.kpf:GUARD1/sg106201.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg106203",
+      "manifest_key": "thief.kpf:GUARD1/sg106203.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "SG106400",
+      "manifest_key": "thief.kpf:GUARD1/SG106400.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "SG106402",
+      "manifest_key": "thief.kpf:GUARD1/SG106402.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "SG107102",
+      "manifest_key": "thief.kpf:GUARD1/SG107102.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg107106",
+      "manifest_key": "thief.kpf:GUARD1/sg107106.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "SG110101",
+      "manifest_key": "thief.kpf:GUARD1/SG110101.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "SG110103",
+      "manifest_key": "thief.kpf:GUARD1/SG110103.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg110201",
+      "manifest_key": "thief.kpf:GUARD1/sg110201.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg110500",
+      "manifest_key": "thief.kpf:GUARD1/sg110500.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg110502",
+      "manifest_key": "thief.kpf:GUARD1/sg110502.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg110504",
+      "manifest_key": "thief.kpf:GUARD1/sg110504.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg112300",
+      "manifest_key": "thief.kpf:GUARD1/sg112300.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg112302",
+      "manifest_key": "thief.kpf:GUARD1/sg112302.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "SG112304",
+      "manifest_key": "thief.kpf:GUARD1/SG112304.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0603",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0603.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0609",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0609.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0611",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0611.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0613",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0613.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0703",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0703.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0705",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0705.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0707",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0707.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0801",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0801.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0803",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0803.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0805",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0805.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c0901",
+      "manifest_key": "thief.kpf:GUARD1/sg1c0901.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1001",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1001.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1003",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1003.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1203",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1203.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1304",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1304.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1401",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1401.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1403",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1403.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1502",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1502.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1504",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1504.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1801",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1801.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1803",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1803.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1805",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1805.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1901",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1901.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1903",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1903.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c1905",
+      "manifest_key": "thief.kpf:GUARD1/sg1c1905.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2101",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2101.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2103",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2103.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2202",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2202.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2301",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2301.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2303",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2303.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2402",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2402.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c2601",
+      "manifest_key": "thief.kpf:GUARD1/sg1c2601.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c3101",
+      "manifest_key": "thief.kpf:GUARD1/sg1c3101.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c3202",
+      "manifest_key": "thief.kpf:GUARD1/sg1c3202.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c3602",
+      "manifest_key": "thief.kpf:GUARD1/sg1c3602.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c3701",
+      "manifest_key": "thief.kpf:GUARD1/sg1c3701.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD1",
+      "stem": "sg1c3802",
+      "manifest_key": "thief.kpf:GUARD1/sg1c3802.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "SG2C0104",
+      "manifest_key": "thief.kpf:GUARD2/SG2C0104.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "SG2C0106",
+      "manifest_key": "thief.kpf:GUARD2/SG2C0106.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0702",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0702.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0704",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0704.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0706",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0706.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0802",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0802.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0804",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0804.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0806",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0806.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c0904",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c0904.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c1101",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c1101.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c1303",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c1303.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c1601",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c1601.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c1702",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c1702.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c1804",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c1804.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c2003",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c2003.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c2201",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c2201.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c2203",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c2203.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c2604",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c2604.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c3002",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c3002.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c3102",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c3102.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c3301",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c3301.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "Sg2c3401",
+      "manifest_key": "thief.kpf:GUARD2/Sg2c3401.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD2",
+      "stem": "SG2C3502",
+      "manifest_key": "thief.kpf:GUARD2/SG2C3502.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "SG306200",
+      "manifest_key": "thief.kpf:GUARD3/SG306200.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "SG306403",
+      "manifest_key": "thief.kpf:GUARD3/SG306403.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "sg312301",
+      "manifest_key": "thief.kpf:GUARD3/sg312301.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "SG3C0105",
+      "manifest_key": "thief.kpf:GUARD3/SG3C0105.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "SG3C0109",
+      "manifest_key": "thief.kpf:GUARD3/SG3C0109.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c0602",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c0602.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c0614",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c0614.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "SG3C1102",
+      "manifest_key": "thief.kpf:GUARD3/SG3C1102.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c1402",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c1402.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c1404",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c1404.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c1406",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c1406.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c1602",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c1602.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c1902",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c1902.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c1904",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c1904.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c2004",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c2004.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c2302",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c2302.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c2401",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c2401.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c3601",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c3601.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "GUARD3",
+      "stem": "Sg3c3801",
+      "manifest_key": "thief.kpf:GUARD3/Sg3c3801.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1C0311",
+      "manifest_key": "thief.kpf:Hammer1/HM1C0311.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1C0314",
+      "manifest_key": "thief.kpf:Hammer1/HM1C0314.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1C0315",
+      "manifest_key": "thief.kpf:Hammer1/HM1C0315.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1C0321",
+      "manifest_key": "thief.kpf:Hammer1/HM1C0321.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1C0352",
+      "manifest_key": "thief.kpf:Hammer1/HM1C0352.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1C0601",
+      "manifest_key": "thief.kpf:Hammer1/HM1C0601.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "hm1c0703",
+      "manifest_key": "thief.kpf:Hammer1/hm1c0703.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "hm1c0805",
+      "manifest_key": "thief.kpf:Hammer1/hm1c0805.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "hm1c1403",
+      "manifest_key": "thief.kpf:Hammer1/hm1c1403.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "hm1c1601",
+      "manifest_key": "thief.kpf:Hammer1/hm1c1601.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "Hm1c1701",
+      "manifest_key": "thief.kpf:Hammer1/Hm1c1701.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "Hm1c1801",
+      "manifest_key": "thief.kpf:Hammer1/Hm1c1801.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "Hm1c1902",
+      "manifest_key": "thief.kpf:Hammer1/Hm1c1902.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "Hm1c2302",
+      "manifest_key": "thief.kpf:Hammer1/Hm1c2302.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "Hm1c2402",
+      "manifest_key": "thief.kpf:Hammer1/Hm1c2402.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "Hm1c2501",
+      "manifest_key": "thief.kpf:Hammer1/Hm1c2501.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1M1306",
+      "manifest_key": "thief.kpf:Hammer1/HM1M1306.WAV",
+      "reason": "Część 5-elementowego sekwencyjnego monologu odprawy Młotowca w misji Strange Bedfellows (HM1M1305–HM1M1309)."
+    },
+    {
+      "voice": "Hammer1",
+      "stem": "HM1M1307",
+      "manifest_key": "thief.kpf:Hammer1/HM1M1307.WAV",
+      "reason": "Część 5-elementowego sekwencyjnego monologu odprawy Młotowca w misji Strange Bedfellows (HM1M1305–HM1M1309)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c0702",
+      "manifest_key": "thief.kpf:Hammer2/hm2c0702.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c0704",
+      "manifest_key": "thief.kpf:Hammer2/hm2c0704.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c0901",
+      "manifest_key": "thief.kpf:Hammer2/hm2c0901.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c0903",
+      "manifest_key": "thief.kpf:Hammer2/hm2c0903.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1101",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1101.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1103",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1103.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1202",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1202.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1302",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1302.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1304",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1304.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1501",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1501.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1503",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1503.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1702",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1702.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1802",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1802.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c1901",
+      "manifest_key": "thief.kpf:Hammer2/hm2c1901.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c2001",
+      "manifest_key": "thief.kpf:Hammer2/hm2c2001.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c2101",
+      "manifest_key": "thief.kpf:Hammer2/hm2c2101.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer2",
+      "stem": "hm2c2202",
+      "manifest_key": "thief.kpf:Hammer2/hm2c2202.wav",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C0802",
+      "manifest_key": "thief.kpf:Hammer3/HM3C0802.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1001",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1001.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1003",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1003.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1102",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1102.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1201",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1201.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1203",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1203.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1502",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1502.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C1504",
+      "manifest_key": "thief.kpf:Hammer3/HM3C1504.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C2002",
+      "manifest_key": "thief.kpf:Hammer3/HM3C2002.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C2102",
+      "manifest_key": "thief.kpf:Hammer3/HM3C2102.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C2301",
+      "manifest_key": "thief.kpf:Hammer3/HM3C2301.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hammer3",
+      "stem": "HM3C2502",
+      "manifest_key": "thief.kpf:Hammer3/HM3C2502.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "Hermit",
+      "stem": "HMT12201",
+      "manifest_key": "thief.kpf:Hermit/HMT12201.WAV",
+      "reason": "Część 5-elementowego ciągłego monologu Raoula Pustelnika w Song of the Caverns (HMT12201–HMT12205)."
+    },
+    {
+      "voice": "Hermit",
+      "stem": "HMT12202",
+      "manifest_key": "thief.kpf:Hermit/HMT12202.WAV",
+      "reason": "Część 5-elementowego ciągłego monologu Raoula Pustelnika w Song of the Caverns (HMT12201–HMT12205)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0104",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0104.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0105",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0105.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0110",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0110.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0111",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0111.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0128",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0128.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0129",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0129.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0132",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0132.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0133",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0133.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0141",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0141.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "KEEPER1",
+      "stem": "KE1M0142",
+      "manifest_key": "thief.kpf:KEEPER1/KE1M0142.WAV",
+      "reason": "Część pary sekwencyjnych instrukcji treningowych KEEPER1 bez akcji gracza pomiędzy liniami (miss1)."
+    },
+    {
+      "voice": "Keeper2",
+      "stem": "KE2M0102",
+      "manifest_key": "thief.kpf:Keeper2/KE2M0102.WAV",
+      "reason": "Kwestia Opiekuna w treningu (miss1), po której na timerze następuje kolejna instrukcja KEEPER1."
+    },
+    {
+      "voice": "Keeper2",
+      "stem": "KE2M0104",
+      "manifest_key": "thief.kpf:Keeper2/KE2M0104.WAV",
+      "reason": "Kwestia Opiekuna w treningu (miss1), po której na timerze następuje kolejna instrukcja KEEPER1."
+    },
+    {
+      "voice": "mage1",
+      "stem": "mg110402",
+      "manifest_key": "thief.kpf:mage1/mg110402.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "mage1",
+      "stem": "mg110404",
+      "manifest_key": "thief.kpf:mage1/mg110404.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "mage1",
+      "stem": "mg110602",
+      "manifest_key": "thief.kpf:mage1/mg110602.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "mage1",
+      "stem": "mg110606",
+      "manifest_key": "thief.kpf:mage1/mg110606.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "Opera2",
+      "stem": "op212501",
+      "manifest_key": "thief.kpf:Opera2/op212501.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "Opera2",
+      "stem": "op212503",
+      "manifest_key": "thief.kpf:Opera2/op212503.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "Opera2",
+      "stem": "op212601",
+      "manifest_key": "thief.kpf:Opera2/op212601.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "Opera2",
+      "stem": "op212603",
+      "manifest_key": "thief.kpf:Opera2/op212603.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "sv106302",
+      "manifest_key": "thief.kpf:sv1/sv106302.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "sv106304",
+      "manifest_key": "thief.kpf:sv1/sv106304.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0101",
+      "manifest_key": "thief.kpf:sv1/SV1C0101.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0103",
+      "manifest_key": "thief.kpf:sv1/SV1C0103.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0202",
+      "manifest_key": "thief.kpf:sv1/SV1C0202.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0204",
+      "manifest_key": "thief.kpf:sv1/SV1C0204.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0301",
+      "manifest_key": "thief.kpf:sv1/SV1C0301.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0402",
+      "manifest_key": "thief.kpf:sv1/SV1C0402.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0602",
+      "manifest_key": "thief.kpf:sv1/SV1C0602.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0606",
+      "manifest_key": "thief.kpf:sv1/SV1C0606.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0701",
+      "manifest_key": "thief.kpf:sv1/SV1C0701.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0705",
+      "manifest_key": "thief.kpf:sv1/SV1C0705.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0804",
+      "manifest_key": "thief.kpf:sv1/SV1C0804.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0901",
+      "manifest_key": "thief.kpf:sv1/SV1C0901.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C0903",
+      "manifest_key": "thief.kpf:sv1/SV1C0903.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1004",
+      "manifest_key": "thief.kpf:sv1/SV1C1004.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1101",
+      "manifest_key": "thief.kpf:sv1/SV1C1101.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1201",
+      "manifest_key": "thief.kpf:sv1/SV1C1201.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1301",
+      "manifest_key": "thief.kpf:sv1/SV1C1301.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1401",
+      "manifest_key": "thief.kpf:sv1/SV1C1401.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1502",
+      "manifest_key": "thief.kpf:sv1/SV1C1502.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1602",
+      "manifest_key": "thief.kpf:sv1/SV1C1602.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1702",
+      "manifest_key": "thief.kpf:sv1/SV1C1702.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1802",
+      "manifest_key": "thief.kpf:sv1/SV1C1802.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1901",
+      "manifest_key": "thief.kpf:sv1/SV1C1901.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv1",
+      "stem": "SV1C1903",
+      "manifest_key": "thief.kpf:sv1/SV1C1903.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "sv206301",
+      "manifest_key": "thief.kpf:sv2/sv206301.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "sv206303",
+      "manifest_key": "thief.kpf:sv2/sv206303.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "sv206305",
+      "manifest_key": "thief.kpf:sv2/sv206305.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0102",
+      "manifest_key": "thief.kpf:sv2/SV2C0102.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0104",
+      "manifest_key": "thief.kpf:sv2/SV2C0104.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0201",
+      "manifest_key": "thief.kpf:sv2/SV2C0201.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0203",
+      "manifest_key": "thief.kpf:sv2/SV2C0203.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0302",
+      "manifest_key": "thief.kpf:sv2/SV2C0302.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0304",
+      "manifest_key": "thief.kpf:sv2/SV2C0304.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0401",
+      "manifest_key": "thief.kpf:sv2/SV2C0401.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0403",
+      "manifest_key": "thief.kpf:sv2/SV2C0403.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0502",
+      "manifest_key": "thief.kpf:sv2/SV2C0502.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0504",
+      "manifest_key": "thief.kpf:sv2/SV2C0504.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0601",
+      "manifest_key": "thief.kpf:sv2/SV2C0601.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0605",
+      "manifest_key": "thief.kpf:sv2/SV2C0605.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0702",
+      "manifest_key": "thief.kpf:sv2/SV2C0702.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0704",
+      "manifest_key": "thief.kpf:sv2/SV2C0704.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0803",
+      "manifest_key": "thief.kpf:sv2/SV2C0803.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0805",
+      "manifest_key": "thief.kpf:sv2/SV2C0805.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0902",
+      "manifest_key": "thief.kpf:sv2/SV2C0902.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C0904",
+      "manifest_key": "thief.kpf:sv2/SV2C0904.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1001",
+      "manifest_key": "thief.kpf:sv2/SV2C1001.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1003",
+      "manifest_key": "thief.kpf:sv2/SV2C1003.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1005",
+      "manifest_key": "thief.kpf:sv2/SV2C1005.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1102",
+      "manifest_key": "thief.kpf:sv2/SV2C1102.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1202",
+      "manifest_key": "thief.kpf:sv2/SV2C1202.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1302",
+      "manifest_key": "thief.kpf:sv2/SV2C1302.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1402",
+      "manifest_key": "thief.kpf:sv2/SV2C1402.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1501",
+      "manifest_key": "thief.kpf:sv2/SV2C1501.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1701",
+      "manifest_key": "thief.kpf:sv2/SV2C1701.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1801",
+      "manifest_key": "thief.kpf:sv2/SV2C1801.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "sv2",
+      "stem": "SV2C1902",
+      "manifest_key": "thief.kpf:sv2/SV2C1902.WAV",
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "Th106100",
+      "manifest_key": "thief.kpf:THIEF1/Th106100.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106102",
+      "manifest_key": "thief.kpf:THIEF1/TH106102.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106600",
+      "manifest_key": "thief.kpf:THIEF1/TH106600.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106602",
+      "manifest_key": "thief.kpf:THIEF1/TH106602.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106700",
+      "manifest_key": "thief.kpf:THIEF1/TH106700.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106702",
+      "manifest_key": "thief.kpf:THIEF1/TH106702.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106704",
+      "manifest_key": "thief.kpf:THIEF1/TH106704.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106800",
+      "manifest_key": "thief.kpf:THIEF1/TH106800.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106802",
+      "manifest_key": "thief.kpf:THIEF1/TH106802.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106804",
+      "manifest_key": "thief.kpf:THIEF1/TH106804.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106806",
+      "manifest_key": "thief.kpf:THIEF1/TH106806.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106808",
+      "manifest_key": "thief.kpf:THIEF1/TH106808.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106810",
+      "manifest_key": "thief.kpf:THIEF1/TH106810.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106812",
+      "manifest_key": "thief.kpf:THIEF1/TH106812.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106900",
+      "manifest_key": "thief.kpf:THIEF1/TH106900.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106904",
+      "manifest_key": "thief.kpf:THIEF1/TH106904.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106905",
+      "manifest_key": "thief.kpf:THIEF1/TH106905.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106907",
+      "manifest_key": "thief.kpf:THIEF1/TH106907.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH106909",
+      "manifest_key": "thief.kpf:THIEF1/TH106909.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH107101",
+      "manifest_key": "thief.kpf:THIEF1/TH107101.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH107103",
+      "manifest_key": "thief.kpf:THIEF1/TH107103.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "THIEF1",
+      "stem": "TH107108",
+      "manifest_key": "thief.kpf:THIEF1/TH107108.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206101",
+      "manifest_key": "thief.kpf:thief2/TH206101.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206103",
+      "manifest_key": "thief.kpf:thief2/TH206103.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206601",
+      "manifest_key": "thief.kpf:thief2/TH206601.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206701",
+      "manifest_key": "thief.kpf:thief2/TH206701.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206703",
+      "manifest_key": "thief.kpf:thief2/TH206703.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206801",
+      "manifest_key": "thief.kpf:thief2/TH206801.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206803",
+      "manifest_key": "thief.kpf:thief2/TH206803.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206805",
+      "manifest_key": "thief.kpf:thief2/TH206805.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206807",
+      "manifest_key": "thief.kpf:thief2/TH206807.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206809",
+      "manifest_key": "thief.kpf:thief2/TH206809.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "th206811",
+      "manifest_key": "thief.kpf:thief2/th206811.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206901",
+      "manifest_key": "thief.kpf:thief2/TH206901.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH206903",
+      "manifest_key": "thief.kpf:thief2/TH206903.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH207105",
+      "manifest_key": "thief.kpf:thief2/TH207105.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    },
+    {
+      "voice": "thief2",
+      "stem": "TH207107",
+      "manifest_key": "thief.kpf:thief2/TH207107.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+    }
+  ]
+}
