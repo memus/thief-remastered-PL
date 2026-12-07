@@ -29,13 +29,14 @@
       "stt_en": "Well, this vase situation might give you all the action you need.",
       "stt_en_annotated": "Well, this vase situation might give you all the action you need.",
       "loc_en": "Well this vase situation might give you all the action you need.",
-      "loc_pl": "Cóż, ta cała sprawa z wazą może ci dostarczyć aż nadto wrażeń.",
+      "loc_pl": "Ta sprawa z wazą da ci aż nadto wrażeń.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cóż, ta cała sprawa z wazą może ci dostarczyć aż nadto wrażeń."
+      "text_tts": "Ta sprawa z wazą da ci aż nadto wrażeń.",
+      "speed": 1.1
     },
     "SG106400": {
       "filename": "SG106400.WAV",
@@ -157,7 +158,7 @@
       "stt_en": "We're here to keep a watch on the commons and to deal with mundane threats. The mages can protect themselves.",
       "stt_en_annotated": "We're here to keep a watch on the commons and to deal with mundane threats. [pause 0.52s] The mages can protect themselves.",
       "loc_en": "We're here to keep a watch on the commons and to deal with mundane threats. The mages can protect themselves.",
-      "loc_pl": "Jesteśmy tu, żeby pilnować zwykłych kwater i radzić sobie z przyziemnymi zagrożeniami. Magowie sami potrafią się obronić.",
+      "loc_pl": "Pilnujemy kwater i zwykłych zagrożeń. Magowie sami się obronią.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -174,7 +175,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jesteśmy tu, żeby pilnować zwykłych kwater i radzić sobie z przyziemnymi zagrożeniami. Magowie sami potrafią się obronić."
+      "text_tts": "Pilnujemy kwater i zwykłych zagrożeń. Magowie sami się obronią.",
+      "speed": 1.1
     },
     "SG110103": {
       "filename": "SG110103.WAV",
@@ -2949,7 +2951,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Załapałeś się dziś na tego bażanta?"
+      "text_tts": "Załapałeś się dziś na tego bażanta?",
+      "speed": 1.15
     },
     "SG1C0803": {
       "filename": "sg1c0803.wav",
@@ -2963,7 +2966,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Szkoda. Był niezły."
+      "text_tts": "Szkoda. Był niezły.",
+      "speed": 1.15
     },
     "SG1C0805": {
       "filename": "sg1c0805.wav",
@@ -3086,13 +3090,14 @@
       "stt_en": "What a crummy lot to draw with a master on vacation.",
       "stt_en_annotated": "What a crummy lot to draw with a master on vacation.",
       "loc_en": "What a crummy lot to draw with the master on vacation.",
-      "loc_pl": "Ale nam się trafił marny przydział, skoro pan jest na wyjeździe.",
+      "loc_pl": "Marny nam przypadł los, gdy pan wyjechał.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ale nam się trafił marny przydział, skoro pan jest na wyjeździe."
+      "text_tts": "Marny nam przypadł los, gdy pan wyjechał.",
+      "speed": 1.1
     },
     "SG1C1005": {
       "filename": "sg1c1005.wav",
@@ -3196,13 +3201,14 @@
       "stt_en": "I hear Grand Malden is gonna put in some hammer-built security.",
       "stt_en_annotated": "I hear Grand Malden is gonna put in some hammer-built security.",
       "loc_en": "I hear Grandmauden is gonna put in some Hammer-built security.",
-      "loc_pl": "Słyszałem, że Grandmauden ma zamontować jakieś zabezpieczenia roboty Młotowców.",
+      "loc_pl": "Ponoć Grandmauden montuje zabezpieczenia od Młotowców.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Słyszałem, że Grandmauden ma zamontować jakieś zabezpieczenia roboty Młotowców."
+      "text_tts": "Ponoć Grandmauden montuje zabezpieczenia od Młotowców.",
+      "speed": 1.1
     },
     "SG1C1403": {
       "filename": "sg1c1403.wav",
@@ -3541,7 +3547,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Szef jest dziś niebezpieczny."
+      "text_tts": "Szef jest dziś niebezpieczny.",
+      "speed": 1.15
     },
     "SG1C2303": {
       "filename": "sg1c2303.wav",
@@ -3663,7 +3670,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Spokojnej warty."
+      "text_tts": "Spokojnej warty.",
+      "speed": 1.2
     },
     "SG1C3202": {
       "filename": "sg1c3202.wav",

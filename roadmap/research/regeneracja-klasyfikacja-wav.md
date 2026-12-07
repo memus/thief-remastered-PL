@@ -20,16 +20,16 @@ Raport badawczy dla ticketu **#6** (mapa **#5**), zatwierdzony i domknięty w **
 | Część wspólna (w obu zbiorach) | **42** |
 | **Zdeduplikowana unia (pula badawcza)** | **1406** |
 
-### Rozkład `sync_class` × `action` (finalny po #7)
+### Rozkład `sync_class` × `action` (finalny po #7 oraz skróceniu dialogów `> 1.35x`)
 
 | `sync_class` | `reencode-free` | `keep-or-sync` | `tts-regenerate` | **Razem** |
 | :--- | ---: | ---: | ---: | ---: |
-| `free-duration` | 1055 | 0 | 82 | **1137** |
-| `must-sync` | 0 | 245 | 24 | **269** |
+| `free-duration` | 1073 | 0 | 84 | **1157** |
+| `must-sync` | 0 | 181 | 68 | **249** |
 | `borderline` | 0 | 0 | 0 | **0** |
-| **Razem** | **1055** | **245** | **106** | **1406** |
+| **Razem** | **1073** | **181** | **152** | **1406** |
 
-> **Uwaga do `tts-regenerate` (`106` plików):** składa się z **62** plików z `lista-wav-do-regeneracji.md`, **38** pominiętych plików z rozbieżnością brzmieniową `manifest.json` vs `dub_work/overrides/*.json` (sekcja 5) oraz **6** nowo wykrytych błędów STT/nazw własnych w `overrides/*.json` (sekcja 6). Wszystkie **37** przypadków `borderline` zostały w **#7** rozstrzygnięte jako `free-duration` (34 z `keep-or-sync` → `reencode-free`, 3 pozostają w `tts-regenerate`).
+> **Uwaga:** 20 ostatnich linii konwersacji `> 1.35x` (Grupa A z [`skrocenie-dialogow-must-sync.md`](skrocenie-dialogow-must-sync.md)) przeniesiono do `free-duration` (+18 `reencode-free`, 2 były już w `tts-regenerate`). 49 nie-ostatnich linii `> 1.35x` (33 skrócone w Grupie B1 + 16 z natywnym `speed` w Grupie B2) włączono do `tts-regenerate` (+46 nowych pozycji, 3 były już w `tts-regenerate`).
 
 ## 2. Metodologia klasyfikacji (źródła pierwotne)
 

@@ -15,13 +15,14 @@
       "stt_en": "When partners fight, it's never good.",
       "stt_en_annotated": "When partners fight, it's never good.",
       "loc_en": "When partners fight, it's never good.",
-      "loc_pl": "Kiedy wspólnicy się kłócą, nigdy nie wychodzi z tego nic dobrego.",
+      "loc_pl": "Kłótnia wspólników nie wróży nic dobrego.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kiedy wspólnicy się kłócą, nigdy nie wychodzi z tego nic dobrego."
+      "text_tts": "Kłótnia wspólników nie wróży nic dobrego.",
+      "speed": 1.15
     },
     "TH106102": {
       "filename": "TH106102.WAV",
@@ -76,13 +77,14 @@
       "stt_en": "I hear some independent is doing some heavy operating in the city.",
       "stt_en_annotated": "I hear some independent is doing some heavy operating in the city.",
       "loc_en": "I hear some independent is doing some heavy operating in the city.",
-      "loc_pl": "Słyszałem, że jakiś wolny strzelec kręci grube interesy w Mieście.",
+      "loc_pl": "Ponoć jakiś samotnik kręci grube roboty w Mieście.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Słyszałem, że jakiś wolny strzelec kręci grube interesy w Mieście."
+      "text_tts": "Ponoć jakiś samotnik kręci grube roboty w Mieście.",
+      "speed": 1.15
     },
     "TH106602": {
       "filename": "TH106602.WAV",
@@ -118,13 +120,14 @@
       "stt_en": "You taffer, if we pulled a job on one of Ramirez's people, it would be war.",
       "stt_en_annotated": "You taffer, if we pulled a job on one of Ramirez's people, it would be war.",
       "loc_en": "You taffer! If we pulled a job on one of Ramirez' people, it would be war!",
-      "loc_pl": "Ty szujo! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę!",
+      "loc_pl": "Ty szujo! Numer na ludziach Ramireza to byłaby wojna!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ty szujo! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę!"
+      "text_tts": "Ty szujo! Numer na ludziach Ramireza to byłaby wojna!",
+      "speed": 1.1
     },
     "TH106704": {
       "filename": "TH106704.WAV",
@@ -185,13 +188,14 @@
       "stt_en": "Not as crazy as what he was after.",
       "stt_en_annotated": "Not as crazy as what he was after.",
       "loc_en": "Not as crazy as what he was after!",
-      "loc_pl": "Nie tak szalone, jak to, na co polował!",
+      "loc_pl": "Nie tak szalone jak jego cel!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie tak szalone, jak to, na co polował!"
+      "text_tts": "Nie tak szalone jak jego cel!",
+      "speed": 1.1
     },
     "TH106806": {
       "filename": "TH106806.WAV",
@@ -199,13 +203,14 @@
       "stt_en": "His silver scepter.",
       "stt_en_annotated": "His silver scepter.",
       "loc_en": "His silver scepter!",
-      "loc_pl": "Na jego srebrne berło!",
+      "loc_pl": "Jego srebrne berło!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Na jego srebrne berło!"
+      "text_tts": "Jego srebrne berło!",
+      "speed": 1.15
     },
     "TH106808": {
       "filename": "TH106808.WAV",
@@ -227,13 +232,14 @@
       "stt_en": "Some Hammerite named Karis offered Bafford something in exchange for him.",
       "stt_en_annotated": "Some Hammerite named Karis offered Bafford something in exchange for him.",
       "loc_en": "Some Hammerite named Karras offered Bafford something in exchange for him.",
-      "loc_pl": "Jakiś Młotowiec nazwiskiem Karras zaoferował Baffordowi coś w zamian za niego.",
+      "loc_pl": "Młotowiec Karras dał Baffordowi coś w zamian za niego.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jakiś Młotowiec nazwiskiem Karras zaoferował Baffordowi coś w zamian za niego."
+      "text_tts": "Młotowiec Karras dał Baffordowi coś w zamian za niego.",
+      "speed": 1.1
     },
     "TH106812": {
       "filename": "TH106812.WAV",

@@ -737,13 +737,14 @@
       "stt_en": "The door is locked, but the key from the table will open it.",
       "stt_en_annotated": "The door is locked, but the key from the table will open it.",
       "loc_en": "The door is locked, but the key from the table will open it.",
-      "loc_pl": "Drzwi są zamknięte na klucz, ale otworzy je klucz ze stołu.",
+      "loc_pl": "Drzwi są zamknięte, lecz otworzy je klucz ze stołu.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Drzwi są zamknięte na klucz, ale otworzy je klucz ze stołu."
+      "text_tts": "Drzwi są zamknięte, lecz otworzy je klucz ze stołu.",
+      "speed": 1.1
     },
     "KE1M0129": {
       "filename": "KE1M0129.WAV",
@@ -751,7 +752,7 @@
       "stt_en": "To unlock the door, select the key in your inventory. Center the door on screen until it lights up, then use the key on the door.",
       "stt_en_annotated": "To unlock the door, select the key in your inventory. [pause 0.48s] Center the door on screen until it lights up, then use the key on the door.",
       "loc_en": "To unlock the door, select the key in your inventory. Center the door on-screen until it lights up, then 'Use' the key on the door.",
-      "loc_pl": "Aby otworzyć drzwi, wybierz klucz z ekwipunku. Wyceluj w drzwi środkiem ekranu, aż się podświetlą, a następnie „Użyj” klucza na drzwiach.",
+      "loc_pl": "Wybierz klucz z ekwipunku. Wyceluj w drzwi, aż się podświetlą, i użyj na nich klucza.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -768,7 +769,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Aby otworzyć drzwi, wybierz klucz z ekwipunku... Wyceluj w drzwi środkiem ekranu, aż się podświetlą, a następnie użyj klucza na drzwiach."
+      "text_tts": "Wybierz klucz z ekwipunku. Wyceluj w drzwi, aż się podświetlą, i użyj na nich klucza.",
+      "speed": 1.1
     },
     "KE1M0130": {
       "filename": "KE1M0130.WAV",

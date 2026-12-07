@@ -2707,7 +2707,7 @@
       "stt_en": "Yeah, but the wrong kind of people.",
       "stt_en_annotated": "Yeah, but the [pause 0.42s] wrong kind of people.",
       "loc_en": "Yeah, but the... wrong kind of people...",
-      "loc_pl": "Taa, ale to byli... nieodpowiedni ludzie...",
+      "loc_pl": "Taa, ale nie tacy ludzie...",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2724,7 +2724,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa, ale to byli... nieodpowiedni ludzie..."
+      "text_tts": "Taa, ale nie tacy ludzie...",
+      "speed": 1.1
     },
     "SG2C0802": {
       "filename": "Sg2c0802.wav",
@@ -3026,7 +3027,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Słyszałem, że przyjmujesz zakłady!"
+      "text_tts": "Słyszałem, że przyjmujesz zakłady!",
+      "speed": 1.15
     },
     "SG2C1603": {
       "filename": "Sg2c1603.wav",
@@ -3299,7 +3301,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Myślisz, że coś się wydarzy?"
+      "text_tts": "Myślisz, że coś się wydarzy?",
+      "speed": 1.15
     },
     "SG2C2203": {
       "filename": "Sg2c2203.wav",

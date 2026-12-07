@@ -116,13 +116,14 @@
       "stt_en": "We didn't pull that job, did we?",
       "stt_en_annotated": "We didn't pull that job, did we?",
       "loc_en": "We didn't pull that job, did we?",
-      "loc_pl": "To nie my odwaliliśmy tę robotę, prawda?",
+      "loc_pl": "To nie nasza robota, prawda?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To nie my odwaliliśmy tę robotę, prawda?"
+      "text_tts": "To nie nasza robota, prawda?",
+      "speed": 1.15
     },
     "TH206703": {
       "filename": "TH206703.WAV",
@@ -130,13 +131,14 @@
       "stt_en": "Well, who then?",
       "stt_en_annotated": "Well, who then?",
       "loc_en": "Well, who then?",
-      "loc_pl": "No to kto w takim razie?",
+      "loc_pl": "Więc kto?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "No to kto w takim razie?"
+      "text_tts": "Więc kto?",
+      "speed": 1.15
     },
     "TH206801": {
       "filename": "TH206801.WAV",
@@ -150,7 +152,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie, a co się stało?"
+      "text_tts": "Nie, a co się stało?",
+      "speed": 1.15
     },
     "TH206803": {
       "filename": "TH206803.WAV",
@@ -260,13 +263,14 @@
       "stt_en": "Heard he came in pretty late. He get something good?",
       "stt_en_annotated": "Heard he came in pretty late. He get something good?",
       "loc_en": "Heard he came in pretty late. He get something good?",
-      "loc_pl": "Słyszałem, że wrócił dość późno. Zgarnął coś dobrego?",
+      "loc_pl": "Ponoć wrócił późno. Zgarnął coś?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Słyszałem, że wrócił dość późno. Zgarnął coś dobrego?"
+      "text_tts": "Ponoć wrócił późno. Zgarnął coś?",
+      "speed": 1.15
     },
     "TH206903": {
       "filename": "TH206903.WAV",

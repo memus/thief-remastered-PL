@@ -1675,7 +1675,7 @@
       "stt_en": "All right, old man. Let's get you out of here and me my money.",
       "stt_en_annotated": "All right, old man. [pause 0.52s] Let's get you out of here and me my money.",
       "loc_en": "All right, old man. Let's get you out of here and me my money.",
-      "loc_pl": "Dobra, staruszku. Wyciągnijmy cię stąd, a dla mnie moją kasę.",
+      "loc_pl": "Dobra, staruszku. Wyciągam cię stąd i biorę swoją kasę.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1692,7 +1692,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobra, staruszku... Wyciągnijmy cię stąd, a dla mnie moją kasę."
+      "text_tts": "Dobra, staruszku. Wyciągam cię stąd i biorę swoją kasę.",
+      "speed": 1.15
     },
     "GARC0103": {
       "filename": "GARC0103.WAV",
@@ -1700,7 +1701,7 @@
       "stt_en": "Good thing you're dying, Cutty, or I'd have to kill you for stiffing me again.",
       "stt_en_annotated": "Good thing you're dying, Cutty, [pause 0.58s] or I'd have to kill you for stiffing me [pause 0.60s] again.",
       "loc_en": "Good thing you're dying Cutty, or I'd have to kill you for stiffing me... again.",
-      "loc_pl": "Dobrze, że umierasz, Cutty, inaczej musiałbym cię zabić za to, że znów mnie wystawiłeś.",
+      "loc_pl": "Dobrze, że umierasz, Cutty, bo bym cię zabił za to, że znów mnie wystawiłeś.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1725,7 +1726,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobrze, że umierasz, Cutty... inaczej musiałbym cię zabić za to, że mnie wystawiłeś — znowu."
+      "text_tts": "Dobrze, że umierasz, Cutty, bo bym cię zabił za to, że znów mnie wystawiłeś.",
+      "speed": 1.15
     },
     "GARCLIM1": {
       "filename": "Garclim1.wav",

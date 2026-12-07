@@ -29,13 +29,14 @@
       "stt_en": "Yeah, yeah, Taffer, just deal me another hand.",
       "stt_en_annotated": "Yeah, yeah, Taffer, just deal me another hand.",
       "loc_en": "Yeah yeah, taffer, just... deal me another hand.",
-      "loc_pl": "Taa, taa, łajdaku, po prostu... rozdaj kolejną partię.",
+      "loc_pl": "Taa, łajdaku, rozdaj kolejną partię.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa, taa, łajdaku, po prostu... rozdaj kolejną partię."
+      "text_tts": "Taa, łajdaku, rozdaj kolejną partię.",
+      "speed": 1.1
     },
     "SV106304": {
       "filename": "sv106304.wav",
@@ -1203,7 +1204,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Spokojnie, prawda?"
+      "text_tts": "Spokojnie, prawda?",
+      "speed": 1.2
     },
     "SV1C0103": {
       "filename": "SV1C0103.WAV",
@@ -1211,13 +1213,14 @@
       "stt_en": "Where is he then? I haven't seen him tonight.",
       "stt_en_annotated": "Where is he then? I haven't seen him tonight.",
       "loc_en": "Where is he then? I haven't seen him tonight.",
-      "loc_pl": "To gdzie on jest? Nie widziałem go dziś wieczorem.",
+      "loc_pl": "Gdzie on jest? Nie widziałem go dziś.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To gdzie on jest? Nie widziałem go dziś wieczorem."
+      "text_tts": "Gdzie on jest? Nie widziałem go dziś.",
+      "speed": 1.1
     },
     "SV1C0202": {
       "filename": "SV1C0202.WAV",
@@ -1554,7 +1557,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To ciężkie, wiem."
+      "text_tts": "To ciężkie, wiem.",
+      "speed": 1.15
     },
     "SV1C0901": {
       "filename": "SV1C0901.WAV",

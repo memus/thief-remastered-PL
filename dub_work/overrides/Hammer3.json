@@ -1968,13 +1968,14 @@
       "stt_en": "Surely not for many years.",
       "stt_en_annotated": "Surely not for many years.",
       "loc_en": "Surely not for many years...?",
-      "loc_pl": "Z pewnością nie przez wiele jeszcze lat...?",
+      "loc_pl": "Chyba nie przez długie lata?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Z pewnością nie przez wiele jeszcze lat...?"
+      "text_tts": "Chyba nie przez długie lata?",
+      "speed": 1.15
     },
     "HM3C0804": {
       "filename": "HM3C0804.WAV",

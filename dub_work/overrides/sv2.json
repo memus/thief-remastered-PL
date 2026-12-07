@@ -56,13 +56,14 @@
       "stt_en": "Of course. At this rate, I'll win all your tips for the night.",
       "stt_en_annotated": "Of course. At this rate, I'll win all your tips for the night.",
       "loc_en": "Of course. At this rate I'll win all your tips for the night!",
-      "loc_pl": "Oczywiście. W tym tempie wygram wszystkie twoje napiwki z całej nocy!",
+      "loc_pl": "Jasne. Zaraz wygram wszystkie twoje napiwki tej nocy!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Oczywiście. W tym tempie wygram wszystkie twoje napiwki z całej nocy!"
+      "text_tts": "Jasne. Zaraz wygram wszystkie twoje napiwki tej nocy!",
+      "speed": 1.1
     },
     "SV206305": {
       "filename": "sv206305.wav",
@@ -850,13 +851,14 @@
       "stt_en": "I swear I've never seen the river this low.",
       "stt_en_annotated": "I swear I've never seen the river this low.",
       "loc_en": "I swear I've never seen the river this low.",
-      "loc_pl": "Przysięgam, nigdy nie widziałam tak niskiego poziomu rzeki.",
+      "loc_pl": "Nigdy nie widziałam tak niskiej rzeki.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Przysięgam, nigdy nie widziałam tak niskiego poziomu rzeki."
+      "text_tts": "Nigdy nie widziałam tak niskiej rzeki.",
+      "speed": 1.1
     },
     "SV2C0203": {
       "filename": "SV2C0203.WAV",
@@ -884,7 +886,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co za bezczelność!"
+      "text_tts": "Co za bezczelność!",
+      "speed": 1.15
     },
     "SV2C0304": {
       "filename": "SV2C0304.WAV",
@@ -906,13 +909,14 @@
       "stt_en": "Cook says the sir's been yelling at him over the dinners not being posh enough.",
       "stt_en_annotated": "Cook says the sir's been yelling at him over the dinners not being posh enough.",
       "loc_en": "Cook says the Sir's been yelling at him over the dinners not being posh enough.",
-      "loc_pl": "Kucharz mówi, że Pan wrzeszczał na niego, bo kolacje nie są dość wytworne.",
+      "loc_pl": "Kucharz mówi, że Pan krzyczał o za mało wytworne kolacje.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kucharz mówi, że Pan wrzeszczał na niego, bo kolacje nie są dość wytworne."
+      "text_tts": "Kucharz mówi, że Pan krzyczał o za mało wytworne kolacje.",
+      "speed": 1.1
     },
     "SV2C0403": {
       "filename": "SV2C0403.WAV",
@@ -1007,7 +1011,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Moja siostra! Pracuje dla damy, która szyje suknie Felicii."
+      "text_tts": "Moja siostra! Pracuje dla damy, która szyje suknie Felicii.",
+      "speed": 1.15
     },
     "SV2C0702": {
       "filename": "SV2C0702.WAV",
@@ -1035,7 +1040,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Więc zostałeś i patrzyłeś?"
+      "text_tts": "Więc zostałeś i patrzyłeś?",
+      "speed": 1.15
     },
     "SV2C0801": {
       "filename": "SV2C0801.WAV",
@@ -1172,13 +1178,14 @@
       "stt_en": "I heard the buildings were evil spirit stone. They gobbled up who lived there.",
       "stt_en_annotated": "I heard the buildings were evil spirit stone. They gobbled up who lived there.",
       "loc_en": "I heard the buildings were evil spirit stone. They gobbled up who lived there!",
-      "loc_pl": "Słyszałam, że te budynki są ze złego kamienia duchów. Pożarły tych, którzy tam mieszkali!",
+      "loc_pl": "Ponoć te domy są ze złego kamienia. Pożarły mieszkańców!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Słyszałam, że te budynki są ze złego kamienia duchów. Pożarły tych, którzy tam mieszkali!"
+      "text_tts": "Ponoć te domy są ze złego kamienia. Pożarły mieszkańców!",
+      "speed": 1.1
     },
     "SV2C1005": {
       "filename": "SV2C1005.WAV",
@@ -1262,7 +1269,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Długa noc?"
+      "text_tts": "Długa noc?",
+      "speed": 1.15
     },
     "SV2C1601": {
       "filename": "SV2C1601.WAV",
@@ -1298,13 +1306,14 @@
       "stt_en": "You lose a button, I found one in the hall.",
       "stt_en_annotated": "You lose a button, I found one in the hall.",
       "loc_en": "You lose a button? I found one in the hall.",
-      "loc_pl": "Zgubiłeś guzik? Znalazłam jeden w korytarzu.",
+      "loc_pl": "Zgubiłeś guzik? Leżał w holu.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zgubiłeś guzik? Znalazłam jeden w korytarzu."
+      "text_tts": "Zgubiłeś guzik? Leżał w holu.",
+      "speed": 1.15
     },
     "SV2C1902": {
       "filename": "SV2C1902.WAV",

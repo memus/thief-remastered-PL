@@ -2015,7 +2015,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Tak już jest od czasu renowacji."
+      "text_tts": "Tak już jest od czasu renowacji.",
+      "speed": 1.15
     },
     "HM2C0704": {
       "filename": "hm2c0704.wav",
@@ -2029,7 +2030,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Przyjdą deszcze, to minie."
+      "text_tts": "Przyjdą deszcze, to minie.",
+      "speed": 1.15
     },
     "HM2C0901": {
       "filename": "hm2c0901.wav",
@@ -2037,7 +2039,7 @@
       "stt_en": "Even the barren will finally act against evil when prodded with enough vigor.",
       "stt_en_annotated": "Even the barren will finally act against evil [pause 1.14s] when prodded with enough vigor.",
       "loc_en": "Even the Baron doth finally act against evil... when prodded with enough vigor.",
-      "loc_pl": "Nawet Baron wreszcie występuje przeciw złu... gdy się go dostatecznie mocno przynagli.",
+      "loc_pl": "Nawet Baron staje przeciw złu, gdy go mocno przynaglić.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2054,7 +2056,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nawet Baron wreszcie występuje przeciw złu... gdy się go dostatecznie mocno przynagli."
+      "text_tts": "Nawet Baron staje przeciw złu, gdy go mocno przynaglić.",
+      "speed": 1.1
     },
     "HM2C0903": {
       "filename": "hm2c0903.wav",
@@ -2062,7 +2065,7 @@
       "stt_en": "Verily. Some have told me it was his own brethren who, in sin, did turn him in.",
       "stt_en_annotated": "Verily. [pause 1.02s] Some have told me it was his own brethren who, in sin, did turn him in.",
       "loc_en": "Verily. Some have told me it was his own brethren who, in sin, didst turn him in.",
-      "loc_pl": "Zaprawdę. Niektórzy powiadali mi, że to jego właśni kamraci, w grzechu swym, go wydali.",
+      "loc_pl": "Zaprawdę. Rzeczono mi, że własni bracia w grzechu go wydali.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2079,7 +2082,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zaprawdę. Niektórzy powiadali mi, że to jego właśni kamraci, w grzechu swym, go wydali."
+      "text_tts": "Zaprawdę. Rzeczono mi, że własni bracia w grzechu go wydali.",
+      "speed": 1.1
     },
     "HM2C1101": {
       "filename": "hm2c1101.wav",
@@ -2126,7 +2130,7 @@
       "stt_en": "Our strength and resolve, 'tis not what it once was.",
       "stt_en_annotated": "Our strength and resolve, [pause 0.86s] 'tis not what it once was.",
       "loc_en": "Our strength and resolve, 'tis not what it once was.",
-      "loc_pl": "Nasza siła i stanowczość nie są już takie jak dawniej.",
+      "loc_pl": "Nasza siła i wola nie są już jak dawniej.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2143,7 +2147,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nasza siła i stanowczość — nie są już takie jak dawniej."
+      "text_tts": "Nasza siła i wola nie są już jak dawniej.",
+      "speed": 1.1
     },
     "HM2C1302": {
       "filename": "hm2c1302.wav",
@@ -2151,7 +2156,7 @@
       "stt_en": "How durst he? Had he no shame?",
       "stt_en_annotated": "How durst he? [pause 0.52s] Had he no shame?",
       "loc_en": "How durst he! Had he no shame?",
-      "loc_pl": "Jakże on śmiał! Czy nie miał za grosz wstydu?",
+      "loc_pl": "Jak śmiał! Zero wstydu!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2168,7 +2173,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jakże on śmiał! Czy nie miał za grosz wstydu?"
+      "text_tts": "[angry] Jak śmiał! Zero wstydu!",
+      "speed": 1.15
     },
     "HM2C1304": {
       "filename": "hm2c1304.wav",
@@ -2234,7 +2240,7 @@
       "stt_en": "Tell him say if the boy shall live, but may leave the order.",
       "stt_en_annotated": "Tell him say if the boy shall live, [pause 0.64s] but may leave the order.",
       "loc_en": "Dolan sayeth the boy shall live, but may leave The Order.",
-      "loc_pl": "Dolan powiada, że chłopak przeżyje, lecz może opuścić Zakon.",
+      "loc_pl": "Dolan rzecze, że chłopak przeżyje, lecz może odejść z Zakonu.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2251,7 +2257,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dolan powiada, że chłopak przeżyje, lecz może opuścić Zakon."
+      "text_tts": "Dolan rzecze, że chłopak przeżyje, lecz może odejść z Zakonu.",
+      "speed": 1.15
     },
     "HM2C1702": {
       "filename": "hm2c1702.wav",
@@ -2293,7 +2300,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Chwała Budowniczemu."
+      "text_tts": "Chwała Budowniczemu.",
+      "speed": 1.2
     },
     "HM2C2001": {
       "filename": "hm2c2001.wav",
@@ -2301,13 +2309,14 @@
       "stt_en": "May thy hammer swing true.",
       "stt_en_annotated": "May thy hammer swing true.",
       "loc_en": "May thy Hammer swing true.",
-      "loc_pl": "Niech twój Młot uderza celnie.",
+      "loc_pl": "Niech Młot twój bije celnie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Niech twój Młot uderza celnie."
+      "text_tts": "Niech Młot twój bije celnie.",
+      "speed": 1.15
     },
     "HM2C2101": {
       "filename": "hm2c2101.wav",
@@ -2315,13 +2324,14 @@
       "stt_en": "Hey, old brother.",
       "stt_en_annotated": "Hey, old brother.",
       "loc_en": "Hail Brother.",
-      "loc_pl": "Bądź pozdrowiony, Bracie.",
+      "loc_pl": "Witaj, Bracie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Bądź pozdrowiony, Bracie."
+      "text_tts": "Witaj, Bracie.",
+      "speed": 1.15
     },
     "HM2C2202": {
       "filename": "hm2c2202.wav",

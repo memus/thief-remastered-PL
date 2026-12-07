@@ -852,14 +852,15 @@ def build_merge_overrides(
     return doc
 
 
-def load_overrides(path: Path) -> tuple[dict[str, str], set[str]]:
+def load_overrides(path: Path) -> tuple[dict[str, str], set[str], dict[str, float]]:
     """Load either flat {STEM: text} or structured dub_work/overrides/<Voice>.json."""
     raw = load_json(path, {})
     if not isinstance(raw, dict):
-        return {}, set()
+        return {}, set(), {}
 
     text_map: dict[str, str] = {}
     skipped: set[str] = set()
+    speed_map: dict[str, float] = {}
 
     if isinstance(raw.get("items"), dict):
         for stem, entry in raw["items"].items():
@@ -869,6 +870,8 @@ def load_overrides(path: Path) -> tuple[dict[str, str], set[str]]:
                     skipped.add(key)
                 elif entry.get("text_tts"):
                     text_map[key] = str(entry["text_tts"])
+                if entry.get("speed") is not None:
+                    speed_map[key] = float(entry["speed"])
             elif isinstance(entry, str):
                 text_map[key] = entry
     else:
@@ -876,7 +879,7 @@ def load_overrides(path: Path) -> tuple[dict[str, str], set[str]]:
             if isinstance(val, str):
                 text_map[stem.upper()] = val
 
-    return text_map, skipped
+    return text_map, skipped, speed_map
 
 
 def elevenlabs_tts(
@@ -888,20 +891,24 @@ def elevenlabs_tts(
     stability: float = 0.5,
     similarity_boost: float = 0.78,
     style: float = 0.0,
+    speed: float | None = None,
 ) -> None:
     """Synthesize Polish speech via ElevenLabs POST /v1/text-to-speech/{voice_id}."""
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
+    voice_settings: dict[str, Any] = {
+        "stability": stability,
+        "similarity_boost": similarity_boost,
+        "style": style,
+        "use_speaker_boost": True,
+    }
+    if speed is not None:
+        voice_settings["speed"] = speed
     body = json.dumps(
         {
             "text": text,
             "model_id": model_id,
             "language_code": "pl",
-            "voice_settings": {
-                "stability": stability,
-                "similarity_boost": similarity_boost,
-                "style": style,
-                "use_speaker_boost": True,
-            },
+            "voice_settings": voice_settings,
         }
     ).encode("utf-8")
     out_mp3.write_bytes(
@@ -960,6 +967,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--model-id", default="eleven_v4", help="ElevenLabs TTS model (default: eleven_v4)")
     parser.add_argument("--stability", type=float, default=0.5)
     parser.add_argument("--similarity-boost", type=float, default=0.78)
+    parser.add_argument("--speed", type=float, default=None, help="Optional ElevenLabs speech speed (0.7-1.2); per-item 'speed' in overrides takes precedence")
     parser.add_argument("--tts-prefix", default="", help="Optional prefix (e.g. '[whispers]') prepended to text_tts")
     parser.add_argument("--files", default=None, help="Comma-separated list of file stems to process")
     parser.add_argument("--limit", type=int, default=None, help="Max number of files to process")
@@ -1017,8 +1025,9 @@ def main(argv: list[str] | None = None) -> int:
     en_subs = parse_subtitles(repo_dir / "reference" / "loc_english.txt")
     overrides: dict[str, str] = {}
     override_skips: set[str] = set()
+    override_speeds: dict[str, float] = {}
     if args.overrides:
-        overrides, override_skips = load_overrides(args.overrides)
+        overrides, override_skips, override_speeds = load_overrides(args.overrides)
 
     glossary_keyterms = extract_glossary_keyterms(repo_dir / "GLOSSARY.md")
     ref_index = build_case_insensitive_index(ref_kpf_path)
@@ -1233,6 +1242,7 @@ def main(argv: list[str] | None = None) -> int:
                 "text_pl": pl_text,
                 "text_tts": tts_text,
                 "chars": len(tts_text),
+                "speed": override_speeds.get(stem, args.speed),
             }
         )
 
@@ -1332,6 +1342,7 @@ def main(argv: list[str] | None = None) -> int:
                     model_id=args.model_id,
                     stability=args.stability,
                     similarity_boost=args.similarity_boost,
+                    speed=item.get("speed"),
                 )
                 raw_path = raw_mp3
                 manifest["total_chars_used"] = (
