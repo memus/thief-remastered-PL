@@ -708,7 +708,7 @@
       "stt_en": "12 tricky taffers took their tea at 2 today. 12 ticky tacky... Impossible.",
       "stt_en_annotated": "12 tricky taffers took their tea at 2 today. [pause 0.68s] 12 ticky tacky... [pause 1.10s] Impossible.",
       "loc_en": "Twelve tricky taffers took their tea at two today. Twelve ticky tacky-- Ugh! Impossible!",
-      "loc_pl": "Dwunastu podstępnych tafferów piło herbatę o drugiej dzisiaj. Dwunastu podstępnych... Ech! Niemożliwe!",
+      "loc_pl": "Łysy łajdak łapał łapczywie łososie łopatą. Łysy łajdak łapał... Ech! Niemożliwe!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -733,7 +733,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "Dwunastu podstępnych tafferów piło herbatę o drugiej dzisiaj. Dwunastu podstępnych... Ech! Niemożliwe!"
+      "text_tts": "Łysy łajdak łapał łapczywie łososie łopatą. Łysy łajdak łapał... Ech! Niemożliwe!"
     },
     "OP1A0SI6": {
       "filename": "op1a0si6.wav",

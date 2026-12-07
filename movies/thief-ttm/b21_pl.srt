@@ -16,7 +16,7 @@ Pozostało nam jedynie czekać.
 
 5
 00:00:27,660 --> 00:00:32,000
-Kroniki Strażników
+Kroniki Opiekunów
 
 6
 00:00:33,140 --> 00:00:39,150
@@ -64,7 +64,7 @@ i od miesiąca trzyma dokerów na strajku,
 
 17
 00:01:30,050 --> 00:01:35,870
-odkąd policja Barona o jeden raz za dużo zaczęła węszyć w nie swoich ładunkach.
+odkąd straż Barona o jeden raz za dużo zaczęła węszyć w nie swoich ładunkach.
 
 18
 00:01:35,872 --> 00:01:42,250
@@ -88,4 +88,4 @@ Patrząc na to, ile pieniędzy zaoferował za tę robotę,
 
 23
 00:02:02,520 --> 00:02:07,392
-mam wrażenie, że to Gervaisius jest tym, kogo tak naprawdę okradają.
+mam wrażenie, że to tak naprawdę Gervaisius daje się tu okraść.

@@ -14,9 +14,9 @@ _Avoid_: Młotodzierżcy, Hammerici, Młociarze
 Oficjalna nazwa zgromadzenia Młotowców.
 _Avoid_: Bractwo Młotowców (jako nazwa własna)
 
-**Strażnicy** *(Keepers)*:
+**Opiekunowie** *(Keepers)*:
 Tajne bractwo kronikarzy i obserwatorów czuwające nad równowagą w Mieście.
-_Avoid_: Opiekunowie, Kustosze, Keeperzy
+_Avoid_: Strażnicy (zarezerwowane dla *Guards* / *Straży Miejskiej*), Kustosze, Keeperzy
 
 **Poganie** *(Pagans)*:
 Wyznawcy Szachraja, dzikiej natury i chaosu, wrodzy cywilizacji oraz Młotowcom.
@@ -63,11 +63,11 @@ Starożytne podziemne ruiny pod Miastem.
 _Avoid_: Lost City, Zapomniane Miasto
 
 **Kościany Skarbiec** *(Bonehoard)*:
-Rozległe katakumby i grobowce, w których ukryto Róg Quintusa.
+Rozległe katakumby i grobowce, w których ukryto Róg Kwintusa.
 _Avoid_: Bonehoard, Skarbiec Kości
 
 **Paszcza Chaosu** *(Maw of Chaos)*:
-Mroczna, zniekształcona siedziba Oszusta w zaświatach.
+Mroczna, zniekształcona siedziba Szachraja w zaświatach.
 _Avoid_: Maw of Chaos, Gardziel Chaosu
 
 **Cragscleft** *(Cragscleft)*:
@@ -182,7 +182,7 @@ _Avoid_: Ciężka staropolszczyzna z szykiem przestawnym utrudniającym szybkie 
 Wyraźna stylizacja na polską gwarę wiejską / regionalną (*„ino”*, *„dyć”*, *„cłek”*, *„cłekogłupki”*, *„leśne”*) oddająca charakterystyczną, połamaną mowę z oryginału (*woodsies*, *manfools*, *t'be*).
 _Avoid_: Poprawna polszczyzna literacka, stylizacja podniosła lub kaznodziejska
 
-**Styl Strażników**:
+**Styl Opiekunów**:
 Lakoniczny, kronikarski, powściągliwy i lekko podniosły.
 _Avoid_: Ton kaznodziejski Młotowców, potoczny slang
 
@@ -190,9 +190,9 @@ _Avoid_: Ton kaznodziejski Młotowców, potoczny slang
 Współczesny, cyniczny, potoczny język z suchym humorem (bez dodawania wulgaryzmów nieobecnych w oryginale).
 _Avoid_: Archaizmy, przesadny slang uliczny
 
-**Łacher** *(Taffer)*:
-Slangowe wyzwisko charakterystyczne dla świata gry (zgodnie z oficjalnym tłumaczeniem pudełkowym Cenegi), odmieniane naturalnie przez przypadki (*łachera*, *łacherze*, *łacherzy*, *łacherów*).
-_Avoid_: taffer, tafferze, tafferów (nieprzetłumaczona forma angielska)
+**Pełne spolszczenie wyzwiska *taffer*** *(drań, łajdak, szuja, parszywiec)*:
+Ze względu na naturalność w polskim dubbingu i napisach angielskie slangowe wyzwisko *taffer* (oraz jego odmiany) zastępujemy wariantowo naturalnymi polskimi wyzwiskami dopasowanymi do kontekstu i postaci (*drań*, *łajdak*, *szuja*, *parszywiec*).
+_Avoid_: taffer, tafferze, tafferów, łacher, łacherze, łacherów
 
 ### Zasady fonetyczne i didaskalia w dubbingu (TTS)
 

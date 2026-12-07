@@ -20,7 +20,7 @@ Trzeba ich nadal uważnie obserwować.
 
 6
 00:00:28,704 --> 00:00:30,980
-Strażnik Xavier, Traktat o magach
+Opiekun Xavier, Traktat o magach
 
 7
 00:00:31,400 --> 00:00:37,680
@@ -44,7 +44,7 @@ ale magowie uwielbiają wszystko zapisywać.
 
 12
 00:00:59,770 --> 00:01:03,810
-Powinienem natknąć się na coś przydatnego o ich cennym drobiazgu.
+Powinienem natknąć się na jakieś przydatne informacje o ich cennym drobiazgu.
 
 13
 00:01:04,600 --> 00:01:07,670
@@ -64,4 +64,4 @@ W środku będę musiał działać szybko, żeby odnaleźć Talizman.
 
 17
 00:01:19,180 --> 00:01:21,680
-Nie pociągnąłbym długo w walce przeciwko magom.
+Nie pociągnąłbym długo w walce z magami.

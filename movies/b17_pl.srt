@@ -4,7 +4,7 @@
 
 2
 00:00:06,470 --> 00:00:13,400
-Gromadzą skarby i napychają się kamieniami złota i łańcuchami.
+Gromadzą skarby, napychają się złotem, klejnotami i łańcuchami.
 
 3
 00:00:13,400 --> 00:00:17,600
@@ -16,11 +16,11 @@ a ich kości zbiera na swą polewkę i pióra.
 
 5
 00:00:20,000 --> 00:00:22,976
-Tekst bez autora, sumak na pergaminie
+Tekst bez autora, pisane sumakiem na pergaminie
 
 6
 00:00:23,200 --> 00:00:29,950
-Strażnicy ukryli Talizman Wody w sieci ukrytych jaskiń położonych głęboko pod Miastem.
+Opiekunowie ukryli Talizman Wody w sieci podziemnych jaskiń położonych głęboko pod Miastem.
 
 7
 00:00:29,950 --> 00:00:35,090
@@ -40,7 +40,7 @@ Jednak na mapie widnieje taka notatka...
 
 11
 00:00:49,020 --> 00:00:51,660
-He, brzmi jak sposób Strażników na powiedzenie:
+He, brzmi jak sposób Opiekunów na powiedzenie:
 
 12
 00:00:51,660 --> 00:00:53,000

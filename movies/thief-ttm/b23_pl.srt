@@ -76,7 +76,7 @@ Wygląda na to, że moja jedyna szansa na powrót do domu oznacza wyjazd bez lus
 
 20
 00:01:43,010 --> 00:01:47,456
-W takim razie po powrocie będę musiał na jakiś czas przycupnąć...
+W takim razie po powrocie będę musiał na jakiś czas się przyczaić...
 
 21
 00:01:47,460 --> 00:01:52,030
@@ -84,4 +84,4 @@ a okrutna Księżna ze swoim zamkiem pełnym skarbów
 
 22
 00:01:52,032 --> 00:01:57,125
-brzmi jak idealna sponsorka mojego urlopu.
+brzmi jak idealna fundatorka mojego urlopu.

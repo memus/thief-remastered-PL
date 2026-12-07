@@ -15,7 +15,7 @@
       "stt_en": "Maybe I should send some muscle after the Stone Group. Think the taxes will get covered from the fund. Need to get Geoff's leg broken. Can't defy me like that.",
       "stt_en_annotated": "Maybe I should send some muscle after the Stone Group. [pause 1.18s] Think the taxes will get covered from the fund. [pause 1.72s] Need to get Geoff's leg broken. Can't defy me like that.",
       "loc_en": "Maybe I should send some muscle after the Stone Group. Think the taxes will get covered from the fund. Need to get Joff's leg broken; can't defy me like that.",
-      "loc_pl": "Może powinienem posłać paru osiłków do Grupy Stone. Chyba podatki pokryje się z funduszu. Trzeba połamać Joffowi nogę; nie będzie mi się tak stawiał.",
+      "loc_pl": "Może powinienem nasłać paru osiłków na ludzi Stone’a. Chyba podatki pokryje się z funduszu. Trzeba połamać Joffowi nogę; nie będzie mi się tak stawiał.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -40,7 +40,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Może powinienem posłać paru osiłków do Grupy Stone... Chyba podatki pokryje się z funduszu... Trzeba połamać Joffowi nogę. Nie będzie mi się tak stawiał."
+      "text_tts": "[whispers] Może powinienem nasłać paru osiłków na ludzi Stone’a... Chyba podatki pokryje się z funduszu... Trzeba połamać Joffowi nogę. Nie będzie mi się tak stawiał."
     },
     "RMZA0WH1": {
       "filename": "RMZA0WH1.WAV",

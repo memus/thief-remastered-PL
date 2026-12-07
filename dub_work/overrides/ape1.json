@@ -297,7 +297,7 @@
       "stt_en": "Hey, what's he got you?",
       "stt_en_annotated": "Hey, [pause 0.48s] what's he got you?",
       "loc_en": "Hey! Whatsie that, you?",
-      "loc_pl": "Hej! Co to takiego, ty?",
+      "loc_pl": "Hej! Co to takiego, hę?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -314,7 +314,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Hej! Co to takiego, ty?"
+      "text_tts": "Hej! Co to takiego, hę?"
     },
     "AB1A1_W2": {
       "filename": "ab1a1_w2.wav",
@@ -563,7 +563,7 @@
       "stt_en": "Ugh, knowing you're there now.",
       "stt_en_annotated": "Ugh, [pause 0.96s] knowing you're there now.",
       "loc_en": "Hhhgh... Knowing you're there now.",
-      "loc_pl": "Hhhgh... Wiem, żeś tam teraz jest.",
+      "loc_pl": "Hhhgh... Teraz wiem, żeś tam jest.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -580,7 +580,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hhhgh... Wiem, żeś tam teraz jest."
+      "text_tts": "[angry] Hhhgh... Teraz wiem, żeś tam jest."
     },
     "AB1A2__2": {
       "filename": "ab1a2__2.wav",
@@ -687,13 +687,13 @@
       "stt_en": "Come out, noisy Taffer.",
       "stt_en_annotated": "Come out, noisy Taffer.",
       "loc_en": "Come out, noisy taffer!",
-      "loc_pl": "Wyłaź, hałaśliwy tafferze!",
+      "loc_pl": "Wyłaź, hałaśliwy draniu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wyłaź, hałaśliwy tafferze!"
+      "text_tts": "[angry] Wyłaź, hałaśliwy draniu!"
     },
     "AB1A2V_1": {
       "filename": "ab1a2v_1.wav",
@@ -837,7 +837,7 @@
       "stt_en": "[growling] Where's your shadows now, man flesh?",
       "stt_en_annotated": "[event: growling] Where's your shadows now, man flesh?",
       "loc_en": "Hgghh! Where's your shadows now, manflesh!",
-      "loc_pl": "Hgghh! Kaj twoje cienie teraz, cłecze miącho!",
+      "loc_pl": "Hgghh! Kaj są twoje cienie, cłecze miącho!",
       "detected_audio_events": [
         "[event: growling]"
       ],
@@ -845,7 +845,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hgghh! Kaj twoje cienie teraz, cłecze miącho!"
+      "text_tts": "[shouts] Hgghh! Kaj są twoje cienie, cłecze miącho!"
     },
     "AB1A3S_1": {
       "filename": "ab1a3s_1.wav",
@@ -986,7 +986,7 @@
       "stt_en": "Alarm for you. Sound your death.",
       "stt_en_annotated": "Alarm for you. [pause 0.40s] Sound your death.",
       "loc_en": "Alarm for you! Sound your death!",
-      "loc_pl": "Alarm na ciebie! Dźwięk twej śmierci!",
+      "loc_pl": "Alarm na ciebie! Niech zabrzmi twa śmierć!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1003,7 +1003,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Alarm na ciebie! Dźwięk twej śmierci!"
+      "text_tts": "[shouts] Alarm na ciebie! Niech zabrzmi twa śmierć!"
     },
     "AB1ALMW1": {
       "filename": "ab1almw1.wav",
@@ -1011,13 +1011,13 @@
       "stt_en": "Sounds you the alarming.",
       "stt_en_annotated": "Sounds you the alarming.",
       "loc_en": "Sounds you the alarming!",
-      "loc_pl": "Dźwięczcie na alarm!",
+      "loc_pl": "Bijcie na alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dźwięczcie na alarm!"
+      "text_tts": "Bijcie na alarm!"
     },
     "AB1AMB_1": {
       "filename": "ab1amb_1.wav",
@@ -1039,7 +1039,7 @@
       "stt_en": "Ah, you shadow lurksy, tougher.",
       "stt_en_annotated": "Ah, [pause 0.86s] you shadow lurksy, tougher.",
       "loc_en": "Aaagh! You shadow-lurksie taffer!",
-      "loc_pl": "Aaagh! Ty w cieniu skryty tafferze!",
+      "loc_pl": "Aaagh! Ty w cieniu skryty łajdaku!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1056,7 +1056,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aaagh! Ty w cieniu skryty tafferze!"
+      "text_tts": "[shouts] Aaagh! Ty w cieniu skryty łajdaku!"
     },
     "AB1AMB_3": {
       "filename": "ab1amb_3.wav",
@@ -1386,13 +1386,13 @@
       "stt_en": "Next time, you'll bleed.",
       "stt_en_annotated": "Next time, you'll bleed.",
       "loc_en": "Next time you'll bleed!",
-      "loc_pl": "Następnym razem pokrwawisz!",
+      "loc_pl": "Następnym razem puszczę ci krew!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Następnym razem pokrwawisz!"
+      "text_tts": "[angry] Następnym razem puszczę ci krew!"
     },
     "AB1BKD_2": {
       "filename": "ab1bkd_2.wav",
@@ -2902,13 +2902,13 @@
       "stt_en": "Someone's a naughty boy.",
       "stt_en_annotated": "Someone's a naughty boy.",
       "loc_en": "Someone's a naughty boy!",
-      "loc_pl": "Niegrzeczny z kogoś chłopak!",
+      "loc_pl": "Ale z kogoś psotnik!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Niegrzeczny z kogoś chłopak!"
+      "text_tts": "Ale z kogoś psotnik!"
     },
     "AB1SMA_3": {
       "filename": "ab1sma_3.wav",

@@ -1,10 +1,10 @@
 ﻿1
 00:00:20,400 --> 00:00:22,390
-???: Garrett, tu Viktoria.
+???: Garrett, tu Wiktoria.
 
 2
 00:00:23,580 --> 00:00:25,400
-Viktoria: Ufam, że wróciłeś żywy?
+Wiktoria: Ufam, że wróciłeś żywy?
 
 3
 00:00:26,420 --> 00:00:31,320
@@ -48,7 +48,7 @@ Jestem...
 
 13
 00:01:10,960 --> 00:01:12,100
-Constantine.
+Konstantyn.
 
 14
 00:01:12,100 --> 00:01:14,140
@@ -60,7 +60,7 @@ Sprowadziłeś mnie tu, żeby mnie zabić?
 
 16
 00:01:16,930 --> 00:01:19,300
-Constantine: Ależ źle mnie pan zrozumiał, panie Garrett.
+Konstantyn: Ależ źle mnie pan zrozumiał, panie Garrett.
 
 17
 00:01:19,300 --> 00:01:23,530
@@ -68,15 +68,15 @@ Czy zdziwiłoby pana, gdyby się okazało, że to ja wynająłem pana do kradzie
 
 18
 00:01:24,370 --> 00:01:28,110
-Tak. Widzi pan, Viktoria i ja jesteśmy...
+Tak. Widzi pan, Wiktoria i ja jesteśmy...
 
 19
 00:01:28,110 --> 00:01:29,780
-Viktoria: Starymi wspólnikami.
+Wiktoria: Starymi wspólnikami.
 
 20
 00:01:29,780 --> 00:01:33,950
-Constantine: Owszem. Poddaliśmy pana próbie. Rozumie pan?
+Konstantyn: Owszem. Poddaliśmy pana próbie. Rozumie pan?
 
 21
 00:01:33,950 --> 00:01:37,570
@@ -88,11 +88,11 @@ Jest pan doprawdy niezwykłym złodziejem.
 
 23
 00:01:40,290 --> 00:01:44,740
-Garrett: Próbie? Czego właściwie ode mnie chcesz, Constantine?
+Garrett: Próbie? Czego właściwie ode mnie chcesz, Konstantynie?
 
 24
 00:01:44,740 --> 00:01:46,930
-Constantine: Jestem kolekcjonerem, panie Garrett.
+Konstantyn: Jestem kolekcjonerem, panie Garrett.
 
 25
 00:01:46,930 --> 00:01:51,380
@@ -120,15 +120,15 @@ To klejnot zwany „Okiem” ze względu na swój niezwykły...
 
 31
 00:02:11,870 --> 00:02:12,880
-Viktoria: Wygląd.
+Wiktoria: Wygląd.
 
 32
 00:02:12,880 --> 00:02:19,520
-Constantine: Tak. Ukryty w zapieczętowanej katedrze, głęboko w salach plugawych Młotowców.
+Konstantyn: Tak. Ukryty w zapieczętowanej katedrze, głęboko w salach plugawych Młotowców.
 
 33
 00:02:19,520 --> 00:02:24,500
-Och, ale proszę wybaczyć... być może jest pan w przyjaźni z Zakonem Młota?
+Och, ale proszę wybaczyć... być może przyjaźni się pan z Zakonem Młota?
 
 34
 00:02:24,500 --> 00:02:28,170
@@ -136,7 +136,7 @@ Garrett: Nie. Z fanatyków marny przyjaciel.
 
 35
 00:02:28,170 --> 00:02:31,830
-Constantine: Znakomicie. Jestem gotów zaoferować panu niebagatelną sumę...
+Konstantyn: Znakomicie. Jestem gotów zaoferować panu niebagatelną sumę...
 
 36
 00:02:31,830 --> 00:02:35,480
@@ -148,7 +148,7 @@ Garrett: Nie widzę powodu, by odrzucać taką ofertę.
 
 38
 00:02:38,120 --> 00:02:42,650
-Constantine: Cudownie. Viktoria wtajemniczy pana we wszystkie szczegóły.
+Konstantyn: Cudownie. Wiktoria wtajemniczy pana we wszystkie szczegóły.
 
 39
 00:02:42,650 --> 00:02:48,290

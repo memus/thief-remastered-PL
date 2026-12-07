@@ -15,7 +15,7 @@
       "stt_en": "It is done. The rule of the Mansi stone line falls, falls to me.",
       "stt_en_annotated": "It is done. [pause 2.98s] The rule of the Mansi stone line falls, [pause 0.40s] falls to me.",
       "loc_en": "It is done! The rule of the mansy stone blind fools falls to me!",
-      "loc_pl": "Dokonało się! Rządy cłeczogłupków ślepych jak kamień na mnie spadają!",
+      "loc_pl": "Dokonało się! Władza tych ślepych jak kret cłekogłupków przechodzi w moje ręce!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -40,7 +40,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dokonało się!... [shouts] Rządy człekogłupków ślepych jak kamień na mnie spadają!"
+      "text_tts": "Dokonało się!... [shouts] Władza tych ślepych jak kret cłekogłupków przechodzi w moje ręce!"
     },
     "CONFAIL": {
       "filename": "CONFAIL.WAV",
@@ -310,13 +310,13 @@
       "stt_en": "Come cause your death now.",
       "stt_en_annotated": "Come cause your death now.",
       "loc_en": "Come calls your death now!",
-      "loc_pl": "Chodź, przyzwij swą śmierć!",
+      "loc_pl": "Chodź, woła cię śmierć!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Chodź, ściągnij na siebie śmierć!"
+      "text_tts": "[angry] Chodź, woła cię śmierć!"
     },
     "CONSEE4": {
       "filename": "CONSEE4.WAV",

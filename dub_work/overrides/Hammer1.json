@@ -87,13 +87,13 @@
       "stt_en": "Hammer, anvil, forge, and fire. Chase away the hoofed liar. Roof and doorway, block and beam. Chase the trickster from our dreams.",
       "stt_en_annotated": "Hammer, anvil, forge, and fire. Chase away the hoofed liar. Roof and doorway, block and beam. Chase the trickster from our dreams.",
       "loc_en": "Hammer, anvil, forge and fire, chase away the Hoofed Liar. Roof and doorway, block and beam, chase the Trickster from our dreams.",
-      "loc_pl": "Młocie, kowadło, kuźnio i ogniu, przegońcie Kopytnego Kłamcę. Dachu i progu, belko i cegło, przepędźcie Oszusta z naszych snów.",
+      "loc_pl": "Młocie, kowadło, kuźnio i ogniu, przegońcie Kopytnego Kłamcę. Dachu i progu, belko i cegło, przepędźcie Szachraja z naszych snów.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Młocie, kowadło, kuźnio i ogniu, przegońcie Kopytnego Kłamcę. Dachu i progu, belko i cegło, przepędźcie Oszusta z naszych snów."
+      "text_tts": "Młocie, kowadło, kuźnio i ogniu, przegońcie Kopytnego Kłamcę. Dachu i progu, belko i cegło, przepędźcie Szachraja z naszych snów."
     },
     "HM1A0CO1": {
       "filename": "HM1A0CO1.WAV",
@@ -1466,13 +1466,13 @@
       "stt_en": "Receive thy pounding.",
       "stt_en_annotated": "Receive thy pounding.",
       "loc_en": "Receive thy pounding!",
-      "loc_pl": "Przyjmij należne ci młotowanie!",
+      "loc_pl": "Przyjmij należne ci ciosy!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Przyjmij należne ci młotowanie!"
+      "text_tts": "[shouts] Przyjmij należne ci ciosy!"
     },
     "HM1ATN_9": {
       "filename": "HM1ATN_9.WAV",
@@ -2067,13 +2067,13 @@
       "stt_en": "The Builder places thy challenges before thee as a stairway of hewn stone up the tower of thine life. When thou seekest to add to those challenges to compass thine pride, thou dost clutter the design of the stairway and introduce cracks and weaknesses through which the trickster mayest enter and bring thy ruin.",
       "stt_en_annotated": "The Builder places thy challenges before thee as a stairway of hewn stone up the tower of thine life. When thou seekest to add to those challenges to compass thine pride, thou dost clutter the design of the stairway and introduce cracks and weaknesses through which the trickster mayest enter and bring thy ruin.",
       "loc_en": "The Builder places thy challenges before thee as a stairway of hewn stone up the tower of thine life. When thou seekest to add to those challenges, to compass thine pride, thou dost clutter the design of the stairway, and introduce cracks and weaknesses, through which the Trickster mayest enter and bring thy ruin!",
-      "loc_pl": "Budowniczy stawia przed tobą próby niczym schody z ciosanego kamienia na szczyt wieży twego życia. Gdy pragniesz dokładać do tych prób, by zaspokoić swą pychę, zaśmiecasz kształt schodów i wprowadzasz pęknięcia oraz słabości, przez które Oszust może wtargnąć i przynieść ci zgubę!",
+      "loc_pl": "Budowniczy stawia przed tobą próby niczym schody z ciosanego kamienia na szczyt wieży twego życia. Gdy pragniesz dokładać do tych prób, by zaspokoić swą pychę, zaśmiecasz kształt schodów i wprowadzasz pęknięcia oraz słabości, przez które Szachraj może wtargnąć i przynieść ci zgubę!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Budowniczy stawia przed tobą próby niczym schody z ciosanego kamienia na szczyt wieży twego życia. Gdy pragniesz dokładać do tych prób, by zaspokoić swą pychę, zaśmiecasz kształt schodów i wprowadzasz pęknięcia oraz słabości, przez które Oszust może wtargnąć i przynieść ci zgubę!"
+      "text_tts": "Budowniczy stawia przed tobą próby niczym schody z ciosanego kamienia na szczyt wieży twego życia. Gdy pragniesz dokładać do tych prób, by zaspokoić swą pychę, zaśmiecasz kształt schodów i wprowadzasz pęknięcia oraz słabości, przez które Szachraj może wtargnąć i przynieść ci zgubę!"
     },
     "HM1C0315": {
       "filename": "HM1C0315.WAV",
@@ -2381,7 +2381,7 @@
       "stt_en": "Nay, simpleton. Knowest thou not to say Taffer is to speak the name of the defeated adversary, the trickster? 'Tis a corruption, a cloaking that acknowledges him without intent and gives him an entry into thy thoughts.",
       "stt_en_annotated": "Nay, simpleton. [pause 0.96s] Knowest thou not to say Taffer is to speak the name of the defeated adversary, the trickster? 'Tis a corruption, a cloaking that acknowledges him without intent [pause 0.44s] and gives him an entry into thy thoughts.",
       "loc_en": "Nay, simpleton. Knowest thou not to say 'Taffer' is to speak the name of the defeated adversary, the Trickster? 'Tis a corruption... a cloaking that acknowledges him without intent... and gives him an entry into thy thoughts.",
-      "loc_pl": "Nie, prostaku. Czyż nie wiesz, że mówić «taffer» to wymawiać imię pokonanego przeciwnika, Oszusta? To skażenie... zasłona, która uznaje go bezwiednie... i daje mu dostęp do twych myśli.",
+      "loc_pl": "Nie, prostaku. Czyż nie wiesz, że mówić «szuja» to wymawiać imię pokonanego przeciwnika, Szachraja? To skażenie... zasłona, która uznaje go bezwiednie... i daje mu dostęp do twych myśli.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2406,7 +2406,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie, prostaku. Czyż nie wiesz, że mówić \"taffer\" to wymawiać imię pokonanego przeciwnika, Oszusta? To skażenie... zasłona, która uznaje go bezwiednie... i daje mu dostęp do twych myśli."
+      "text_tts": "Nie, prostaku. Czyż nie wiesz, że mówić \"szuja\" to wymawiać imię pokonanego przeciwnika, Szachraja? To skażenie... zasłona, która uznaje go bezwiednie... i daje mu dostęp do twych myśli."
     },
     "HM1C0353": {
       "filename": "HM1C0353.WAV",
@@ -4033,7 +4033,7 @@
       "stt_en": "Ah, 'tis thee, the master thief. There is scant time to explain. The Trickster's foul beasts hath captured our high priest, and if we cannot retake him alive, all shall be lost. We dare not try a rescue. We lack thy skills of stealth and treachery, and our enemies must surely kill him should we make a bold attempt. Bring him back to us alive, and we may discuss how the Trickster himself can be defeated. He is held somewhere in the caverns and halls beyond that archway. May the Builder guide your steps.",
       "stt_en_annotated": "Ah, 'tis thee, [pause 0.56s] the master thief. [pause 0.82s] There is scant time to explain. The Trickster's foul beasts hath captured our high priest, and if we cannot retake him alive, all shall be lost. [pause 0.50s] We dare not try a rescue. [pause 0.46s] We lack thy skills of stealth and treachery, and our enemies must surely kill him should we make a bold attempt. [pause 0.70s] Bring him back to us alive, [pause 0.62s] and we may discuss how the Trickster himself can be defeated. [pause 0.90s] He is held somewhere in the caverns and halls beyond that archway. [pause 0.86s] May the Builder guide your steps.",
       "loc_en": "Ahh, 'tis thee, the master thief. There is scant time to explain. The Trickster's foul beasts hath captured our High Priest, and if we cannot retake him alive, all shall be lost. We dare not try a rescue; we lack thy skills of stealth and treachery, and our enemies must surely kill him should we make a bold attempt. Bring him back to us alive and we may discuss how the Trickster himself can be defeated. He is held somewhere in the caverns and halls beyond that archway. May The Builder guide your steps.",
-      "loc_pl": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Plugawa zgraja Oszusta pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Oszusta. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki.",
+      "loc_pl": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Szachraja. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4106,7 +4106,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Plugawa zgraja Oszusta pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Oszusta. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki."
+      "text_tts": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Szachraja. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki."
     },
     "HM1M1302": {
       "filename": "HM1M1302.WAV",
@@ -4222,13 +4222,13 @@
       "stt_en": "The trickster's foul beasts have captured our high priest, and if we cannot retake him alive, all shall be lost.",
       "stt_en_annotated": "The trickster's foul beasts have captured our high priest, and if we cannot retake him alive, all shall be lost.",
       "loc_en": "The Trickster's foul beasts hath captured our High Priest, and if we cannot retake him alive, all shall be lost.",
-      "loc_pl": "Plugawa zgraja Oszusta pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie.",
+      "loc_pl": "Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Plugawa zgraja Oszusta pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie."
+      "text_tts": "Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie."
     },
     "HM1M1307": {
       "filename": "HM1M1307.WAV",
@@ -4547,7 +4547,7 @@
       "stt_en": "There is a killer on the loose. There has been one death already.",
       "stt_en_annotated": "There is a killer on the loose. [pause 0.88s] There has been one death already.",
       "loc_en": "There is a killer on the loose! There has been one death, already!",
-      "loc_pl": "Grassuje tu morderca! Już doszło do jednej śmierci!",
+      "loc_pl": "Grasuje tu morderca! Już doszło do jednej śmierci!",
       "detected_audio_events": [],
       "detected_pauses": [
         {

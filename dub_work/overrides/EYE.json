@@ -15,7 +15,7 @@
       "stt_en": "Comes a man to rescue me. Poor man. The keepers have sealed the door, and only they know how to open them. Cross you the bridge to the grotto of the keeper's sentinel. Stand you on the pedestal and illuminate the statue with fire. Then will you discover the secret of the talisman.",
       "stt_en_annotated": "Comes a man to rescue me. [pause 1.34s] Poor man. [pause 1.28s] The keepers have sealed the door, [pause 1.62s] and only they know how to open them. [pause 1.40s] Cross you the bridge to the grotto of the keeper's sentinel. [pause 1.70s] Stand you on the pedestal [pause 1.06s] and illuminate the statue with fire. [pause 1.84s] Then will you discover [pause 1.18s] the secret [pause 0.66s] of the talisman.",
       "loc_en": "Comes a man to rescue me. Poor man. The Keepers have sealed the door and only they know how to open them. Cross you the bridge to the grotto of the Keepers' Sentinel. Stand you on the pedestal, and illuminate the statue with fire. Then you can discover the secret of the Talismans.",
-      "loc_pl": "Przychodzi człowiek, by mnie ocalić. Biedny człowiek. Strażnicy zapieczętowali drzwi i tylko oni wiedzą, jak je otworzyć. Przejdź przez most do groty Wartownika Strażników. Stań na piedestale i oświetl posąg ogniem. Wtedy odkryjesz sekret Talizmanów.",
+      "loc_pl": "Przychodzi człowiek, by mnie ocalić. Biedny człowiek. Opiekunowie zapieczętowali drzwi i tylko oni wiedzą, jak je otworzyć. Przejdź przez most do groty Wartownika Opiekunów. Stań na piedestale i oświetl posąg ogniem. Wtedy odkryjesz sekret Talizmanów.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -96,7 +96,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Przychodzi człowiek, by mnie ocalić... Biedny człowiek... Strażnicy zapieczętowali drzwi... i tylko oni wiedzą, jak je otworzyć... Przejdź przez most do groty wartownika Strażników... Stań na piedestale — i oświetl posąg ogniem... Wtedy odkryjesz... sekret — Talizmanu."
+      "text_tts": "Przychodzi człowiek, by mnie ocalić... Biedny człowiek... Opiekunowie zapieczętowali drzwi... i tylko oni wiedzą, jak je otworzyć... Przejdź przez most do groty Wartownika Opiekunów... Stań na piedestale — i oświetl posąg ogniem... Wtedy odkryjesz... sekret — Talizmanów."
     },
     "EYE02": {
       "filename": "EYE02.WAV",

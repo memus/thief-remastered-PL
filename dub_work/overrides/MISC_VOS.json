@@ -15,7 +15,7 @@
       "stt_en": "Stay away from my face, thief, or you'll be sorry.",
       "stt_en_annotated": "Stay away from my face, [pause 0.40s] thief, [pause 0.82s] or you'll be sorry.",
       "loc_en": "Stay away from my face, thief, or you'll be sorry.",
-      "loc_pl": "Trzymaj się z dala od mojej twarzy, złodzieju, bo pożałujesz.",
+      "loc_pl": "Zejdź mi z oczu, złodzieju, bo pożałujesz.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -40,7 +40,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Trzymaj się z dala od mojej twarzy — złodzieju... bo pożałujesz."
+      "text_tts": "Zejdź mi z oczu — złodzieju... bo pożałujesz."
     },
     "FAC002": {
       "filename": "Fac002.wav",

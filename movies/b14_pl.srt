@@ -16,7 +16,7 @@ czy pionek, którego z taką dumą wybrał, okaże się jego zgubą.
 
 5
 00:00:31,664 --> 00:00:34,200
-Kroniki Strażników
+Kroniki Opiekunów
 
 6
 00:00:34,980 --> 00:00:37,070
@@ -24,7 +24,7 @@ Garrett: Cóż, to już ten moment.
 
 7
 00:00:37,070 --> 00:00:43,250
-Młotowcy mówią, że dostali wieści, iż Constantine zszedł do swej krainy, by odprawić rytuał z Okiem.
+Młotowcy mówią, że dostali wieści, iż Konstantyn zszedł do swej krainy, by odprawić rytuał z Okiem.
 
 8
 00:00:44,140 --> 00:00:48,210
@@ -32,7 +32,7 @@ Młotowcy zbudowali mi fałszywe Oko z pułapką.
 
 9
 00:00:48,210 --> 00:00:52,610
-Jeśli zdołam podłożyć je za prawdziwe, powinno mu to sprawić trochę kłopotów.
+Jeśli zdołam podłożyć je zamiast prawdziwego, powinno mu to sprawić trochę kłopotów.
 
 10
 00:00:52,610 --> 00:00:54,350

@@ -181,13 +181,13 @@
       "stt_en": "Now, this is worth the price of admission.",
       "stt_en_annotated": "Now, this is worth the price of admission.",
       "loc_en": "Now this is worth the price of admission.",
-      "loc_pl": "To już jest warte ceny biletu.",
+      "loc_pl": "To już jest warte zachodu.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To już jest warte ceny biletu."
+      "text_tts": "To już jest warte zachodu."
     },
     "GAR012": {
       "filename": "Gar012.wav",
@@ -633,13 +633,13 @@
       "stt_en": "I'll never make any headway against this current.",
       "stt_en_annotated": "I'll never make any headway against this current.",
       "loc_en": "I'll never make any headway against this current!",
-      "loc_pl": "Nie przebiję się pod ten prąd!",
+      "loc_pl": "Nie przepłynę pod ten prąd!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie przebiję się pod ten prąd!"
+      "text_tts": "Nie przepłynę pod ten prąd!"
     },
     "GAR039": {
       "filename": "Gar039.wav",
@@ -647,13 +647,13 @@
       "stt_en": "Barrels like these can provide good cover in a pinch.",
       "stt_en_annotated": "Barrels like these can provide good cover in a pinch.",
       "loc_en": "Barrels like these can provide good cover in a pinch.",
-      "loc_pl": "Takie beczki potrafią dać niezłą osłonę w podbramkowej sytuacji.",
+      "loc_pl": "Takie beczki potrafią dać niezłą osłonę w krytycznej chwili.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Takie beczki potrafią dać niezłą osłonę w podbramkowej sytuacji."
+      "text_tts": "Takie beczki potrafią dać niezłą osłonę w krytycznej chwili."
     },
     "GAR040": {
       "filename": "Gar040.wav",
@@ -1514,7 +1514,7 @@
       "stt_en": "Taffer.",
       "stt_en_annotated": "Taffer.",
       "loc_en": "Taffer?",
-      "loc_pl": "Taffer?",
+      "loc_pl": "Parszywiec?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -1522,7 +1522,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taffer."
+      "text_tts": "Parszywiec?"
     },
     "GAR99104": {
       "filename": "gar99104.wav",
@@ -2331,7 +2331,7 @@
       "stt_en": "The Keepers were training me to be one of them, but I found other uses for those skills.",
       "stt_en_annotated": "The Keepers were training me to be one of them, [pause 0.78s] but I found other uses for those skills.",
       "loc_en": "The Keepers were training me to be one of them, but I found... other uses for those skills.",
-      "loc_pl": "Strażnicy szkolili mnie na jednego ze swoich, ale znalazłem... inne zastosowania dla tych umiejętności.",
+      "loc_pl": "Opiekunowie szkolili mnie na jednego ze swoich, ale znalazłem... inne zastosowania dla tych umiejętności.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2348,7 +2348,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Strażnicy szkolili mnie na jednego ze swoich... ale znalazłem inne zastosowania dla tych umiejętności."
+      "text_tts": "Opiekunowie szkolili mnie na jednego ze swoich... ale znalazłem inne zastosowania dla tych umiejętności."
     },
     "GARM0201": {
       "filename": "garm0201.wav",
@@ -2420,7 +2420,7 @@
       "stt_en": "[laughs] Could you possibly be any more helpful?",
       "stt_en_annotated": "[laughs] Could you possibly be any more helpful?",
       "loc_en": "Heh. Could you possible be any more helpful?",
-      "loc_pl": "Heh. Czy mogłeś być jeszcze bardziej pomocny?",
+      "loc_pl": "Heh. Więcej pomocy nie mogłem sobie wymarzyć.",
       "detected_audio_events": [
         "[laughs]"
       ],
@@ -2430,7 +2430,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] Czy mogłeś być jeszcze bardziej pomocny?"
+      "text_tts": "[laughs] Więcej pomocy nie mogłem sobie wymarzyć."
     },
     "GARM0205": {
       "filename": "garm0205.wav",
@@ -2480,7 +2480,7 @@
       "stt_en": "[laughs] It's a throne room. How pretentious can you get?",
       "stt_en_annotated": "[laughs] It's a throne room. [pause 0.72s] How pretentious can you get?",
       "loc_en": "Heh. It's a throne room. How pretentious can you get?",
-      "loc_pl": "Heh. Sala tronowa. Jak bardzo pretensjonalnym można być?",
+      "loc_pl": "Heh. Sala tronowa. Szczyt pretensjonalności.",
       "detected_audio_events": [
         "[laughs]"
       ],
@@ -2500,7 +2500,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] Sala tronowa... Jak bardzo pretensjonalnym można być?"
+      "text_tts": "[laughs] Sala tronowa... Szczyt pretensjonalności."
     },
     "GARM0209": {
       "filename": "garm0209.wav",
@@ -3212,13 +3212,13 @@
       "stt_en": "The Horn of Quintus, I presume.",
       "stt_en_annotated": "The Horn of Quintus, I presume.",
       "loc_en": "The Horn of Quintus, I presume.",
-      "loc_pl": "Róg Quintusa, jak mniemam.",
+      "loc_pl": "Róg Kwintusa, jak mniemam.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Róg Quintusa, jak mniemam."
+      "text_tts": "Róg Kwintusa, jak mniemam."
     },
     "GARM0407": {
       "filename": "GARM0407.WAV",
@@ -3226,7 +3226,7 @@
       "stt_en": "So this is the fabled Horn of Quintus. Hope no one minds if I just take it with me.",
       "stt_en_annotated": "So this is the fabled Horn of Quintus. [pause 1.46s] Hope no one minds if I just take it with me.",
       "loc_en": "So this is the fabled Horn of Quintus. Hope no one minds if I just take it with me.",
-      "loc_pl": "Więc to jest ten słynny Róg Quintusa. Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą.",
+      "loc_pl": "Więc to jest ten słynny Róg Kwintusa. Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3243,7 +3243,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Więc to jest ten słynny Róg Quintusa... Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą."
+      "text_tts": "Więc to jest ten słynny Róg Kwintusa... Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą."
     },
     "GARM0408": {
       "filename": "GARM0408.WAV",
@@ -3585,7 +3585,7 @@
       "stt_en": "Information on Constantine, almost as good as gold.",
       "stt_en_annotated": "Information on Constantine, [pause 0.58s] almost as good as gold.",
       "loc_en": "Information on Constantine! Almost as good as gold.",
-      "loc_pl": "Informacje o Constantine’ie! Prawie tak samo cenne jak złoto.",
+      "loc_pl": "Informacje o Konstantynie! Prawie tak samo cenne jak złoto.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3602,7 +3602,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Informacje o Constantine’ie... prawie tak samo cenne jak złoto."
+      "text_tts": "Informacje o Konstantynie... prawie tak samo cenne jak złoto."
     },
     "GARM0604": {
       "filename": "Garm0604.wav",
@@ -3649,7 +3649,7 @@
       "stt_en": "Looks like this place was built by my old pals, the Keepers. I wonder what they're hiding in here.",
       "stt_en_annotated": "Looks like this place was built by my old pals, the Keepers. [pause 1.02s] I wonder what they're hiding in here.",
       "loc_en": "Looks like this place was built by my old pals, the Keepers. I wonder what they're hiding in here.",
-      "loc_pl": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Strażnicy. Ciekawe, co tu ukrywają.",
+      "loc_pl": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Opiekunowie. Ciekawe, co tu ukrywają.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3666,7 +3666,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Strażnicy... Ciekawe, co tu ukrywają."
+      "text_tts": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Opiekunowie... Ciekawe, co tu ukrywają."
     },
     "GARM0901": {
       "filename": "GARM0901.WAV",
@@ -3741,13 +3741,13 @@
       "stt_en": "I wonder if the keepers have seen this.",
       "stt_en_annotated": "I wonder if the keepers have seen this.",
       "loc_en": "I wonder if the Keepers have seen this?",
-      "loc_pl": "Ciekawe, czy Strażnicy to widzieli?",
+      "loc_pl": "Ciekawe, czy Opiekunowie to widzieli?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ciekawe, czy Strażnicy to widzieli?"
+      "text_tts": "Ciekawe, czy Opiekunowie to widzieli?"
     },
     "GARM0906": {
       "filename": "garm0906.wav",
@@ -3780,13 +3780,13 @@
       "stt_en": "How can the Keepers keep this place a secret?",
       "stt_en_annotated": "How can the Keepers keep this place a secret?",
       "loc_en": "How can the Keepers keep this place a secret?",
-      "loc_pl": "Jak Strażnicy zdołali utrzymać to miejsce w tajemnicy?",
+      "loc_pl": "Jak Opiekunowie zdołali utrzymać to miejsce w tajemnicy?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jak Strażnicy zdołali utrzymać to miejsce w tajemnicy?"
+      "text_tts": "Jak Opiekunowie zdołali utrzymać to miejsce w tajemnicy?"
     },
     "GARM0908": {
       "filename": "garm0908.wav",
@@ -4273,7 +4273,7 @@
       "stt_en": "Damn. Looks like Constantine got here before me.",
       "stt_en_annotated": "Damn. [pause 1.26s] Looks like Constantine got here before me.",
       "loc_en": "Damn! Looks like Constantine got here before me.",
-      "loc_pl": "Cholera! Wygląda na to, że Constantine dotarł tu przede mną.",
+      "loc_pl": "Cholera! Wygląda na to, że Konstantyn dotarł tu przede mną.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4290,7 +4290,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cholera... Wygląda na to, że Constantine dotarł tu przede mną."
+      "text_tts": "Cholera... Wygląda na to, że Konstantyn dotarł tu przede mną."
     },
     "GARM1303": {
       "filename": "garm1303.wav",
@@ -4605,13 +4605,13 @@
       "stt_en": "What the hell is a taffer anyway?",
       "stt_en_annotated": "What the hell is a taffer anyway?",
       "loc_en": "What the hell is a 'Taffer' anyway?",
-      "loc_pl": "Co to do diabła w ogóle jest „taffer”?",
+      "loc_pl": "Co to do diabła w ogóle jest „drań”?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co to do diabła w ogóle jest „taffer”?"
+      "text_tts": "Co to do diabła w ogóle jest „drań”?"
     },
     "GAROT07": {
       "filename": "garOT07.wav",
@@ -4633,13 +4633,13 @@
       "stt_en": "I think Bafford's got too many bats in his belfry.",
       "stt_en_annotated": "I think Bafford's got too many bats in his belfry.",
       "loc_en": "I think Bafford's got too many bats in his belfry.",
-      "loc_pl": "Myślę, że Bafford ma za dużo nietoperzy pod sufitem.",
+      "loc_pl": "Myślę, że Bafford ma nie po kolei w głowie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Myślę, że Bafford ma za dużo nietoperzy pod sufitem."
+      "text_tts": "Myślę, że Bafford ma nie po kolei w głowie."
     },
     "GARPICK1": {
       "filename": "Garpick1.wav",

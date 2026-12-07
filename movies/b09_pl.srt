@@ -16,11 +16,11 @@ Wówczas postanowiliśmy zachować ją w ocalałych pismach.
 
 5
 00:00:33,730 --> 00:00:35,570
-Kroniki Strażników
+Kroniki Opiekunów
 
 6
 00:00:37,060 --> 00:00:43,470
-Strażnicy ukryli Talizman Ognia w miejscu, które nazywają Zaginionym Miastem.
+Opiekunowie ukryli Talizman Ognia w miejscu, które nazywają Zaginionym Miastem.
 
 7
 00:00:43,470 --> 00:00:46,980
@@ -28,7 +28,7 @@ Wieki temu jakiś kataklizm pogrzebał to miejsce pod ziemią.
 
 8
 00:00:47,870 --> 00:00:53,810
-Strażnicy zapieczętowali dostęp do miasta — szczelinę w dnie rzeki po wschodniej stronie.
+Opiekunowie zapieczętowali dostęp do miasta — szczelinę w dnie rzeki po wschodniej stronie.
 
 9
 00:00:53,810 --> 00:00:59,760
@@ -44,4 +44,4 @@ Pokazuje miasto... a przynajmniej to, jak wyglądało wtedy.
 
 12
 00:01:11,970 --> 00:01:14,130
-Mam nadzieję, że to stare miejsce za bardzo się nie zmieniło.
+Mam nadzieję, że niewiele się tam zmieniło.

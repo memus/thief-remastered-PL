@@ -155,7 +155,7 @@
       "stt_en": "I want to go. No. Go away.",
       "stt_en_annotated": "I want to go. [pause 0.98s] No. [pause 0.64s] Go away.",
       "loc_en": "(Muttering)",
-      "loc_pl": "(Mamrocze)",
+      "loc_pl": "Chcę tego... zaraz... wynocha...!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -181,7 +181,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": ""
+      "text_tts": "Chcę tego... zaraz... wynocha...!"
     },
     "AB2A1__1": {
       "filename": "ab2a1__1.wav",
@@ -546,13 +546,13 @@
       "stt_en": "Show yourself, Dava.",
       "stt_en_annotated": "Show yourself, Dava.",
       "loc_en": "Show yourself, taffer!",
-      "loc_pl": "Pokaż się, tafferze!",
+      "loc_pl": "Pokaż się, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Pokaż się, tafferze!"
+      "text_tts": "[angry] Pokaż się, szujo!"
     },
     "AB2A2__3": {
       "filename": "ab2a2__3.wav",
@@ -761,13 +761,13 @@
       "stt_en": "Catches you, ah.",
       "stt_en_annotated": "Catches you, ah.",
       "loc_en": "Hitsies you, aaaah!",
-      "loc_pl": "Walę cię, aaaach!",
+      "loc_pl": "Trafię cię, aaaach!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Walę cię, aaaach!"
+      "text_tts": "[shouts] Trafię cię, aaaach!"
     },
     "AB2A3NA5": {
       "filename": "ab2a3na5.wav",
@@ -1087,7 +1087,7 @@
       "stt_en": "[gasps] A sniper bludge me.",
       "stt_en_annotated": "[gasps] A sniper bludge me.",
       "loc_en": "Aaagh! A sniper bloods me!",
-      "loc_pl": "Aaagh! Strzelec z ukrycia mnie krwawi!",
+      "loc_pl": "Aaagh! Strzelec z ukrycia krew ze mnie puszcza!",
       "detected_audio_events": [
         "[gasps]"
       ],
@@ -1097,7 +1097,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[groans] Strzelec z ukrycia mnie krwawi!"
+      "text_tts": "[groans] Strzelec z ukrycia krew ze mnie puszcza!"
     },
     "AB2AMBW3": {
       "filename": "ab2ambw3.wav",
@@ -1175,13 +1175,13 @@
       "stt_en": "Now you die.",
       "stt_en_annotated": "Now you die.",
       "loc_en": "Now you die!",
-      "loc_pl": "Teraz zginiesz!",
+      "loc_pl": "Teraz zdychasz!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz zginiesz!"
+      "text_tts": "[shouts] Teraz zdychasz!"
     },
     "AB2ATW_2": {
       "filename": "ab2atw_2.wav",
@@ -1189,7 +1189,7 @@
       "stt_en": "[laughs]",
       "stt_en_annotated": "[laughs]",
       "loc_en": "Hehe hahahaha!",
-      "loc_pl": "Hehe hahahaha!",
+      "loc_pl": "He he hehehehehe!",
       "detected_audio_events": [
         "[laughs]"
       ],
@@ -1200,7 +1200,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": "Hehe hahahaha!"
+      "text_tts": "He he hehehehehe!"
     },
     "AB2ATWW1": {
       "filename": "ab2atww1.wav",
@@ -1972,13 +1972,13 @@
       "stt_en": "The green with cheese for your life.",
       "stt_en_annotated": "The green with cheese for your life.",
       "loc_en": "The green which leaves my own life!",
-      "loc_pl": "Zieleń, co odbiera mi życie!",
+      "loc_pl": "Dla zieleni twe życie uchodzi!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zieleń, co odbiera mi życie!"
+      "text_tts": "[angry] Dla zieleni twe życie uchodzi!"
     },
     "AB2HIT_4": {
       "filename": "ab2hit_4.wav",
@@ -2515,13 +2515,13 @@
       "stt_en": "Tell the brotherkin watch for a thief.",
       "stt_en_annotated": "Tell the brotherkin watch for a thief.",
       "loc_en": "Tell the brotherkin: Watch for a thief!",
-      "loc_pl": "Powiedz pobratymcom: pilnujcie przed złodziejem!",
+      "loc_pl": "Powiedz pobratymcom: strzeżcie się złodzieja!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Powiedz pobratymcom: pilnujcie przed złodziejem!"
+      "text_tts": "[angry] Powiedz pobratymcom: strzeżcie się złodzieja!"
     },
     "AB2ROTH1": {
       "filename": "ab2roth1.wav",
@@ -2705,7 +2705,7 @@
       "stt_en": "Alan Warnerbitch.",
       "stt_en_annotated": "Alan Warnerbitch.",
       "loc_en": "Tell and warn of this.",
-      "loc_pl": "Powiedzcie innym i ostrzeżcie przed tym.",
+      "loc_pl": "Powiedzcie innym, niech mają się na baczności!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -2713,7 +2713,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Powiedzcie innym i ostrzeżcie przed tym."
+      "text_tts": "[shouts] Powiedzcie innym, niech mają się na baczności!"
     },
     "AB2SEC_5": {
       "filename": "ab2sec_5.wav",

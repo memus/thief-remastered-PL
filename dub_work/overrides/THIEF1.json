@@ -118,13 +118,13 @@
       "stt_en": "You taffer, if we pulled a job on one of Ramirez's people, it would be war.",
       "stt_en_annotated": "You taffer, if we pulled a job on one of Ramirez's people, it would be war.",
       "loc_en": "You taffer! If we pulled a job on one of Ramirez' people, it would be war!",
-      "loc_pl": "Ty tafferze! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę!",
+      "loc_pl": "Ty szujo! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ty tafferze! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę!"
+      "text_tts": "Ty szujo! Gdybyśmy wywinęli taki numer komuś od Ramireza, mielibyśmy wojnę!"
     },
     "TH106704": {
       "filename": "TH106704.WAV",
@@ -324,7 +324,7 @@
       "stt_en": "[laughs] Nothing so tame. He can scarp out the way he came quick enough, but he don't want to go till he's got something.",
       "stt_en_annotated": "[laughs] Nothing so tame. [pause 0.42s] He can scarp out the way he came quick enough, but he don't want to go till he's got something.",
       "loc_en": "Nothin' so tame. He can scarp out the way he came quick enough, but he don't wanna go 'til he's got somethin'...",
-      "loc_pl": "Nic tak łagodnego. Mógł zwiać tą samą drogą, którą wszedł, ale nie chciał odejść z pustymi rękami...",
+      "loc_pl": "Gdzie tam, gorzej! Mógł zwiać tą samą drogą, którą wszedł, ale nie chciał odejść z pustymi rękami...",
       "detected_audio_events": [
         "[laughs]"
       ],
@@ -385,7 +385,7 @@
       "stt_en": "He's got the lady's cat, too. Cat claws a hole in the sack. Everything falls out except the cat, and that's halfway up his arm with claws every which way.",
       "stt_en_annotated": "He's got the lady's cat, too. [pause 0.80s] Cat claws a hole in the sack. Everything falls out except the cat, [pause 0.52s] and that's halfway up his arm with claws every which way.",
       "loc_en": "He's got the Lady's cat too! Cat claws a hole in the sack, everything falls out, except the cat...! And that's halfway up his arm, with claws every which way!",
-      "loc_pl": "Zapakował też kota tej damy! Kot rozdarł pazurem dziurę w worku, wszystko wypadło, oprócz kota...! A ten wlazł mu do połowy ręki, drapiąc na wszystkie strony!",
+      "loc_pl": "Zapakował też kota tej damy! Kot rozdarł pazurem dziurę w worku, wszystko wypadło, oprócz kota...! A ten wdrapał mu się po ręce aż do łokcia, drapiąc na wszystkie strony!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -410,7 +410,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Zapakował też kota tej damy! Kot rozdarł pazurem dziurę w worku, wszystko wypadło, oprócz kota...! A ten wlazł mu do połowy ręki, drapiąc na wszystkie strony!"
+      "text_tts": "Zapakował też kota tej damy! Kot rozdarł pazurem dziurę w worku, wszystko wypadło, oprócz kota...! A ten wdrapał mu się po ręce aż do łokcia, drapiąc na wszystkie strony!"
     },
     "TH106909": {
       "filename": "TH106909.WAV",
@@ -457,7 +457,7 @@
       "stt_en": "Hand of shadow, foot of air, open the door, okay?",
       "stt_en_annotated": "Hand of shadow, foot of air, [pause 0.42s] open the door, okay?",
       "loc_en": "\"Hand of shadow, foot of air\"... Open the door, okay?",
-      "loc_pl": "\"Dłoń z cienia, stopa z powietrza\"... Otwieraj drzwi, dobra?",
+      "loc_pl": "\\\"Dłoń z cienia, stopa z powietrza\\\"... Otwieraj drzwi, dobra?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -474,7 +474,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "\"Dłoń z cienia, stopa z powietrza\"... Otwieraj drzwi, dobra?"
+      "text_tts": "\\\"Dłoń z cienia, stopa z powietrza\\\"... Otwieraj drzwi, dobra?"
     },
     "TH107108": {
       "filename": "TH107108.WAV",
@@ -1448,13 +1448,13 @@
       "stt_en": "I've got you covered, Taffer.",
       "stt_en_annotated": "I've got you covered, Taffer.",
       "loc_en": "I've got you covered, taffer!",
-      "loc_pl": "Mam cię na muszce, tafferze!",
+      "loc_pl": "Nigdzie nie uciekniesz, draniu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mam cię na muszce, tafferze!"
+      "text_tts": "[shouts] Nigdzie nie uciekniesz, draniu!"
     },
     "TH1A3NA4": {
       "filename": "TH1A3NA4.WAV",
@@ -1590,13 +1590,13 @@
       "stt_en": "You won't stay hidden for long, Taffer.",
       "stt_en_annotated": "You won't stay hidden for long, Taffer.",
       "loc_en": "You won't stay hidden for long, taffer!",
-      "loc_pl": "Nie ukryjesz się na długo, tafferze!",
+      "loc_pl": "Nie ukryjesz się na długo, parszywcu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie ukryjesz się na długo, tafferze!"
+      "text_tts": "[shouts] Nie ukryjesz się na długo, parszywcu!"
     },
     "TH1ALMA1": {
       "filename": "TH1ALMA1.WAV",
@@ -1835,13 +1835,13 @@
       "stt_en": "I'm gonna make you bleed.",
       "stt_en_annotated": "I'm gonna make you bleed.",
       "loc_en": "I'm gonna make you bleed!",
-      "loc_pl": "Sprawię, że zakrwawisz!",
+      "loc_pl": "Upuszczę ci krwi!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Sprawię, że zakrwawisz!"
+      "text_tts": "[shouts] Upuszczę ci krwi!"
     },
     "TH1ATN_2": {
       "filename": "TH1ATN_2.WAV",
@@ -2150,13 +2150,13 @@
       "stt_en": "I'm gonna rob you of your organs, Taffer boy.",
       "stt_en_annotated": "I'm gonna rob you of your organs, Taffer boy.",
       "loc_en": "I'm gonna rob you of your organs, taffer boy!",
-      "loc_pl": "Wypruję ci flaki, tafferze!",
+      "loc_pl": "Wypruję ci flaki, draniu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wypruję ci flaki, tafferze!"
+      "text_tts": "[shouts] Wypruję ci flaki, draniu!"
     },
     "TH1CHGA2": {
       "filename": "TH1CHGA2.WAV",
@@ -3072,13 +3072,13 @@
       "stt_en": "Uh-oh, I smell trouble.",
       "stt_en_annotated": "Uh-oh, I smell trouble.",
       "loc_en": "This ain't right.",
-      "loc_pl": "To nie jest w porządku.",
+      "loc_pl": "Coś tu nie gra.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To nie jest w porządku."
+      "text_tts": "Coś tu nie gra."
     },
     "TH1TELC1": {
       "filename": "TH1TELC1.WAV",
@@ -3184,13 +3184,13 @@
       "stt_en": "Garrett is inside the compound.",
       "stt_en_annotated": "Garrett is inside the compound.",
       "loc_en": "Garrett is inside the compound!",
-      "loc_pl": "Garrett jest na terenie!",
+      "loc_pl": "Garrett wdarł się do środka!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Garrett jest na terenie!"
+      "text_tts": "[shouts] Garrett wdarł się do środka!"
     }
   }
 }

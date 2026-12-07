@@ -34,7 +34,7 @@
       "stt_en": "Snap, snap, puppy. [coughs] But I owe you, so [coughs] Felix went after the Horn of Quintus down at Bonehoard, left me his notes.",
       "stt_en_annotated": "Snap, snap, puppy. [cough] But I owe you, [pause 0.54s] so [cough] Felix went after the Horn of Quintus [pause 0.48s] down at Bonehoard, [pause 0.60s] left me his notes.",
       "loc_en": "Snap snap, puppy! (Coughing) But I owe ya, so... (Coughing)... Felix went after the Horn of Quintus, down the Bonehoard. Left me his notes.",
-      "loc_pl": "Ostrożnie, szczeniaku! (Kaszel) Ale jestem ci winien przysługę, więc... (Kaszel)... Felix poszedł po Róg Quintusa, w dół do Kościanego Skarbca. Zostawił mi swoje zapiski.",
+      "loc_pl": "Ostrożnie, szczeniaku! (Kaszel) Ale jestem ci winien przysługę, więc... (Kaszel)... Felix poszedł po Róg Kwintusa, w dół do Kościanego Skarbca. Zostawił mi swoje zapiski.",
       "detected_audio_events": [
         "[cough]",
         "[cough]"
@@ -70,7 +70,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Ostrożnie, szczeniaku... [cough] Ale jestem ci coś winien... [exhausted] więc — [cough] Felix poszedł po Róg Quintusa — w dół, do Kościanego Skarbca... zostawił mi swoje zapiski."
+      "text_tts": "[weakly] [raspy] Ostrożnie, szczeniaku... [cough] Ale jestem ci winien przysługę... [exhausted] więc — [cough] Felix poszedł po Róg Kwintusa — w dół, do Kościanego Skarbca... zostawił mi swoje zapiski."
     },
     "CUTC0105": {
       "filename": "CUTC0105.WAV",

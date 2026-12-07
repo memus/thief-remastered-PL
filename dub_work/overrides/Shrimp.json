@@ -857,13 +857,13 @@
       "stt_en": "How did you get this number?",
       "stt_en_annotated": "How did you get this number?",
       "loc_en": "Help me get this taffer!",
-      "loc_pl": "Pomóżcie mi dorwać tego taffera!",
+      "loc_pl": "Pomóżcie mi dorwać tego parszywca!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomóżcie mi dorwać tego taffera!"
+      "text_tts": "[shouts] Pomóżcie mi dorwać tego parszywca!"
     },
     "SS1CHGW4": {
       "filename": "ss1chgw4.wav",
@@ -1023,13 +1023,13 @@
       "stt_en": "We've got him on the ropes.",
       "stt_en_annotated": "We've got him on the ropes.",
       "loc_en": "We've got him on the ropes!",
-      "loc_pl": "Mamy go na deskach!",
+      "loc_pl": "Mamy go w garści!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Mamy go na deskach!"
+      "text_tts": "[angry] Mamy go w garści!"
     },
     "SS1HLO_2": {
       "filename": "ss1hlo_2.wav",

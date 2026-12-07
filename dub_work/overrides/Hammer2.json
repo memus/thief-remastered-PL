@@ -890,13 +890,13 @@
       "stt_en": "Thy trickery shall not last.",
       "stt_en_annotated": "Thy trickery shall not last.",
       "loc_en": "Thy trickery shall not last.",
-      "loc_pl": "Twe fortelowe sztuczki nie potrwają długo.",
+      "loc_pl": "Twe podstępne sztuczki nie potrwają długo.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Twe fortelowe sztuczki nie potrwają długo."
+      "text_tts": "Twe podstępne sztuczki nie potrwają długo."
     },
     "HM2A2SE3": {
       "filename": "hm2a2se3.wav",
@@ -1263,7 +1263,7 @@
       "stt_en": "Take thyself to the alarm. I hold the line.",
       "stt_en_annotated": "Take thyself to the alarm. [pause 0.40s] I hold the line.",
       "loc_en": "Take thyself to the alarm. I hold the line!",
-      "loc_pl": "Biegnij do alarmu. Ja utrzymam linię!",
+      "loc_pl": "Biegnij do alarmu. Ja utrzymam pozycję!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1280,7 +1280,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Biegnij do alarmu. Ja utrzymam linię!"
+      "text_tts": "[shouts] Biegnij do alarmu. Ja utrzymam pozycję!"
     },
     "HM2AMB_1": {
       "filename": "hm2amb_1.wav",
@@ -3656,13 +3656,13 @@
       "stt_en": "Help me pay this sinner his wages.",
       "stt_en_annotated": "Help me pay this sinner his wages.",
       "loc_en": "Help me pay this sinner his wages!",
-      "loc_pl": "Pomóżcie mi wypłacić temu grzesznikowi jego zapłatę!",
+      "loc_pl": "Pomóżcie mi wymierzyć temu grzesznikowi należną zapłatę!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomóżcie mi wypłacić temu grzesznikowi jego zapłatę!"
+      "text_tts": "[shouts] Pomóżcie mi wymierzyć temu grzesznikowi należną zapłatę!"
     },
     "HM2TELR1": {
       "filename": "hm2telr1.wav",

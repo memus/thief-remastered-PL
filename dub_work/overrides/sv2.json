@@ -1186,13 +1186,13 @@
       "stt_en": "Won't catch me down that way.",
       "stt_en_annotated": "Won't catch me down that way.",
       "loc_en": "Won't catch me down that way.",
-      "loc_pl": "Mnie tam nikt nie złapie.",
+      "loc_pl": "Moja noga tam nie postanie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mnie tam nikt nie złapie."
+      "text_tts": "Moja noga tam nie postanie."
     },
     "SV2C1102": {
       "filename": "SV2C1102.WAV",
@@ -1785,13 +1785,13 @@
       "stt_en": "Someone's searching for something, and we'll get the tab for it.",
       "stt_en_annotated": "Someone's searching for something, and we'll get the tab for it.",
       "loc_en": "Someone's searching for something, and we'll get the taff for it!",
-      "loc_pl": "Ktoś czegoś szuka, a my oberwiemy za to taffem!",
+      "loc_pl": "Ktoś czegoś szuka, a to my oberwiemy za to najbardziej!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ktoś czegoś szuka, a my oberwiemy za to taffem!"
+      "text_tts": "Ktoś czegoś szuka, a to my oberwiemy za to najbardziej!"
     },
     "SV2ROTH2": {
       "filename": "SV2ROTH2.WAV",

@@ -29,13 +29,13 @@
       "stt_en": "Yeah, yeah, Taffer, just deal me another hand.",
       "stt_en_annotated": "Yeah, yeah, Taffer, just deal me another hand.",
       "loc_en": "Yeah yeah, taffer, just... deal me another hand.",
-      "loc_pl": "Taa, taa, tafferze, po prostu... rozdaj kolejną partię.",
+      "loc_pl": "Taa, taa, łajdaku, po prostu... rozdaj kolejną partię.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa, taa, tafferze, po prostu... rozdaj kolejną partię."
+      "text_tts": "Taa, taa, łajdaku, po prostu... rozdaj kolejną partię."
     },
     "SV106304": {
       "filename": "sv106304.wav",
@@ -43,7 +43,7 @@
       "stt_en": "May the trickster find you in the dark.",
       "stt_en_annotated": "May the trickster find you in the dark.",
       "loc_en": "(May the Trickster find you in the dark...)",
-      "loc_pl": "(Oby Oszust dopadł cię w ciemności...)",
+      "loc_pl": "(Oby Szachraj dopadł cię w ciemności...)",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -51,7 +51,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[whispers] Oby Oszust dopadł cię w ciemności..."
+      "text_tts": "[whispers] Oby Szachraj dopadł cię w ciemności..."
     },
     "SV106306": {
       "filename": "sv106306.wav",
@@ -1493,7 +1493,7 @@
       "stt_en": "No, I ran. I don't want them turning eyes on me. It took forever to circle round.",
       "stt_en_annotated": "No, [pause 0.54s] I ran. [pause 0.78s] I don't want them turning eyes on me. [pause 0.84s] It took forever to circle round.",
       "loc_en": "No, I ran! I don't want them turning eyes on me. They took forever to circle round.",
-      "loc_pl": "Nie, uciekłem! Nie chcę, żeby zwrócili oczy na mnie. Zanim go otoczyli, trwało to całą wieczność.",
+      "loc_pl": "Nie, uciekłem! Nie chcę, żeby zwrócili na mnie uwagę. Strasznie długo im zeszło, zanim go otoczyli.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1526,7 +1526,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Nie, uciekłem! Nie chcę, żeby zwrócili oczy na mnie. Zanim go otoczyli, trwało to całą wieczność."
+      "text_tts": "Nie, uciekłem! Nie chcę, żeby zwrócili na mnie uwagę. Strasznie długo im zeszło, zanim go otoczyli."
     },
     "SV1C0802": {
       "filename": "SV1C0802.WAV",

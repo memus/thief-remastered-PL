@@ -43,13 +43,13 @@
       "stt_en": "Because so many now build without consideration for the master builder, his mark is no longer upon the life of the city, and the taint of the trickster will always seek entrance.",
       "stt_en_annotated": "Because so many now build without consideration for the master builder, his mark is no longer upon the life of the city, and the taint of the trickster will always seek entrance.",
       "loc_en": "(Muttering) Because so many now build without consideration for the Master Builder, His mark is no longer upon the life of The City, and the taint of The Trickster will always seek entrance.",
-      "loc_pl": "(Mamrocze) Ponieważ tak wielu buduje teraz bez względu na Mistrza Budowniczego, Jego znak nie spoczywa już na życiu Miasta, a skaza Oszusta zawsze będzie szukać przystępu.",
+      "loc_pl": "(Mamrocze) Ponieważ tak wielu buduje teraz bez względu na Mistrza Budowniczego, Jego znak nie spoczywa już na życiu Miasta, a skaza Szachraja zawsze będzie szukać przystępu.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Ponieważ tak wielu buduje teraz bez względu na Mistrza Budowniczego, Jego znak nie spoczywa już na życiu Miasta, a skaza Oszusta zawsze będzie szukać przystępu."
+      "text_tts": "[whispers] Ponieważ tak wielu buduje teraz bez względu na Mistrza Budowniczego, Jego znak nie spoczywa już na życiu Miasta, a skaza Szachraja zawsze będzie szukać przystępu."
     },
     "HM3A0CO1": {
       "filename": "HM3A0CO1.WAV",
@@ -1466,13 +1466,13 @@
       "stt_en": "Thou art the nail.",
       "stt_en_annotated": "Thou art the nail.",
       "loc_en": "Thou art the nail!",
-      "loc_pl": "Jesteś gwoździem!",
+      "loc_pl": "Jesteś jeno gwoździem!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jesteś gwoździem!"
+      "text_tts": "[shouts] Jesteś jeno gwoździem!"
     },
     "HM3ATN_7": {
       "filename": "HM3ATN_7.WAV",
@@ -3339,13 +3339,13 @@
       "stt_en": "Keep silent as possible. There are noises in the night that the builder did not intend.",
       "stt_en_annotated": "Keep silent as possible. There are noises in the night that the builder did not intend.",
       "loc_en": "Keep silent as possible, there are noises in the night that The Builder did not intend!",
-      "loc_pl": "Zachowajcie możliwą ciszę, w nocy słychać dźwięki, których Budowniczy nie zamierzył!",
+      "loc_pl": "Zachowajcie jak największą ciszę, w nocy słychać dźwięki, których Budowniczy nie przewidział!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zachowajcie możliwą ciszę, w nocy słychać dźwięki, których Budowniczy nie zamierzył!"
+      "text_tts": "[angry] Zachowajcie jak największą ciszę, w nocy słychać dźwięki, których Budowniczy nie przewidział!"
     },
     "HM3RUNA1": {
       "filename": "HM3RUNA1.WAV",

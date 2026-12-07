@@ -15,7 +15,7 @@
       "stt_en": "These pressure doors, they're a bloody nuisance. You gotta go out of your way just to find the toppin' lever.",
       "stt_en_annotated": "These pressure doors, they're a bloody nuisance. [pause 0.84s] You gotta go out of your way just to find the toppin' lever.",
       "loc_en": "These pressure doors, they're a bloody nuissance. Ya gotta go outta your way just to find the taffin' lever.",
-      "loc_pl": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę tafferską dźwignię.",
+      "loc_pl": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę szuja dźwignię.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -32,7 +32,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę tafferską dźwignię."
+      "text_tts": "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę szuja dźwignię."
     },
     "SG306202": {
       "filename": "SG306202.WAV",
@@ -1294,13 +1294,13 @@
       "stt_en": "Where are you, you tougher?",
       "stt_en_annotated": "Where are you, you tougher?",
       "loc_en": "Where are you, you taffer?",
-      "loc_pl": "Gdzie jesteś, tafferze?",
+      "loc_pl": "Gdzie jesteś, parszywcu?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Gdzie jesteś, tafferze?"
+      "text_tts": "[angry] Gdzie jesteś, parszywcu?"
     },
     "SG3A2SE4": {
       "filename": "Sg3a2se4.wav",
@@ -1845,13 +1845,13 @@
       "stt_en": "A yard of pain for you.",
       "stt_en_annotated": "A yard of pain for you.",
       "loc_en": "A yard of pain for you!",
-      "loc_pl": "Łokieć bólu dla ciebie!",
+      "loc_pl": "Masz tu pełną strzałę bólu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Łokieć bólu dla ciebie!"
+      "text_tts": "[shouts] Masz tu pełną strzałę bólu!"
     },
     "SG3ATB_2": {
       "filename": "Sg3atb_2.wav",
@@ -1873,13 +1873,13 @@
       "stt_en": "Can't run faster than an arrow, tougher.",
       "stt_en_annotated": "Can't run faster than an arrow, tougher.",
       "loc_en": "Can't run faster than an arrow, taffer!",
-      "loc_pl": "Nie uciekniesz szybciej niż strzała, tafferze!",
+      "loc_pl": "Nie uciekniesz szybciej niż strzała, draniu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie uciekniesz szybciej niż strzała, tafferze!"
+      "text_tts": "[shouts] Nie uciekniesz szybciej niż strzała, draniu!"
     },
     "SG3ATL_1": {
       "filename": "SG3ATL_1.WAV",
@@ -1955,13 +1955,13 @@
       "stt_en": "Fall over.",
       "stt_en_annotated": "Fall over.",
       "loc_en": "Fall over!",
-      "loc_pl": "Padnij!",
+      "loc_pl": "Padaj!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Padnij!"
+      "text_tts": "[shouts] Padaj!"
     },
     "SG3ATN_2": {
       "filename": "SG3ATN_2.WAV",
@@ -2713,13 +2713,13 @@
       "stt_en": "Like that helped me, you Topper.",
       "stt_en_annotated": "Like that helped me, you Topper.",
       "loc_en": "Like that helps me, you taffer.",
-      "loc_pl": "Co mi to niby pomoże, tafferze.",
+      "loc_pl": "Co mi to niby pomoże, łajdaku.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co mi to niby pomoże, tafferze."
+      "text_tts": "Co mi to niby pomoże, łajdaku."
     },
     "SG3C0606": {
       "filename": "Sg3c0606.wav",
@@ -3494,13 +3494,13 @@
       "stt_en": "Get the tower.",
       "stt_en_annotated": "Get the tower.",
       "loc_en": "Get the taffer!",
-      "loc_pl": "Brać taffera!",
+      "loc_pl": "Brać szuję!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Brać taffera!"
+      "text_tts": "[shouts] Brać szuję!"
     },
     "SG3DET_1": {
       "filename": "SG3DET_1.WAV",
@@ -3522,7 +3522,7 @@
       "stt_en": "I can wait, Taffer. I can wait.",
       "stt_en_annotated": "I can wait, Taffer. [pause 0.78s] I can wait.",
       "loc_en": "I can wait, taffer! I can wait.",
-      "loc_pl": "Mogę poczekać, tafferze! Mogę poczekać.",
+      "loc_pl": "Mogę poczekać, parszywcu! Mogę poczekać.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3539,7 +3539,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Mogę poczekać, tafferze! Mogę poczekać."
+      "text_tts": "[angry] Mogę poczekać, parszywcu! Mogę poczekać."
     },
     "SG3DET_3": {
       "filename": "SG3DET_3.WAV",
@@ -3999,7 +3999,7 @@
       "stt_en": "Nice love tat, Taffer.",
       "stt_en_annotated": "Nice love tat, [pause 0.54s] Taffer.",
       "loc_en": "Nice love pat, taffer!",
-      "loc_pl": "Miłe klepnięcie na powitanie, tafferze!",
+      "loc_pl": "Ależ pieszczotliwe klepnięcie, łajdaku!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4016,7 +4016,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Miłe klepnięcie na powitanie, tafferze!"
+      "text_tts": "[angry] Ależ pieszczotliwe klepnięcie, łajdaku!"
     },
     "SG3HUM1": {
       "filename": "SG3HUM1.WAV",
@@ -4251,13 +4251,13 @@
       "stt_en": "Some taffer's stolen the scepter.",
       "stt_en_annotated": "Some taffer's stolen the scepter.",
       "loc_en": "Some taffer's stolen the scepter!",
-      "loc_pl": "Jakiś taffer ukradł berło!",
+      "loc_pl": "Jakiś drań ukradł berło!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jakiś taffer ukradł berło!"
+      "text_tts": "[shouts] Jakiś drań ukradł berło!"
     },
     "SG3MIS_3": {
       "filename": "SG3MIS_3.WAV",
@@ -4820,13 +4820,13 @@
       "stt_en": "Some chaffers got in here.",
       "stt_en_annotated": "Some chaffers got in here.",
       "loc_en": "Some taffer's got in here.",
-      "loc_pl": "Jakiś taffer tu wszedł.",
+      "loc_pl": "Jakiś łajdak tu wszedł.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jakiś taffer tu wszedł."
+      "text_tts": "[angry] Jakiś łajdak tu wszedł."
     },
     "SG3SEC_4": {
       "filename": "SG3SEC_4.WAV",

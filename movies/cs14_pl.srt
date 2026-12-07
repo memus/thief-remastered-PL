@@ -1,10 +1,10 @@
 ﻿1
 00:01:02,000 --> 00:01:03,390
-Garrett: Hmph... Strażnicy.
+Garrett: Hm... Opiekunowie.
 
 2
 00:01:05,140 --> 00:01:07,180
-Strażnik: Myślisz więc, że wygrałeś?
+Opiekun: Myślisz więc, że wygrałeś?
 
 3
 00:01:07,180 --> 00:01:08,720
@@ -12,23 +12,23 @@ Garrett: Myślę, że odzyskałem swoje oko.
 
 4
 00:01:08,720 --> 00:01:11,470
-Strażnik: A jednak wciąż jesteś ślepy.
+Opiekun: A jednak wciąż jesteś ślepy.
 
 5
 00:01:11,470 --> 00:01:16,030
-Garrett: Jakbyś nie zauważył, właśnie uratowałem świat, wliczając w to ciebie.
+Garrett: Jakbyś nie zauważył, właśnie uratowałem świat — ciebie też.
 
 6
 00:01:16,030 --> 00:01:19,140
-Strażnik: Jak wiedzieliśmy, że uczynisz. Tak miało być.
+Opiekun: Wiedzieliśmy, że tak uczynisz. Tak miało być.
 
 7
 00:01:19,140 --> 00:01:21,580
-Garrett: Teraz sobie przypominam, czemu odszedłem od Strażników.
+Garrett: Teraz sobie przypominam, czemu odszedłem od Opiekunów.
 
 8
 00:01:21,580 --> 00:01:23,650
-Strażnik: A ja pamiętam, czemu pozwoliliśmy ci odejść.
+Opiekun: A ja pamiętam, czemu pozwoliliśmy ci odejść.
 
 9
 00:01:24,530 --> 00:01:26,130
@@ -40,7 +40,7 @@ Przyszedłeś mi pogratulować? Przyjąć mnie z powrotem na łono bractwa?
 
 11
 00:01:29,900 --> 00:01:33,470
-Strażnik: Dobrze więc. Powiem ci wprost.
+Opiekun: Dobrze więc. Powiem ci wprost.
 
 12
 00:01:33,470 --> 00:01:37,920
@@ -52,7 +52,7 @@ Ale nie ma już dla ciebie miejsca wśród nas.
 
 14
 00:01:41,180 --> 00:01:44,180
-Jednak wkrótce będziesz nas bardzo potrzebował... i to bardzo szybko.
+Jednak wkrótce będziesz nas bardzo potrzebował... i to szybciej, niż myślisz.
 
 15
 00:01:44,800 --> 00:01:45,970
@@ -68,7 +68,7 @@ Skończyłem z bohaterstwem...
 
 18
 00:01:50,720 --> 00:01:54,350
-Strażnik: Nie uciekniesz przed życiem tak, jak uciekłeś od nas, Garrett.
+Opiekun: Nie uciekniesz przed życiem tak, jak uciekłeś od nas, Garrett.
 
 19
 00:01:54,350 --> 00:01:58,480
@@ -84,11 +84,11 @@ Przyszedłem ci powiedzieć, że mądrze byłoby przeczytać ją teraz, jeśli w
 
 22
 00:02:09,550 --> 00:02:13,380
-Garrett: Próbuję zapomnieć, ale wy, Strażnicy, zostawiacie je dla mnie wszędzie.
+Garrett: Próbuję zapomnieć, ale wy, Opiekunowie, podsuwacie mi je na każdym kroku.
 
 23
 00:02:13,380 --> 00:02:16,590
-Strażnik: Tak. Masz więcej przyjaciół, niż sądzisz.
+Opiekun: Tak. Masz więcej przyjaciół, niż sądzisz.
 
 24
 00:02:16,590 --> 00:02:22,920
@@ -108,7 +108,7 @@ Powiedz im, że Garrett skończył.
 
 28
 00:02:31,870 --> 00:02:35,890
-Strażnik: Przekażę im to. Nic się nie zmieniło.
+Opiekun: Przekażę im to. Nic się nie zmieniło.
 
 29
 00:02:35,890 --> 00:02:38,000
@@ -116,7 +116,7 @@ Wszystko dzieje się tak, jak zostało zapisane.
 
 30
 00:02:38,000 --> 00:02:39,310
-Oszust nie żyje.
+Szachraj nie żyje.
 
 31
 00:02:39,310 --> 00:02:41,760

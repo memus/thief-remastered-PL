@@ -207,7 +207,7 @@
       "stt_en": "Fine. Untalented, taffer troglodyte.",
       "stt_en_annotated": "Fine. [pause 0.78s] Untalented, taffer troglodyte.",
       "loc_en": "Fine! Untalented taffer troglodyte!",
-      "loc_pl": "Świetnie! Beztalencie, taffer, troglodyta!",
+      "loc_pl": "Świetnie! Beztalencie, parszywiec, troglodyta!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -224,7 +224,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Świetnie! Beztalencie, taffer, troglodyta!"
+      "text_tts": "Świetnie! Beztalencie, parszywiec, troglodyta!"
     },
     "OP212501": {
       "filename": "op212501.wav",
@@ -279,7 +279,7 @@
       "stt_en": "Taffer.",
       "stt_en_annotated": "Taffer.",
       "loc_en": "Taffer!",
-      "loc_pl": "Taffer!",
+      "loc_pl": "Drań!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -287,7 +287,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taffer!"
+      "text_tts": "Drań!"
     },
     "OP212601": {
       "filename": "op212601.wav",
@@ -295,7 +295,7 @@
       "stt_en": "I couldn't disagree with you more. This opera is more of a travesty than a testament. The only thing overcome were my poor ears by that horrendous music Cribs has written.",
       "stt_en_annotated": "I couldn't disagree with you more. [pause 0.66s] This opera is more of a travesty than a testament. [pause 0.60s] The only thing overcome were my poor ears by that horrendous music Cribs has written.",
       "loc_en": "I couldn't disagree with you more! This opera is more of a travesty than a testament. The only thing overcome were my poor ears by that horrendous music Cribs has written!",
-      "loc_pl": "Nie mógłbym się z tobą bardziej nie zgodzić! Ta opera to raczej parodia niż świadectwo. Pokonane zostały jedynie moje biedne uszy przez tę koszmarną muzykę, którą napisał Cribs!",
+      "loc_pl": "Zupełnie się z tobą nie zgadzam! Ta opera to raczej parodia niż świadectwo. Jedyne, co tu pokonano, to moje biedne uszy — przez tę koszmarną muzykę, którą napisał Cribs!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -320,7 +320,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie mogłabym się z tobą bardziej nie zgodzić! Ta opera to raczej parodia niż świadectwo. Pokonane zostały jedynie moje biedne uszy przez tę koszmarną muzykę, którą napisał Cribs!"
+      "text_tts": "Zupełnie się z tobą nie zgadzam! Ta opera to raczej parodia niż świadectwo. Jedyne, co tu pokonano, to moje biedne uszy — przez tę koszmarną muzykę, którą napisał Cribs!"
     },
     "OP212603": {
       "filename": "op212603.wav",
@@ -328,7 +328,7 @@
       "stt_en": "That's not it at all. Since Valerius took over, we've had to endure this Mr. Cribbs and his twisted little operettas with Bines and Lycas as villains and other complete nonsense. How can you stand it?",
       "stt_en_annotated": "That's not it at all. [pause 0.60s] Since Valerius took over, we've had to endure this Mr. Cribbs and his twisted little operettas with Bines and Lycas as villains and other complete nonsense. [pause 0.68s] How can you stand it?",
       "loc_en": "That's not it at all! Since Valerius took over, we've had to endure this Mr. Cribs and his twisted little operettas with vines and likas as villains and other complete nonsense! How can you stand it?",
-      "loc_pl": "Wcale nie o to chodzi! Odkąd Valerius przejęła operę, musimy znosić tego pana Cribsa i jego pokręcone operetki z pnączami i likami jako czarnymi charakterami oraz innymi kompletnymi bzdurami! Jak możesz to znosić?",
+      "loc_pl": "Wcale nie o to chodzi! Odkąd Valerius przejęła operę, musimy znosić tego pana Cribsa i jego pokręcone operetki z pnączami i likami w roli czarnych charakterów oraz inne kompletne bzdury! Jak możesz to znosić?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -353,7 +353,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wcale nie o to chodzi! Odkąd Valerius przejęła operę, musimy znosić tego pana Cribsa i jego pokręcone operetki z pnączami i likami jako czarnymi charakterami oraz innymi kompletnymi bzdurami! Jak możesz to znosić?"
+      "text_tts": "Wcale nie o to chodzi! Odkąd Valerius przejęła operę, musimy znosić tego pana Cribsa i jego pokręcone operetki z pnączami i likami w roli czarnych charakterów oraz inne kompletne bzdury! Jak możesz to znosić?"
     },
     "OP212700": {
       "filename": "op212700.wav",
@@ -594,7 +594,7 @@
       "stt_en": "Seven salty sailors sweetly sang some sad sea songs. Seven sadly swiller... Oh, goodness me.",
       "stt_en_annotated": "Seven salty sailors sweetly sang some sad sea songs. Seven sadly swiller... [pause 0.42s] Oh, goodness me.",
       "loc_en": "Seven salty sailors sweetly sang some sad sea songs. Seven sadly swiller-- Oh, goodness me!",
-      "loc_pl": "Siedmiu słonych żeglarzy słodko śpiewało smutne pieśni o morzu. Siedmiu smutno... Och, mój Boże!",
+      "loc_pl": "Siedmiu słonych żeglarzy słodko snuło smutne śpiewy. Siedmiu smutno snuł... Och, mój Boże!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -611,7 +611,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Siedmiu słonych żeglarzy słodko śpiewało smutne pieśni o morzu. Siedmiu smutno... Och, mój Boże!"
+      "text_tts": "Siedmiu słonych żeglarzy słodko snuło smutne śpiewy. Siedmiu smutno snuł... Och, mój Boże!"
     },
     "OP2A0SI6": {
       "filename": "op2a0si6.wav",
@@ -652,7 +652,7 @@
       "stt_en": "La, la, la, la, la, la, la. La, la, la, la, la, la, la. La, la, la, la, la, la, la.",
       "stt_en_annotated": "La, la, la, la, la, la, la. La, [pause 0.92s] la, la, la, la, la, la. [pause 0.66s] La, la, la, la, la, la, la.",
       "loc_en": "La la la laaa la la laaa! La la la laaa la la laaa! La la la laaa la la laaa!",
-      "loc_pl": "La la la laaa la la laaa! La la la laaa la la laaa! La la la laaa la la laaa!",
+      "loc_pl": "La la la laaa la la laaa! La la la laaa la la laaa! La la la laaa la la laaa!\\n",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -678,7 +678,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "La la la laaa la la laaa! La la la laaa la la laaa! La la la laaa la la laaa!"
+      "text_tts": "La la la laaa la la laaa! La la la laaa la la laaa! La la la laaa la la laaa!\\n"
     },
     "OP2A0SI9": {
       "filename": "op2a0si9.wav",

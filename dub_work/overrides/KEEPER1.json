@@ -48,13 +48,13 @@
       "stt_en": "You aren't playing by the rules, young one.",
       "stt_en_annotated": "You aren't playing by the rules, young one.",
       "loc_en": "You aren't playing by the rules, young one.",
-      "loc_pl": "Nie postępujesz według zasad, młody.",
+      "loc_pl": "Nie postępujesz według zasad, młodzieńcze.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie postępujesz według zasad, młody."
+      "text_tts": "Nie postępujesz według zasad, młodzieńcze."
     },
     "KE1M0103": {
       "filename": "KE1M0103.WAV",

@@ -24,7 +24,7 @@ Zbiór listów kowala na wygnaniu
 
 7
 00:00:38,000 --> 00:00:43,510
-Oko, którego pragnie Constantine, znajduje się w opuszczonej katedrze Młotowców.
+Oko, którego pragnie Konstantyn, znajduje się w opuszczonej katedrze Młotowców.
 
 8
 00:00:43,510 --> 00:00:50,450
@@ -32,7 +32,7 @@ Katedra stoi w dzielnicy Miasta opuszczonej przed laty po jakiejś katastrofie.
 
 9
 00:00:51,700 --> 00:00:58,720
-Słyszałem opowieści o tamtym wydarzeniu, ale większość to dzikie plotki o hordach zombi i szalejących pożarach.
+Słyszałem opowieści o tamtym wydarzeniu, ale większość to niestworzone plotki o hordach zombi i szalejących pożarach.
 
 10
 00:00:59,820 --> 00:01:04,260

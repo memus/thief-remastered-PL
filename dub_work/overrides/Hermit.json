@@ -113,7 +113,7 @@
       "stt_en": "Oh, cruelest lady, you can take the treasure from the old shepherd's shrine. But evil, evil lady, why, oh, why did you take everything that was mine?",
       "stt_en_annotated": "Oh, [pause 0.52s] cruelest lady, [pause 0.82s] you can take the treasure from the old shepherd's shrine. But evil, evil lady, why, oh, why did you take everything that was mine?",
       "loc_en": "(Distantly Singing) Oh, cruelest Lady! You can take the treasure from the old Keeper's shrine, but evil, evil Lady, why, oh why did you take everything that was miiiiine?",
-      "loc_pl": "(Śpiewa w oddali) Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było mooojeeee?",
+      "loc_pl": "(Śpiewa w oddali) Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było mooojeeee?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -138,7 +138,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
+      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
     },
     "HMAA0CO1": {
       "filename": "hmAa0co1.wav",
@@ -244,7 +244,7 @@
       "stt_en": "[humming] Oh, yes. These are good. Yes. Ah, yes. [humming]",
       "stt_en_annotated": "[event: humming] Oh, yes. These are good. [pause 0.42s] Yes. Ah, [pause 0.56s] yes. [event: humming]",
       "loc_en": "(Distant Humming) ...Oh yes, that is very good isn't it? Yes hahaha yes...",
-      "loc_pl": "(Nuci w oddali) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...",
+      "loc_pl": "(Nuci w oddali) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...\\n",
       "detected_audio_events": [
         "[event: humming]",
         "[event: humming]"
@@ -373,7 +373,7 @@
       "stt_en": "[singing]",
       "stt_en_annotated": "[event: singing]",
       "loc_en": "(Distant Singing) A British tar is a soaring... hmm what? A bridge? A soaring...",
-      "loc_pl": "(Śpiewa w oddali) Dzielny marynarz to wzbijający się... hmm, co? Most? Wzbijający się...",
+      "loc_pl": "(Śpiewa w oddali) Dzielny marynarz to wzbijający się... hmm, co? Most? Wzbijający się... ",
       "detected_audio_events": [
         "[event: singing]"
       ],
@@ -505,7 +505,7 @@
       "stt_en": "Oh, cruelest lady, you can take the treasure from the old keeper's shrine. But evil, evil lady, why, oh why, did you take everything that was mine?",
       "stt_en_annotated": "Oh, cruelest lady, [pause 0.68s] you can take the treasure from the old keeper's shrine. But evil, evil lady, [pause 0.48s] why, oh why, did you take everything that was mine?",
       "loc_en": "(Singing) Oh, cruelest Lady! You can take the treasure from the old Keeper's shrine, but evil, evil Lady, why, oh why did you take everything that was miiiiine?",
-      "loc_pl": "(Śpiewa) Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było mooojeeee?",
+      "loc_pl": "(Śpiewa) Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było mooojeeee?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -530,7 +530,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Strażników, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
+      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
     },
     "HMT12201": {
       "filename": "HMT12201.WAV",
@@ -924,7 +924,7 @@
       "stt_en": "[humming] Oh, yes, it is very good, isn't it? Yes. Ah, yes. [humming]",
       "stt_en_annotated": "[event: humming] Oh, yes, it is very good, isn't it? Yes. Ah, yes. [event: humming]",
       "loc_en": "(Humming) ...Oh yes, that is very good isn't it? Yes hahaha yes...",
-      "loc_pl": "(Nuci) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...",
+      "loc_pl": "(Nuci) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...\\n",
       "detected_audio_events": [
         "[event: humming]",
         "[event: humming]"

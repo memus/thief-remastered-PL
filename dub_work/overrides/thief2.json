@@ -48,7 +48,7 @@
       "stt_en": "[sighs] I should never have gone union.",
       "stt_en_annotated": "[sighs] [pause 0.42s] I should never have gone union.",
       "loc_en": "(Sigh) I should never have gone union.",
-      "loc_pl": "(Wzdycha) Nigdy nie powinienem był wstępować do związku.",
+      "loc_pl": "(Wzdycha) Nigdy nie powinienem był wstępować do Gildii.",
       "detected_audio_events": [
         "[sighs]"
       ],
@@ -67,7 +67,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[sighs] Nigdy nie powinienem był wstępować do związku."
+      "text_tts": "[sighs] Nigdy nie powinienem był wstępować do Gildii."
     },
     "TH206601": {
       "filename": "TH206601.WAV",
@@ -186,7 +186,7 @@
       "stt_en": "[laughs] You mean to tell me this Taffer went through all the trouble of breaking into Lord Bavard's manor only in order to steal a scepter that had already been stolen?",
       "stt_en_annotated": "[laughs] [pause 0.50s] You mean to tell me this Taffer went through all the trouble of breaking into Lord Bavard's manor [pause 0.40s] only in order to steal a scepter that had already been stolen?",
       "loc_en": "Haha haha! You mean to tell me this taffer went through all the trouble breaking into Lord Baffords' manor, only in order to steal a scepter that had already been stolen?",
-      "loc_pl": "Haha haha! Chcesz mi powiedzieć, że ten taffer zadał sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?",
+      "loc_pl": "Haha haha! Chcesz mi powiedzieć, że ten łajdak zadał sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?",
       "detected_audio_events": [
         "[laughs]"
       ],
@@ -213,7 +213,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[laughs] Chcesz mi powiedzieć, że ten taffer zadał sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?"
+      "text_tts": "[laughs] Chcesz mi powiedzieć, że ten łajdak zadał sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?"
     },
     "TH206809": {
       "filename": "TH206809.WAV",
@@ -918,13 +918,13 @@
       "stt_en": "Did I just see what I think I saw?",
       "stt_en_annotated": "Did I just see what I think I saw?",
       "loc_en": "Did I just see what I think I saw...?",
-      "loc_pl": "Czy ja właśnie zobaczyłem to, co myślę, że zobaczyłem...?",
+      "loc_pl": "Czy ja dobrze widziałem...?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Czy ja właśnie zobaczyłem to, co myślę, że zobaczyłem...?"
+      "text_tts": "Czy ja dobrze widziałem...?"
     },
     "TH2A1VW1": {
       "filename": "TH2A1VW1.WAV",
@@ -1181,13 +1181,13 @@
       "stt_en": "I got you now, Tapper.",
       "stt_en_annotated": "I got you now, Tapper.",
       "loc_en": "I got you now, taffer!",
-      "loc_pl": "Teraz cię mam, tafferze!",
+      "loc_pl": "Teraz cię mam, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz cię mam, tafferze!"
+      "text_tts": "[shouts] Teraz cię mam, szujo!"
     },
     "TH2A3NA4": {
       "filename": "TH2A3NA4.WAV",
@@ -1709,13 +1709,13 @@
       "stt_en": "You gotta be quicker than that, Garrett.",
       "stt_en_annotated": "You gotta be quicker than that, Garrett.",
       "loc_en": "You gotta be quicker than that, Garrett!",
-      "loc_pl": "Musisz być szybszy niż to, Garrett!",
+      "loc_pl": "Musisz być szybszy, Garrett!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Musisz być szybszy niż to, Garrett!"
+      "text_tts": "[angry] Musisz być szybszy, Garrett!"
     },
     "TH2BLKW1": {
       "filename": "TH2BLKW1.WAV",
@@ -2328,7 +2328,7 @@
       "stt_en": "Someone's getting trigger-happy around here. Watch it.",
       "stt_en_annotated": "Someone's getting trigger-happy around here. [pause 0.40s] Watch it.",
       "loc_en": "Someone's getting trigger happy around here. Watch it!",
-      "loc_pl": "Ktoś tu za bardzo świerzbi palec na spuście. Uważajcie!",
+      "loc_pl": "Kogoś tu za bardzo świerzbi ręka. Uważajcie!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2345,7 +2345,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Kogoś tu za bardzo świerzbi palec na spuście. Uważajcie!"
+      "text_tts": "Kogoś tu za bardzo świerzbi ręka. Uważajcie!"
     },
     "TH2RINT1": {
       "filename": "TH2RINT1.WAV",
@@ -2593,7 +2593,7 @@
       "stt_en": "Hmm, this is wrong.",
       "stt_en_annotated": "Hmm, [pause 0.60s] this is wrong.",
       "loc_en": "Hmm... This is wrong.",
-      "loc_pl": "Hmm... To jest nie tak.",
+      "loc_pl": "Hmm... Coś tu jest nie tak.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2610,7 +2610,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Hmm... To jest nie tak."
+      "text_tts": "Hmm... Coś tu jest nie tak."
     },
     "TH2SMA_3": {
       "filename": "TH2SMA_3.WAV",
