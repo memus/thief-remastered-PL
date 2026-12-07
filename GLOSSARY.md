@@ -190,6 +190,10 @@ _Avoid_: Ton kaznodziejski Młotowców, potoczny slang
 Współczesny, cyniczny, potoczny język z suchym humorem (bez dodawania wulgaryzmów nieobecnych w oryginale).
 _Avoid_: Archaizmy, przesadny slang uliczny
 
+**Łacher** *(Taffer)*:
+Slangowe wyzwisko charakterystyczne dla świata gry (zgodnie z oficjalnym tłumaczeniem pudełkowym Cenegi), odmieniane naturalnie przez przypadki (*łachera*, *łacherze*, *łacherzy*, *łacherów*).
+_Avoid_: taffer, tafferze, tafferów (nieprzetłumaczona forma angielska)
+
 ### Zasady fonetyczne i didaskalia w dubbingu (TTS)
 
 **Didaskalia i odgłosy w nawiasach** *(`(Kaszel)`, `(Mamrocze)`, `(Wzdycha)`, `(Odchrząkuje)`, `(Śmieje się)` itp.)*:

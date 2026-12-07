@@ -83,7 +83,7 @@ Najpoważniejsze problemy to:
 - **Tekst EN:** `"I've got you covered, taffer!"`
 - **Obecny tekst PL:** `"Mam cię na muszce, tafferze!"`
 - **Problem:** Anachronizm — w świecie *Thief: The Dark Project* nie ma broni palnej z muszką (złodzieje używają mieczy, łuków i kusz).
-- **Proponowana poprawka:** `"Mam cię na celowniku, tafferze!"` (lub `"Nigdzie nie uciekniesz, tafferze!"`).
+- **Proponowana poprawka:** `"Mam cię na celowniku, łacherze!"` (lub `"Nigdzie nie uciekniesz, łacherze!"`, z użyciem `łacher` jak w wydaniu Cenegi).
 - **Wpływ na dubbing WAV:** **TAK** (`local/snd/THIEF1/Polish/TH1A3NA3.WAV`, wpis w `dub_work/manifest.json`).
 
 #### 10. `$TH1ATN_1` (linia 5564)
@@ -226,8 +226,8 @@ Najpoważniejsze problemy to:
 #### 29. `$DC2M21C03G` (linia 7085)
 - **Tekst EN:** `"Wha- City Watch?? Did your dear ma cradle ya too close to the wall, ya dim taffer? Ain't they the ones been beating us up all month, them and Baron's Police?"`
 - **Obecny tekst PL:** `"Co... Straż Miejska?? Czy twoja droga mamusia kołysała cię za blisko ściany, ty tępy tafferze? Czy to nie oni okładali nas przez cały miesiąc, oni i policja Barona?"`
-- **Problem:** **Niezgodność z `GLOSSARY.md`** (termin „policja” jest unikany i zakazany w realiach gry; w `GLOSSARY.md` pod *Straż Miejska* wskazano `_Avoid_: Policja Miejska`).
-- **Proponowana poprawka:** `"...oni i żołdacy Barona?"` (lub `"ludzie Barona"` / `"straż Barona"`).
+- **Problem:** **Niezgodność z `GLOSSARY.md`** (termin „policja” jest unikany i zakazany w realiach gry; w `GLOSSARY.md` pod *Straż Miejska* wskazano `_Avoid_: Policja Miejska`) oraz `taffer` → `łacher` (Cenega).
+- **Proponowana poprawka:** `"...ty tępy łacherze? Czy to nie oni okładali nas przez cały miesiąc, oni i żołdacy Barona?"` (lub `"ludzie Barona"` / `"straż Barona"`).
 - **Wpływ na dubbing WAV:** **NIE** (nowa misja M21, brak dubbingu WAV).
 
 #### 30. `$GL1A2SE3` (linia 7115) i `$GL1RUN_1` (linia 7153)

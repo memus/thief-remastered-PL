@@ -29,7 +29,7 @@ Zatwierdzony i zaktualizowany słownik terminologii ([GLOSSARY.md](../GLOSSARY.m
 - [Audyt językowy cz. 3: Dialogi i napisy ([subtitles], cz. 1)](./tickets/audit-02c-jezyk-dialogi-cz1.md): Zebrano błędy znaczeniowe, kalki idiomów i wpływ na dubbing WAV w [jezyk-dialogi-cz1.md](./research/jezyk-dialogi-cz1.md).
 - [Audyt językowy cz. 4: Dialogi i napisy ([subtitles], cz. 2)](./tickets/audit-02d-jezyk-dialogi-cz2.md): Wykryto 31 pozycji (17 z wpływem na istniejące WAV) w [jezyk-dialogi-cz2.md](./research/jezyk-dialogi-cz2.md).
 - [Audyt językowy cz. 5: Napisy do przerywników filmowych (movies/*_pl.srt)](./tickets/audit-02e-jezyk-napisy-filmowe.md): Zebrano kalki składniowe i wątpliwości z 27 plików `.srt` w [jezyk-napisy-filmowe.md](./research/jezyk-napisy-filmowe.md).
-- [Konsultacja i zatwierdzenie GLOSSARY.md oraz nazw własnych (grill-me)](./tickets/audit-03-konsultacja-glossary-i-nazw.md): Zatwierdzono zmiany w [GLOSSARY.md](../GLOSSARY.md): `Szachraj` (zamiast `Oszust`), `Konstantyn`, `Wiktoria`, `Kwintus` / `Róg Kwintusa`, `burrick / burricki` oraz doprecyzowanie `Mistrz Budowniczy`; bez zmian zostają `Blackjack`, `Młotowcy`, `Cutty`, `Cragscleft`, `Dayport`, `Kościany Skarbiec`.
+- [Konsultacja i zatwierdzenie GLOSSARY.md oraz nazw własnych (grill-me)](./tickets/audit-03-konsultacja-glossary-i-nazw.md): Zatwierdzono zmiany w [GLOSSARY.md](../GLOSSARY.md): `Szachraj` (zamiast `Oszust`), `Konstantyn`, `Wiktoria`, `Kwintus` / `Róg Kwintusa`, `burrick / burricki`, `łacher` (zamiast `taffer`, jak w wydaniu Cenegi) oraz doprecyzowanie `Mistrz Budowniczy`; bez zmian zostają `Blackjack`, `Młotowcy`, `Cutty`, `Cragscleft`, `Dayport`, `Kościany Skarbiec`.
 
 ## Not yet specified
 
