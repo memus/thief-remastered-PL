@@ -11,4 +11,6 @@ local/snd/**/*.mp3
 .env
 *.zip
 dub_work/.venv_fx/
+dub_work/.venv_whisper/
+dub_work/whisper_audit/
 
