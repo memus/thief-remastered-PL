@@ -1,0 +1,10 @@
+local/snd/Cutty/Polish/CUTM0301.WAV
+local/snd/Cutty/Polish/CUTM0302.WAV
+local/snd/ape1/Polish/ab1los_1.wav
+local/snd/ape1/Polish/ab1mis_3.wav
+local/snd/ape1/Polish/ab1runa4.wav
+local/snd/ape2/Polish/ab2a3na2.wav
+local/snd/ape2/Polish/ab2a3na3.wav
+local/snd/ape2/Polish/ab2a3na4.wav
+local/snd/ape2/Polish/ab2a3s_3.wav
+local/snd/ape2/Polish/ab2alma1.wav
