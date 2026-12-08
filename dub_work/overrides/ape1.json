@@ -322,13 +322,13 @@
       "stt_en": "Something moves.",
       "stt_en_annotated": "Something moves.",
       "loc_en": "Something moves?",
-      "loc_pl": "Coś się rucha?",
+      "loc_pl": "Coś się rusza?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Coś się rucha?"
+      "text_tts": "Coś się rusza?"
     },
     "AB1A1H_1": {
       "filename": "ab1a1h_1.wav",
@@ -499,7 +499,7 @@
       "stt_en": "Hey, there's someone over there.",
       "stt_en_annotated": "Hey, [pause 0.68s] there's someone over there.",
       "loc_en": "Hey! Sees someone over there?",
-      "loc_pl": "Hej! Widzi kogo tamoj?",
+      "loc_pl": "Hej! Kogoś tam widzi?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -516,7 +516,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Hej! Widzi kogo tamoj?"
+      "text_tts": "Hej! Kogoś tam widzi?"
     },
     "AB1A1VW3": {
       "filename": "ab1a1vw3.wav",
@@ -837,7 +837,7 @@
       "stt_en": "[growling] Where's your shadows now, man flesh?",
       "stt_en_annotated": "[event: growling] Where's your shadows now, man flesh?",
       "loc_en": "Hgghh! Where's your shadows now, manflesh!",
-      "loc_pl": "Hgghh! Kaj są twoje cienie, cłecze miącho!",
+      "loc_pl": "Grr! Gdzie są teraz twoje cienie, człecze mięcho!",
       "detected_audio_events": [
         "[event: growling]"
       ],
@@ -845,7 +845,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hgghh! Kaj są twoje cienie, cłecze miącho!"
+      "text_tts": "[shouts] [growls] Gdzie są teraz twoje cienie, człecze mięcho!"
     },
     "AB1A3S_1": {
       "filename": "ab1a3s_1.wav",
@@ -958,13 +958,13 @@
       "stt_en": "Ring the alarm.",
       "stt_en_annotated": "Ring the alarm.",
       "loc_en": "Ringsie the alarm!",
-      "loc_pl": "Bij na alarm!",
+      "loc_pl": "Bić na alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Bij na alarm!"
+      "text_tts": "[shouts] Bić na alarm!"
     },
     "AB1ALMA2": {
       "filename": "ab1alma2.wav",
@@ -972,13 +972,13 @@
       "stt_en": "For the alarm, aye.",
       "stt_en_annotated": "For the alarm, aye.",
       "loc_en": "For the alarm, I...!",
-      "loc_pl": "Na alarm, ja...!",
+      "loc_pl": "Na alarm, już!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Na alarm, ja...!"
+      "text_tts": "[shouts] Na alarm, już!"
     },
     "AB1ALMA3": {
       "filename": "ab1alma3.wav",
@@ -986,7 +986,7 @@
       "stt_en": "Alarm for you. Sound your death.",
       "stt_en_annotated": "Alarm for you. [pause 0.40s] Sound your death.",
       "loc_en": "Alarm for you! Sound your death!",
-      "loc_pl": "Alarm na ciebie! Niech zabrzmi twa śmierć!",
+      "loc_pl": "Alarm! Po twoją śmierć!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1003,7 +1003,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Alarm na ciebie! Niech zabrzmi twa śmierć!"
+      "text_tts": "[shouts] Alarm! Po twoją śmierć!"
     },
     "AB1ALMW1": {
       "filename": "ab1almw1.wav",
@@ -1031,7 +1031,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Bij się ze mną, skradajku tchórzliwy!"
+      "text_tts": "[shouts] Biij się ze mną, skradajku tchórzliwy!"
     },
     "AB1AMB_2": {
       "filename": "ab1amb_2.wav",
@@ -1515,7 +1515,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nic nam nie robi!"
+      "text_tts": "[angry] Nits nam nie robi!"
     },
     "AB1BOD_1": {
       "filename": "ab1bod_1.wav",
@@ -2013,13 +2013,13 @@
       "stt_en": "Leave, man flesh.",
       "stt_en_annotated": "Leave, man flesh.",
       "loc_en": "Bleed, manflesh!",
-      "loc_pl": "Krwaw, cłecze miącho!",
+      "loc_pl": "Lej krew, cłecze miącho!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Krwaw, cłecze miącho!"
+      "text_tts": "[angry] Lej krew, cłecze miącho!"
     },
     "AB1HIT_6": {
       "filename": "ab1hit_6.wav",
@@ -2183,13 +2183,13 @@
       "stt_en": "I meant the manse to hurt.",
       "stt_en_annotated": "I meant the manse to hurt.",
       "loc_en": "Meant the mansie to hurt?",
-      "loc_pl": "Miałeś zamiar skrzywdzić, cłeczyno?",
+      "loc_pl": "Chciał cłek mnie skrzywdzić?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Miałeś zamiar skrzywdzić, cłeczyno?"
+      "text_tts": "[angry] Chciał cłek mnie skrzywdzić?"
     },
     "AB1HND_3": {
       "filename": "ab1hnd_3.wav",
@@ -2286,7 +2286,7 @@
       "stt_en": "[growling] Where'd he go?",
       "stt_en_annotated": "[event: growling] Where'd he go?",
       "loc_en": "Hhhggh! Uggh! Wheresie go?!",
-      "loc_pl": "Hhhggh! Uggh! Kaj polazł?!",
+      "loc_pl": "Hhhggh! Uggh! Kaj on uciekł?!",
       "detected_audio_events": [
         "[event: growling]"
       ],
@@ -2294,7 +2294,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Hhhggh! Uggh! Kaj polazł?!"
+      "text_tts": "[angry] Hrrr! Ugh! Kaj on uciekł?!"
     },
     "AB1LOS_2": {
       "filename": "ab1los_2.wav",
@@ -2407,7 +2407,7 @@
       "stt_en": "Where's it go? Thief!",
       "stt_en_annotated": "Where's it go? [pause 0.56s] Thief!",
       "loc_en": "Wheresie go? Thief!",
-      "loc_pl": "Kaj polazł? Złodziej!",
+      "loc_pl": "Gdzie on poszedł? Złodziej!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2424,7 +2424,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Kaj polazł? Złodziej!"
+      "text_tts": "[angry] Gdzie on poszedł?... Złodziej!"
     },
     "AB1RBOD1": {
       "filename": "ab1rbod1.wav",
@@ -2780,7 +2780,7 @@
       "stt_en": "Aye, the man flesh struts with sword.",
       "stt_en_annotated": "Aye, [pause 0.60s] the man flesh struts with sword.",
       "loc_en": "Ai! The Manflesh threats with sword!",
-      "loc_pl": "Aj! Cłecze miącho mieczem grozi!",
+      "loc_pl": "Aj! Cłecze miącho nam mieczem grozi!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2797,7 +2797,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aj! Cłecze miącho mieczem grozi!"
+      "text_tts": "[shouts] Aj!... Cłecze miącho nam mieczem grozi!"
     },
     "AB1RUNA5": {
       "filename": "ab1runa5.wav",

@@ -7,10 +7,12 @@ import argparse
 import curses
 import json
 import os
+import shutil
 import subprocess
 import sys
 import textwrap
 import time
+import zipfile
 from pathlib import Path
 
 DEFAULT_ROOT = Path("local/snd")
@@ -18,6 +20,11 @@ DEFAULT_STATE = Path("dub_work/review_state.json")
 DEFAULT_EXPORT = Path("dub_work/review_flagged.txt")
 DEFAULT_MANIFEST = Path("dub_work/manifest.json")
 DEFAULT_STT_DIR = Path("dub_work/stt")
+DEFAULT_SRC_DIR = Path("dub_work/src")
+DEFAULT_REF_DIR = Path("dub_work/ref")
+DEFAULT_GAME_DIR = Path(
+    "/home/Gry/steamapps/common/Thief The Dark Project Remastered"
+)
 
 
 def parse_args() -> argparse.Namespace:
@@ -54,6 +61,24 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         default=DEFAULT_STT_DIR,
         help=f"Katalog cache STT do podglądu tekstu EN (domyślnie: {DEFAULT_STT_DIR}).",
+    )
+    parser.add_argument(
+        "--src-dir",
+        type=Path,
+        default=DEFAULT_SRC_DIR,
+        help=f"Katalog z oryginalnymi plikami WAV EN (domyślnie: {DEFAULT_SRC_DIR}).",
+    )
+    parser.add_argument(
+        "--ref-dir",
+        type=Path,
+        default=DEFAULT_REF_DIR,
+        help=f"Katalog zapasowy z referencyjnymi plikami WAV EN (domyślnie: {DEFAULT_REF_DIR}).",
+    )
+    parser.add_argument(
+        "--game-dir",
+        type=Path,
+        default=DEFAULT_GAME_DIR,
+        help=f"Katalog gry z archiwami .kpf do ekstrakcji brakujących WAV EN (domyślnie: {DEFAULT_GAME_DIR}).",
     )
     parser.add_argument(
         "--voice",
@@ -161,6 +186,124 @@ def save_state(
     os.replace(tmp_export, export_path)
 
 
+class EnglishWavResolver:
+    """Znajduje (i w razie potrzeby wypakowuje z KPF) oryginalne pliki WAV EN."""
+
+    def __init__(self, src_dir: Path, ref_dir: Path, game_dir: Path) -> None:
+        self.src_dir = src_dir
+        self.ref_dir = ref_dir
+        self.game_dir = game_dir
+        self._kpf_index: dict[str, tuple[Path, str, str, str]] | None = None
+        self._dir_cache: dict[Path, dict[str, Path]] = {}
+
+    @staticmethod
+    def _extract_voice_and_name(path: str) -> tuple[str, str]:
+        p = Path(path)
+        parts = p.parts
+        lower_parts = [part.lower() for part in parts]
+        if "snd" in lower_parts:
+            snd_idx = lower_parts.index("snd")
+            if snd_idx + 1 < len(parts):
+                return parts[snd_idx + 1], p.name
+        if len(parts) >= 3 and lower_parts[-2] == "polish":
+            return parts[-3], p.name
+        if len(parts) >= 2:
+            return parts[-2], p.name
+        return "", p.name
+
+    def _find_in_dir(self, directory: Path, filename: str) -> Path | None:
+        direct = directory / filename
+        if direct.is_file():
+            return direct
+        if not directory.is_dir():
+            return None
+        cached = self._dir_cache.get(directory)
+        if cached is None:
+            cached = {
+                entry.name.lower(): entry
+                for entry in directory.iterdir()
+                if entry.is_file()
+            }
+            self._dir_cache[directory] = cached
+        return cached.get(filename.lower())
+
+    def _find_voice_file(self, base_dir: Path, voice: str, filename: str) -> Path | None:
+        if not voice or not base_dir.is_dir():
+            return None
+        direct_dir = base_dir / voice
+        found = self._find_in_dir(direct_dir, filename)
+        if found is not None:
+            return found
+        voice_low = voice.lower()
+        for entry in base_dir.iterdir():
+            if entry.is_dir() and entry.name.lower() == voice_low:
+                return self._find_in_dir(entry, filename)
+        return None
+
+    def _ensure_kpf_index(self) -> dict[str, tuple[Path, str, str, str]]:
+        if self._kpf_index is not None:
+            return self._kpf_index
+        index: dict[str, tuple[Path, str, str, str]] = {}
+        kpf_specs = [
+            (self.game_dir / "thief.kpf", False),
+            (self.game_dir / "fms" / "thief-ttm.kpf", True),
+        ]
+        for kpf_path, is_ttm in kpf_specs:
+            if not kpf_path.is_file():
+                continue
+            try:
+                with zipfile.ZipFile(kpf_path, "r") as zf:
+                    for name in zf.namelist():
+                        parts = name.split("/")
+                        if not parts[-1].lower().endswith(".wav"):
+                            continue
+                        if is_ttm:
+                            if len(parts) == 3 and parts[0].lower() == "snd":
+                                key = f"{parts[1].lower()}/{parts[2].lower()}"
+                                index.setdefault(key, (kpf_path, name, parts[1], parts[2]))
+                        elif (
+                            len(parts) == 4
+                            and parts[0].lower() == "snd"
+                            and parts[2].lower() == "english"
+                        ):
+                            key = f"{parts[1].lower()}/{parts[3].lower()}"
+                            index.setdefault(key, (kpf_path, name, parts[1], parts[3]))
+            except (OSError, zipfile.BadZipFile):
+                continue
+        self._kpf_index = index
+        return index
+
+    def resolve(self, pl_path: str) -> str | None:
+        p = Path(pl_path)
+        if len(p.parts) >= 2 and p.parts[-2].lower() == "polish":
+            sibling_en = self._find_in_dir(p.parent.parent / "English", p.name)
+            if sibling_en is not None:
+                return sibling_en.as_posix()
+
+        voice, filename = self._extract_voice_and_name(pl_path)
+        for base_dir in (self.src_dir, self.ref_dir):
+            found = self._find_voice_file(base_dir, voice, filename)
+            if found is not None:
+                return found.as_posix()
+
+        if not voice:
+            return None
+        entry = self._ensure_kpf_index().get(f"{voice.lower()}/{filename.lower()}")
+        if entry is None:
+            return None
+        kpf_path, inner_path, exact_voice, exact_filename = entry
+        dest_path = self.src_dir / exact_voice / exact_filename
+        try:
+            dest_path.parent.mkdir(parents=True, exist_ok=True)
+            with zipfile.ZipFile(kpf_path, "r") as zf:
+                with zf.open(inner_path) as src, dest_path.open("wb") as dst:
+                    shutil.copyfileobj(src, dst)
+            self._dir_cache.pop(dest_path.parent, None)
+            return dest_path.as_posix()
+        except (OSError, KeyError, zipfile.BadZipFile):
+            return None
+
+
 class WavReviewTUI:
     def __init__(
         self,
@@ -170,6 +313,7 @@ class WavReviewTUI:
         export_path: Path,
         texts_pl: dict[str, str],
         texts_en: dict[str, str],
+        en_resolver: EnglishWavResolver,
     ) -> None:
         self.stdscr = stdscr
         self.files = [f.as_posix() for f in files]
@@ -177,6 +321,7 @@ class WavReviewTUI:
         self.export_path = export_path
         self.texts_pl = texts_pl
         self.texts_en = texts_en
+        self.en_resolver = en_resolver
 
         state = load_state(state_path)
         self.flagged: set[str] = set(state["flagged"])
@@ -240,14 +385,25 @@ class WavReviewTUI:
     def _start_play(self, idx: int) -> None:
         self._stop_mpv()
         self.cursor = idx
+        pl_path = self.files[idx]
+        if self.lang == "en":
+            play_path = self.en_resolver.resolve(pl_path)
+            if play_path is None:
+                self.playing_idx = None
+                self.status_msg = f"Brak oryginalnego pliku EN dla: {pl_path}"
+                return
+            status_prefix = "Odtwarzanie [EN]"
+        else:
+            play_path = pl_path
+            status_prefix = "Odtwarzanie [PL]"
+
         self.playing_idx = idx
-        path = self.files[idx]
         self.proc = subprocess.Popen(
-            ["mpv", "--no-video", "--really-quiet", path],
+            ["mpv", "--no-video", "--really-quiet", play_path],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
-        self.status_msg = f"Odtwarzanie: {path}"
+        self.status_msg = f"{status_prefix}: {play_path}"
 
     def _toggle_flag(self, idx: int) -> None:
         path = self.files[idx]
@@ -294,8 +450,7 @@ class WavReviewTUI:
             self._toggle_flag(self.cursor)
         elif key == ord("\t"):
             self.lang = "en" if self.lang == "pl" else "pl"
-            label = "EN" if self.lang == "en" else "PL"
-            self.status_msg = f"Widok tekstu: {label}"
+            self._start_play(self.cursor)
         elif key in (ord("p"), ord("P")):
             self._toggle_stop_play()
         elif key in (ord("r"), ord("R")):
@@ -480,6 +635,11 @@ def main() -> int:
 
     texts_pl = load_manifest_texts(args.manifest)
     texts_en = load_stt_texts(args.stt_dir)
+    en_resolver = EnglishWavResolver(
+        src_dir=args.src_dir,
+        ref_dir=args.ref_dir,
+        game_dir=args.game_dir,
+    )
     curses.wrapper(
         lambda stdscr: WavReviewTUI(
             stdscr=stdscr,
@@ -488,6 +648,7 @@ def main() -> int:
             export_path=args.export,
             texts_pl=texts_pl,
             texts_en=texts_en,
+            en_resolver=en_resolver,
         ).run()
     )
     print(f"Zapisano stan: {args.state}")

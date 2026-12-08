@@ -6,7 +6,7 @@ Implements the architecture decided in tickets d02 / d03:
      (or fms/thief-ttm.kpf), preserving exact archive casing, plus clean
      pcm_s16le reference samples from mods/t1rsfx.kpf.
   2. Analyze original EN audio via ElevenLabs Speech-to-Text (POST /v1/speech-to-text,
-     model scribe_v1, tag_audio_events=true, timestamps_granularity="word") into an
+     model scribe_v3, tag_audio_events=true, timestamps_granularity="word") into an
      idempotent cache dub_work/stt/<Voice>.json, extracting audio events (cough,
      laughs, sighs, etc.) and inter-word pauses (>= 0.4s / >= 0.8s).
   3. Compare and merge STT EN + reference/loc_english.txt + local/localization/loc_polish.txt
@@ -83,6 +83,10 @@ WORD_TOKEN_RE = re.compile(r"[A-Za-z0-9']+")
 PHONETIC_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bGarrettcie\b"), "Garecie"),
     (re.compile(r"\bgarrettcie\b"), "garecie"),
+    (re.compile(r"\bGarrett\b"), "Garet"),
+    (re.compile(r"\bgarrett\b"), "garet"),
+    (re.compile(r"\bCholera\b"), "Holera"),
+    (re.compile(r"\bcholera\b"), "holera"),
 ]
 
 STAGE_DIRECTION_V3_MAP: list[tuple[re.Pattern[str], str]] = [
@@ -468,7 +472,7 @@ def urlopen_with_retry(
 def elevenlabs_stt(
     api_key: str,
     audio_path: Path,
-    model_id: str = "scribe_v1",
+    model_id: str = "scribe_v3",
     language_code: str = "en",
 ) -> dict[str, Any]:
     """Transcribe source audio via ElevenLabs POST /v1/speech-to-text."""
@@ -986,10 +990,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--files", default=None, help="Comma-separated list of file stems to process")
     parser.add_argument("--limit", type=int, default=None, help="Max number of files to process")
     parser.add_argument("--overrides", type=Path, default=None, help="JSON map {STEM: text} or structured dub_work/overrides/<Voice>.json")
-    parser.add_argument("--stt", action="store_true", help="Run ElevenLabs STT (scribe_v1) with cache dub_work/stt/<Voice>.json")
+    parser.add_argument("--stt", action="store_true", help="Run ElevenLabs STT (scribe_v3) with cache dub_work/stt/<Voice>.json")
     parser.add_argument("--stt-only", action="store_true", help="Extract WAVs, run STT, generate dub_work/overrides/<Voice>.json and exit")
     parser.add_argument("--prepare-merge", action="store_true", help="Generate/refresh dub_work/overrides/<Voice>.json from STT cache + loc files and exit")
-    parser.add_argument("--stt-model-id", default="scribe_v1", help="ElevenLabs STT model (default: scribe_v1)")
+    parser.add_argument("--stt-model-id", default="scribe_v3", help="ElevenLabs STT model (default: scribe_v3)")
     parser.add_argument("--stt-min-duration", type=float, default=0.0, help="Skip STT for WAVs shorter than N seconds (default: 0.0)")
     parser.add_argument("--allow-untranslated", action="store_true", help="Allow lines identical to loc_english.txt")
     parser.add_argument("--dry-run", action="store_true", help="Inspect and report plan without writing or calling API")

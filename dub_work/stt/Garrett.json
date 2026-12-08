@@ -1,7 +1,7 @@
 {
   "voice": "Garrett",
-  "model_id": "scribe_v1",
-  "updated_at": "2026-12-04T12:53:58+00:00",
+  "model_id": "scribe_v3",
+  "updated_at": "2026-12-08T17:43:31+00:00",
   "items": {
     "GAR001": {
       "filename": "Gar001.wav",
@@ -76,7 +76,7 @@
           "end": 2.52
         }
       ],
-      "updated_at": "2026-12-04T12:50:38+00:00"
+      "updated_at": "2026-12-08T17:40:38+00:00"
     },
     "GAR002": {
       "filename": "Gar002.wav",
@@ -148,7 +148,7 @@
           "end": 2.52
         }
       ],
-      "updated_at": "2026-12-04T12:50:38+00:00"
+      "updated_at": "2026-12-08T17:40:39+00:00"
     },
     "GAR003": {
       "filename": "Gar003.wav",
@@ -250,7 +250,7 @@
           "end": 4.76
         }
       ],
-      "updated_at": "2026-12-04T12:50:39+00:00"
+      "updated_at": "2026-12-08T17:40:39+00:00"
     },
     "GAR004": {
       "filename": "Gar004.wav",
@@ -291,7 +291,7 @@
           "end": 0.96
         }
       ],
-      "updated_at": "2026-12-04T12:50:40+00:00"
+      "updated_at": "2026-12-08T17:40:40+00:00"
     },
     "GAR005": {
       "filename": "GAR005.WAV",
@@ -366,7 +366,7 @@
           "end": 2.72
         }
       ],
-      "updated_at": "2026-12-04T12:50:41+00:00"
+      "updated_at": "2026-12-08T17:40:40+00:00"
     },
     "GAR006": {
       "filename": "Gar006.wav",
@@ -399,7 +399,7 @@
           "end": 0.92
         }
       ],
-      "updated_at": "2026-12-04T12:50:42+00:00"
+      "updated_at": "2026-12-08T17:40:41+00:00"
     },
     "GAR007": {
       "filename": "Gar007.wav",
@@ -456,7 +456,7 @@
           "end": 2.24
         }
       ],
-      "updated_at": "2026-12-04T12:50:42+00:00"
+      "updated_at": "2026-12-08T17:40:41+00:00"
     },
     "GAR008": {
       "filename": "Gar008.wav",
@@ -495,7 +495,7 @@
           "end": 1.26
         }
       ],
-      "updated_at": "2026-12-04T12:50:43+00:00"
+      "updated_at": "2026-12-08T17:40:42+00:00"
     },
     "GAR009": {
       "filename": "Gar009.wav",
@@ -558,7 +558,7 @@
           "end": 2.74
         }
       ],
-      "updated_at": "2026-12-04T12:50:43+00:00"
+      "updated_at": "2026-12-08T17:40:42+00:00"
     },
     "GAR010": {
       "filename": "Gar010.wav",
@@ -603,7 +603,7 @@
           "end": 1.72
         }
       ],
-      "updated_at": "2026-12-04T12:50:44+00:00"
+      "updated_at": "2026-12-08T17:40:43+00:00"
     },
     "GAR011": {
       "filename": "Gar011.wav",
@@ -611,14 +611,14 @@
       "duration_s": 2.844,
       "status": "ok",
       "language_code": "eng",
-      "text": "Now, this is worth the price of admission.",
-      "annotated_text": "Now, this is worth the price of admission.",
+      "text": "Now this is worth the price of admission.",
+      "annotated_text": "Now this is worth the price of admission.",
       "word_count": 8,
       "audio_events": [],
       "pauses": [],
       "words": [
         {
-          "text": "Now,",
+          "text": "Now",
           "type": "word",
           "start": 0.12,
           "end": 0.42
@@ -666,7 +666,7 @@
           "end": 2.68
         }
       ],
-      "updated_at": "2026-12-04T12:50:44+00:00"
+      "updated_at": "2026-12-08T17:40:43+00:00"
     },
     "GAR012": {
       "filename": "Gar012.wav",
@@ -723,7 +723,7 @@
           "end": 2.32
         }
       ],
-      "updated_at": "2026-12-04T12:50:45+00:00"
+      "updated_at": "2026-12-08T17:40:44+00:00"
     },
     "GAR013": {
       "filename": "Gar013.wav",
@@ -780,7 +780,7 @@
           "end": 2.24
         }
       ],
-      "updated_at": "2026-12-04T12:50:46+00:00"
+      "updated_at": "2026-12-08T17:40:44+00:00"
     },
     "GAR014": {
       "filename": "Gar014.wav",
@@ -837,7 +837,7 @@
           "end": 2.46
         }
       ],
-      "updated_at": "2026-12-04T12:50:46+00:00"
+      "updated_at": "2026-12-08T17:40:45+00:00"
     },
     "GAR015": {
       "filename": "Gar015.wav",
@@ -894,7 +894,7 @@
           "end": 2.54
         }
       ],
-      "updated_at": "2026-12-04T12:50:47+00:00"
+      "updated_at": "2026-12-08T17:40:45+00:00"
     },
     "GAR016": {
       "filename": "Gar016.wav",
@@ -963,7 +963,7 @@
           "end": 2.2
         }
       ],
-      "updated_at": "2026-12-04T12:50:47+00:00"
+      "updated_at": "2026-12-08T17:40:46+00:00"
     },
     "GAR017": {
       "filename": "Gar017.wav",
@@ -1068,7 +1068,7 @@
           "end": 3.72
         }
       ],
-      "updated_at": "2026-12-04T12:50:48+00:00"
+      "updated_at": "2026-12-08T17:40:47+00:00"
     },
     "GAR018": {
       "filename": "Gar018.wav",
@@ -1131,7 +1131,7 @@
           "end": 2.38
         }
       ],
-      "updated_at": "2026-12-04T12:50:49+00:00"
+      "updated_at": "2026-12-08T17:40:47+00:00"
     },
     "GAR019": {
       "filename": "Gar019.wav",
@@ -1200,7 +1200,7 @@
           "end": 1.94
         }
       ],
-      "updated_at": "2026-12-04T12:50:49+00:00"
+      "updated_at": "2026-12-08T17:40:48+00:00"
     },
     "GAR020": {
       "filename": "Gar020.wav",
@@ -1269,7 +1269,7 @@
           "end": 2.6
         }
       ],
-      "updated_at": "2026-12-04T12:50:50+00:00"
+      "updated_at": "2026-12-08T17:40:48+00:00"
     },
     "GAR021": {
       "filename": "Gar021.wav",
@@ -1326,7 +1326,7 @@
           "end": 2.62
         }
       ],
-      "updated_at": "2026-12-04T12:50:50+00:00"
+      "updated_at": "2026-12-08T17:40:49+00:00"
     },
     "GAR022": {
       "filename": "Gar022.wav",
@@ -1412,7 +1412,7 @@
           "end": 4.64
         }
       ],
-      "updated_at": "2026-12-04T12:50:51+00:00"
+      "updated_at": "2026-12-08T17:40:49+00:00"
     },
     "GAR023": {
       "filename": "Gar023.wav",
@@ -1463,7 +1463,7 @@
           "end": 3.2
         }
       ],
-      "updated_at": "2026-12-04T12:50:52+00:00"
+      "updated_at": "2026-12-08T17:40:50+00:00"
     },
     "GAR024": {
       "filename": "Gar024.wav",
@@ -1508,7 +1508,7 @@
           "end": 1.24
         }
       ],
-      "updated_at": "2026-12-04T12:50:52+00:00"
+      "updated_at": "2026-12-08T17:40:51+00:00"
     },
     "GAR025": {
       "filename": "Gar025.wav",
@@ -1610,7 +1610,7 @@
           "end": 3.84
         }
       ],
-      "updated_at": "2026-12-04T12:50:53+00:00"
+      "updated_at": "2026-12-08T17:40:51+00:00"
     },
     "GAR026": {
       "filename": "Gar026.wav",
@@ -1697,7 +1697,7 @@
           "end": 4.24
         }
       ],
-      "updated_at": "2026-12-04T12:50:54+00:00"
+      "updated_at": "2026-12-08T17:40:52+00:00"
     },
     "GAR027": {
       "filename": "Gar027.wav",
@@ -1808,7 +1808,7 @@
           "end": 4.32
         }
       ],
-      "updated_at": "2026-12-04T12:50:55+00:00"
+      "updated_at": "2026-12-08T17:40:52+00:00"
     },
     "GAR028": {
       "filename": "GAR028.WAV",
@@ -1952,7 +1952,7 @@
           "end": 6.14
         }
       ],
-      "updated_at": "2026-12-04T12:50:56+00:00"
+      "updated_at": "2026-12-08T17:40:53+00:00"
     },
     "GAR029": {
       "filename": "Gar029.wav",
@@ -2006,7 +2006,7 @@
           "end": 2.94
         }
       ],
-      "updated_at": "2026-12-04T12:50:56+00:00"
+      "updated_at": "2026-12-08T17:40:54+00:00"
     },
     "GAR030": {
       "filename": "Gar030.wav",
@@ -2132,7 +2132,7 @@
           "end": 4.4
         }
       ],
-      "updated_at": "2026-12-04T12:50:57+00:00"
+      "updated_at": "2026-12-08T17:40:55+00:00"
     },
     "GAR031": {
       "filename": "Gar031.wav",
@@ -2231,7 +2231,7 @@
           "end": 3.74
         }
       ],
-      "updated_at": "2026-12-04T12:50:58+00:00"
+      "updated_at": "2026-12-08T17:40:56+00:00"
     },
     "GAR032": {
       "filename": "Gar032.wav",
@@ -2300,7 +2300,7 @@
           "end": 2.9
         }
       ],
-      "updated_at": "2026-12-04T12:50:58+00:00"
+      "updated_at": "2026-12-08T17:40:56+00:00"
     },
     "GAR033": {
       "filename": "Gar033.wav",
@@ -2441,7 +2441,7 @@
           "end": 5.52
         }
       ],
-      "updated_at": "2026-12-04T12:50:59+00:00"
+      "updated_at": "2026-12-08T17:40:57+00:00"
     },
     "GAR034": {
       "filename": "Gar034.wav",
@@ -2510,7 +2510,7 @@
           "end": 2.48
         }
       ],
-      "updated_at": "2026-12-04T12:51:00+00:00"
+      "updated_at": "2026-12-08T17:40:58+00:00"
     },
     "GAR035": {
       "filename": "Gar035.wav",
@@ -2597,7 +2597,7 @@
           "end": 3.34
         }
       ],
-      "updated_at": "2026-12-04T12:51:01+00:00"
+      "updated_at": "2026-12-08T17:40:58+00:00"
     },
     "GAR036": {
       "filename": "Gar036.wav",
@@ -2675,7 +2675,7 @@
           "end": 3.16
         }
       ],
-      "updated_at": "2026-12-04T12:51:01+00:00"
+      "updated_at": "2026-12-08T17:40:59+00:00"
     },
     "GAR037": {
       "filename": "Gar037.wav",
@@ -2744,7 +2744,7 @@
           "end": 2.02
         }
       ],
-      "updated_at": "2026-12-04T12:51:02+00:00"
+      "updated_at": "2026-12-08T17:40:59+00:00"
     },
     "GAR038": {
       "filename": "Gar038.wav",
@@ -2807,7 +2807,7 @@
           "end": 2.46
         }
       ],
-      "updated_at": "2026-12-04T12:51:03+00:00"
+      "updated_at": "2026-12-08T17:41:00+00:00"
     },
     "GAR039": {
       "filename": "Gar039.wav",
@@ -2882,7 +2882,7 @@
           "end": 2.86
         }
       ],
-      "updated_at": "2026-12-04T12:51:04+00:00"
+      "updated_at": "2026-12-08T17:41:00+00:00"
     },
     "GAR040": {
       "filename": "Gar040.wav",
@@ -2939,7 +2939,7 @@
           "end": 2.36
         }
       ],
-      "updated_at": "2026-12-04T12:51:04+00:00"
+      "updated_at": "2026-12-08T17:41:01+00:00"
     },
     "GAR041": {
       "filename": "Gar041.wav",
@@ -2984,7 +2984,7 @@
           "end": 2.68
         }
       ],
-      "updated_at": "2026-12-04T12:51:05+00:00"
+      "updated_at": "2026-12-08T17:41:01+00:00"
     },
     "GAR042": {
       "filename": "Gar042.wav",
@@ -3049,7 +3049,7 @@
           "end": 3.12
         }
       ],
-      "updated_at": "2026-12-04T12:51:06+00:00"
+      "updated_at": "2026-12-08T17:41:02+00:00"
     },
     "GAR043": {
       "filename": "Gar043.wav",
@@ -3133,7 +3133,7 @@
           "end": 3.86
         }
       ],
-      "updated_at": "2026-12-04T12:51:06+00:00"
+      "updated_at": "2026-12-08T17:41:03+00:00"
     },
     "GAR044": {
       "filename": "Gar044.wav",
@@ -3217,7 +3217,7 @@
           "end": 2.98
         }
       ],
-      "updated_at": "2026-12-04T12:51:07+00:00"
+      "updated_at": "2026-12-08T17:41:03+00:00"
     },
     "GAR045": {
       "filename": "Gar045.wav",
@@ -3274,7 +3274,7 @@
           "end": 2.38
         }
       ],
-      "updated_at": "2026-12-04T12:51:08+00:00"
+      "updated_at": "2026-12-08T17:41:04+00:00"
     },
     "GAR046": {
       "filename": "Gar046.wav",
@@ -3282,31 +3282,31 @@
       "duration_s": 2.577,
       "status": "ok",
       "language_code": "eng",
-      "text": "Hmm, this looks interesting.",
-      "annotated_text": "Hmm, [pause 0.84s] this looks interesting.",
+      "text": "Hmm. This looks interesting.",
+      "annotated_text": "Hmm. [pause 0.84s] This looks interesting.",
       "word_count": 4,
       "audio_events": [],
       "pauses": [
         {
-          "after_word": "Hmm,",
-          "before_word": "this",
-          "start": 0.54,
-          "end": 1.38,
+          "after_word": "Hmm.",
+          "before_word": "This",
+          "start": 0.56,
+          "end": 1.4,
           "duration_s": 0.84,
           "severity": "long"
         }
       ],
       "words": [
         {
-          "text": "Hmm,",
+          "text": "Hmm.",
           "type": "word",
           "start": 0.08,
-          "end": 0.54
+          "end": 0.56
         },
         {
-          "text": "this",
+          "text": "This",
           "type": "word",
-          "start": 1.38,
+          "start": 1.4,
           "end": 1.56
         },
         {
@@ -3322,7 +3322,7 @@
           "end": 2.42
         }
       ],
-      "updated_at": "2026-12-04T12:51:08+00:00"
+      "updated_at": "2026-12-08T17:41:04+00:00"
     },
     "GAR047": {
       "filename": "Gar047.wav",
@@ -3367,7 +3367,7 @@
           "end": 1.3
         }
       ],
-      "updated_at": "2026-12-04T12:51:09+00:00"
+      "updated_at": "2026-12-08T17:41:05+00:00"
     },
     "GAR048": {
       "filename": "Gar048.wav",
@@ -3424,7 +3424,7 @@
           "end": 2.12
         }
       ],
-      "updated_at": "2026-12-04T12:51:10+00:00"
+      "updated_at": "2026-12-08T17:41:05+00:00"
     },
     "GAR049": {
       "filename": "Gar049.wav",
@@ -3487,7 +3487,7 @@
           "end": 1.8
         }
       ],
-      "updated_at": "2026-12-04T12:51:10+00:00"
+      "updated_at": "2026-12-08T17:41:06+00:00"
     },
     "GAR050": {
       "filename": "Gar050.wav",
@@ -3559,7 +3559,7 @@
           "end": 2.4
         }
       ],
-      "updated_at": "2026-12-04T12:51:11+00:00"
+      "updated_at": "2026-12-08T17:41:06+00:00"
     },
     "GAR06100": {
       "filename": "gar06100.wav",
@@ -3580,7 +3580,7 @@
           "end": 0.94
         }
       ],
-      "updated_at": "2026-12-04T12:51:11+00:00"
+      "updated_at": "2026-12-08T17:41:07+00:00"
     },
     "GAR06101": {
       "filename": "gar06101.wav",
@@ -3619,7 +3619,7 @@
           "end": 1.3
         }
       ],
-      "updated_at": "2026-12-04T12:51:12+00:00"
+      "updated_at": "2026-12-08T17:41:07+00:00"
     },
     "GAR06102": {
       "filename": "gar06102.wav",
@@ -3667,7 +3667,7 @@
           "end": 1.78
         }
       ],
-      "updated_at": "2026-12-04T12:51:13+00:00"
+      "updated_at": "2026-12-08T17:41:08+00:00"
     },
     "GAR06103": {
       "filename": "gar06103.wav",
@@ -3675,17 +3675,17 @@
       "duration_s": 5.053,
       "status": "ok",
       "language_code": "eng",
-      "text": "Ugh, sewage is definitely not the glamorous part of the job.",
-      "annotated_text": "Ugh, [pause 0.86s] sewage is [pause 0.40s] definitely not the glamorous part of the job.",
+      "text": "Phwoar, sewage is definitely not the glamorous part of the job.",
+      "annotated_text": "Phwoar, [pause 0.88s] sewage is [pause 0.40s] definitely not the glamorous part of the job.",
       "word_count": 11,
       "audio_events": [],
       "pauses": [
         {
-          "after_word": "Ugh,",
+          "after_word": "Phwoar,",
           "before_word": "sewage",
-          "start": 0.64,
+          "start": 0.62,
           "end": 1.5,
-          "duration_s": 0.86,
+          "duration_s": 0.88,
           "severity": "long"
         },
         {
@@ -3699,10 +3699,10 @@
       ],
       "words": [
         {
-          "text": "Ugh,",
+          "text": "Phwoar,",
           "type": "word",
-          "start": 0.14,
-          "end": 0.64
+          "start": 0.16,
+          "end": 0.62
         },
         {
           "text": "sewage",
@@ -3765,7 +3765,7 @@
           "end": 4.9
         }
       ],
-      "updated_at": "2026-12-04T12:51:13+00:00"
+      "updated_at": "2026-12-08T17:41:09+00:00"
     },
     "GAR06104": {
       "filename": "gar06104.wav",
@@ -3816,7 +3816,7 @@
           "end": 2.16
         }
       ],
-      "updated_at": "2026-12-04T12:51:15+00:00"
+      "updated_at": "2026-12-08T17:41:09+00:00"
     },
     "GAR06105": {
       "filename": "gar06105.wav",
@@ -3930,7 +3930,7 @@
           "end": 4.94
         }
       ],
-      "updated_at": "2026-12-04T12:51:15+00:00"
+      "updated_at": "2026-12-08T17:41:10+00:00"
     },
     "GAR06106": {
       "filename": "gar06106.wav",
@@ -3981,7 +3981,7 @@
           "end": 1.88
         }
       ],
-      "updated_at": "2026-12-04T12:51:16+00:00"
+      "updated_at": "2026-12-08T17:41:10+00:00"
     },
     "GAR06107": {
       "filename": "gar06107.wav",
@@ -4032,7 +4032,7 @@
           "end": 1.6
         }
       ],
-      "updated_at": "2026-12-04T12:51:16+00:00"
+      "updated_at": "2026-12-08T17:41:11+00:00"
     },
     "GAR06108": {
       "filename": "gar06108.wav",
@@ -4101,7 +4101,7 @@
           "end": 2.24
         }
       ],
-      "updated_at": "2026-12-04T12:51:17+00:00"
+      "updated_at": "2026-12-08T17:41:11+00:00"
     },
     "GAR100": {
       "filename": "Gar100.wav",
@@ -4134,7 +4134,7 @@
           "end": 1.1
         }
       ],
-      "updated_at": "2026-12-04T12:51:18+00:00"
+      "updated_at": "2026-12-08T17:41:12+00:00"
     },
     "GAR101": {
       "filename": "gar101.wav",
@@ -4173,7 +4173,7 @@
           "end": 1.1
         }
       ],
-      "updated_at": "2026-12-04T12:51:18+00:00"
+      "updated_at": "2026-12-08T17:41:12+00:00"
     },
     "GAR10100": {
       "filename": "gar10100.wav",
@@ -4277,7 +4277,7 @@
           "end": 5.06
         }
       ],
-      "updated_at": "2026-12-04T12:51:19+00:00"
+      "updated_at": "2026-12-08T17:41:13+00:00"
     },
     "GAR10101": {
       "filename": "gar10101.wav",
@@ -4358,7 +4358,7 @@
           "end": 3.5
         }
       ],
-      "updated_at": "2026-12-04T12:51:19+00:00"
+      "updated_at": "2026-12-08T17:41:13+00:00"
     },
     "GAR10102": {
       "filename": "gar10102.wav",
@@ -4496,7 +4496,7 @@
           "end": 5.86
         }
       ],
-      "updated_at": "2026-12-04T12:51:20+00:00"
+      "updated_at": "2026-12-08T17:41:14+00:00"
     },
     "GAR10103": {
       "filename": "gar10103.wav",
@@ -4559,7 +4559,7 @@
           "end": 2.24
         }
       ],
-      "updated_at": "2026-12-04T12:51:21+00:00"
+      "updated_at": "2026-12-08T17:41:15+00:00"
     },
     "GAR10104": {
       "filename": "gar10104.wav",
@@ -4598,7 +4598,7 @@
           "end": 1.54
         }
       ],
-      "updated_at": "2026-12-04T12:51:21+00:00"
+      "updated_at": "2026-12-08T17:41:15+00:00"
     },
     "GAR102": {
       "filename": "gar102.wav",
@@ -4637,7 +4637,7 @@
           "end": 1.02
         }
       ],
-      "updated_at": "2026-12-04T12:51:22+00:00"
+      "updated_at": "2026-12-08T17:41:15+00:00"
     },
     "GAR103": {
       "filename": "gar103.wav",
@@ -4676,7 +4676,7 @@
           "end": 1.1
         }
       ],
-      "updated_at": "2026-12-04T12:51:23+00:00"
+      "updated_at": "2026-12-08T17:41:16+00:00"
     },
     "GAR104": {
       "filename": "gar104.wav",
@@ -4709,7 +4709,7 @@
           "end": 1.08
         }
       ],
-      "updated_at": "2026-12-04T12:51:23+00:00"
+      "updated_at": "2026-12-08T17:41:16+00:00"
     },
     "GAR105": {
       "filename": "gar105.wav",
@@ -4768,7 +4768,7 @@
           "end": 1.7
         }
       ],
-      "updated_at": "2026-12-04T12:51:24+00:00"
+      "updated_at": "2026-12-08T17:41:17+00:00"
     },
     "GAR106": {
       "filename": "gar106.wav",
@@ -4807,7 +4807,7 @@
           "end": 1.3
         }
       ],
-      "updated_at": "2026-12-04T12:51:24+00:00"
+      "updated_at": "2026-12-08T17:41:17+00:00"
     },
     "GAR107": {
       "filename": "gar107.wav",
@@ -4846,7 +4846,7 @@
           "end": 1.72
         }
       ],
-      "updated_at": "2026-12-04T12:51:25+00:00"
+      "updated_at": "2026-12-08T17:41:18+00:00"
     },
     "GAR108": {
       "filename": "gar108.wav",
@@ -4897,7 +4897,7 @@
           "end": 1.72
         }
       ],
-      "updated_at": "2026-12-04T12:51:25+00:00"
+      "updated_at": "2026-12-08T17:41:18+00:00"
     },
     "GAR110": {
       "filename": "gar110.wav",
@@ -4942,7 +4942,7 @@
           "end": 1.66
         }
       ],
-      "updated_at": "2026-12-04T12:51:26+00:00"
+      "updated_at": "2026-12-08T17:41:19+00:00"
     },
     "GAR111": {
       "filename": "gar111.wav",
@@ -4975,7 +4975,7 @@
           "end": 0.94
         }
       ],
-      "updated_at": "2026-12-04T12:51:27+00:00"
+      "updated_at": "2026-12-08T17:41:19+00:00"
     },
     "GAR120": {
       "filename": "gar120.wav",
@@ -5035,7 +5035,7 @@
           "end": 2.04
         }
       ],
-      "updated_at": "2026-12-04T12:51:27+00:00"
+      "updated_at": "2026-12-08T17:41:20+00:00"
     },
     "GAR121": {
       "filename": "gar121.wav",
@@ -5086,7 +5086,7 @@
           "end": 1.28
         }
       ],
-      "updated_at": "2026-12-04T12:51:28+00:00"
+      "updated_at": "2026-12-08T17:41:20+00:00"
     },
     "GAR12100": {
       "filename": "gar12100.wav",
@@ -5161,7 +5161,7 @@
           "end": 2.9
         }
       ],
-      "updated_at": "2026-12-04T12:51:29+00:00"
+      "updated_at": "2026-12-08T17:41:21+00:00"
     },
     "GAR12101": {
       "filename": "gar12101.wav",
@@ -5203,7 +5203,7 @@
           "end": 2.22
         }
       ],
-      "updated_at": "2026-12-04T12:51:29+00:00"
+      "updated_at": "2026-12-08T17:41:22+00:00"
     },
     "GAR12102": {
       "filename": "gar12102.wav",
@@ -5326,7 +5326,7 @@
           "end": 5.22
         }
       ],
-      "updated_at": "2026-12-04T12:51:30+00:00"
+      "updated_at": "2026-12-08T17:41:22+00:00"
     },
     "GAR12103": {
       "filename": "gar12103.wav",
@@ -5377,7 +5377,7 @@
           "end": 1.24
         }
       ],
-      "updated_at": "2026-12-04T12:51:31+00:00"
+      "updated_at": "2026-12-08T17:41:23+00:00"
     },
     "GAR12104": {
       "filename": "gar12104.wav",
@@ -5461,7 +5461,7 @@
           "end": 3.56
         }
       ],
-      "updated_at": "2026-12-04T12:51:31+00:00"
+      "updated_at": "2026-12-08T17:41:23+00:00"
     },
     "GAR12105": {
       "filename": "gar12105.wav",
@@ -5509,7 +5509,7 @@
           "end": 2.98
         }
       ],
-      "updated_at": "2026-12-04T12:51:32+00:00"
+      "updated_at": "2026-12-08T17:41:24+00:00"
     },
     "GAR12106": {
       "filename": "gar12106.wav",
@@ -5632,7 +5632,7 @@
           "end": 3.96
         }
       ],
-      "updated_at": "2026-12-04T12:51:33+00:00"
+      "updated_at": "2026-12-08T17:41:24+00:00"
     },
     "GAR12107": {
       "filename": "gar12107.wav",
@@ -5677,7 +5677,7 @@
           "end": 1.26
         }
       ],
-      "updated_at": "2026-12-04T12:51:34+00:00"
+      "updated_at": "2026-12-08T17:41:25+00:00"
     },
     "GAR12108": {
       "filename": "gar12108.wav",
@@ -5734,7 +5734,7 @@
           "end": 1.86
         }
       ],
-      "updated_at": "2026-12-04T12:51:34+00:00"
+      "updated_at": "2026-12-08T17:41:25+00:00"
     },
     "GAR99100": {
       "filename": "gar99100.wav",
@@ -5791,7 +5791,7 @@
           "end": 2.04
         }
       ],
-      "updated_at": "2026-12-04T12:51:35+00:00"
+      "updated_at": "2026-12-08T17:41:26+00:00"
     },
     "GAR99102": {
       "filename": "gar99102.wav",
@@ -5830,7 +5830,7 @@
           "end": 0.96
         }
       ],
-      "updated_at": "2026-12-04T12:51:35+00:00"
+      "updated_at": "2026-12-08T17:41:26+00:00"
     },
     "GAR99103": {
       "filename": "gar99103.wav",
@@ -5851,7 +5851,7 @@
           "end": 0.7
         }
       ],
-      "updated_at": "2026-12-04T12:51:36+00:00"
+      "updated_at": "2026-12-08T17:41:27+00:00"
     },
     "GAR99104": {
       "filename": "gar99104.wav",
@@ -5920,7 +5920,7 @@
           "end": 1.98
         }
       ],
-      "updated_at": "2026-12-04T12:51:37+00:00"
+      "updated_at": "2026-12-08T17:41:27+00:00"
     },
     "GAR99105": {
       "filename": "gar99105.wav",
@@ -5965,7 +5965,7 @@
           "end": 1.5
         }
       ],
-      "updated_at": "2026-12-04T12:51:37+00:00"
+      "updated_at": "2026-12-08T17:41:28+00:00"
     },
     "GAR99106": {
       "filename": "gar99106.wav",
@@ -6022,7 +6022,7 @@
           "end": 2.12
         }
       ],
-      "updated_at": "2026-12-04T12:51:38+00:00"
+      "updated_at": "2026-12-08T17:41:28+00:00"
     },
     "GAR99107": {
       "filename": "gar99107.wav",
@@ -6061,7 +6061,7 @@
           "end": 1.38
         }
       ],
-      "updated_at": "2026-12-04T12:51:38+00:00"
+      "updated_at": "2026-12-08T17:41:29+00:00"
     },
     "GAR99108": {
       "filename": "gar99108.wav",
@@ -6124,7 +6124,7 @@
           "end": 2.46
         }
       ],
-      "updated_at": "2026-12-04T12:51:39+00:00"
+      "updated_at": "2026-12-08T17:41:29+00:00"
     },
     "GAR99109": {
       "filename": "gar99109.wav",
@@ -6172,7 +6172,7 @@
           "end": 2.9
         }
       ],
-      "updated_at": "2026-12-04T12:51:40+00:00"
+      "updated_at": "2026-12-08T17:41:30+00:00"
     },
     "GAR99110": {
       "filename": "gar99110.wav",
@@ -6223,7 +6223,7 @@
           "end": 1.82
         }
       ],
-      "updated_at": "2026-12-04T12:51:40+00:00"
+      "updated_at": "2026-12-08T17:41:30+00:00"
     },
     "GARBREA1": {
       "filename": "garbrea1.wav",
@@ -6252,7 +6252,7 @@
           "end": 0.46
         }
       ],
-      "updated_at": "2026-12-04T12:51:41+00:00"
+      "updated_at": "2026-12-08T17:41:31+00:00"
     },
     "GARBREA2": {
       "filename": "GARBREA2.WAV",
@@ -6281,7 +6281,7 @@
           "end": 0.52
         }
       ],
-      "updated_at": "2026-12-04T12:51:41+00:00"
+      "updated_at": "2026-12-08T17:41:31+00:00"
     },
     "GARC0101": {
       "filename": "GARC0101.WAV",
@@ -6389,7 +6389,7 @@
           "end": 4.019
         }
       ],
-      "updated_at": "2026-12-04T12:51:42+00:00"
+      "updated_at": "2026-12-08T17:41:32+00:00"
     },
     "GARC0103": {
       "filename": "GARC0103.WAV",
@@ -6511,7 +6511,7 @@
           "end": 4.94
         }
       ],
-      "updated_at": "2026-12-04T12:51:44+00:00"
+      "updated_at": "2026-12-08T17:41:33+00:00"
     },
     "GARCLIM1": {
       "filename": "Garclim1.wav",
@@ -6540,7 +6540,7 @@
           "end": 0.34
         }
       ],
-      "updated_at": "2026-12-04T12:51:44+00:00"
+      "updated_at": "2026-12-08T17:41:34+00:00"
     },
     "GARCLIM2": {
       "filename": "Garclim2.wav",
@@ -6554,7 +6554,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:51:45+00:00"
+      "updated_at": "2026-12-08T17:41:34+00:00"
     },
     "GARCLIM3": {
       "filename": "Garclim3.wav",
@@ -6583,41 +6583,12 @@
           "end": 0.28
         }
       ],
-      "updated_at": "2026-12-04T12:51:45+00:00"
+      "updated_at": "2026-12-08T17:41:35+00:00"
     },
     "GARCOUG1": {
       "filename": "garcoug1.wav",
       "source_audio": "src/Garrett/garcoug1.wav",
       "duration_s": 0.462,
-      "status": "ok",
-      "language_code": "eng",
-      "text": "[coughs]",
-      "annotated_text": "[cough]",
-      "word_count": 0,
-      "audio_events": [
-        {
-          "raw": "[coughs]",
-          "v3_tag": "[cough]",
-          "start": 0.02,
-          "end": 0.46
-        }
-      ],
-      "pauses": [],
-      "words": [
-        {
-          "text": "[cough]",
-          "raw": "[coughs]",
-          "type": "audio_event",
-          "start": 0.02,
-          "end": 0.46
-        }
-      ],
-      "updated_at": "2026-12-04T12:51:46+00:00"
-    },
-    "GARCOUG2": {
-      "filename": "garcoug2.wav",
-      "source_audio": "src/Garrett/garcoug2.wav",
-      "duration_s": 0.621,
       "status": "ok",
       "language_code": "eng",
       "text": "[laughs]",
@@ -6627,8 +6598,8 @@
         {
           "raw": "[laughs]",
           "v3_tag": "[laughs]",
-          "start": 0.38,
-          "end": 0.5
+          "start": 0.02,
+          "end": 0.32
         }
       ],
       "pauses": [],
@@ -6637,11 +6608,40 @@
           "text": "[laughs]",
           "raw": "[laughs]",
           "type": "audio_event",
-          "start": 0.38,
+          "start": 0.02,
+          "end": 0.32
+        }
+      ],
+      "updated_at": "2026-12-08T17:41:35+00:00"
+    },
+    "GARCOUG2": {
+      "filename": "garcoug2.wav",
+      "source_audio": "src/Garrett/garcoug2.wav",
+      "duration_s": 0.621,
+      "status": "ok",
+      "language_code": "eng",
+      "text": "[coughs]",
+      "annotated_text": "[cough]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[coughs]",
+          "v3_tag": "[cough]",
+          "start": 0.36,
           "end": 0.5
         }
       ],
-      "updated_at": "2026-12-04T12:51:46+00:00"
+      "pauses": [],
+      "words": [
+        {
+          "text": "[cough]",
+          "raw": "[coughs]",
+          "type": "audio_event",
+          "start": 0.36,
+          "end": 0.5
+        }
+      ],
+      "updated_at": "2026-12-08T17:41:36+00:00"
     },
     "GARDIE1": {
       "filename": "Gardie1.wav",
@@ -6670,7 +6670,7 @@
           "end": 1.56
         }
       ],
-      "updated_at": "2026-12-04T12:51:47+00:00"
+      "updated_at": "2026-12-08T17:41:36+00:00"
     },
     "GARDIE2": {
       "filename": "Gardie2.wav",
@@ -6699,7 +6699,7 @@
           "end": 0.3
         }
       ],
-      "updated_at": "2026-12-04T12:51:48+00:00"
+      "updated_at": "2026-12-08T17:41:37+00:00"
     },
     "GARDROP1": {
       "filename": "gardrop1.wav",
@@ -6728,7 +6728,7 @@
           "end": 0.22
         }
       ],
-      "updated_at": "2026-12-04T12:51:48+00:00"
+      "updated_at": "2026-12-08T17:41:37+00:00"
     },
     "GARDROW1": {
       "filename": "GARDROW1.WAV",
@@ -6736,28 +6736,28 @@
       "duration_s": 0.701,
       "status": "ok",
       "language_code": "eng",
-      "text": "[groaning]",
-      "annotated_text": "[groans]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[groaning]",
-          "v3_tag": "[groans]",
-          "start": 0.1,
-          "end": 0.68
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.12,
+          "end": 0.42
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[groans]",
-          "raw": "[groaning]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
-          "start": 0.1,
-          "end": 0.68
+          "start": 0.12,
+          "end": 0.42
         }
       ],
-      "updated_at": "2026-12-04T12:51:49+00:00"
+      "updated_at": "2026-12-08T17:41:38+00:00"
     },
     "GARDROW2": {
       "filename": "GARDROW2.WAV",
@@ -6778,7 +6778,7 @@
           "end": 0.52
         }
       ],
-      "updated_at": "2026-12-04T12:51:49+00:00"
+      "updated_at": "2026-12-08T17:41:38+00:00"
     },
     "GARDROW3": {
       "filename": "GARDROW3.WAV",
@@ -6807,7 +6807,7 @@
           "end": 0.32
         }
       ],
-      "updated_at": "2026-12-04T12:51:50+00:00"
+      "updated_at": "2026-12-08T17:41:39+00:00"
     },
     "GARDROW4": {
       "filename": "GARDROW4.WAV",
@@ -6836,7 +6836,7 @@
           "end": 0.68
         }
       ],
-      "updated_at": "2026-12-04T12:51:50+00:00"
+      "updated_at": "2026-12-08T17:41:39+00:00"
     },
     "GARDROW5": {
       "filename": "GARDROW5.WAV",
@@ -6844,28 +6844,28 @@
       "duration_s": 0.732,
       "status": "ok",
       "language_code": "eng",
-      "text": "[moaning]",
-      "annotated_text": "[groans]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[moaning]",
-          "v3_tag": "[groans]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.08,
-          "end": 0.48
+          "end": 0.64
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[groans]",
-          "raw": "[moaning]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.08,
-          "end": 0.48
+          "end": 0.64
         }
       ],
-      "updated_at": "2026-12-04T12:51:51+00:00"
+      "updated_at": "2026-12-08T17:41:40+00:00"
     },
     "GARFIRE": {
       "filename": "GARFIRE.WAV",
@@ -6894,7 +6894,7 @@
           "end": 1.06
         }
       ],
-      "updated_at": "2026-12-04T12:51:52+00:00"
+      "updated_at": "2026-12-08T17:41:40+00:00"
     },
     "GARFIRE1": {
       "filename": "GARFIRE1.WAV",
@@ -6923,7 +6923,7 @@
           "end": 1.18
         }
       ],
-      "updated_at": "2026-12-04T12:51:52+00:00"
+      "updated_at": "2026-12-08T17:41:41+00:00"
     },
     "GARFIRE2": {
       "filename": "GARFIRE2.WAV",
@@ -6952,7 +6952,7 @@
           "end": 0.94
         }
       ],
-      "updated_at": "2026-12-04T12:51:53+00:00"
+      "updated_at": "2026-12-08T17:41:41+00:00"
     },
     "GARFIRE3": {
       "filename": "GARFIRE3.WAV",
@@ -6960,12 +6960,12 @@
       "duration_s": 0.851,
       "status": "ok",
       "language_code": "eng",
-      "text": "[grunts]",
+      "text": "[groans]",
       "annotated_text": "[groans]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[grunts]",
+          "raw": "[groans]",
           "v3_tag": "[groans]",
           "start": 0.06,
           "end": 0.82
@@ -6975,13 +6975,13 @@
       "words": [
         {
           "text": "[groans]",
-          "raw": "[grunts]",
+          "raw": "[groans]",
           "type": "audio_event",
           "start": 0.06,
           "end": 0.82
         }
       ],
-      "updated_at": "2026-12-04T12:51:54+00:00"
+      "updated_at": "2026-12-08T17:41:42+00:00"
     },
     "GARFIRE4": {
       "filename": "GARFIRE4.WAV",
@@ -6989,28 +6989,28 @@
       "duration_s": 0.94,
       "status": "ok",
       "language_code": "eng",
-      "text": "[sighing]",
+      "text": "[sighs]",
       "annotated_text": "[sighs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[sighing]",
+          "raw": "[sighs]",
           "v3_tag": "[sighs]",
           "start": 0.06,
-          "end": 0.9
+          "end": 0.92
         }
       ],
       "pauses": [],
       "words": [
         {
           "text": "[sighs]",
-          "raw": "[sighing]",
+          "raw": "[sighs]",
           "type": "audio_event",
           "start": 0.06,
-          "end": 0.9
+          "end": 0.92
         }
       ],
-      "updated_at": "2026-12-04T12:51:54+00:00"
+      "updated_at": "2026-12-08T17:41:42+00:00"
     },
     "GARFIRE5": {
       "filename": "GARFIRE5.WAV",
@@ -7039,7 +7039,7 @@
           "end": 0.36
         }
       ],
-      "updated_at": "2026-12-04T12:51:55+00:00"
+      "updated_at": "2026-12-08T17:41:43+00:00"
     },
     "GARGAG1": {
       "filename": "gargag1.wav",
@@ -7068,7 +7068,7 @@
           "end": 0.72
         }
       ],
-      "updated_at": "2026-12-04T12:51:56+00:00"
+      "updated_at": "2026-12-08T17:41:44+00:00"
     },
     "GARGAG2": {
       "filename": "gargag2.wav",
@@ -7097,7 +7097,7 @@
           "end": 2.02
         }
       ],
-      "updated_at": "2026-12-04T12:51:56+00:00"
+      "updated_at": "2026-12-08T17:41:44+00:00"
     },
     "GARGAG3": {
       "filename": "gargag3.wav",
@@ -7126,7 +7126,7 @@
           "end": 1.06
         }
       ],
-      "updated_at": "2026-12-04T12:51:57+00:00"
+      "updated_at": "2026-12-08T17:41:45+00:00"
     },
     "GARGRUN1": {
       "filename": "gargrun1.wav",
@@ -7134,28 +7134,28 @@
       "duration_s": 0.711,
       "status": "ok",
       "language_code": "eng",
-      "text": "[grunts]",
-      "annotated_text": "[groans]",
+      "text": "[growls]",
+      "annotated_text": "[event: growls]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[grunts]",
-          "v3_tag": "[groans]",
+          "raw": "[growls]",
+          "v3_tag": "[event: growls]",
           "start": 0.06,
-          "end": 0.66
+          "end": 0.62
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[groans]",
-          "raw": "[grunts]",
+          "text": "[event: growls]",
+          "raw": "[growls]",
           "type": "audio_event",
           "start": 0.06,
-          "end": 0.66
+          "end": 0.62
         }
       ],
-      "updated_at": "2026-12-04T12:51:57+00:00"
+      "updated_at": "2026-12-08T17:41:45+00:00"
     },
     "GARGRUN2": {
       "filename": "gargrun2.wav",
@@ -7184,7 +7184,7 @@
           "end": 0.48
         }
       ],
-      "updated_at": "2026-12-04T12:51:58+00:00"
+      "updated_at": "2026-12-08T17:41:46+00:00"
     },
     "GARHACK1": {
       "filename": "garhack1.wav",
@@ -7192,28 +7192,28 @@
       "duration_s": 2.932,
       "status": "ok",
       "language_code": "eng",
-      "text": "[gasping]",
-      "annotated_text": "[gasps]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[gasping]",
-          "v3_tag": "[gasps]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.06,
-          "end": 2.88
+          "end": 2.34
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[gasps]",
-          "raw": "[gasping]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.06,
-          "end": 2.88
+          "end": 2.34
         }
       ],
-      "updated_at": "2026-12-04T12:51:59+00:00"
+      "updated_at": "2026-12-08T17:41:47+00:00"
     },
     "GARHACK2": {
       "filename": "GARHACK2.WAV",
@@ -7242,7 +7242,7 @@
           "end": 1.64
         }
       ],
-      "updated_at": "2026-12-04T12:52:00+00:00"
+      "updated_at": "2026-12-08T17:41:48+00:00"
     },
     "GARHACK3": {
       "filename": "garhack3.wav",
@@ -7271,7 +7271,7 @@
           "end": 0.84
         }
       ],
-      "updated_at": "2026-12-04T12:52:00+00:00"
+      "updated_at": "2026-12-08T17:41:48+00:00"
     },
     "GARHHI_1": {
       "filename": "GARHHI_1.WAV",
@@ -7292,7 +7292,7 @@
           "end": 0.38
         }
       ],
-      "updated_at": "2026-12-04T12:52:01+00:00"
+      "updated_at": "2026-12-08T17:41:49+00:00"
     },
     "GARHHI_2": {
       "filename": "GARHHI_2.WAV",
@@ -7321,7 +7321,7 @@
           "end": 0.4
         }
       ],
-      "updated_at": "2026-12-04T12:52:01+00:00"
+      "updated_at": "2026-12-08T17:41:49+00:00"
     },
     "GARHHI_3": {
       "filename": "GARHHI_3.WAV",
@@ -7350,7 +7350,7 @@
           "end": 0.44
         }
       ],
-      "updated_at": "2026-12-04T12:52:02+00:00"
+      "updated_at": "2026-12-08T17:41:50+00:00"
     },
     "GARHHI_4": {
       "filename": "GARHHI_4.WAV",
@@ -7379,7 +7379,7 @@
           "end": 0.36
         }
       ],
-      "updated_at": "2026-12-04T12:52:03+00:00"
+      "updated_at": "2026-12-08T17:41:50+00:00"
     },
     "GARHLO_1": {
       "filename": "garhlo_1.wav",
@@ -7400,7 +7400,7 @@
           "end": 0.32
         }
       ],
-      "updated_at": "2026-12-04T12:52:03+00:00"
+      "updated_at": "2026-12-08T17:41:51+00:00"
     },
     "GARHLO_2": {
       "filename": "garhlo_2.wav",
@@ -7408,20 +7408,20 @@
       "duration_s": 0.984,
       "status": "ok",
       "language_code": "eng",
-      "text": "Oh.",
-      "annotated_text": "Oh.",
+      "text": "Ah.",
+      "annotated_text": "Ah.",
       "word_count": 1,
       "audio_events": [],
       "pauses": [],
       "words": [
         {
-          "text": "Oh.",
+          "text": "Ah.",
           "type": "word",
           "start": 0.1,
           "end": 0.72
         }
       ],
-      "updated_at": "2026-12-04T12:52:04+00:00"
+      "updated_at": "2026-12-08T17:41:52+00:00"
     },
     "GARHLO_3": {
       "filename": "GARHLO_3.WAV",
@@ -7429,20 +7429,28 @@
       "duration_s": 0.987,
       "status": "ok",
       "language_code": "eng",
-      "text": "Oh.",
-      "annotated_text": "Oh.",
-      "word_count": 1,
-      "audio_events": [],
+      "text": "[groans]",
+      "annotated_text": "[groans]",
+      "word_count": 0,
+      "audio_events": [
+        {
+          "raw": "[groans]",
+          "v3_tag": "[groans]",
+          "start": 0.04,
+          "end": 0.94
+        }
+      ],
       "pauses": [],
       "words": [
         {
-          "text": "Oh.",
-          "type": "word",
-          "start": 0.12,
-          "end": 0.72
+          "text": "[groans]",
+          "raw": "[groans]",
+          "type": "audio_event",
+          "start": 0.04,
+          "end": 0.94
         }
       ],
-      "updated_at": "2026-12-04T12:52:04+00:00"
+      "updated_at": "2026-12-08T17:41:52+00:00"
     },
     "GARHMMM": {
       "filename": "GARHMMM.WAV",
@@ -7463,7 +7471,7 @@
           "end": 0.28
         }
       ],
-      "updated_at": "2026-12-04T12:52:05+00:00"
+      "updated_at": "2026-12-08T17:41:53+00:00"
     },
     "GARM0101": {
       "filename": "GARM0101.WAV",
@@ -7595,7 +7603,7 @@
           "end": 5.58
         }
       ],
-      "updated_at": "2026-12-04T12:52:06+00:00"
+      "updated_at": "2026-12-08T17:41:53+00:00"
     },
     "GARM0201": {
       "filename": "garm0201.wav",
@@ -7691,7 +7699,7 @@
           "end": 3.62
         }
       ],
-      "updated_at": "2026-12-04T12:52:07+00:00"
+      "updated_at": "2026-12-08T17:41:54+00:00"
     },
     "GARM0202": {
       "filename": "garm0202.wav",
@@ -7793,7 +7801,7 @@
           "end": 3.42
         }
       ],
-      "updated_at": "2026-12-04T12:52:07+00:00"
+      "updated_at": "2026-12-08T17:41:55+00:00"
     },
     "GARM0203": {
       "filename": "garm0203.wav",
@@ -7826,7 +7834,7 @@
           "end": 1.6
         }
       ],
-      "updated_at": "2026-12-04T12:52:08+00:00"
+      "updated_at": "2026-12-08T17:41:56+00:00"
     },
     "GARM0204": {
       "filename": "garm0204.wav",
@@ -7897,7 +7905,7 @@
           "end": 3.32
         }
       ],
-      "updated_at": "2026-12-04T12:52:09+00:00"
+      "updated_at": "2026-12-08T17:41:57+00:00"
     },
     "GARM0205": {
       "filename": "garm0205.wav",
@@ -7960,7 +7968,7 @@
           "end": 2.5
         }
       ],
-      "updated_at": "2026-12-04T12:52:09+00:00"
+      "updated_at": "2026-12-08T17:41:57+00:00"
     },
     "GARM0206": {
       "filename": "garm0206.wav",
@@ -8047,7 +8055,7 @@
           "end": 2.64
         }
       ],
-      "updated_at": "2026-12-04T12:52:10+00:00"
+      "updated_at": "2026-12-08T17:41:58+00:00"
     },
     "GARM0207": {
       "filename": "garm0207.wav",
@@ -8140,7 +8148,7 @@
           "end": 3.02
         }
       ],
-      "updated_at": "2026-12-04T12:52:11+00:00"
+      "updated_at": "2026-12-08T17:41:58+00:00"
     },
     "GARM0208": {
       "filename": "garm0208.wav",
@@ -8148,13 +8156,13 @@
       "duration_s": 4.717,
       "status": "ok",
       "language_code": "eng",
-      "text": "[laughs] It's a throne room. How pretentious can you get?",
-      "annotated_text": "[laughs] It's a throne room. [pause 0.72s] How pretentious can you get?",
+      "text": "[chuckles] It's a throne room. How pretentious can you get?",
+      "annotated_text": "[chuckles] It's a throne room. [pause 0.72s] How pretentious can you get?",
       "word_count": 9,
       "audio_events": [
         {
-          "raw": "[laughs]",
-          "v3_tag": "[laughs]",
+          "raw": "[chuckles]",
+          "v3_tag": "[chuckles]",
           "start": 0.0,
           "end": 0.72
         }
@@ -8171,8 +8179,8 @@
       ],
       "words": [
         {
-          "text": "[laughs]",
-          "raw": "[laughs]",
+          "text": "[chuckles]",
+          "raw": "[chuckles]",
           "type": "audio_event",
           "start": 0.0,
           "end": 0.72
@@ -8232,7 +8240,7 @@
           "end": 4.7
         }
       ],
-      "updated_at": "2026-12-04T12:52:12+00:00"
+      "updated_at": "2026-12-08T17:41:59+00:00"
     },
     "GARM0209": {
       "filename": "garm0209.wav",
@@ -8265,7 +8273,7 @@
           "end": 1.34
         }
       ],
-      "updated_at": "2026-12-04T12:52:13+00:00"
+      "updated_at": "2026-12-08T17:41:59+00:00"
     },
     "GARM0301": {
       "filename": "GARM0301.WAV",
@@ -8334,7 +8342,7 @@
           "end": 2.06
         }
       ],
-      "updated_at": "2026-12-04T12:52:13+00:00"
+      "updated_at": "2026-12-08T17:42:00+00:00"
     },
     "GARM0302": {
       "filename": "GARM0302.WAV",
@@ -8508,7 +8516,7 @@
           "end": 6.66
         }
       ],
-      "updated_at": "2026-12-04T12:52:14+00:00"
+      "updated_at": "2026-12-08T17:42:01+00:00"
     },
     "GARM0303": {
       "filename": "GARM0303.WAV",
@@ -8588,7 +8596,7 @@
           "end": 4.64
         }
       ],
-      "updated_at": "2026-12-04T12:52:15+00:00"
+      "updated_at": "2026-12-08T17:42:01+00:00"
     },
     "GARM0304": {
       "filename": "GARM0304.WAV",
@@ -8633,7 +8641,7 @@
           "end": 1.58
         }
       ],
-      "updated_at": "2026-12-04T12:52:15+00:00"
+      "updated_at": "2026-12-08T17:42:02+00:00"
     },
     "GARM0305": {
       "filename": "GARM0305.WAV",
@@ -8744,7 +8752,7 @@
           "end": 4.26
         }
       ],
-      "updated_at": "2026-12-04T12:52:16+00:00"
+      "updated_at": "2026-12-08T17:42:03+00:00"
     },
     "GARM0306": {
       "filename": "GARM0306.WAV",
@@ -8816,7 +8824,7 @@
           "end": 2.56
         }
       ],
-      "updated_at": "2026-12-04T12:52:17+00:00"
+      "updated_at": "2026-12-08T17:42:08+00:00"
     },
     "GARM0307": {
       "filename": "GARM0307.WAV",
@@ -8888,7 +8896,7 @@
           "end": 2.9
         }
       ],
-      "updated_at": "2026-12-04T12:52:17+00:00"
+      "updated_at": "2026-12-08T17:42:08+00:00"
     },
     "GARM0308": {
       "filename": "GARM0308.WAV",
@@ -8945,7 +8953,7 @@
           "end": 1.78
         }
       ],
-      "updated_at": "2026-12-04T12:52:18+00:00"
+      "updated_at": "2026-12-08T17:42:09+00:00"
     },
     "GARM0309": {
       "filename": "GARM0309.WAV",
@@ -9047,7 +9055,7 @@
           "end": 4.46
         }
       ],
-      "updated_at": "2026-12-04T12:52:19+00:00"
+      "updated_at": "2026-12-08T17:42:09+00:00"
     },
     "GARM0310": {
       "filename": "GARM0310.WAV",
@@ -9104,7 +9112,7 @@
           "end": 2.06
         }
       ],
-      "updated_at": "2026-12-04T12:52:19+00:00"
+      "updated_at": "2026-12-08T17:42:10+00:00"
     },
     "GARM0311": {
       "filename": "GARM0311.WAV",
@@ -9206,7 +9214,7 @@
           "end": 2.96
         }
       ],
-      "updated_at": "2026-12-04T12:52:20+00:00"
+      "updated_at": "2026-12-08T17:42:10+00:00"
     },
     "GARM0312": {
       "filename": "GARM0312.WAV",
@@ -9286,7 +9294,7 @@
           "end": 5.08
         }
       ],
-      "updated_at": "2026-12-04T12:52:21+00:00"
+      "updated_at": "2026-12-08T17:42:11+00:00"
     },
     "GARM0313": {
       "filename": "GARM0313.WAV",
@@ -9325,7 +9333,7 @@
           "end": 1.34
         }
       ],
-      "updated_at": "2026-12-04T12:52:22+00:00"
+      "updated_at": "2026-12-08T17:42:12+00:00"
     },
     "GARM0314": {
       "filename": "GARM0314.WAV",
@@ -9394,7 +9402,7 @@
           "end": 2.1
         }
       ],
-      "updated_at": "2026-12-04T12:52:22+00:00"
+      "updated_at": "2026-12-08T17:42:12+00:00"
     },
     "GARM0315": {
       "filename": "GARM0315.WAV",
@@ -9402,9 +9410,9 @@
       "duration_s": 3.46,
       "status": "ok",
       "language_code": "eng",
-      "text": "But which one is Cutty? And how am I gonna get the door open?",
-      "annotated_text": "But which one is Cutty? [pause 0.88s] And how am I gonna get the door open?",
-      "word_count": 14,
+      "text": "But which one is Cutty? And how am I going to get the door open?",
+      "annotated_text": "But which one is Cutty? [pause 0.88s] And how am I going to get the door open?",
+      "word_count": 15,
       "audio_events": [],
       "pauses": [
         {
@@ -9468,13 +9476,19 @@
         {
           "text": "I",
           "type": "word",
-          "start": 2.28,
+          "start": 2.26,
           "end": 2.3
         },
         {
-          "text": "gonna",
+          "text": "going",
           "type": "word",
           "start": 2.34,
+          "end": 2.42
+        },
+        {
+          "text": "to",
+          "type": "word",
+          "start": 2.42,
           "end": 2.48
         },
         {
@@ -9502,7 +9516,7 @@
           "end": 3.38
         }
       ],
-      "updated_at": "2026-12-04T12:52:23+00:00"
+      "updated_at": "2026-12-08T17:42:13+00:00"
     },
     "GARM0316": {
       "filename": "GARM0316.WAV",
@@ -9553,7 +9567,7 @@
           "end": 3.06
         }
       ],
-      "updated_at": "2026-12-04T12:52:24+00:00"
+      "updated_at": "2026-12-08T17:42:13+00:00"
     },
     "GARM0317": {
       "filename": "GARM0317.WAV",
@@ -9616,7 +9630,7 @@
           "end": 1.94
         }
       ],
-      "updated_at": "2026-12-04T12:52:24+00:00"
+      "updated_at": "2026-12-08T17:42:14+00:00"
     },
     "GARM0318": {
       "filename": "GARM0318.WAV",
@@ -9754,7 +9768,7 @@
           "end": 4.76
         }
       ],
-      "updated_at": "2026-12-04T12:52:25+00:00"
+      "updated_at": "2026-12-08T17:42:15+00:00"
     },
     "GARM0319": {
       "filename": "GARM0319.WAV",
@@ -9838,7 +9852,7 @@
           "end": 3.0
         }
       ],
-      "updated_at": "2026-12-04T12:52:26+00:00"
+      "updated_at": "2026-12-08T17:42:16+00:00"
     },
     "GARM0320": {
       "filename": "GARM0320.WAV",
@@ -9913,7 +9927,7 @@
           "end": 1.98
         }
       ],
-      "updated_at": "2026-12-04T12:52:27+00:00"
+      "updated_at": "2026-12-08T17:42:16+00:00"
     },
     "GARM0321": {
       "filename": "GARM0321.WAV",
@@ -9988,7 +10002,7 @@
           "end": 2.56
         }
       ],
-      "updated_at": "2026-12-04T12:52:28+00:00"
+      "updated_at": "2026-12-08T17:42:17+00:00"
     },
     "GARM0322": {
       "filename": "GARM0322.WAV",
@@ -10051,7 +10065,7 @@
           "end": 2.8
         }
       ],
-      "updated_at": "2026-12-04T12:52:28+00:00"
+      "updated_at": "2026-12-08T17:42:17+00:00"
     },
     "GARM0323": {
       "filename": "GARM0323.WAV",
@@ -10138,7 +10152,7 @@
           "end": 2.32
         }
       ],
-      "updated_at": "2026-12-04T12:52:29+00:00"
+      "updated_at": "2026-12-08T17:42:18+00:00"
     },
     "GARM0324": {
       "filename": "GARM0324.WAV",
@@ -10201,7 +10215,7 @@
           "end": 2.3
         }
       ],
-      "updated_at": "2026-12-04T12:52:30+00:00"
+      "updated_at": "2026-12-08T17:42:19+00:00"
     },
     "GARM0325": {
       "filename": "GARM0325.WAV",
@@ -10252,7 +10266,7 @@
           "end": 2.18
         }
       ],
-      "updated_at": "2026-12-04T12:52:30+00:00"
+      "updated_at": "2026-12-08T17:42:19+00:00"
     },
     "GARM0326": {
       "filename": "GARM0326.WAV",
@@ -10318,7 +10332,7 @@
           "end": 3.04
         }
       ],
-      "updated_at": "2026-12-04T12:52:31+00:00"
+      "updated_at": "2026-12-08T17:42:20+00:00"
     },
     "GARM0327": {
       "filename": "GARM0327.WAV",
@@ -10399,7 +10413,7 @@
           "end": 2.9
         }
       ],
-      "updated_at": "2026-12-04T12:52:32+00:00"
+      "updated_at": "2026-12-08T17:42:20+00:00"
     },
     "GARM0328": {
       "filename": "GARM0328.WAV",
@@ -10432,7 +10446,7 @@
           "end": 1.18
         }
       ],
-      "updated_at": "2026-12-04T12:52:32+00:00"
+      "updated_at": "2026-12-08T17:42:21+00:00"
     },
     "GARM0329": {
       "filename": "GARM0329.WAV",
@@ -10516,7 +10530,7 @@
           "end": 3.94
         }
       ],
-      "updated_at": "2026-12-04T12:52:33+00:00"
+      "updated_at": "2026-12-08T17:42:21+00:00"
     },
     "GARM0330": {
       "filename": "GARM0330.WAV",
@@ -10648,7 +10662,7 @@
           "end": 5.44
         }
       ],
-      "updated_at": "2026-12-04T12:52:34+00:00"
+      "updated_at": "2026-12-08T17:42:22+00:00"
     },
     "GARM0401": {
       "filename": "GARM0401.WAV",
@@ -10720,7 +10734,7 @@
           "end": 3.46
         }
       ],
-      "updated_at": "2026-12-04T12:52:34+00:00"
+      "updated_at": "2026-12-08T17:42:23+00:00"
     },
     "GARM0402": {
       "filename": "GARM0402.WAV",
@@ -10780,7 +10794,7 @@
           "end": 2.8
         }
       ],
-      "updated_at": "2026-12-04T12:52:35+00:00"
+      "updated_at": "2026-12-08T17:42:23+00:00"
     },
     "GARM0403": {
       "filename": "GARM0403.WAV",
@@ -10843,7 +10857,7 @@
           "end": 2.0
         }
       ],
-      "updated_at": "2026-12-04T12:52:36+00:00"
+      "updated_at": "2026-12-08T17:42:24+00:00"
     },
     "GARM0404": {
       "filename": "GARM0404.WAV",
@@ -10876,7 +10890,7 @@
           "end": 1.1
         }
       ],
-      "updated_at": "2026-12-04T12:52:36+00:00"
+      "updated_at": "2026-12-08T17:42:24+00:00"
     },
     "GARM0405": {
       "filename": "GARM0405.WAV",
@@ -10980,7 +10994,7 @@
           "end": 5.34
         }
       ],
-      "updated_at": "2026-12-04T12:52:37+00:00"
+      "updated_at": "2026-12-08T17:42:25+00:00"
     },
     "GARM0406": {
       "filename": "GARM0406.WAV",
@@ -11031,7 +11045,7 @@
           "end": 2.52
         }
       ],
-      "updated_at": "2026-12-04T12:52:38+00:00"
+      "updated_at": "2026-12-08T17:42:25+00:00"
     },
     "GARM0407": {
       "filename": "GARM0407.WAV",
@@ -11169,7 +11183,7 @@
           "end": 7.46
         }
       ],
-      "updated_at": "2026-12-04T12:52:39+00:00"
+      "updated_at": "2026-12-08T17:42:26+00:00"
     },
     "GARM0408": {
       "filename": "GARM0408.WAV",
@@ -11214,7 +11228,7 @@
           "end": 1.4
         }
       ],
-      "updated_at": "2026-12-04T12:52:40+00:00"
+      "updated_at": "2026-12-08T17:42:27+00:00"
     },
     "GARM0409": {
       "filename": "garm0409.wav",
@@ -11259,7 +11273,7 @@
           "end": 1.24
         }
       ],
-      "updated_at": "2026-12-04T12:52:40+00:00"
+      "updated_at": "2026-12-08T17:42:27+00:00"
     },
     "GARM0410": {
       "filename": "garm0410.wav",
@@ -11267,13 +11281,13 @@
       "duration_s": 1.797,
       "status": "ok",
       "language_code": "eng",
-      "text": "[chuckles] How rude.",
-      "annotated_text": "[chuckles] How rude.",
+      "text": "[laughs] How rude.",
+      "annotated_text": "[laughs] How rude.",
       "word_count": 2,
       "audio_events": [
         {
-          "raw": "[chuckles]",
-          "v3_tag": "[chuckles]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.04,
           "end": 0.72
         }
@@ -11281,8 +11295,8 @@
       "pauses": [],
       "words": [
         {
-          "text": "[chuckles]",
-          "raw": "[chuckles]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.04,
           "end": 0.72
@@ -11296,11 +11310,11 @@
         {
           "text": "rude.",
           "type": "word",
-          "start": 1.14,
+          "start": 1.12,
           "end": 1.6
         }
       ],
-      "updated_at": "2026-12-04T12:52:41+00:00"
+      "updated_at": "2026-12-08T17:42:28+00:00"
     },
     "GARM0411": {
       "filename": "garm0411.wav",
@@ -11365,7 +11379,7 @@
           "end": 3.7
         }
       ],
-      "updated_at": "2026-12-04T12:52:42+00:00"
+      "updated_at": "2026-12-08T17:42:28+00:00"
     },
     "GARM0412": {
       "filename": "garm0412.wav",
@@ -11443,7 +11457,7 @@
           "end": 2.82
         }
       ],
-      "updated_at": "2026-12-04T12:52:43+00:00"
+      "updated_at": "2026-12-08T17:42:29+00:00"
     },
     "GARM0413": {
       "filename": "garm0413.wav",
@@ -11500,7 +11514,7 @@
           "end": 1.82
         }
       ],
-      "updated_at": "2026-12-04T12:52:43+00:00"
+      "updated_at": "2026-12-08T17:42:29+00:00"
     },
     "GARM0414": {
       "filename": "garm0414.wav",
@@ -11545,7 +11559,7 @@
           "end": 1.5
         }
       ],
-      "updated_at": "2026-12-04T12:52:45+00:00"
+      "updated_at": "2026-12-08T17:42:30+00:00"
     },
     "GARM0415": {
       "filename": "garm0415.wav",
@@ -11611,7 +11625,7 @@
           "end": 2.06
         }
       ],
-      "updated_at": "2026-12-04T12:52:45+00:00"
+      "updated_at": "2026-12-08T17:42:30+00:00"
     },
     "GARM0501": {
       "filename": "GARM0501.WAV",
@@ -11743,7 +11757,7 @@
           "end": 6.92
         }
       ],
-      "updated_at": "2026-12-04T12:52:46+00:00"
+      "updated_at": "2026-12-08T17:42:31+00:00"
     },
     "GARM0502": {
       "filename": "GARm0502.wav",
@@ -11869,7 +11883,7 @@
           "end": 4.72
         }
       ],
-      "updated_at": "2026-12-04T12:52:47+00:00"
+      "updated_at": "2026-12-08T17:42:31+00:00"
     },
     "GARM0503": {
       "filename": "Garm0503.wav",
@@ -11983,7 +11997,7 @@
           "end": 5.18
         }
       ],
-      "updated_at": "2026-12-04T12:52:48+00:00"
+      "updated_at": "2026-12-08T17:42:32+00:00"
     },
     "GARM0504": {
       "filename": "GARM0504.WAV",
@@ -12058,7 +12072,7 @@
           "end": 2.72
         }
       ],
-      "updated_at": "2026-12-04T12:52:48+00:00"
+      "updated_at": "2026-12-08T17:42:33+00:00"
     },
     "GARM0505": {
       "filename": "GARM0505.WAV",
@@ -12124,7 +12138,7 @@
           "end": 2.48
         }
       ],
-      "updated_at": "2026-12-04T12:52:49+00:00"
+      "updated_at": "2026-12-08T17:42:33+00:00"
     },
     "GARM0506": {
       "filename": "GARM0506.WAV",
@@ -12175,7 +12189,7 @@
           "end": 1.72
         }
       ],
-      "updated_at": "2026-12-04T12:52:50+00:00"
+      "updated_at": "2026-12-08T17:42:34+00:00"
     },
     "GARM0507": {
       "filename": "GARM0507.WAV",
@@ -12361,7 +12375,7 @@
           "end": 6.56
         }
       ],
-      "updated_at": "2026-12-04T12:52:51+00:00"
+      "updated_at": "2026-12-08T17:42:34+00:00"
     },
     "GARM0601": {
       "filename": "Garm0601.wav",
@@ -12451,7 +12465,7 @@
           "end": 4.7
         }
       ],
-      "updated_at": "2026-12-04T12:52:52+00:00"
+      "updated_at": "2026-12-08T17:42:35+00:00"
     },
     "GARM0602": {
       "filename": "GARM0602.WAV",
@@ -12490,7 +12504,7 @@
           "end": 1.46
         }
       ],
-      "updated_at": "2026-12-04T12:52:52+00:00"
+      "updated_at": "2026-12-08T17:42:35+00:00"
     },
     "GARM0603": {
       "filename": "Garm0603.wav",
@@ -12562,7 +12576,7 @@
           "end": 4.36
         }
       ],
-      "updated_at": "2026-12-04T12:52:53+00:00"
+      "updated_at": "2026-12-08T17:42:36+00:00"
     },
     "GARM0604": {
       "filename": "Garm0604.wav",
@@ -12655,7 +12669,7 @@
           "end": 3.34
         }
       ],
-      "updated_at": "2026-12-04T12:52:54+00:00"
+      "updated_at": "2026-12-08T17:42:37+00:00"
     },
     "GARM0605": {
       "filename": "Garm0605.wav",
@@ -12727,7 +12741,7 @@
           "end": 4.16
         }
       ],
-      "updated_at": "2026-12-04T12:52:55+00:00"
+      "updated_at": "2026-12-08T17:42:37+00:00"
     },
     "GARM0701": {
       "filename": "GARM0701.WAV",
@@ -12865,7 +12879,7 @@
           "end": 5.58
         }
       ],
-      "updated_at": "2026-12-04T12:52:56+00:00"
+      "updated_at": "2026-12-08T17:42:38+00:00"
     },
     "GARM0901": {
       "filename": "GARM0901.WAV",
@@ -12904,7 +12918,7 @@
           "end": 1.58
         }
       ],
-      "updated_at": "2026-12-04T12:52:56+00:00"
+      "updated_at": "2026-12-08T17:42:38+00:00"
     },
     "GARM0902": {
       "filename": "GARM0902.WAV",
@@ -12949,7 +12963,7 @@
           "end": 1.68
         }
       ],
-      "updated_at": "2026-12-04T12:52:57+00:00"
+      "updated_at": "2026-12-08T17:42:39+00:00"
     },
     "GARM0903": {
       "filename": "garm0903.wav",
@@ -12970,7 +12984,7 @@
           "end": 0.62
         }
       ],
-      "updated_at": "2026-12-04T12:52:58+00:00"
+      "updated_at": "2026-12-08T17:42:39+00:00"
     },
     "GARM0904": {
       "filename": "garm0904.wav",
@@ -13006,7 +13020,7 @@
           "end": 1.7
         }
       ],
-      "updated_at": "2026-12-04T12:52:58+00:00"
+      "updated_at": "2026-12-08T17:42:40+00:00"
     },
     "GARM0905": {
       "filename": "garm0905.wav",
@@ -13069,7 +13083,7 @@
           "end": 2.28
         }
       ],
-      "updated_at": "2026-12-04T12:52:59+00:00"
+      "updated_at": "2026-12-08T17:42:40+00:00"
     },
     "GARM0906": {
       "filename": "garm0906.wav",
@@ -13123,7 +13137,7 @@
           "end": 1.9
         }
       ],
-      "updated_at": "2026-12-04T12:53:00+00:00"
+      "updated_at": "2026-12-08T17:42:41+00:00"
     },
     "GARM0907": {
       "filename": "garm0907.wav",
@@ -13192,7 +13206,7 @@
           "end": 2.68
         }
       ],
-      "updated_at": "2026-12-04T12:53:00+00:00"
+      "updated_at": "2026-12-08T17:42:41+00:00"
     },
     "GARM0908": {
       "filename": "garm0908.wav",
@@ -13267,7 +13281,7 @@
           "end": 2.68
         }
       ],
-      "updated_at": "2026-12-04T12:53:01+00:00"
+      "updated_at": "2026-12-08T17:42:42+00:00"
     },
     "GARM0909": {
       "filename": "garm0909.wav",
@@ -13336,7 +13350,7 @@
           "end": 2.9
         }
       ],
-      "updated_at": "2026-12-04T12:53:02+00:00"
+      "updated_at": "2026-12-08T17:42:42+00:00"
     },
     "GARM0910": {
       "filename": "garm0910.wav",
@@ -13390,7 +13404,7 @@
           "end": 3.0
         }
       ],
-      "updated_at": "2026-12-04T12:53:02+00:00"
+      "updated_at": "2026-12-08T17:42:43+00:00"
     },
     "GARM0911": {
       "filename": "garm0911.wav",
@@ -13447,7 +13461,7 @@
           "end": 2.26
         }
       ],
-      "updated_at": "2026-12-04T12:53:03+00:00"
+      "updated_at": "2026-12-08T17:42:44+00:00"
     },
     "GARM0912": {
       "filename": "garm0912.wav",
@@ -13588,7 +13602,7 @@
           "end": 5.2
         }
       ],
-      "updated_at": "2026-12-04T12:53:05+00:00"
+      "updated_at": "2026-12-08T17:42:44+00:00"
     },
     "GARM0913": {
       "filename": "garm0913.wav",
@@ -13596,8 +13610,8 @@
       "duration_s": 5.863,
       "status": "ok",
       "language_code": "eng",
-      "text": "So, this is the lost city. [laughs] It's not lost no more.",
-      "annotated_text": "So, this is the lost city. [laughs] It's not lost no more.",
+      "text": "So this is the lost city. [laughs] It's not lost no more.",
+      "annotated_text": "So this is the lost city. [laughs] It's not lost no more.",
       "word_count": 11,
       "audio_events": [
         {
@@ -13610,10 +13624,10 @@
       "pauses": [],
       "words": [
         {
-          "text": "So,",
+          "text": "So",
           "type": "word",
-          "start": 0.1,
-          "end": 0.4
+          "start": 0.12,
+          "end": 0.52
         },
         {
           "text": "this",
@@ -13683,7 +13697,7 @@
           "end": 5.64
         }
       ],
-      "updated_at": "2026-12-04T12:53:05+00:00"
+      "updated_at": "2026-12-08T17:42:45+00:00"
     },
     "GARM1001": {
       "filename": "GARM1001.WAV",
@@ -13734,7 +13748,7 @@
           "end": 1.84
         }
       ],
-      "updated_at": "2026-12-04T12:53:06+00:00"
+      "updated_at": "2026-12-08T17:42:46+00:00"
     },
     "GARM1002": {
       "filename": "GARM1002.WAV",
@@ -13836,7 +13850,7 @@
           "end": 5.56
         }
       ],
-      "updated_at": "2026-12-04T12:53:07+00:00"
+      "updated_at": "2026-12-08T17:42:46+00:00"
     },
     "GARM1003": {
       "filename": "GARM1003.WAV",
@@ -14250,7 +14264,7 @@
           "end": 27.54
         }
       ],
-      "updated_at": "2026-12-04T12:53:08+00:00"
+      "updated_at": "2026-12-08T17:42:48+00:00"
     },
     "GARM1101": {
       "filename": "GARm1101.wav",
@@ -14307,7 +14321,7 @@
           "end": 1.18
         }
       ],
-      "updated_at": "2026-12-04T12:53:09+00:00"
+      "updated_at": "2026-12-08T17:42:48+00:00"
     },
     "GARM1102": {
       "filename": "GARm1102.wav",
@@ -14328,7 +14342,7 @@
           "end": 0.48
         }
       ],
-      "updated_at": "2026-12-04T12:53:10+00:00"
+      "updated_at": "2026-12-08T17:42:49+00:00"
     },
     "GARM1103": {
       "filename": "GARm1103.wav",
@@ -14349,7 +14363,7 @@
           "end": 0.46
         }
       ],
-      "updated_at": "2026-12-04T12:53:10+00:00"
+      "updated_at": "2026-12-08T17:42:49+00:00"
     },
     "GARM1104": {
       "filename": "GARm1104.wav",
@@ -14394,7 +14408,7 @@
           "end": 1.8
         }
       ],
-      "updated_at": "2026-12-04T12:53:11+00:00"
+      "updated_at": "2026-12-08T17:42:50+00:00"
     },
     "GARM1105": {
       "filename": "GARm1105.wav",
@@ -14445,7 +14459,7 @@
           "end": 2.0
         }
       ],
-      "updated_at": "2026-12-04T12:53:12+00:00"
+      "updated_at": "2026-12-08T17:42:50+00:00"
     },
     "GARM1106": {
       "filename": "GARm1106.wav",
@@ -14496,7 +14510,7 @@
           "end": 1.7
         }
       ],
-      "updated_at": "2026-12-04T12:53:12+00:00"
+      "updated_at": "2026-12-08T17:42:51+00:00"
     },
     "GARM1107": {
       "filename": "GARm1107.wav",
@@ -14601,7 +14615,7 @@
           "end": 2.92
         }
       ],
-      "updated_at": "2026-12-04T12:53:13+00:00"
+      "updated_at": "2026-12-08T17:42:52+00:00"
     },
     "GARM1108": {
       "filename": "GARm1108.wav",
@@ -14634,7 +14648,7 @@
           "end": 1.4
         }
       ],
-      "updated_at": "2026-12-04T12:53:14+00:00"
+      "updated_at": "2026-12-08T17:42:52+00:00"
     },
     "GARM1109": {
       "filename": "GARm1109.wav",
@@ -14709,7 +14723,7 @@
           "end": 1.98
         }
       ],
-      "updated_at": "2026-12-04T12:53:14+00:00"
+      "updated_at": "2026-12-08T17:42:53+00:00"
     },
     "GARM1110": {
       "filename": "GARM1110.WAV",
@@ -15177,7 +15191,7 @@
           "end": 21.8
         }
       ],
-      "updated_at": "2026-12-04T12:53:16+00:00"
+      "updated_at": "2026-12-08T17:42:54+00:00"
     },
     "GARM1202": {
       "filename": "garm1202.wav",
@@ -15281,7 +15295,7 @@
           "end": 4.7
         }
       ],
-      "updated_at": "2026-12-04T12:53:17+00:00"
+      "updated_at": "2026-12-08T17:42:54+00:00"
     },
     "GARM1203": {
       "filename": "garm1203.wav",
@@ -15415,7 +15429,7 @@
           "end": 5.7
         }
       ],
-      "updated_at": "2026-12-04T12:53:18+00:00"
+      "updated_at": "2026-12-08T17:42:55+00:00"
     },
     "GARM1301": {
       "filename": "GARM1301.WAV",
@@ -15493,7 +15507,7 @@
           "end": 3.68
         }
       ],
-      "updated_at": "2026-12-04T12:53:19+00:00"
+      "updated_at": "2026-12-08T17:42:56+00:00"
     },
     "GARM1302": {
       "filename": "GARM1302.WAV",
@@ -15565,7 +15579,7 @@
           "end": 4.94
         }
       ],
-      "updated_at": "2026-12-04T12:53:19+00:00"
+      "updated_at": "2026-12-08T17:42:56+00:00"
     },
     "GARM1303": {
       "filename": "garm1303.wav",
@@ -15670,7 +15684,7 @@
           "end": 3.6
         }
       ],
-      "updated_at": "2026-12-04T12:53:20+00:00"
+      "updated_at": "2026-12-08T17:42:57+00:00"
     },
     "GARM1401": {
       "filename": "garm1401.wav",
@@ -15760,7 +15774,7 @@
           "end": 3.02
         }
       ],
-      "updated_at": "2026-12-04T12:53:21+00:00"
+      "updated_at": "2026-12-08T17:42:57+00:00"
     },
     "GARM1402": {
       "filename": "garm1402.wav",
@@ -15805,7 +15819,7 @@
           "end": 1.82
         }
       ],
-      "updated_at": "2026-12-04T12:53:22+00:00"
+      "updated_at": "2026-12-08T17:42:58+00:00"
     },
     "GARM1403": {
       "filename": "garm1403.wav",
@@ -15886,7 +15900,7 @@
           "end": 3.84
         }
       ],
-      "updated_at": "2026-12-04T12:53:22+00:00"
+      "updated_at": "2026-12-08T17:42:58+00:00"
     },
     "GARM1404": {
       "filename": "garm1404.wav",
@@ -15931,7 +15945,7 @@
           "end": 1.8
         }
       ],
-      "updated_at": "2026-12-04T12:53:23+00:00"
+      "updated_at": "2026-12-08T17:42:59+00:00"
     },
     "GARM1405": {
       "filename": "garm1405.wav",
@@ -15982,7 +15996,7 @@
           "end": 1.5
         }
       ],
-      "updated_at": "2026-12-04T12:53:24+00:00"
+      "updated_at": "2026-12-08T17:42:59+00:00"
     },
     "GARM1406": {
       "filename": "garm1406.wav",
@@ -16030,7 +16044,7 @@
           "end": 2.48
         }
       ],
-      "updated_at": "2026-12-04T12:53:24+00:00"
+      "updated_at": "2026-12-08T17:43:00+00:00"
     },
     "GARM1407": {
       "filename": "garm1407.wav",
@@ -16065,7 +16079,7 @@
           "end": 1.56
         }
       ],
-      "updated_at": "2026-12-04T12:53:25+00:00"
+      "updated_at": "2026-12-08T17:43:00+00:00"
     },
     "GARM1408": {
       "filename": "GARM1408.WAV",
@@ -16110,7 +16124,7 @@
           "end": 1.16
         }
       ],
-      "updated_at": "2026-12-04T12:53:26+00:00"
+      "updated_at": "2026-12-08T17:43:01+00:00"
     },
     "GARM1409": {
       "filename": "garm1409.wav",
@@ -16197,7 +16211,7 @@
           "end": 4.12
         }
       ],
-      "updated_at": "2026-12-04T12:53:27+00:00"
+      "updated_at": "2026-12-08T17:43:02+00:00"
     },
     "GAROOF_1": {
       "filename": "GAROOF_1.WAV",
@@ -16211,7 +16225,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:27+00:00"
+      "updated_at": "2026-12-08T17:43:02+00:00"
     },
     "GAROOF_2": {
       "filename": "GAROOF_2.WAV",
@@ -16225,7 +16239,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:27+00:00"
+      "updated_at": "2026-12-08T17:43:02+00:00"
     },
     "GAROOF_3": {
       "filename": "GAROOF_3.WAV",
@@ -16239,7 +16253,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:28+00:00"
+      "updated_at": "2026-12-08T17:43:03+00:00"
     },
     "GAROOF_4": {
       "filename": "GAROOF_4.WAV",
@@ -16268,7 +16282,7 @@
           "end": 0.34
         }
       ],
-      "updated_at": "2026-12-04T12:53:28+00:00"
+      "updated_at": "2026-12-08T17:43:03+00:00"
     },
     "GAROT01": {
       "filename": "garOT01.wav",
@@ -16313,7 +16327,7 @@
           "end": 2.16
         }
       ],
-      "updated_at": "2026-12-04T12:53:29+00:00"
+      "updated_at": "2026-12-08T17:43:04+00:00"
     },
     "GAROT02": {
       "filename": "garOT02.wav",
@@ -16358,7 +16372,7 @@
           "end": 1.38
         }
       ],
-      "updated_at": "2026-12-04T12:53:30+00:00"
+      "updated_at": "2026-12-08T17:43:04+00:00"
     },
     "GAROT03": {
       "filename": "garOT03.wav",
@@ -16397,7 +16411,7 @@
           "end": 1.0
         }
       ],
-      "updated_at": "2026-12-04T12:53:30+00:00"
+      "updated_at": "2026-12-08T17:43:05+00:00"
     },
     "GAROT04": {
       "filename": "garOT04.wav",
@@ -16445,7 +16459,7 @@
           "end": 2.92
         }
       ],
-      "updated_at": "2026-12-04T12:53:31+00:00"
+      "updated_at": "2026-12-08T17:43:05+00:00"
     },
     "GAROT05": {
       "filename": "garOT05.wav",
@@ -16484,7 +16498,7 @@
           "end": 1.36
         }
       ],
-      "updated_at": "2026-12-04T12:53:31+00:00"
+      "updated_at": "2026-12-08T17:43:06+00:00"
     },
     "GAROT06": {
       "filename": "garOT06.wav",
@@ -16541,7 +16555,7 @@
           "end": 2.2
         }
       ],
-      "updated_at": "2026-12-04T12:53:32+00:00"
+      "updated_at": "2026-12-08T17:43:06+00:00"
     },
     "GAROT07": {
       "filename": "garOT07.wav",
@@ -16580,7 +16594,7 @@
           "end": 1.6
         }
       ],
-      "updated_at": "2026-12-04T12:53:33+00:00"
+      "updated_at": "2026-12-08T17:43:07+00:00"
     },
     "GAROT08": {
       "filename": "garOT08.wav",
@@ -16655,7 +16669,7 @@
           "end": 3.3
         }
       ],
-      "updated_at": "2026-12-04T12:53:33+00:00"
+      "updated_at": "2026-12-08T17:43:07+00:00"
     },
     "GARPICK1": {
       "filename": "Garpick1.wav",
@@ -16669,7 +16683,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:34+00:00"
+      "updated_at": "2026-12-08T17:43:08+00:00"
     },
     "GARPICK2": {
       "filename": "Garpick2.wav",
@@ -16683,7 +16697,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:34+00:00"
+      "updated_at": "2026-12-08T17:43:08+00:00"
     },
     "GARSIGH": {
       "filename": "garsigh.wav",
@@ -16712,7 +16726,7 @@
           "end": 0.34
         }
       ],
-      "updated_at": "2026-12-04T12:53:35+00:00"
+      "updated_at": "2026-12-08T17:43:09+00:00"
     },
     "GARSTRN1": {
       "filename": "garstrn1.wav",
@@ -16720,28 +16734,28 @@
       "duration_s": 2.812,
       "status": "ok",
       "language_code": "eng",
-      "text": "[choking]",
-      "annotated_text": "[event: choking]",
+      "text": "[gagging]",
+      "annotated_text": "[event: gagging]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[choking]",
-          "v3_tag": "[event: choking]",
+          "raw": "[gagging]",
+          "v3_tag": "[event: gagging]",
           "start": 0.46,
-          "end": 2.76
+          "end": 0.58
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[event: choking]",
-          "raw": "[choking]",
+          "text": "[event: gagging]",
+          "raw": "[gagging]",
           "type": "audio_event",
           "start": 0.46,
-          "end": 2.76
+          "end": 0.58
         }
       ],
-      "updated_at": "2026-12-04T12:53:35+00:00"
+      "updated_at": "2026-12-08T17:43:09+00:00"
     },
     "GARSTRN2": {
       "filename": "garstrn2.wav",
@@ -16770,7 +16784,7 @@
           "end": 2.8
         }
       ],
-      "updated_at": "2026-12-04T12:53:36+00:00"
+      "updated_at": "2026-12-08T17:43:10+00:00"
     },
     "GARSWRD1": {
       "filename": "Garswrd1.wav",
@@ -16784,7 +16798,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:36+00:00"
+      "updated_at": "2026-12-08T17:43:12+00:00"
     },
     "GARSWRD2": {
       "filename": "Garswrd2.wav",
@@ -16805,7 +16819,7 @@
           "end": 0.26
         }
       ],
-      "updated_at": "2026-12-04T12:53:37+00:00"
+      "updated_at": "2026-12-08T17:43:13+00:00"
     },
     "GARSWRD3": {
       "filename": "Garswrd3.wav",
@@ -16819,7 +16833,7 @@
       "audio_events": [],
       "pauses": [],
       "words": [],
-      "updated_at": "2026-12-04T12:53:37+00:00"
+      "updated_at": "2026-12-08T17:43:13+00:00"
     },
     "GHARROW1": {
       "filename": "GHARROW1.WAV",
@@ -16848,7 +16862,7 @@
           "end": 0.3
         }
       ],
-      "updated_at": "2026-12-04T12:53:38+00:00"
+      "updated_at": "2026-12-08T17:43:13+00:00"
     },
     "GHARROW2": {
       "filename": "gharrow2.wav",
@@ -16877,7 +16891,7 @@
           "end": 0.3
         }
       ],
-      "updated_at": "2026-12-04T12:53:39+00:00"
+      "updated_at": "2026-12-08T17:43:14+00:00"
     },
     "GHARROW3": {
       "filename": "gharrow3.wav",
@@ -16898,7 +16912,7 @@
           "end": 0.3
         }
       ],
-      "updated_at": "2026-12-04T12:53:39+00:00"
+      "updated_at": "2026-12-08T17:43:14+00:00"
     },
     "GHBUGPK1": {
       "filename": "ghbugpk1.wav",
@@ -16906,26 +16920,20 @@
       "duration_s": 0.651,
       "status": "ok",
       "language_code": "eng",
-      "text": "Sit up.",
-      "annotated_text": "Sit up.",
-      "word_count": 2,
+      "text": "Cheetah.",
+      "annotated_text": "Cheetah.",
+      "word_count": 1,
       "audio_events": [],
       "pauses": [],
       "words": [
         {
-          "text": "Sit",
+          "text": "Cheetah.",
           "type": "word",
           "start": 0.22,
-          "end": 0.4
-        },
-        {
-          "text": "up.",
-          "type": "word",
-          "start": 0.5,
           "end": 0.58
         }
       ],
-      "updated_at": "2026-12-04T12:53:40+00:00"
+      "updated_at": "2026-12-08T17:43:15+00:00"
     },
     "GHBUGPK2": {
       "filename": "ghbugpk2.wav",
@@ -16933,34 +16941,28 @@
       "duration_s": 1.048,
       "status": "ok",
       "language_code": "eng",
-      "text": "[smacks lips] Ah.",
-      "annotated_text": "[event: smacks lips] Ah.",
-      "word_count": 1,
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
+      "word_count": 0,
       "audio_events": [
         {
-          "raw": "[smacks lips]",
-          "v3_tag": "[event: smacks lips]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.28,
-          "end": 0.62
+          "end": 1.0
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[event: smacks lips]",
-          "raw": "[smacks lips]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.28,
-          "end": 0.62
-        },
-        {
-          "text": "Ah.",
-          "type": "word",
-          "start": 0.64,
-          "end": 0.96
+          "end": 1.0
         }
       ],
-      "updated_at": "2026-12-04T12:53:40+00:00"
+      "updated_at": "2026-12-08T17:43:15+00:00"
     },
     "GHBUGPK3": {
       "filename": "GHBUGPK3.WAV",
@@ -16968,13 +16970,13 @@
       "duration_s": 0.805,
       "status": "ok",
       "language_code": "eng",
-      "text": "[grunts]",
-      "annotated_text": "[groans]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[grunts]",
-          "v3_tag": "[groans]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.48,
           "end": 0.72
         }
@@ -16982,14 +16984,14 @@
       "pauses": [],
       "words": [
         {
-          "text": "[groans]",
-          "raw": "[grunts]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.48,
           "end": 0.72
         }
       ],
-      "updated_at": "2026-12-04T12:53:41+00:00"
+      "updated_at": "2026-12-08T17:43:16+00:00"
     },
     "GHHAMMR1": {
       "filename": "ghhammr1.wav",
@@ -17018,7 +17020,7 @@
           "end": 0.26
         }
       ],
-      "updated_at": "2026-12-04T12:53:41+00:00"
+      "updated_at": "2026-12-08T17:43:16+00:00"
     },
     "GHHAMMR2": {
       "filename": "ghhammr2.wav",
@@ -17026,13 +17028,13 @@
       "duration_s": 0.425,
       "status": "ok",
       "language_code": "eng",
-      "text": "[whoosh]",
-      "annotated_text": "[event: whoosh]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[whoosh]",
-          "v3_tag": "[event: whoosh]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.04,
           "end": 0.32
         }
@@ -17040,14 +17042,14 @@
       "pauses": [],
       "words": [
         {
-          "text": "[event: whoosh]",
-          "raw": "[whoosh]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.04,
           "end": 0.32
         }
       ],
-      "updated_at": "2026-12-04T12:53:42+00:00"
+      "updated_at": "2026-12-08T17:43:17+00:00"
     },
     "GHHAMMR3": {
       "filename": "ghhammr3.wav",
@@ -17076,7 +17078,7 @@
           "end": 0.3
         }
       ],
-      "updated_at": "2026-12-04T12:53:43+00:00"
+      "updated_at": "2026-12-08T17:43:17+00:00"
     },
     "GHHAMMR4": {
       "filename": "ghhammr4.wav",
@@ -17105,7 +17107,7 @@
           "end": 0.36
         }
       ],
-      "updated_at": "2026-12-04T12:53:43+00:00"
+      "updated_at": "2026-12-08T17:43:18+00:00"
     },
     "GHHAMMR5": {
       "filename": "ghhammr5.wav",
@@ -17126,7 +17128,7 @@
           "end": 0.44
         }
       ],
-      "updated_at": "2026-12-04T12:53:44+00:00"
+      "updated_at": "2026-12-08T17:43:19+00:00"
     },
     "GHHAMMR6": {
       "filename": "ghhammr6.wav",
@@ -17147,7 +17149,7 @@
           "end": 0.38
         }
       ],
-      "updated_at": "2026-12-04T12:53:44+00:00"
+      "updated_at": "2026-12-08T17:43:19+00:00"
     },
     "GHHAMMR7": {
       "filename": "GHHAMMR7.WAV",
@@ -17176,7 +17178,7 @@
           "end": 0.32
         }
       ],
-      "updated_at": "2026-12-04T12:53:45+00:00"
+      "updated_at": "2026-12-08T17:43:20+00:00"
     },
     "GHHAMMR8": {
       "filename": "ghhammr8.wav",
@@ -17197,7 +17199,7 @@
           "end": 0.4
         }
       ],
-      "updated_at": "2026-12-04T12:53:46+00:00"
+      "updated_at": "2026-12-08T17:43:20+00:00"
     },
     "GHMAGIC1": {
       "filename": "ghmagic1.wav",
@@ -17226,7 +17228,7 @@
           "end": 0.38
         }
       ],
-      "updated_at": "2026-12-04T12:53:46+00:00"
+      "updated_at": "2026-12-08T17:43:21+00:00"
     },
     "GHMAGIC2": {
       "filename": "ghmagic2.wav",
@@ -17255,7 +17257,7 @@
           "end": 0.44
         }
       ],
-      "updated_at": "2026-12-04T12:53:47+00:00"
+      "updated_at": "2026-12-08T17:43:21+00:00"
     },
     "GHMAGIC3": {
       "filename": "ghmagic3.wav",
@@ -17276,7 +17278,7 @@
           "end": 0.44
         }
       ],
-      "updated_at": "2026-12-04T12:53:47+00:00"
+      "updated_at": "2026-12-08T17:43:22+00:00"
     },
     "GHMGEAR1": {
       "filename": "ghmgear1.wav",
@@ -17297,7 +17299,7 @@
           "end": 0.54
         }
       ],
-      "updated_at": "2026-12-04T12:53:48+00:00"
+      "updated_at": "2026-12-08T17:43:22+00:00"
     },
     "GHMGEAR2": {
       "filename": "ghmgear2.wav",
@@ -17326,7 +17328,7 @@
           "end": 0.52
         }
       ],
-      "updated_at": "2026-12-04T12:53:48+00:00"
+      "updated_at": "2026-12-08T17:43:23+00:00"
     },
     "GHMGEAR3": {
       "filename": "ghmgear3.wav",
@@ -17355,7 +17357,7 @@
           "end": 0.48
         }
       ],
-      "updated_at": "2026-12-04T12:53:49+00:00"
+      "updated_at": "2026-12-08T17:43:24+00:00"
     },
     "GHMGEAR4": {
       "filename": "ghmgear4.wav",
@@ -17384,7 +17386,7 @@
           "end": 0.38
         }
       ],
-      "updated_at": "2026-12-04T12:53:50+00:00"
+      "updated_at": "2026-12-08T17:43:25+00:00"
     },
     "GHMGEAR5": {
       "filename": "ghmgear5.wav",
@@ -17413,7 +17415,7 @@
           "end": 0.5
         }
       ],
-      "updated_at": "2026-12-04T12:53:50+00:00"
+      "updated_at": "2026-12-08T17:43:25+00:00"
     },
     "GHMGEAR6": {
       "filename": "ghmgear6.wav",
@@ -17442,7 +17444,7 @@
           "end": 0.24
         }
       ],
-      "updated_at": "2026-12-04T12:53:51+00:00"
+      "updated_at": "2026-12-08T17:43:26+00:00"
     },
     "GHMGEAR7": {
       "filename": "ghmgear7.wav",
@@ -17450,13 +17452,13 @@
       "duration_s": 0.541,
       "status": "ok",
       "language_code": "eng",
-      "text": "[clapping]",
-      "annotated_text": "[event: clapping]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[clapping]",
-          "v3_tag": "[event: clapping]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.0,
           "end": 0.46
         }
@@ -17464,14 +17466,14 @@
       "pauses": [],
       "words": [
         {
-          "text": "[event: clapping]",
-          "raw": "[clapping]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.0,
           "end": 0.46
         }
       ],
-      "updated_at": "2026-12-04T12:53:52+00:00"
+      "updated_at": "2026-12-08T17:43:26+00:00"
     },
     "GHMGEAR8": {
       "filename": "ghmgear8.wav",
@@ -17500,7 +17502,7 @@
           "end": 0.54
         }
       ],
-      "updated_at": "2026-12-04T12:53:53+00:00"
+      "updated_at": "2026-12-08T17:43:27+00:00"
     },
     "GHSWORD1": {
       "filename": "ghsword1.wav",
@@ -17508,28 +17510,28 @@
       "duration_s": 0.575,
       "status": "ok",
       "language_code": "eng",
-      "text": "[groans]",
-      "annotated_text": "[groans]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[groans]",
-          "v3_tag": "[groans]",
-          "start": 0.04,
-          "end": 0.26
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
+          "start": 0.12,
+          "end": 0.28
         }
       ],
       "pauses": [],
       "words": [
         {
-          "text": "[groans]",
-          "raw": "[groans]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
-          "start": 0.04,
-          "end": 0.26
+          "start": 0.12,
+          "end": 0.28
         }
       ],
-      "updated_at": "2026-12-04T12:53:53+00:00"
+      "updated_at": "2026-12-08T17:43:27+00:00"
     },
     "GHSWORD2": {
       "filename": "ghsword2.wav",
@@ -17558,7 +17560,7 @@
           "end": 0.26
         }
       ],
-      "updated_at": "2026-12-04T12:53:54+00:00"
+      "updated_at": "2026-12-08T17:43:28+00:00"
     },
     "GHSWORD3": {
       "filename": "ghsword3.wav",
@@ -17587,7 +17589,7 @@
           "end": 0.26
         }
       ],
-      "updated_at": "2026-12-04T12:53:54+00:00"
+      "updated_at": "2026-12-08T17:43:28+00:00"
     },
     "GHSWORD4": {
       "filename": "ghsword4.wav",
@@ -17595,13 +17597,13 @@
       "duration_s": 0.724,
       "status": "ok",
       "language_code": "eng",
-      "text": "[sighs]",
-      "annotated_text": "[sighs]",
+      "text": "[laughs]",
+      "annotated_text": "[laughs]",
       "word_count": 0,
       "audio_events": [
         {
-          "raw": "[sighs]",
-          "v3_tag": "[sighs]",
+          "raw": "[laughs]",
+          "v3_tag": "[laughs]",
           "start": 0.04,
           "end": 0.38
         }
@@ -17609,14 +17611,14 @@
       "pauses": [],
       "words": [
         {
-          "text": "[sighs]",
-          "raw": "[sighs]",
+          "text": "[laughs]",
+          "raw": "[laughs]",
           "type": "audio_event",
           "start": 0.04,
           "end": 0.38
         }
       ],
-      "updated_at": "2026-12-04T12:53:55+00:00"
+      "updated_at": "2026-12-08T17:43:29+00:00"
     },
     "GHSWORD5": {
       "filename": "ghsword5.wav",
@@ -17637,7 +17639,7 @@
           "end": 0.44
         }
       ],
-      "updated_at": "2026-12-04T12:53:56+00:00"
+      "updated_at": "2026-12-08T17:43:29+00:00"
     },
     "GHSWORD6": {
       "filename": "ghsword6.wav",
@@ -17658,7 +17660,7 @@
           "end": 0.62
         }
       ],
-      "updated_at": "2026-12-04T12:53:56+00:00"
+      "updated_at": "2026-12-08T17:43:30+00:00"
     },
     "GHSWORD7": {
       "filename": "ghsword7.wav",
@@ -17666,28 +17668,20 @@
       "duration_s": 0.555,
       "status": "ok",
       "language_code": "eng",
-      "text": "[grunts]",
-      "annotated_text": "[groans]",
-      "word_count": 0,
-      "audio_events": [
-        {
-          "raw": "[grunts]",
-          "v3_tag": "[groans]",
-          "start": 0.12,
-          "end": 0.34
-        }
-      ],
+      "text": "Ow!",
+      "annotated_text": "Ow!",
+      "word_count": 1,
+      "audio_events": [],
       "pauses": [],
       "words": [
         {
-          "text": "[groans]",
-          "raw": "[grunts]",
-          "type": "audio_event",
-          "start": 0.12,
-          "end": 0.34
+          "text": "Ow!",
+          "type": "word",
+          "start": 0.18,
+          "end": 0.36
         }
       ],
-      "updated_at": "2026-12-04T12:53:57+00:00"
+      "updated_at": "2026-12-08T17:43:30+00:00"
     },
     "GHSWORD8": {
       "filename": "ghsword8.wav",
@@ -17708,7 +17702,7 @@
           "end": 0.4
         }
       ],
-      "updated_at": "2026-12-04T12:53:58+00:00"
+      "updated_at": "2026-12-08T17:43:31+00:00"
     }
   }
 }

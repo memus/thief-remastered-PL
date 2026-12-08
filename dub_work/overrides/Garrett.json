@@ -1,6 +1,6 @@
 {
   "voice": "Garrett",
-  "generated_at": "2026-12-04T12:53:58+00:00",
+  "generated_at": "2026-12-08T17:43:31+00:00",
   "stt_cache": "stt/Garrett.json",
   "summary": {
     "total_files": 296,
@@ -44,7 +44,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.64s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Zamknięte... Będę potrzebował klucza, żeby to otworzyć."
     },
@@ -69,7 +69,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.00s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Zamknięte... Mogę spróbować otworzyć wytrychem albo poszukać właściwego klucza."
     },
@@ -87,7 +87,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([sighs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Mam."
     },
@@ -173,13 +173,13 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zawsze warto zgarnąć łup."
+      "text_tts": "... Zawsze warto zgarnąć łup."
     },
     "GAR011": {
       "filename": "Gar011.wav",
       "duration_s": 2.844,
-      "stt_en": "Now, this is worth the price of admission.",
-      "stt_en_annotated": "Now, this is worth the price of admission.",
+      "stt_en": "Now this is worth the price of admission.",
+      "stt_en_annotated": "Now this is worth the price of admission.",
       "loc_en": "Now this is worth the price of admission.",
       "loc_pl": "To już jest warte zachodu.",
       "detected_audio_events": [],
@@ -358,9 +358,9 @@
       "discrepancies": [
         "pauses_detected(count=2,max=0.90s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
-      "text_tts": "Idealnie... Tylko jeden... i to odwrócony w drugą stronę."
+      "text_tts": "Idealnie... Tylko jeden, i to odwrócony w drugą stronę."
     },
     "GAR023": {
       "filename": "Gar023.wav",
@@ -411,7 +411,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.62s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Nienawidzę ślepych zakrętów... Nigdy nie wiesz, na co wpadniesz."
     },
@@ -464,7 +464,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.12s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "To było krwawe... Powinienem przenieść ciało, ale jeśli ktoś tędy przejdzie, może się domyślić, że coś jest nie tak."
     },
@@ -489,7 +489,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.70s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Och... to niedobrze."
     },
@@ -514,7 +514,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.78s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Mógłbym zdjąć gościa strzałą... ale jak spudłuję, to się zdradzę."
     },
@@ -544,7 +544,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Strzały wodne najlepiej nadają się do gaszenia pochodni."
+      "text_tts": "Strzały wodne — najlepiej nadają się do gaszenia pochodni."
     },
     "GAR033": {
       "filename": "Gar033.wav",
@@ -558,7 +558,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Strzały mchowe służą do strzelania w głośne podłoża, żebym mógł po nich chodzić bez hałasu."
+      "text_tts": "Strzały mchowe — służą do strzelania w głośne podłoża, żebym mógł po nich chodzić bez hałasu."
     },
     "GAR034": {
       "filename": "Gar034.wav",
@@ -586,7 +586,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Powinienem pamiętać, że chlapanie w wodzie robi sporo hałasu."
+      "text_tts": "Po-winienem pamiętać, że chlapanie w wodzie robi sporo hałasu."
     },
     "GAR036": {
       "filename": "Gar036.wav",
@@ -609,7 +609,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.60s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Nie mogę siedzieć pod wodą zbyt długo... bo się utopię."
     },
@@ -694,9 +694,7 @@
         "[chuckles]"
       ],
       "detected_pauses": [],
-      "discrepancies": [
-        "audio_events_missing_in_pl([chuckles])"
-      ],
+      "discrepancies": [],
       "needs_review": false,
       "skip": false,
       "text_tts": "[chuckles] Już nie taki sekretny, co?"
@@ -722,7 +720,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.92s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ach... robię za dużo hałasu, chodząc po tych kafelkach."
     },
@@ -747,7 +745,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.42s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Chodzenie po metalu jest głośne... Muszę uważać."
     },
@@ -763,22 +761,22 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mam co do tego złe przeczucia..."
+      "text_tts": "Mam tso do tego złe przeczucia..."
     },
     "GAR046": {
       "filename": "Gar046.wav",
       "duration_s": 2.577,
-      "stt_en": "Hmm, this looks interesting.",
-      "stt_en_annotated": "Hmm, [pause 0.84s] this looks interesting.",
+      "stt_en": "Hmm. This looks interesting.",
+      "stt_en_annotated": "Hmm. [pause 0.84s] This looks interesting.",
       "loc_en": "Hmm. This looks interesting.",
       "loc_pl": "Hmm. To wygląda ciekawie.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
-          "after_word": "Hmm,",
-          "before_word": "this",
-          "start": 0.54,
-          "end": 1.38,
+          "after_word": "Hmm.",
+          "before_word": "This",
+          "start": 0.56,
+          "end": 1.4,
           "duration_s": 0.84,
           "severity": "long"
         }
@@ -786,7 +784,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.84s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hmm... to wygląda ciekawie."
     },
@@ -853,7 +851,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.56s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hmm... musi być jakaś droga na dół."
     },
@@ -906,25 +904,25 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.48s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ach... tylne wejście."
     },
     "GAR06103": {
       "filename": "gar06103.wav",
       "duration_s": 5.053,
-      "stt_en": "Ugh, sewage is definitely not the glamorous part of the job.",
-      "stt_en_annotated": "Ugh, [pause 0.86s] sewage is [pause 0.40s] definitely not the glamorous part of the job.",
+      "stt_en": "Phwoar, sewage is definitely not the glamorous part of the job.",
+      "stt_en_annotated": "Phwoar, [pause 0.88s] sewage is [pause 0.40s] definitely not the glamorous part of the job.",
       "loc_en": "Furgh... Sewage is definitely not the glamorous part of the job.",
       "loc_pl": "Fuu... Kanały zdecydowanie nie należą do uroków tej roboty.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
-          "after_word": "Ugh,",
+          "after_word": "Phwoar,",
           "before_word": "sewage",
-          "start": 0.64,
+          "start": 0.62,
           "end": 1.5,
-          "duration_s": 0.86,
+          "duration_s": 0.88,
           "severity": "long"
         },
         {
@@ -937,9 +935,9 @@
         }
       ],
       "discrepancies": [
-        "pauses_detected(count=2,max=0.86s)"
+        "pauses_detected(count=2,max=0.88s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Fuu... kanały — zdecydowanie nie należą do uroków tej roboty."
     },
@@ -955,7 +953,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "U lorda Randalla pachniałoby lepiej."
+      "text_tts": "Ulorda Randala — pachniałoby lepiej."
     },
     "GAR06105": {
       "filename": "gar06105.wav",
@@ -963,7 +961,7 @@
       "stt_en": "They're so busy gambling their money away, they won't notice if I take a bit.",
       "stt_en_annotated": "They're so busy gambling their money away, [pause 0.40s] they won't notice if I take a bit.",
       "loc_en": "They're so busy gambling their money away they won't notice if I take a bit.",
-      "loc_pl": "Są tak zajęci przegrywaniem pieniędzy, że nie zauważą, jak trochę podebiorę.",
+      "loc_pl": "Są tak zajęci przegrywaniem pieniędzy, że nie zauważą, jak trochę podbiorę.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -978,9 +976,9 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.40s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
-      "text_tts": "Są tak zajęci przegrywaniem pieniędzy — że nie zauważą, jak trochę podebiorę."
+      "text_tts": "Są tak zajęci przegrywaniem pieniędzy, że nie zauważą, jak trochę podbiorę."
     },
     "GAR06106": {
       "filename": "gar06106.wav",
@@ -1081,7 +1079,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=1.00s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hmm... to wygląda na drogę wyjścia... Przyda się później."
     },
@@ -1120,7 +1118,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.72s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nie ukryje."
     },
@@ -1205,9 +1203,7 @@
         "[sighs]"
       ],
       "detected_pauses": [],
-      "discrepancies": [
-        "audio_events_missing_in_pl([sighs])"
-      ],
+      "discrepancies": [],
       "needs_review": false,
       "skip": false,
       "text_tts": "[sighs] Nie ma sensu tu iść."
@@ -1238,7 +1234,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nic przydatnego w tę stronę."
+      "text_tts": "Nits... przydatnego w tę stronę."
     },
     "GAR108": {
       "filename": "gar108.wav",
@@ -1303,7 +1299,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.58s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hmm... tego nie da się teraz otworzyć."
     },
@@ -1333,7 +1329,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Chyba jednak nie wyciągnę żadnych informacji od Giry’ego."
+      "text_tts": "Chyba jednak nie wyciągnę żadnych informacji od Giriego."
     },
     "GAR12101": {
       "filename": "gar12101.wav",
@@ -1356,7 +1352,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.88s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Pusto. I co teraz?"
     },
@@ -1409,7 +1405,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.02s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hę... i ludzie naprawdę płacą pieniądze, żeby to oglądać?"
     },
@@ -1434,7 +1430,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.20s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ach... ukryte wejście."
     },
@@ -1517,9 +1513,7 @@
       "loc_pl": "Parszywiec?",
       "detected_audio_events": [],
       "detected_pauses": [],
-      "discrepancies": [
-        "untranslated_pl"
-      ],
+      "discrepancies": [],
       "needs_review": false,
       "skip": false,
       "text_tts": "Par-szywiec?"
@@ -1578,7 +1572,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To go... uciszyło!"
+      "text_tts": "To go, uciszyło!"
     },
     "GAR99108": {
       "filename": "gar99108.wav",
@@ -1592,7 +1586,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ci goście po prostu nie mają poczucia humoru."
+      "text_tts": "Ci goście — po prostu nie mają poczucia humoru."
     },
     "GAR99109": {
       "filename": "gar99109.wav",
@@ -1615,7 +1609,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.04s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ach... mój ulubiony rocznik."
     },
@@ -1647,7 +1641,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1665,7 +1659,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1690,7 +1684,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.52s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Dobra, staruszku. Wyciągam cię stąd i biorę swoją kasę.",
       "speed": 1.15
@@ -1724,7 +1718,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=0.60s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Dobrze, że umierasz, Kati, bo bym cię zabił za to, że znów mnie wystawiłeś.",
       "speed": 1.15
@@ -1743,7 +1737,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([gasps])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1775,29 +1769,13 @@
       "discrepancies": [
         "audio_events_missing_in_pl([sighs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARCOUG1": {
       "filename": "garcoug1.wav",
       "duration_s": 0.462,
-      "stt_en": "[coughs]",
-      "stt_en_annotated": "[cough]",
-      "loc_en": "(Coughing)",
-      "loc_pl": "(Kaszle)",
-      "detected_audio_events": [
-        "[cough]"
-      ],
-      "detected_pauses": [],
-      "discrepancies": [],
-      "needs_review": false,
-      "skip": true,
-      "text_tts": ""
-    },
-    "GARCOUG2": {
-      "filename": "garcoug2.wav",
-      "duration_s": 0.621,
       "stt_en": "[laughs]",
       "stt_en_annotated": "[laughs]",
       "loc_en": "(Coughing)",
@@ -1809,7 +1787,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
+      "skip": true,
+      "text_tts": ""
+    },
+    "GARCOUG2": {
+      "filename": "garcoug2.wav",
+      "duration_s": 0.621,
+      "stt_en": "[coughs]",
+      "stt_en_annotated": "[cough]",
+      "loc_en": "(Coughing)",
+      "loc_pl": "(Kaszle)",
+      "detected_audio_events": [
+        "[cough]"
+      ],
+      "detected_pauses": [],
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1827,7 +1823,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1845,7 +1841,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1863,25 +1859,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARDROW1": {
       "filename": "GARDROW1.WAV",
       "duration_s": 0.701,
-      "stt_en": "[groaning]",
-      "stt_en_annotated": "[groans]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": "(Drowning)",
       "loc_pl": "(Dusi się w wodzie)",
       "detected_audio_events": [
-        "[groans]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([groans])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1897,7 +1893,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1915,7 +1911,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -1933,25 +1929,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARDROW5": {
       "filename": "GARDROW5.WAV",
       "duration_s": 0.732,
-      "stt_en": "[moaning]",
-      "stt_en_annotated": "[groans]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": "(Drowning)",
       "loc_pl": "(Dusi się w wodzie)",
       "detected_audio_events": [
-        "[groans]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([groans])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2006,7 +2002,7 @@
     "GARFIRE3": {
       "filename": "GARFIRE3.WAV",
       "duration_s": 0.851,
-      "stt_en": "[grunts]",
+      "stt_en": "[groans]",
       "stt_en_annotated": "[groans]",
       "loc_en": null,
       "loc_pl": null,
@@ -2017,14 +2013,14 @@
       "discrepancies": [
         "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARFIRE4": {
       "filename": "GARFIRE4.WAV",
       "duration_s": 0.94,
-      "stt_en": "[sighing]",
+      "stt_en": "[sighs]",
       "stt_en_annotated": "[sighs]",
       "loc_en": null,
       "loc_pl": null,
@@ -2035,7 +2031,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([sighs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2053,7 +2049,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2068,8 +2064,10 @@
         "[cough]"
       ],
       "detected_pauses": [],
-      "discrepancies": [],
-      "needs_review": false,
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2084,8 +2082,10 @@
         "[cough]"
       ],
       "detected_pauses": [],
-      "discrepancies": [],
-      "needs_review": false,
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2100,20 +2100,22 @@
         "[cough]"
       ],
       "detected_pauses": [],
-      "discrepancies": [],
-      "needs_review": false,
+      "discrepancies": [
+        "audio_events_missing_in_pl([cough])"
+      ],
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARGRUN1": {
       "filename": "gargrun1.wav",
       "duration_s": 0.711,
-      "stt_en": "[grunts]",
-      "stt_en_annotated": "[groans]",
+      "stt_en": "[growls]",
+      "stt_en_annotated": "[event: growls]",
       "loc_en": "(Grunt)",
       "loc_pl": "(Stęknięcie)",
       "detected_audio_events": [
-        "[groans]"
+        "[event: growls]"
       ],
       "detected_pauses": [],
       "discrepancies": [],
@@ -2135,25 +2137,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARHACK1": {
       "filename": "garhack1.wav",
       "duration_s": 2.932,
-      "stt_en": "[gasping]",
-      "stt_en_annotated": "[gasps]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": "(Struggling to breathe)",
       "loc_pl": "(Łapie z trudem oddech)",
       "detected_audio_events": [
-        "[gasps]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([gasps])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2171,7 +2173,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([gasps])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2189,7 +2191,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([cough])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2205,7 +2207,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2223,7 +2225,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2241,7 +2243,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2259,7 +2261,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([clears throat])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2275,15 +2277,15 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARHLO_2": {
       "filename": "garhlo_2.wav",
       "duration_s": 0.984,
-      "stt_en": "Oh.",
-      "stt_en_annotated": "Oh.",
+      "stt_en": "Ah.",
+      "stt_en_annotated": "Ah.",
       "loc_en": null,
       "loc_pl": null,
       "detected_audio_events": [],
@@ -2291,23 +2293,25 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARHLO_3": {
       "filename": "GARHLO_3.WAV",
       "duration_s": 0.987,
-      "stt_en": "Oh.",
-      "stt_en_annotated": "Oh.",
+      "stt_en": "[groans]",
+      "stt_en_annotated": "[groans]",
       "loc_en": null,
       "loc_pl": null,
-      "detected_audio_events": [],
+      "detected_audio_events": [
+        "[groans]"
+      ],
       "detected_pauses": [],
       "discrepancies": [
-        "spoken_missing_in_subtitles"
+        "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2323,7 +2327,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -2348,7 +2352,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.78s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Opiekunowie szkolili mnie na jednego ze swoich... ale znalazłem inne zastosowania dla tych umiejętności."
     },
@@ -2373,7 +2377,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.70s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hmm... trochę ich za dużo, żeby próbować się tędy przekraść."
     },
@@ -2398,7 +2402,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.72s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Tylko jeden strażnik... Mimo to miło byłoby go zaskoczyć."
     },
@@ -2427,9 +2431,7 @@
         "[laughs]"
       ],
       "detected_pauses": [],
-      "discrepancies": [
-        "audio_events_missing_in_pl([laughs])"
-      ],
+      "discrepancies": [],
       "needs_review": false,
       "skip": false,
       "text_tts": "[laughs] Więcej pomocy nie mogłem sobie wymarzyć."
@@ -2479,12 +2481,12 @@
     "GARM0208": {
       "filename": "garm0208.wav",
       "duration_s": 4.717,
-      "stt_en": "[laughs] It's a throne room. How pretentious can you get?",
-      "stt_en_annotated": "[laughs] It's a throne room. [pause 0.72s] How pretentious can you get?",
+      "stt_en": "[chuckles] It's a throne room. How pretentious can you get?",
+      "stt_en_annotated": "[chuckles] It's a throne room. [pause 0.72s] How pretentious can you get?",
       "loc_en": "Heh. It's a throne room. How pretentious can you get?",
       "loc_pl": "Heh. Sala tronowa. Szczyt pretensjonalności.",
       "detected_audio_events": [
-        "[laughs]"
+        "[chuckles]"
       ],
       "detected_pauses": [
         {
@@ -2497,10 +2499,10 @@
         }
       ],
       "discrepancies": [
-        "audio_events_missing_in_pl([laughs])",
+        "audio_events_missing_in_pl([chuckles])",
         "pauses_detected(count=1,max=0.72s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "[laughs] Sala tronowa... Szczyt pretensjonalności."
     },
@@ -2516,7 +2518,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "No to zaczynamy."
+      "text_tts": "No, to zaczynamy."
     },
     "GARM0301": {
       "filename": "GARM0301.WAV",
@@ -2530,7 +2532,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Powinienem być już blisko wejścia do więzienia."
+      "text_tts": "Po-winienem być już blisko wejścia do więzienia."
     },
     "GARM0302": {
       "filename": "GARM0302.WAV",
@@ -2553,7 +2555,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.98s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Nie widzi mnie, dopóki trzymam się cieni... ale będę musiał wyjść na światło, żeby dostać się na schody."
     },
@@ -2586,7 +2588,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=1.28s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ach... brzęcząca metalowa krata... Lepiej stąpać miękko."
     },
@@ -2639,7 +2641,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.60s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hę... dokładnie tego świat potrzebuje, więcej Młotowców."
     },
@@ -2664,7 +2666,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.68s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Więcej niż jeden gość... To trochę skomplikuje sprawę."
     },
@@ -2703,7 +2705,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.94s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Nienawidzę ślepych zakrętów... Nigdy nie wiesz, na co wpadniesz."
     },
@@ -2719,7 +2721,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mam co do tego złe przeczucia..."
+      "text_tts": "Mam tso do tego złe przeczucia..."
     },
     "GARM0311": {
       "filename": "GARM0311.WAV",
@@ -2742,7 +2744,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.42s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Lepiej trzymać się tu cieni... Jeśli mnie zobaczą, mam kłopoty."
     },
@@ -2775,7 +2777,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=1.22s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Dobra... blok czwarty... Kati lepiej niech to doceni."
     },
@@ -2810,8 +2812,8 @@
     "GARM0315": {
       "filename": "GARM0315.WAV",
       "duration_s": 3.46,
-      "stt_en": "But which one is Cutty? And how am I gonna get the door open?",
-      "stt_en_annotated": "But which one is Cutty? [pause 0.88s] And how am I gonna get the door open?",
+      "stt_en": "But which one is Cutty? And how am I going to get the door open?",
+      "stt_en_annotated": "But which one is Cutty? [pause 0.88s] And how am I going to get the door open?",
       "loc_en": "But which one is Cutty? And how am I gonna get the door open?",
       "loc_pl": "Ale która to cela Cutty’ego? I jak mam otworzyć te drzwi?",
       "detected_audio_events": [],
@@ -2828,7 +2830,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.88s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ale który to Kati?... I jak mam otworzyć te drzwi?"
     },
@@ -2881,7 +2883,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.88s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Cóż, to była stracona sprawa... Czas się wynosić, zanim wyląduję w celi obok."
     },
@@ -2906,7 +2908,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.80s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hę... pewnie na to idą wszystkie te dziesięciny."
     },
@@ -3015,7 +3017,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.94s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ach... właśnie tego szukam."
     },
@@ -3068,7 +3070,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.28s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ciekawa przejażdżka... Ciekawe, czy któryś z Młotowców z niej korzysta."
     },
@@ -3093,7 +3095,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.62s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "No proszę, oto Basso... Gdyby nie był nieprzytomny, byłoby prościej, a tak będę musiał go stąd wynieść."
     },
@@ -3118,7 +3120,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.04s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Nie było to moje najelegantsze wejście... ale zadziałało."
     },
@@ -3143,7 +3145,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.02s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Felix... nie wyglądasz najlepiej."
     },
@@ -3204,7 +3206,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=1.20s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Oho... Wiesz, że nie zabierzesz tego ze sobą... ale ja mogę."
     },
@@ -3243,7 +3245,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.46s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Więc to jest ten słynny Róg Kwintusa... Mam nadzieję, że nikt nie będzie miał nic przeciwko, jeśli wezmę go ze sobą."
     },
@@ -3278,18 +3280,18 @@
     "GARM0410": {
       "filename": "garm0410.wav",
       "duration_s": 1.797,
-      "stt_en": "[chuckles] How rude.",
-      "stt_en_annotated": "[chuckles] How rude.",
+      "stt_en": "[laughs] How rude.",
+      "stt_en_annotated": "[laughs] How rude.",
       "loc_en": "Heh... How rude!",
       "loc_pl": "Heh... Ależ niegrzecznie!",
       "detected_audio_events": [
-        "[chuckles]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([chuckles])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "[chuckles] Ależ niegrzecznie."
     },
@@ -3307,7 +3309,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Heh... Grobowce z muzyką w tle. Jakże szykownie!"
     },
@@ -3332,7 +3334,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.44s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Niezły widok... Ciekawe, czy umarli go doceniają."
     },
@@ -3385,7 +3387,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.48s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hę... ci goście nie wyglądają na zbyt groźnych."
     },
@@ -3410,7 +3412,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.98s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Więc to są chłopcy Ramireza... Chyba najwyższy czas, żebym raz na zawsze załatwił sprawę z panem Ramirezem."
     },
@@ -3435,7 +3437,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.12s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Może pora już się stąd zmywać... Nie chcę nadużywać gościnności."
     },
@@ -3460,7 +3462,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.14s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Może powinienem wrócić do własnej dzielnicy... Ci goście nie wyglądają na zbyt przyjaznych."
     },
@@ -3499,7 +3501,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.76s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Cholera... Chyba zgubiłem ich trop."
     },
@@ -3538,7 +3540,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.54s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Ci dranie zaprowadzą mnie prosto do tego, kto wysłał ich, żeby mnie zabili — ale tylko jeśli zdołam ich śledzić niezauważony."
     },
@@ -3563,7 +3565,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.80s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Szklany klejnot?... Ten miecz to była zwykła strata czasu."
     },
@@ -3602,7 +3604,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.58s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Informacje o Konstantynie... prawie tak samo cenne jak złoto."
     },
@@ -3641,7 +3643,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.22s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Magiczne pułapki... Najwyraźniej poważnie traktuje swoją prywatność."
     },
@@ -3666,7 +3668,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.02s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Wygląda na to, że to miejsce zbudowali moi starzy kumple, Opiekunowie... Ciekawe, co tu ukrywają."
     },
@@ -3733,7 +3735,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.52s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Jest tu... kto?"
     },
@@ -3772,7 +3774,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.48s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Jeden z głowy... został jeszcze jeden."
     },
@@ -3839,7 +3841,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.54s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Czas... splądrować parę grobowców."
     },
@@ -3874,17 +3876,15 @@
     "GARM0913": {
       "filename": "garm0913.wav",
       "duration_s": 5.863,
-      "stt_en": "So, this is the lost city. [laughs] It's not lost no more.",
-      "stt_en_annotated": "So, this is the lost city. [laughs] It's not lost no more.",
+      "stt_en": "So this is the lost city. [laughs] It's not lost no more.",
+      "stt_en_annotated": "So this is the lost city. [laughs] It's not lost no more.",
       "loc_en": "So this is the Lost City. It's not lost no more!",
       "loc_pl": "Więc to jest Zaginione Miasto. Już nie takie zaginione!",
       "detected_audio_events": [
         "[laughs]"
       ],
       "detected_pauses": [],
-      "discrepancies": [
-        "audio_events_missing_in_pl([laughs])"
-      ],
+      "discrepancies": [],
       "needs_review": false,
       "skip": false,
       "text_tts": "Więc to jest Zaginione Miasto. [laughs] Już nie takie zaginione."
@@ -3924,7 +3924,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.66s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Jam jest Budowniczy Murów... To nie jest miejsce na czytanie poezji."
     },
@@ -3997,7 +3997,7 @@
       "discrepancies": [
         "pauses_detected(count=7,max=1.06s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Wielki Budowniczy to sprawi."
     },
@@ -4021,13 +4021,13 @@
       "stt_en": "Uh-oh.",
       "stt_en_annotated": "Uh-oh.",
       "loc_en": "Uh-oh.",
-      "loc_pl": "Oho.",
+      "loc_pl": "O-oł.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
-      "skip": false,
-      "text_tts": "Oho."
+      "skip": true,
+      "text_tts": "O-oł."
     },
     "GARM1103": {
       "filename": "GARm1103.wav",
@@ -4041,7 +4041,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4174,7 +4174,7 @@
       "discrepancies": [
         "pauses_detected(count=4,max=0.76s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "O Wielki Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju."
     },
@@ -4207,7 +4207,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=0.76s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Cóż, to jest... ciekawe... ale nic nie mówi o Oku."
     },
@@ -4240,7 +4240,7 @@
       "discrepancies": [
         "pauses_detected(count=2,max=1.32s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Rany... Nawet Młotowcy nie potrafili połapać się w tym wszystkim... ale nie wygląda to dobrze."
     },
@@ -4265,7 +4265,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.16s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Co tu się stało... i gdzie się podziali wszyscy Młotowcy?"
     },
@@ -4290,7 +4290,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=1.26s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Cholera... Wygląda na to, że Konstantyn dotarł tu przede mną."
     },
@@ -4329,7 +4329,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.48s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Cóż, to moja droga wyjścia... Lepiej przy niej nie majstrować."
     },
@@ -4410,7 +4410,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.80s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "Hę... no to jest wielkie."
     },
@@ -4425,9 +4425,7 @@
         "[sighs]"
       ],
       "detected_pauses": [],
-      "discrepancies": [
-        "audio_events_missing_in_pl([sighs])"
-      ],
+      "discrepancies": [],
       "needs_review": false,
       "skip": false,
       "text_tts": "[sighs] Ciekawe."
@@ -4516,7 +4514,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([clears throat])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4583,7 +4581,7 @@
       "discrepancies": [
         "pauses_detected(count=1,max=0.80s)"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": false,
       "text_tts": "O tak... zniknął."
     },
@@ -4607,7 +4605,7 @@
       "stt_en": "What the hell is a taffer anyway?",
       "stt_en_annotated": "What the hell is a taffer anyway?",
       "loc_en": "What the hell is a 'Taffer' anyway?",
-      "loc_pl": "Co to do diabła w ogóle jest „drań”?",
+      "loc_pl": "Co to do diabła w ogóle jest „taffer”?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
@@ -4685,19 +4683,19 @@
       "discrepancies": [
         "audio_events_missing_in_pl([sighs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GARSTRN1": {
       "filename": "garstrn1.wav",
       "duration_s": 2.812,
-      "stt_en": "[choking]",
-      "stt_en_annotated": "[event: choking]",
+      "stt_en": "[gagging]",
+      "stt_en_annotated": "[event: gagging]",
       "loc_en": "(Straining)",
       "loc_pl": "(Stęka z wysiłkiem)",
       "detected_audio_events": [
-        "[event: choking]"
+        "[event: gagging]"
       ],
       "detected_pauses": [],
       "discrepancies": [],
@@ -4719,7 +4717,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([clears throat])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4749,7 +4747,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4781,7 +4779,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4799,7 +4797,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4815,15 +4813,15 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHBUGPK1": {
       "filename": "ghbugpk1.wav",
       "duration_s": 0.651,
-      "stt_en": "Sit up.",
-      "stt_en_annotated": "Sit up.",
+      "stt_en": "Cheetah.",
+      "stt_en_annotated": "Cheetah.",
       "loc_en": "(Bug stinging Garrett)",
       "loc_pl": "(Owad żądli Garretta)",
       "detected_audio_events": [],
@@ -4831,43 +4829,43 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHBUGPK2": {
       "filename": "ghbugpk2.wav",
       "duration_s": 1.048,
-      "stt_en": "[smacks lips] Ah.",
-      "stt_en_annotated": "[event: smacks lips] Ah.",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": "(Bug stinging Garrett)",
       "loc_pl": "(Owad żądli Garretta)",
       "detected_audio_events": [
-        "[event: smacks lips]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "spoken_missing_in_subtitles"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHBUGPK3": {
       "filename": "GHBUGPK3.WAV",
       "duration_s": 0.805,
-      "stt_en": "[grunts]",
-      "stt_en_annotated": "[groans]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": "(Bug stinging Garrett)",
       "loc_pl": "(Owad żądli Garretta)",
       "detected_audio_events": [
-        "[groans]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([groans])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4885,23 +4883,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHHAMMR2": {
       "filename": "ghhammr2.wav",
       "duration_s": 0.425,
-      "stt_en": "[whoosh]",
-      "stt_en_annotated": "[event: whoosh]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": "(Hammer hitting Garrett)",
       "loc_pl": "(Młot trafia Garretta)",
       "detected_audio_events": [
-        "[event: whoosh]"
+        "[laughs]"
       ],
       "detected_pauses": [],
-      "discrepancies": [],
-      "needs_review": false,
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4919,7 +4919,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4937,7 +4937,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4953,7 +4953,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4969,7 +4969,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -4987,7 +4987,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([groans])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5003,7 +5003,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5021,7 +5021,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5039,7 +5039,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5055,7 +5055,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5071,7 +5071,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5089,7 +5089,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5107,7 +5107,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5125,7 +5125,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5143,7 +5143,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5161,23 +5161,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHMGEAR7": {
       "filename": "ghmgear7.wav",
       "duration_s": 0.541,
-      "stt_en": "[clapping]",
-      "stt_en_annotated": "[event: clapping]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": null,
       "loc_pl": null,
       "detected_audio_events": [
-        "[event: clapping]"
+        "[laughs]"
       ],
       "detected_pauses": [],
-      "discrepancies": [],
-      "needs_review": false,
+      "discrepancies": [
+        "audio_events_missing_in_pl([laughs])"
+      ],
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5195,25 +5197,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHSWORD1": {
       "filename": "ghsword1.wav",
       "duration_s": 0.575,
-      "stt_en": "[groans]",
-      "stt_en_annotated": "[groans]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": null,
       "loc_pl": null,
       "detected_audio_events": [
-        "[groans]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([groans])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5231,7 +5233,7 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5249,25 +5251,25 @@
       "discrepancies": [
         "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHSWORD4": {
       "filename": "ghsword4.wav",
       "duration_s": 0.724,
-      "stt_en": "[sighs]",
-      "stt_en_annotated": "[sighs]",
+      "stt_en": "[laughs]",
+      "stt_en_annotated": "[laughs]",
       "loc_en": null,
       "loc_pl": null,
       "detected_audio_events": [
-        "[sighs]"
+        "[laughs]"
       ],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([sighs])"
+        "audio_events_missing_in_pl([laughs])"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5283,7 +5285,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5299,25 +5301,23 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
     "GHSWORD7": {
       "filename": "ghsword7.wav",
       "duration_s": 0.555,
-      "stt_en": "[grunts]",
-      "stt_en_annotated": "[groans]",
+      "stt_en": "Ow!",
+      "stt_en_annotated": "Ow!",
       "loc_en": null,
       "loc_pl": null,
-      "detected_audio_events": [
-        "[groans]"
-      ],
+      "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
-        "audio_events_missing_in_pl([groans])"
+        "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     },
@@ -5333,7 +5333,7 @@
       "discrepancies": [
         "spoken_missing_in_subtitles"
       ],
-      "needs_review": false,
+      "needs_review": true,
       "skip": true,
       "text_tts": ""
     }

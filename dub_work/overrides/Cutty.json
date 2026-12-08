@@ -209,7 +209,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Garrett... [cough] to ty?... [breathy] Tutaj... Chodź tu, szczeniaku."
+      "text_tts": "[weakly] [raspy] Garet! [cough] To ty?... Tutaj! Chodź tu, szczeniaku."
     },
     "CUTM0302": {
       "filename": "CUTM0302.WAV",
@@ -244,7 +244,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Garrett... przestań się skradać... [cough] Twoje podstępne sztuczki — nie oszukają starego Cutty’ego."
+      "text_tts": "[weakly] [raspy] Garet, przestań się skradać... [cough] Twoje podstępne sztuczki nie oszukają starego Katiego."
     }
   }
 }

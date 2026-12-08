@@ -203,9 +203,10 @@ Syntezator mowy **nie może** odczytywać na głos treści nawiasów jako słów
 _Avoid_: Dosłowne czytanie didaskaliów przez lektora TTS
 
 **Spójność głosu i wymowa w TTS (`eleven_v3` / `dub_voices.py`)**:
-- Wołacz *Garrettcie* w tekście przekazywanym do TTS podajemy fonetycznie jako **„Garecie”** (wymowa bez „t-c”); przy poprawkach należy usunąć stare surowe `.mp3` z `dub_work/raw/`, aby `--force` faktycznie wygenerował plik na nowo.
+- Wołacz *Garrettcie* w tekście przekazywanym do TTS podajemy fonetycznie jako **„Garecie”** (wymowa bez „t-c”), a słowo *Cholera / cholera* jako **„Holera / holera”** (automatycznie przez `PHONETIC_RULES` w `dub_voices.py`); przy poprawkach należy usunąć stare surowe `.mp3` z `dub_work/raw/`, aby `--force` faktycznie wygenerował plik na nowo.
+- Archaiczne **„Jam”** (np. *„Jam jest Budowniczy Murów”*, *„Jam jest Oko”* w `Garrett.json`, `EYE.json`) angielski klon TTS potrafi przeczytać jako angielskie *„Dżam”* zamiast polskiego **„Jam”** — w skryptach `text_tts` wymaga wymuszenia polskiej wymowy (np. IPA `/jam/` w `eleven_v4` lub alternatywnego zapisu).
 - Dla głosów wymagających mocniejszej ekspresji/emocji (np. `Ramirez`) oraz linii z tagami audio (`[cough]` itp.) preferujemy model `eleven_v3` (`stability=0.5` dla ekspresji, `stability=1.0` przy długich kwestiach z tagami, `similarity_boost=0.85–0.9`). Przy długich kwestiach z wieloma tagami dzielimy wypowiedź na krótsze segmenty łączone w `ffmpeg`, aby uniknąć zmiany barwy głosu między zdaniami.
-_Avoid_: Łączenie wielu tagów `[cough]` z wielokropkami w jednej długiej linii `eleven_v3`
+_Avoid_: Łączenie wielu tagów `[cough]` z wielokropkami w jednej długiej linii `eleven_v3`; angielska wymowa „Jam” jako „Dżam”
 
 **Selektywny limit czasu trwania plików WAV (`must-sync` vs `free-duration`)**:
 - Wymóg `duration_pl <= duration_en` obowiązuje **wyłącznie** dla kwestii oznaczonych jako `must-sync` w `dub_work/sync_policy.json` (sekwencje dialogowe i timery, gdzie kolejny plik audio uruchamiany jest bezpośrednio po zakończeniu bieżącego — dłuższe nagranie mogłoby się nałożyć na kolejną kwestię lub zostać ucięte).
@@ -217,5 +218,10 @@ _Avoid_: Wdrażanie plików `must-sync` dłuższych niż oryginał EN oraz przys
 - Przed syntezą TTS (i przy korekcie tłumaczenia dialogów) **zawsze sprawdzamy oryginalne nagranie EN** (`dub_work/src/<Głos>/`, transkrypcję `stt_en` oraz głośność/dynamikę i kod pliku, np. `A2`/`A3` dla alarmów bojowych, `MU` dla mamrotania, `SI` dla westchnień).
 - Jeżeli w oryginale kwestia jest krzyczana (np. okrzyk wykrycia/walki `A3` z `max_volume ~ 0 dB`), szeptana, śpiewana lub wypowiadana z wyraźną emocją/pauzą, w `text_tts` obowiązkowo dodajemy odpowiednie tagi `eleven_v3` (`[shouts]`, `[whispers]`, `[angry]`, `[sighs]`, `[laughs]` itd.) i dobieramy `stability` tak, aby oddać intencję oryginału.
 _Avoid_: Generowanie kwestii wyłącznie na podstawie suchego tekstu z `loc_polish.txt` bez sprawdzenia intonacji, głośności i kontekstu sceny w oryginale EN
+
+**Status weryfikacji odsłuchowej (`dub_work/review_state.json` i `dub_work/review_flagged.txt`)**:
+- Pliki wymienione na liście `"reviewed"` w `dub_work/review_state.json` zostały odsłuchane, zweryfikowane i **zaakceptowane przez użytkownika** (klawisz `Space` w `scripts/review_wavs.py`). Jest to ważna, wiążąca informacja: tych nagrań oraz odpowiadających im tekstów nie należy zmieniać ani ponownie syntetyzować bez wyraźnego polecenia użytkownika.
+- Pliki wymienione w `dub_work/review_flagged.txt` (oraz na liście `"flagged"` w `dub_work/review_state.json`) zostały oznaczone przez użytkownika jako **wymagające poprawy** (klawisz `x` w `scripts/review_wavs.py`).
+_Avoid_: Nadpisywanie, ponowna synteza lub modyfikowanie plików oznaczonych jako `"reviewed"` w `dub_work/review_state.json` bez wyraźnej prośby użytkownika
 
 
