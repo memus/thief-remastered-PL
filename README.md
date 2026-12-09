@@ -6,7 +6,7 @@ Mod działa całkowicie bezinwazyjnie za pomocą parametru uruchomieniowego `-lo
 
 ---
 
-## Pobieranie (Paczki v1.1.1 / dubbing v1.2)
+## Pobieranie (Paczki v1.1.1 / dubbing v1.3)
 
 Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz zainstalować samo spolszczenie tekstowe albo połączyć je z polskim dubbingiem:
 
@@ -14,12 +14,12 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
    - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.1.1/thief_remastered_pl_v1.1.1.zip)
    - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
 
-2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.2.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
-   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/dubbing-v1.2/thief_remastered_pl_dubbing_v1.2.zip)
+2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.3.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/dubbing-v1.3/thief_remastered_pl_dubbing_v1.3.zip)
    - Zawiera: polskie kwestie mówione w formacie WAV (PCM 16-bit, 22050 Hz, mono).
 
 > [!NOTE]
-> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.2` jest w pełni kompatybilna z paczką tekstową `v1.1.1`.
+> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.3` jest w pełni kompatybilna z paczką tekstową `v1.1.1`.
 
 > [!IMPORTANT]
 > **Stan prac nad dodatkiem *The Tarnished Mirror* (`thief-ttm`):**
@@ -37,7 +37,7 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
   - `movies/*_pl.srt` — 21 plików dla kampanii głównej,
   - `movies/thief-ttm/*_pl.srt` — 6 plików dla dodatku *The Tarnished Mirror*.
 
-### Paczka 2: Polski dubbing (v1.2)
+### Paczka 2: Polski dubbing (v1.3)
 - **27 zestawów głosów** (`local/snd/<Głos>/Polish/*.wav`) z podstawowej kampanii *Thief: The Dark Project* oraz misji *Thief Gold* (m.in. Garrett, postacie fabularne, Straż, Młotowcy, Poganie, Złodzieje, Służba, Magowie, Goście Opery, Pustelnik).
 - Dźwięki niewerbalne, śpiew operowy oraz głosy istot nieludzkich pozostają w oryginalnej angielskiej wersji językowej.
 - **Brak dubbingu dla dodatku *The Tarnished Mirror*** (planowane w kolejnej aktualizacji dubbingu).
