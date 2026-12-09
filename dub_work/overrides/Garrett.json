@@ -159,7 +159,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Strzały z liną wbiją się tylko w drewniane powierzchnie."
+      "text_tts": "S-trzały z liną wbiją się tylko w drewniane powierzchnie."
     },
     "GAR010": {
       "filename": "Gar010.wav",
@@ -544,7 +544,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Strzały wodne — najlepiej nadają się do gaszenia pochodni."
+      "text_tts": "S-trzały wodne — najlepiej nadają się do gaszenia pochodni."
     },
     "GAR033": {
       "filename": "Gar033.wav",
@@ -558,7 +558,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Strzały mchowe — służą do strzelania w głośne podłoża, żebym mógł po nich chodzić bez hałasu."
+      "text_tts": "S-trzały mchowe — służą do strzelania w głośne podłoża, żebym mógł po nich chodzić bez hałasu."
     },
     "GAR034": {
       "filename": "Gar034.wav",
@@ -761,7 +761,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mam tso do tego złe przeczucia..."
+      "text_tts": "[calmly] Mam tso do tego złe przeczucia.",
+      "speed": 1.2
     },
     "GAR046": {
       "filename": "Gar046.wav",
@@ -906,7 +907,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ach... tylne wejście."
+      "text_tts": "Aha, tylne wejście."
     },
     "GAR06103": {
       "filename": "gar06103.wav",
@@ -1234,7 +1235,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nits... przydatnego w tę stronę."
+      "text_tts": "Nits przydatnego w tę stronę."
     },
     "GAR108": {
       "filename": "gar108.wav",
@@ -1432,7 +1433,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ach... ukryte wejście."
+      "text_tts": "Aha, ukryte wejście."
     },
     "GAR12106": {
       "filename": "gar12106.wav",
@@ -1460,7 +1461,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "No to była niespodzianka."
+      "text_tts": "[deadpan] No to była niespodzianka."
     },
     "GAR12108": {
       "filename": "gar12108.wav",
@@ -1566,13 +1567,14 @@
       "stt_en": "That shut him up.",
       "stt_en_annotated": "That shut him up.",
       "loc_en": "That shut him up!",
-      "loc_pl": "To go uciszyło!",
+      "loc_pl": "To go uciszyło.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To go, uciszyło!"
+      "text_tts": "[sarcastically] To go ućiszyło.",
+      "speed": 1.15
     },
     "GAR99108": {
       "filename": "gar99108.wav",
@@ -1586,7 +1588,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ci goście — po prostu nie mają poczucia humoru."
+      "text_tts": "Ci goście... po prostu nie mają poczucia humoru!"
     },
     "GAR99109": {
       "filename": "gar99109.wav",
@@ -1594,7 +1596,7 @@
       "stt_en": "Ah, my favorite year.",
       "stt_en_annotated": "Ah, [pause 1.04s] my favorite year.",
       "loc_en": "Ahhh. My favorite year.",
-      "loc_pl": "Achhh. Mój ulubiony rocznik.",
+      "loc_pl": "Ooo, mój ulubiony rocznik.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1611,7 +1613,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ach... mój ulubiony rocznik."
+      "text_tts": "Ooo... mój ulubiony rocznik."
     },
     "GAR99110": {
       "filename": "gar99110.wav",
@@ -2518,7 +2520,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "No, to zaczynamy."
+      "text_tts": "No to zaczynamy."
     },
     "GARM0301": {
       "filename": "GARM0301.WAV",
@@ -2565,7 +2567,7 @@
       "stt_en": "Ah, clanky metal grating. I better tread softly.",
       "stt_en_annotated": "Ah, [pause 0.86s] clanky metal grating. [pause 1.28s] I better tread softly.",
       "loc_en": "Ahh! Clanky metal grating. I better tread softly.",
-      "loc_pl": "Ach! Brzęcząca metalowa krata. Lepiej stąpać miękko.",
+      "loc_pl": "Ach! Stukająca metalowa krata. Lepiej stąpać miękko.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2590,7 +2592,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ach... brzęcząca metalowa krata... Lepiej stąpać miękko."
+      "text_tts": "Stukająca metalowa krata... Lepiej stąpać miękko."
     },
     "GARM0304": {
       "filename": "GARM0304.WAV",
@@ -2643,7 +2645,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Hę... dokładnie tego świat potrzebuje, więcej Młotowców."
+      "text_tts": "[sarcastically] Heh... dokładnie tego świat potrzebuje... więcej Młotowców."
     },
     "GARM0307": {
       "filename": "GARM0307.WAV",
@@ -2721,7 +2723,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mam tso do tego złe przeczucia..."
+      "text_tts": "[calmly] Mam tso do tego złe przeczucia.",
+      "speed": 1.2
     },
     "GARM0311": {
       "filename": "GARM0311.WAV",
@@ -3161,7 +3164,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cholera, musi być jakaś inna droga do środka."
+      "text_tts": "Holera, musi być jakaś inna droga do środka."
     },
     "GARM0404": {
       "filename": "GARM0404.WAV",
@@ -3222,7 +3225,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Róg Kwintusa, jak mniemam."
+      "text_tts": "Rug Kwintusa, jak mniemam."
     },
     "GARM0407": {
       "filename": "GARM0407.WAV",
@@ -3311,7 +3314,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Heh... Grobowce z muzyką w tle. Jakże szykownie!"
+      "text_tts": "Heh... Grobofce z muzyką w tle. Jakże szykownie!"
     },
     "GARM0412": {
       "filename": "garm0412.wav",
@@ -3503,7 +3506,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Cholera... Chyba zgubiłem ich trop."
+      "text_tts": "Holera... Chyba zgubiłem ich trop."
     },
     "GARM0506": {
       "filename": "GARM0506.WAV",
@@ -3542,7 +3545,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ci dranie zaprowadzą mnie prosto do tego, kto wysłał ich, żeby mnie zabili — ale tylko jeśli zdołam ich śledzić niezauważony."
+      "text_tts": "Ći dranie zaprowadzą mnie prosto do tego, kto wysłał ich, żeby mnie zabili — ale tylko jeśli zdołam ich śledzić niezauważony."
     },
     "GARM0601": {
       "filename": "Garm0601.wav",
@@ -3550,7 +3553,7 @@
       "stt_en": "A glass gem? This sword was just a waste of time.",
       "stt_en_annotated": "A glass gem? [pause 0.80s] This sword was just a waste of time.",
       "loc_en": "A glass gem? This sword was just a waste of time!",
-      "loc_pl": "Szklany klejnot? Ten miecz to była zwykła strata czasu!",
+      "loc_pl": "Klejnot ze szkła? Ten miecz to była zwykła strata czasu!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3567,7 +3570,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Szklany klejnot?... Ten miecz to była zwykła strata czasu."
+      "text_tts": "Klejnot ze szkła?... Ten miecz to była zwykła strata czasu."
     },
     "GARM0602": {
       "filename": "GARM0602.WAV",
@@ -3581,7 +3584,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Holera! To podróbka!"
+      "text_tts": "[annoyed] Holera! To podróbka."
     },
     "GARM0603": {
       "filename": "Garm0603.wav",
@@ -3645,7 +3648,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Magiczne pułapki... Najwyraźniej poważnie traktuje swoją prywatność."
+      "text_tts": "Maggiczne pułapki... Najwyraźniej poważnie traktuje swoją prywatność."
     },
     "GARM0701": {
       "filename": "GARM0701.WAV",
@@ -3720,7 +3723,7 @@
       "stt_en": "Anybody home?",
       "stt_en_annotated": "Anybody [pause 0.52s] home?",
       "loc_en": "Anybody... home?",
-      "loc_pl": "Jest tu... kto?",
+      "loc_pl": "Puk, puk... jest tu kto?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3737,7 +3740,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Jest tu... kto?"
+      "text_tts": "[sarcastic] Puk, puk... jest tu kto?"
     },
     "GARM0905": {
       "filename": "garm0905.wav",
@@ -3759,7 +3762,7 @@
       "stt_en": "One down, one to go.",
       "stt_en_annotated": "One down, [pause 0.48s] one to go.",
       "loc_en": "One down, one to go.",
-      "loc_pl": "Jeden z głowy, został jeszcze jeden.",
+      "loc_pl": "Pierwszy z głowy, został drugi.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3776,7 +3779,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Jeden z głowy... został jeszcze jeden."
+      "text_tts": "Pierwszy z głowy... został drugi."
     },
     "GARM0907": {
       "filename": "garm0907.wav",
@@ -3790,7 +3793,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jak Opiekunowie zdołali utrzymać to miejsce w tajemnicy?"
+      "text_tts": "W jaki sposób Opiekunowie zdołali utrzymać to miejsce w tajemnicy?"
     },
     "GARM0908": {
       "filename": "garm0908.wav",
@@ -3926,7 +3929,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Jam jest Budowniczy Murów... To nie jest miejsce na czytanie poezji."
+      "text_tts": "Ja-m jest Budowniczy Murów... To nie jest miejsce na czytanie poezji."
     },
     "GARM1003": {
       "filename": "GARM1003.WAV",
@@ -4013,7 +4016,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie podoba mi się to, jak to wygląda."
+      "text_tts": "Nie podoba mi się to jak to wygląda."
     },
     "GARM1102": {
       "filename": "GARm1102.wav",
@@ -4051,13 +4054,13 @@
       "stt_en": "What do we have here?",
       "stt_en_annotated": "What do we have here?",
       "loc_en": "What do we have here?",
-      "loc_pl": "Co my tu mamy?",
+      "loc_pl": "Spójrzmy, co tu mamy.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Hm... Co my tu mamy?"
+      "text_tts": "Spójrzmy... co tu mamy."
     },
     "GARM1105": {
       "filename": "GARm1105.wav",
@@ -4217,7 +4220,7 @@
       "stt_en": "Wow. Not even the Hammers could make heads or tails of this, but it doesn't look good.",
       "stt_en_annotated": "Wow. [pause 1.32s] Not even the Hammers could make heads or tails of this, [pause 0.56s] but it doesn't look good.",
       "loc_en": "Wow. Not even the Hammers could make heads or tails of this, but it doesn't look good.",
-      "loc_pl": "Rany. Nawet Młotowcy nie potrafili połapać się w tym wszystkim, ale nie wygląda to dobrze.",
+      "loc_pl": "Łał. Nawet Młotowcy nie potrafili połapać się w tym wszystkim, ale nie wygląda to dobrze.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4242,7 +4245,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Rany... Nawet Młotowcy nie potrafili połapać się w tym wszystkim... ale nie wygląda to dobrze."
+      "text_tts": "Łał... Nawet Młotowcy nie potrafili połapać się w tym wszystkim... ale nie wygląda to dobrze."
     },
     "GARM1301": {
       "filename": "GARM1301.WAV",
@@ -4267,7 +4270,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Co tu się stało... i gdzie się podziali wszyscy Młotowcy?"
+      "text_tts": "Tso tu się stało... i gdzie się podziali wszyscy Młotowcy?!"
     },
     "GARM1302": {
       "filename": "GARM1302.WAV",

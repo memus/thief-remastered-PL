@@ -93,7 +93,7 @@
       "stt_en": "Yeah, but while they're squabbling, they ain't fencing the vase neither. That vase is just gonna stay locked up in Lord Donald's lair.",
       "stt_en_annotated": "Yeah, [pause 0.48s] but while they're squabbling, they ain't fencing the vase neither. [pause 0.66s] That vase is just gonna stay locked up in Lord Donald's lair.",
       "loc_en": "Yeah... but while they're squabblin', they ain't fencin' the vase, neither! That vase is just gonna stay locked up in Lord Donal's lair.",
-      "loc_pl": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donala.",
+      "loc_pl": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donalda.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -118,7 +118,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donala."
+      "text_tts": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donalda."
     },
     "SG306403": {
       "filename": "SG306403.WAV",
@@ -471,7 +471,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Kiedy wreszcie przyniosą mi obiad? To właśnie chciałbym wiedzieć. Kiedy przyniosą mi obiad?"
+      "text_tts": "[muttering] Kiedy wreszcie przyniosą mi obiad? To właśnie chciałbym wiedzieć. Kiedy przyniosą mi obiad?"
     },
     "SG3A0MU2": {
       "filename": "SG3A0MU2.WAV",
@@ -485,7 +485,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Nie rozumiem, czemu to akurat ja muszę tu siedzieć w tym zimnie, ciemności i wilgoci..."
+      "text_tts": "[muttering] Nie rozumiem, czemu to akurat ja muszę tu siedzieć w tym zimnie, ciemności i wilgoci..."
     },
     "SG3A0MU3": {
       "filename": "SG3A0MU3.WAV",
@@ -499,7 +499,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Ludzie nade mną mają całe światło i wszystkie względy, a ja nie miałem nic w ustach od całych dni..."
+      "text_tts": "[muttering] Ludzie nade mną mają całe światło i wszystkie względy, a ja nie miałem nic w ustach od całych dni..."
     },
     "SG3A0SN1": {
       "filename": "SG3A0SN1.WAV",
@@ -1611,13 +1611,13 @@
       "stt_en": "The alarm for you.",
       "stt_en_annotated": "The alarm for you.",
       "loc_en": "The alarm for you!",
-      "loc_pl": "Alarm dla ciebie!",
+      "loc_pl": "Wszczynam na ciebie alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Alarm dla ciebie!"
+      "text_tts": "[shouts] Wszczynam na ciebie alarm!"
     },
     "SG3ALMA2": {
       "filename": "SG3ALMA2.WAV",

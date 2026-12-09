@@ -44,6 +44,10 @@ _Avoid_: nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”, �
 Spolszczone imiona kluczowych postaci z oficjalnych wydań pudełkowych z naturalną polską odmianą (*Konstantyna*, *Wiktorii*, *Róg Kwintusa*).
 _Avoid_: Constantine, Viktoria, Quintus
 
+**Donald** *(Donal / Donald — lord Donald z misji Gildia Złodziei)*:
+Imię zapisujemy i wymawiamy jako **Donald** (*Donalda*, *Donaldowi*), zgodnie z angielskim udźwiękowieniem (*„Lord Donald's lair”*), mimo obocznego zapisu *Donal* w angielskich napisach.
+_Avoid_: Donal, Donala, Donalowi
+
 **Straż Miejska** *(The City Watch)*:
 Siły porządkowe patrolujące ulice Miasta.
 _Avoid_: Warta Miejska, Policja Miejska

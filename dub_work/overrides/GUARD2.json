@@ -323,7 +323,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Ach, jak tu mokro... Wszędzie tu pleśń na dole..."
+      "text_tts": "Ach, jak tu mokro... Wszędzie tu pleśń na dole..."
     },
     "SG2A0MU2": {
       "filename": "SG2A0MU2.WAV",
@@ -348,7 +348,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Wcale mi się to miejsce nie podoba. Tylko banda ludzi kręcących się w kółko, nic się nie dzieje."
+      "text_tts": "Wcale mi się to miejsce nie podoba. Tylko banda ludzi kręcących się w kółko, nic się nie dzieje."
     },
     "SG2A0MU3": {
       "filename": "SG2A0MU3.WAV",
@@ -356,7 +356,7 @@
       "stt_en": "Oh, guys, I've got to get home. Dinner is waiting, and I'm starving. I haven't eaten since breakfast.",
       "stt_en_annotated": "Oh, guys, I've got to get home. [pause 0.40s] Dinner is waiting, and I'm starving. I haven't eaten since breakfast.",
       "loc_en": "(Muttering) Ah geez I've gotta get home to dinner, it's waiting and I'm starving, haven't eaten since breakfast.",
-      "loc_pl": "(Mamrocze) Rany, muszę wracać do domu na obiad, czeka na mnie, a ja umieram z głodu, nic nie jadłem od śniadania.",
+      "loc_pl": "(Mamrocze) Rany, muszę wracać do domu, czeka na mnie obiad, a ja umieram z głodu, nic nie jadłem od śniadania.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -373,7 +373,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Rany, muszę wracać do domu na obiad, czeka na mnie, a ja umieram z głodu, nic nie jadłem od śniadania."
+      "text_tts": "Rany, muszę wracać do domu, czeka na mnie obiad, a ja umieram z głodu, nic nie jadłem od śniadania."
     },
     "SG2A0SN1": {
       "filename": "SG2A0SN1.WAV",
@@ -654,13 +654,13 @@
       "stt_en": "Is that you?",
       "stt_en_annotated": "Is that you?",
       "loc_en": "Is that you?",
-      "loc_pl": "To ty?",
+      "loc_pl": "Czy to ty?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To ty?"
+      "text_tts": "Czy to ty?"
     },
     "SG2A1__4": {
       "filename": "SG2A1__4.WAV",
@@ -1055,7 +1055,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] To ty? Zaraz, kto tam jest?"
+      "text_tts": "[annoyed] To ty? Zaraz, kto tam jest?"
     },
     "SG2A2__2": {
       "filename": "SG2A2__2.WAV",
@@ -1080,7 +1080,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Przestań ze mną pogrywać! Pokaż się!"
+      "text_tts": "[annoyed] Przestań ze mną pogrywać! Pokaż się!"
     },
     "SG2A2__3": {
       "filename": "SG2A2__3.WAV",
@@ -1113,7 +1113,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Co to? Hej... ktoś tam się wygłupia?"
+      "text_tts": "[annoyed] Co to? Hej... ktoś tam się wygłupia?"
     },
     "SG2A2__4": {
       "filename": "SG2A2__4.WAV",
@@ -1127,7 +1127,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Co się tam dzieje?"
+      "text_tts": "[annoyed] Co się tam dzieje?"
     },
     "SG2A2__5": {
       "filename": "SG2A2__5.WAV",
@@ -1141,7 +1141,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tam jest?"
+      "text_tts": "[annoyed] Kto tam jest?"
     },
     "SG2A2DR1": {
       "filename": "SG2A2DR1.WAV",
@@ -1194,7 +1194,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto idzie? Kto narobił tego hałasu?"
+      "text_tts": "[annoyed] Kto idzie? Kto narobił tego hałasu?"
     },
     "SG2A2H_2": {
       "filename": "Sg2a2h_2.wav",
@@ -1227,7 +1227,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słyszałem to. Pokaż się! Mówię poważnie!"
+      "text_tts": "[annoyed] Słyszałem to. Pokaż się! Mówię poważnie!"
     },
     "SG2A2H_3": {
       "filename": "SG2A2H_3.WAV",
@@ -1241,7 +1241,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słyszę cię tam!"
+      "text_tts": "[annoyed] Słyszę cię tam!"
     },
     "SG2A2SE1": {
       "filename": "SG2A2SE1.WAV",
@@ -1266,7 +1266,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Dobra, szujo, znajdę cię!"
+      "text_tts": "[annoyed] Dobra, szujo, znajdę cię!"
     },
     "SG2A2SE2": {
       "filename": "SG2A2SE2.WAV",
@@ -1280,7 +1280,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Długo się nie ukryjesz!"
+      "text_tts": "[annoyed] Długo się nie ukryjesz!"
     },
     "SG2A2SE3": {
       "filename": "SG2A2SE3.WAV",
@@ -1294,7 +1294,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Poczekaj tylko, aż cię znajdę!"
+      "text_tts": "[annoyed] Poczekaj tylko, aż cię znajdę!"
     },
     "SG2A2SE4": {
       "filename": "SG2A2SE4.WAV",
@@ -1308,7 +1308,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Dobra, gdzie jesteś?"
+      "text_tts": "[annoyed] Dobra, gdzie jesteś?"
     },
     "SG2A2V_1": {
       "filename": "SG2A2V_1.WAV",
@@ -1405,7 +1405,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zadrzesz ze mną, a zostaniesz żerem dla wron, szujo!"
+      "text_tts": "[shouts] Zadżesz ze mną, a zostaniesz żerem dla wron, szujo!"
     },
     "SG2A3NA2": {
       "filename": "SG2A3NA2.WAV",
@@ -1458,7 +1458,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie próbuj uciekać, szujo! Po prostu się poddaj!"
+      "text_tts": "[shouts] Nie prubuj uciekać, szujo! Po prostu się poddaj!"
     },
     "SG2A3NA5": {
       "filename": "SG2A3NA5.WAV",
@@ -1669,13 +1669,13 @@
       "stt_en": "To the alarm!",
       "stt_en_annotated": "To the alarm!",
       "loc_en": "To the alarm!",
-      "loc_pl": "Do alarmu!",
+      "loc_pl": "Na alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Do alarmu!"
+      "text_tts": "[shouts] Na a-larm!"
     },
     "SG2ALMA2": {
       "filename": "SG2ALMA2.WAV",
@@ -1683,13 +1683,13 @@
       "stt_en": "All speed to the alarm.",
       "stt_en_annotated": "All speed to the alarm.",
       "loc_en": "All speed to the alarm!",
-      "loc_pl": "Co sił do alarmu!",
+      "loc_pl": "Szybko do alarmu!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Co sił do alarmu!"
+      "text_tts": "[shouts] Szybko do alarmu!"
     },
     "SG2ALMA3": {
       "filename": "SG2ALMA3.WAV",
@@ -1697,13 +1697,13 @@
       "stt_en": "For the alarm.",
       "stt_en_annotated": "For the alarm.",
       "loc_en": "For the alarm!",
-      "loc_pl": "Po alarm!",
+      "loc_pl": "Wszcząć alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Po alarm!"
+      "text_tts": "[shouts] Wszcząć a-larm!"
     },
     "SG2ALMW1": {
       "filename": "SG2ALMW1.WAV",
@@ -2117,7 +2117,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Muszę przestać podskakiwać bez powodu!"
+      "text_tts": "[annoyed] Muszę przestać podskakiwać bez powodu!"
     },
     "SG2BAK_2": {
       "filename": "SG2BAK_2.WAV",
@@ -2150,7 +2150,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Za dużo kawy dziś rano. Cały aż się trzęsę. Wygląda na to, że czysto."
+      "text_tts": "[annoyed] Za dużo kawy dziś rano. Cały aż się trzęsę. Wygląda na to, że czysto."
     },
     "SG2BAK_3": {
       "filename": "SG2BAK_3.WAV",
@@ -2164,7 +2164,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz wygląda na to, że jest czysto."
+      "text_tts": "[annoyed] Teraz wygląda na to, że jest czysto."
     },
     "SG2BAK_4": {
       "filename": "SG2BAK_4.WAV",
@@ -2178,7 +2178,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ostatni raz podskakuję przez szczury."
+      "text_tts": "[annoyed] Ostatni raz podskakuję przez szczury."
     },
     "SG2BAK_5": {
       "filename": "SG2BAK_5.WAV",
@@ -2186,13 +2186,13 @@
       "stt_en": "Nothing to be seen now.",
       "stt_en_annotated": "Nothing to be seen now.",
       "loc_en": "Nothin' to be seen now.",
-      "loc_pl": "Nic już nie widać.",
+      "loc_pl": "Już nic nie widać.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nic już nie widać."
+      "text_tts": "[annoyed] Już nic nie widać."
     },
     "SG2BAK_6": {
       "filename": "SG2BAK_6.WAV",
@@ -2217,7 +2217,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Już nic nie słychać. Pewnie nic takiego."
+      "text_tts": "[annoyed] Już nic nie słychać. Pewnie nic takiego."
     },
     "SG2BAK_7": {
       "filename": "SG2BAK_7.WAV",
@@ -2242,7 +2242,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz całkiem cicho. To musiały być szczury."
+      "text_tts": "[annoyed] Teraz całkiem cicho. To musiały być szczury."
     },
     "SG2BAK_8": {
       "filename": "SG2BAK_8.WAV",
@@ -2250,13 +2250,13 @@
       "stt_en": "Don't see anything now.",
       "stt_en_annotated": "Don't see anything now.",
       "loc_en": "Don't see anything now.",
-      "loc_pl": "Teraz nic nie widać.",
+      "loc_pl": "Już nic nie widzę.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz nic nie widać."
+      "text_tts": "[annoyed] Już nic nie widzę."
     },
     "SG2BKD_1": {
       "filename": "SG2BKD_1.WAV",
@@ -2445,7 +2445,7 @@
       "stt_en": "Blood for blood.",
       "stt_en_annotated": "Blood for [pause 0.40s] blood.",
       "loc_en": "Blood for blood!",
-      "loc_pl": "Krew za krew!",
+      "loc_pl": "Śmierć za śmierć!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2462,7 +2462,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Krew za krew!"
+      "text_tts": "[angry] Śmierć za śmierć!"
     },
     "SG2C0102": {
       "filename": "SG2C0102.WAV",
@@ -2470,7 +2470,7 @@
       "stt_en": "[scoffs] Couldn't pay me enough.",
       "stt_en_annotated": "[scoffs] Couldn't pay me enough.",
       "loc_en": "Tuh! Couldn't pay me enough!",
-      "loc_pl": "Tfu! Nawet za podwójną stawkę!",
+      "loc_pl": "Pff! Nie płacą mi wystarczająco!",
       "detected_audio_events": [
         "[scoffs]"
       ],
@@ -2480,7 +2480,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[scoffs] Nawet za podwójną stawkę!"
+      "text_tts": "[scoffs] Nie płacą mi wystarczająco!"
     },
     "SG2C0104": {
       "filename": "SG2C0104.WAV",
@@ -2513,7 +2513,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Niee... niee! Niedobrze mi się od tego robi! Kiedy byłem dzieckiem—"
+      "text_tts": "Nie, nie. Niedobrze mi się od tego robi. Kiedy byłem dzieckiem—"
     },
     "SG2C0106": {
       "filename": "SG2C0106.WAV",
@@ -2932,7 +2932,7 @@
       "stt_en": "What? Why me?",
       "stt_en_annotated": "What? [pause 0.44s] Why me?",
       "loc_en": "What? Why me?",
-      "loc_pl": "Co? Czemu ja?",
+      "loc_pl": "Że co? Czemu ja?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2949,7 +2949,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co? Czemu ja?"
+      "text_tts": "Że co? ... Czemu ja?"
     },
     "SG2C1204": {
       "filename": "SG2C1204.WAV",
@@ -3013,7 +3013,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "A my musimy męczyć się z tym złomem! Ech, i jeszcze mają halabardy!"
+      "text_tts": "A /mɨ/ musimy męczyć się z tym złomem! Ech, i jeszcze mają halabardy!"
     },
     "SG2C1601": {
       "filename": "Sg2c1601.wav",
@@ -3021,14 +3021,13 @@
       "stt_en": "Here you got a pool.",
       "stt_en_annotated": "Here you got a pool.",
       "loc_en": "Hear you gotta pool!",
-      "loc_pl": "Słyszałem, że przyjmujesz zakłady!",
+      "loc_pl": "Przyjmujesz zakłady?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Słyszałem, że przyjmujesz zakłady!",
-      "speed": 1.15
+      "text_tts": "Przyjmujesz zakłady?"
     },
     "SG2C1603": {
       "filename": "Sg2c1603.wav",
@@ -3160,13 +3159,13 @@
       "stt_en": "What?",
       "stt_en_annotated": "What?",
       "loc_en": "What?",
-      "loc_pl": "Co?",
+      "loc_pl": "Że co?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co?"
+      "text_tts": "Że co?"
     },
     "SG2C1804": {
       "filename": "Sg2c1804.wav",
@@ -3405,13 +3404,13 @@
       "stt_en": "You too.",
       "stt_en_annotated": "You too.",
       "loc_en": "You too.",
-      "loc_pl": "Tobie też.",
+      "loc_pl": "Wzajemnie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Tobie też."
+      "text_tts": "Wzajemnie."
     },
     "SG2C3201": {
       "filename": "Sg2c3201.wav",
@@ -3433,13 +3432,13 @@
       "stt_en": "Nice night.",
       "stt_en_annotated": "Nice night.",
       "loc_en": "Nice night.",
-      "loc_pl": "Ładna noc.",
+      "loc_pl": "Piękna noc.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ładna noc."
+      "text_tts": "Piękna noc."
     },
     "SG2C3401": {
       "filename": "Sg2c3401.wav",
@@ -4328,7 +4327,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Hej, przyjacielu! Co to za dziwaczny strój? [chuckles]"
+      "text_tts": "[drunk] Heej... [hiccup] przyjacielu... Co to za... dziwaczny strój? [chuckles]"
     },
     "SG2M0501": {
       "filename": "SG2M0501.WAV",
@@ -4548,7 +4547,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Gdzie jest berło?"
+      "text_tts": "Gdzie jest berło?"
     },
     "SG2MIS_3": {
       "filename": "SG2MIS_3.WAV",
@@ -4573,7 +4572,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niedobrze. Gdzie to się podziało?"
+      "text_tts": "Niedobrze. Gdzie to się podziało?"
     },
     "SG2MIS_4": {
       "filename": "SG2MIS_4.WAV",
@@ -4631,7 +4630,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ostrożnie, kręci się tu zabójca. Widziałem ciało na własne oczy."
+      "text_tts": "Ostrożnie, kręci się tu zabójca. Widziałem ciało na własne oczy."
     },
     "SG2RBOD2": {
       "filename": "SG2RBOD2.WAV",
@@ -4670,7 +4669,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uważajcie! Doszło do morderstwa!"
+      "text_tts": "Uważajcie! Doszło do morderstwa!"
     },
     "SG2RINT1": {
       "filename": "SG2RINT1.WAV",
@@ -4684,7 +4683,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uważajcie! Kręci się tu jakaś szuja."
+      "text_tts": "Uważajcie! Kręci się tu jakaś szuja."
     },
     "SG2RINT2": {
       "filename": "SG2RINT2.WAV",
@@ -4692,7 +4691,7 @@
       "stt_en": "We've got an intruder around. Look out.",
       "stt_en_annotated": "We've got an intruder around. [pause 0.42s] Look out.",
       "loc_en": "We've got an intruder around. Look out.",
-      "loc_pl": "Mamy tu intruza. Miejcie oczy otwarte.",
+      "loc_pl": "Jest z nami intruz. Miejcie oczy otwarte.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4709,7 +4708,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mamy tu intruza. Miejcie oczy otwarte."
+      "text_tts": "Jest z nami intruz. Miejcie oczy otwarte."
     },
     "SG2RINT3": {
       "filename": "SG2RINT3.WAV",
@@ -4723,7 +4722,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej, o którym mówił, skrada się w pobliżu!"
+      "text_tts": "Złodziej, o którym mówił, skrada się w pobliżu!"
     },
     "SG2RMIS1": {
       "filename": "SG2RMIS1.WAV",
@@ -4751,7 +4750,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jaśnie Pan został okradziony! Złodziej w budynku!"
+      "text_tts": "[annoyed] Jaśnie Pan został okradziony! Złodziej w budynku!"
     },
     "SG2RMIS3": {
       "filename": "SG2RMIS3.WAV",
@@ -4765,7 +4764,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Berło zostało skradzione!"
+      "text_tts": "[annoyed] Berło zostało skradzione!"
     },
     "SG2RMIS4": {
       "filename": "SG2RMIS4.WAV",
@@ -4779,7 +4778,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej już tu był!"
+      "text_tts": "Złodziej już tu był!"
     },
     "SG2ROTH1": {
       "filename": "SG2ROTH1.WAV",
@@ -4804,7 +4803,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie śpijcie. Chyba coś się dzieje."
+      "text_tts": "Nie śpijcie. Chyba coś się dzieje."
     },
     "SG2ROTH2": {
       "filename": "SG2ROTH2.WAV",
@@ -4829,7 +4828,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Uważajcie! Jakiś czas temu widziałem coś dziwnego!"
+      "text_tts": "Uważajcie! Jakiś czas temu widziałem coś dziwnego!"
     },
     "SG2ROTH3": {
       "filename": "SG2ROTH3.WAV",
@@ -4862,7 +4861,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ostrożnie! Coś jest nie tak! Wypatrujcie wszystkiego, co podejrzane!"
+      "text_tts": "Ostrożnie! Coś jest nie tak! Wypatrujcie wszystkiego, co podejrzane!"
     },
     "SG2ROTH4": {
       "filename": "SG2ROTH4.WAV",
@@ -4901,7 +4900,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Włamał się złodziej!"
+      "text_tts": "Włamał się złodziej!"
     },
     "SG2RUNA1": {
       "filename": "SG2RUNA1.WAV",
@@ -5099,7 +5098,7 @@
       "stt_en": "Got him. Over this way.",
       "stt_en_annotated": "Got him. [pause 0.58s] Over this way.",
       "loc_en": "Got him! Over this way!",
-      "loc_pl": "Mam go! Tędy!",
+      "loc_pl": "Złapałem go! Tędy!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -5116,7 +5115,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mam go! Tędy!"
+      "text_tts": "[shouts] Złapałem go! Tędy!"
     },
     "SG2TELC2": {
       "filename": "SG2TELC2.WAV",

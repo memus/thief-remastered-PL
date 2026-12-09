@@ -178,7 +178,38 @@
       "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
-    "updated_at": "2026-12-04T14:57:01+00:00"
+    "updated_at": "2026-12-04T14:57:01+00:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Strażnik 1 (GUARD1): dyskretny pogłos jaskini / kamiennego wyrobiska.",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [26.0, 1.0],
+            [44.0, 0.76],
+            [68.0, 0.58],
+            [98.0, 0.42],
+            [138.0, 0.28]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "GUARD2": {
     "voice_id": "fJNRegJH6bdfHmDu0pCF",
@@ -193,7 +224,38 @@
       "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
-    "updated_at": "2026-12-04T14:57:29+00:00"
+    "updated_at": "2026-12-04T14:57:29+00:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Strażnik 2 (GUARD2): dyskretny pogłos jaskini / kamiennego wyrobiska.",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [26.0, 1.0],
+            [44.0, 0.76],
+            [68.0, 0.58],
+            [98.0, 0.42],
+            [138.0, 0.28]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "GUARD3": {
     "voice_id": "9jpN9llWwH2b9DV6VrCA",
@@ -208,7 +270,38 @@
       "model_id": "eleven_v4_turbo",
       "stability": 0.0
     },
-    "updated_at": "2026-12-04T14:58:06+00:00"
+    "updated_at": "2026-12-04T14:58:06+00:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Strażnik 3 (GUARD3): dyskretny pogłos jaskini / kamiennego wyrobiska.",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [26.0, 1.0],
+            [44.0, 0.76],
+            [68.0, 0.58],
+            [98.0, 0.42],
+            [138.0, 0.28]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "Hammer1": {
     "voice_id": "Nkr8WZTn4HXMBTtMtwL5",

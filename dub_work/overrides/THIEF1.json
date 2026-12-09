@@ -30,7 +30,7 @@
       "stt_en": "Those two don't quit squabbling and settle this, Ruben's gonna send out his boys to find out where Donald's safe is, and Donald will be out looking for Ruben's key. And you know the knuckle breakers ain't too picky about whose knuckles they break.",
       "stt_en_annotated": "Those two don't quit squabbling and settle this, Ruben's gonna send out his boys to find out where Donald's safe is, [pause 0.42s] and Donald will be out looking for Ruben's key. [pause 1.08s] And you know the knuckle breakers ain't too picky about whose knuckles they break.",
       "loc_en": "Those two don't quit squabbling and settle this, Reuben's gonna send out his boys to find out where Donals' safe is, and Donal will be out lookin' for Reuben's key. And you know the knuckle-breakers ain't too picky about whose knuckles they break.",
-      "loc_pl": "Jeśli ci dwaj nie przestaną się żreć i tego nie załatwią, Reuben wyśle swoich chłopaków, żeby znaleźli sejf Donala, a Donal ruszy szukać klucza Reubena. A wiesz, że łamacze knykci nie są zbyt wybredni w kwestii tego, czyje knykcie łamią.",
+      "loc_pl": "Jeśli ci dwaj nie przestaną się żreć i tego nie załatwią, Reuben wyśle swoich chłopaków, żeby znaleźli sejf Donalda, a Donald ruszy szukać klucza Reubena. A wiesz, że łamacze knykci nie są zbyt wybredni w kwestii tego, czyje knykcie łamią.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -55,7 +55,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Jeśli ci dwaj nie przestaną się żreć i tego nie załatwią, Reuben wyśle swoich chłopaków, żeby znaleźli sejf Donala, a Donal ruszy szukać klucza Reubena. A wiesz, że łamacze knykci nie są zbyt wybredni w kwestii tego, czyje knykcie łamią."
+      "text_tts": "Jeśli ci dwaj nie przestaną się żreć i tego nie załatwią, Reuben wyśle swoich chłopaków, żeby znaleźli sejf Donalda, a Donald ruszy szukać klucza Reubena. A wiesz, że łamacze knykci nie są zbyt wybredni w kwestii tego, czyje knykcie łamią."
     },
     "TH106501": {
       "filename": "TH106501.WAV",

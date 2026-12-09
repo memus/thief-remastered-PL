@@ -15,7 +15,7 @@
       "stt_en": "I heard that. We got Donald on the south side and Ruben on the north. If something goes down, we'll be caught in the middle of it.",
       "stt_en_annotated": "I heard that. [pause 0.46s] We got Donald on the south side and Ruben on the north. [pause 0.68s] If something goes down, we'll be caught in the middle of it.",
       "loc_en": "I heard that. We got Donal on the south side and Reuben on the north. If something goes down, we'll be caught in the middle of it.",
-      "loc_pl": "Słyszałem. Na południu mamy Donala, a na północy Reubena. Jeśli coś się zacznie, znajdziemy się w samym środku.",
+      "loc_pl": "Słyszałem. Na południu mamy Donalda, a na północy Reubena. Jeśli coś się zacznie, znajdziemy się w samym środku.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -40,7 +40,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Słyszałem. Na południu mamy Donala, a na północy Reubena. Jeśli coś się zacznie, znajdziemy się w samym środku."
+      "text_tts": "Słyszałem. Na południu mamy Donalda, a na północy Reubena. Jeśli coś się zacznie, znajdziemy się w samym środku."
     },
     "TH206103": {
       "filename": "TH206103.WAV",
