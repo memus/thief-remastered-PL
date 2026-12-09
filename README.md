@@ -14,9 +14,10 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
    - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.1/thief_remastered_pl_v1.1.zip)
    - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
 
-2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.0.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
-   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/dubbing-v1.0/thief_remastered_pl_dubbing_v1.0.zip)
+2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.1.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/dubbing-v1.1/thief_remastered_pl_dubbing_v1.1.zip)
    - Zawiera: polskie kwestie mówione w formacie WAV (PCM 16-bit, 22050 Hz, mono).
+   - lepiej poczekać do v1.3 gdzie będzie poprawiony garret i guard 1-3. Natomiast w wersji 1.8 wszystkie głosy.
 
 > [!NOTE]
 > **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.0` jest w pełni kompatybilna z paczką tekstową `v1.1` (regeneracja zmienionych kwestii audio trafi do kolejnej aktualizacji dubbingu).
