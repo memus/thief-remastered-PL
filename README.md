@@ -40,7 +40,17 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
 ### Paczka 2: Polski dubbing (v1.3)
 - **27 zestawów głosów** (`local/snd/<Głos>/Polish/*.wav`) z podstawowej kampanii *Thief: The Dark Project* oraz misji *Thief Gold* (m.in. Garrett, postacie fabularne, Straż, Młotowcy, Poganie, Złodzieje, Służba, Magowie, Goście Opery, Pustelnik).
 - Dźwięki niewerbalne, śpiew operowy oraz głosy istot nieludzkich pozostają w oryginalnej angielskiej wersji językowej.
-- **Brak dubbingu dla dodatku *The Tarnished Mirror*** (planowane w kolejnej aktualizacji dubbingu).
+- **Co poprawiono w `dubbing-v1.3` ([#32](https://github.com/memus/thief-remastered-PL/issues/32)):**
+  - Pełny przegląd odsłuchowy i korekta brzmienia, wymowy oraz intonacji dla głównych głosów: **`Garrett`**, **`Cutty`**, **`GUARD1`**, **`GUARD2`**, **`GUARD3`** (a także poprawki dla `ape1` i wybranych kwestii innych głosów).
+  - Dodano dyskretne echo lochów dla strażników (`GUARD1`, `GUARD2`, `GUARD3`).
+  - Ujednolicono wymowę i tekst wyzwiska *taffer* → **„szuja”** w całym dubbingu (zgodnie z paczką tekstową `v1.1.1`).
+- **Planowane kolejne aktualizacje dubbingu (korekta brzmienia i wymowy kolejnych głosów):**
+  - **`v1.4`** ([#33](https://github.com/memus/thief-remastered-PL/issues/33)) — Młotowcy: `Hammer1`, `Hammer2`, `Hammer3` (527 kwestii)
+  - **`v1.5`** ([#34](https://github.com/memus/thief-remastered-PL/issues/34)) — Złodzieje, Goście Opery, Opiekunowie: `THIEF1`, `thief2`, `Opera1`, `Opera2`, `KEEPER1`, `Keeper2` (414 kwestii)
+  - **`v1.6`** ([#35](https://github.com/memus/thief-remastered-PL/issues/35)) — Magowie i Służba: `mage1`, `mage2`, `sv1`, `sv2` (391 kwestii)
+  - **`v1.7`** ([#36](https://github.com/memus/thief-remastered-PL/issues/36)) — Postacie pojedyncze i specjalne: `Shrimp`, `Hermit`, `murus`, `Ramirez`, `ConTrick`, `EYE`, `MISC_VOS` (176 kwestii)
+  - **`v1.8`** ([#37](https://github.com/memus/thief-remastered-PL/issues/37)) — Bestie / Małpoludy: `ape1`, `ape2` (287 kwestii)
+  - **`v2.0`** ([#2](https://github.com/memus/thief-remastered-PL/issues/2)) — Dubbing dodatku *The Tarnished Mirror* (`thief-ttm`, ~1388 plików WAV)
 
 ---
 
