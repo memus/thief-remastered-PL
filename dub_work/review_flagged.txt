@@ -1,4 +1,5 @@
 local/snd/Cutty/Polish/CUTM0301.WAV
-local/snd/Garrett/Polish/GARM0310.WAV
+local/snd/GUARD3/Polish/SG3MUTT3.WAV
+local/snd/GUARD3/Polish/SG3RUNA4.WAV
+local/snd/GUARD3/Polish/SG3TELC2.WAV
 local/snd/Garrett/Polish/Gar045.wav
-local/snd/Garrett/Polish/gar99107.wav

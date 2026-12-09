@@ -1,5 +1,5 @@
 {
-  "total_chars_used": 298981,
+  "total_chars_used": 298993,
   "items": {
     "thief.kpf:Cutty/CUTC0108.WAV": {
       "status": "skipped_override",
@@ -4926,19 +4926,19 @@
       "source_path": "snd/Garrett/English/gar99103.wav",
       "target_rel_path": "snd/Garrett/Polish/gar99103.wav",
       "voice_id": "nDcvwRS8zmYoq8HiMRz1",
-      "model_id": "eleven_v4_turbo",
+      "model_id": "eleven_v4",
       "text_pl": "Szuja?",
       "text_tts": "Szuja?",
       "chars_used": 6,
-      "ref_mean_volume_db": -17.55,
-      "gain_db": 0.25,
-      "out_mean_volume_db": -17.1,
-      "out_max_volume_db": -2.1,
-      "duration_s": 0.743,
+      "ref_mean_volume_db": -17.9,
+      "gain_db": 1.7,
+      "out_mean_volume_db": -17.5,
+      "out_max_volume_db": -2.9,
+      "duration_s": 0.679,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-09T17:16:42+00:00"
+      "updated_at": "2026-12-09T20:26:44+00:00"
     },
     "thief.kpf:Garrett/gar99104.wav": {
       "status": "done",
