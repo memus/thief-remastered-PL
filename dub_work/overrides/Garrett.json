@@ -1510,13 +1510,13 @@
       "stt_en": "Taffer.",
       "stt_en_annotated": "Taffer.",
       "loc_en": "Taffer?",
-      "loc_pl": "Parszywiec?",
+      "loc_pl": "Szuja?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Par-szywiec?"
+      "text_tts": "Szuja?"
     },
     "GAR99104": {
       "filename": "gar99104.wav",
@@ -4605,13 +4605,13 @@
       "stt_en": "What the hell is a taffer anyway?",
       "stt_en_annotated": "What the hell is a taffer anyway?",
       "loc_en": "What the hell is a 'Taffer' anyway?",
-      "loc_pl": "Co to do diabła w ogóle jest „taffer”?",
+      "loc_pl": "Co to do diabła w ogóle jest „szuja”?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co to do diabła w ogóle jest „taffer”?"
+      "text_tts": "Co to do diabła w ogóle jest „szuja”?"
     },
     "GAROT07": {
       "filename": "garOT07.wav",

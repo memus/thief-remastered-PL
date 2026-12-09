@@ -189,7 +189,7 @@
       "stt_en": "[laughs] You mean to tell me this Taffer went through all the trouble of breaking into Lord Bavard's manor only in order to steal a scepter that had already been stolen?",
       "stt_en_annotated": "[laughs] [pause 0.50s] You mean to tell me this Taffer went through all the trouble of breaking into Lord Bavard's manor [pause 0.40s] only in order to steal a scepter that had already been stolen?",
       "loc_en": "Haha haha! You mean to tell me this taffer went through all the trouble breaking into Lord Baffords' manor, only in order to steal a scepter that had already been stolen?",
-      "loc_pl": "Haha haha! Chcesz mi powiedzieć, że ten łajdak zadał sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?",
+      "loc_pl": "Haha haha! Chcesz mi powiedzieć, że ta szuja zadała sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?",
       "detected_audio_events": [
         "[laughs]"
       ],
@@ -216,7 +216,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[laughs] Chcesz mi powiedzieć, że ten łajdak zadał sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?"
+      "text_tts": "[laughs] Chcesz mi powiedzieć, że ta szuja zadała sobie tyle trudu, żeby włamać się do dworu lorda Bafforda tylko po to, by ukraść berło, które już wcześniej zostało skradzione?"
     },
     "TH206809": {
       "filename": "TH206809.WAV",

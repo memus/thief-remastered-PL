@@ -207,7 +207,7 @@
       "stt_en": "Fine. Untalented, taffer troglodyte.",
       "stt_en_annotated": "Fine. [pause 0.78s] Untalented, taffer troglodyte.",
       "loc_en": "Fine! Untalented taffer troglodyte!",
-      "loc_pl": "Świetnie! Beztalencie, parszywiec, troglodyta!",
+      "loc_pl": "Świetnie! Beztalencie, szuja, troglodyta!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -224,7 +224,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Świetnie! Beztalencie, parszywiec, troglodyta!"
+      "text_tts": "Świetnie! Beztalencie, szuja, troglodyta!"
     },
     "OP212501": {
       "filename": "op212501.wav",
@@ -279,7 +279,7 @@
       "stt_en": "Taffer.",
       "stt_en_annotated": "Taffer.",
       "loc_en": "Taffer!",
-      "loc_pl": "Drań!",
+      "loc_pl": "Szuja!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -287,7 +287,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Drań!"
+      "text_tts": "Szuja!"
     },
     "OP212601": {
       "filename": "op212601.wav",

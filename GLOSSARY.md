@@ -190,9 +190,9 @@ _Avoid_: Ton kaznodziejski Młotowców, potoczny slang
 Współczesny, cyniczny, potoczny język z suchym humorem (bez dodawania wulgaryzmów nieobecnych w oryginale).
 _Avoid_: Archaizmy, przesadny slang uliczny
 
-**Pełne spolszczenie wyzwiska *taffer*** *(drań, łajdak, szuja, parszywiec)*:
-Ze względu na naturalność w polskim dubbingu i napisach angielskie slangowe wyzwisko *taffer* (oraz jego odmiany) zastępujemy wariantowo naturalnymi polskimi wyzwiskami dopasowanymi do kontekstu i postaci (*drań*, *łajdak*, *szuja*, *parszywiec*).
-_Avoid_: taffer, tafferze, tafferów, łacher, łacherze, łacherów
+**Pełne spolszczenie wyzwiska *taffer*** *(`szuja`)*:
+Jednolitym polskim odpowiednikiem angielskiego slangowego wyzwiska *taffer* (oraz jego odmian) jest słowo **szuja** (*szuja*, *szui*, *szuję*, *szujo*, *szuje*, *szuj*), z zachowaniem żeńskiej zgody gramatycznej (np. *jakaś szuja*, *tę szuję*, *ty tępa szujo*).
+_Avoid_: taffer, tafferze, tafferów, łacher, łacherze, łacherów, drań, łajdak, parszywiec (jako zamienniki *taffer*)
 
 ### Zasady fonetyczne i didaskalia w dubbingu (TTS)
 

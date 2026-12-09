@@ -1865,7 +1865,7 @@
       "stt_en": "Hey, hold it right there, Tapper.",
       "stt_en_annotated": "Hey, [pause 0.78s] hold it right there, Tapper.",
       "loc_en": "Hey! Hold it right there, taffer!",
-      "loc_pl": "Hej! Stój na miejscu, łajdaku!",
+      "loc_pl": "Hej! Stój na miejscu, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1882,7 +1882,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej! Stój na miejscu, łajdaku!"
+      "text_tts": "[shouts] Hej! Stój na miejscu, szujo!"
     },
     "SG1A3S_4": {
       "filename": "sg1a3s_4.wav",
@@ -2165,13 +2165,13 @@
       "stt_en": "You're a pin cushion now, Taffer.",
       "stt_en_annotated": "You're a pin cushion now, Taffer.",
       "loc_en": "You're a pincushion now, taffer!",
-      "loc_pl": "Zaraz będziesz jak poduszeczka na szpilki, draniu!",
+      "loc_pl": "Zaraz będziesz jak poduszeczka na szpilki, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zaraz będziesz jak poduszeczka na szpilki, draniu!"
+      "text_tts": "[shouts] Zaraz będziesz jak poduszeczka na szpilki, szujo!"
     },
     "SG1ATB_2": {
       "filename": "sg1atb_2.wav",
@@ -2341,13 +2341,13 @@
       "stt_en": "Die, Tapper!",
       "stt_en_annotated": "Die, Tapper!",
       "loc_en": "Die, taffer!",
-      "loc_pl": "Giń, parszywcu!",
+      "loc_pl": "Giń, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Giń, parszywcu!"
+      "text_tts": "[shouts] Giń, szujo!"
     },
     "SG1ATW_2": {
       "filename": "sg1atw_2.wav",
@@ -3455,13 +3455,13 @@
       "stt_en": "No, then you catch them before they get inside, you taffer.",
       "stt_en_annotated": "No, then you catch them before they get inside, you taffer.",
       "loc_en": "No, then you catch them before they get inside, you taffer!",
-      "loc_pl": "Nie, wtedy łapiesz ich, zanim wejdą do środka, draniu!",
+      "loc_pl": "Nie, wtedy łapiesz ich, zanim wejdą do środka, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie, wtedy łapiesz ich, zanim wejdą do środka, draniu!"
+      "text_tts": "Nie, wtedy łapiesz ich, zanim wejdą do środka, szujo!"
     },
     "SG1C2101": {
       "filename": "sg1c2101.wav",
@@ -3721,13 +3721,13 @@
       "stt_en": "It's me, you taffer.",
       "stt_en_annotated": "It's me, you taffer.",
       "loc_en": "It's me, you taffer!",
-      "loc_pl": "To ja, łajdaku!",
+      "loc_pl": "To ja, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To ja, łajdaku!"
+      "text_tts": "To ja, szujo!"
     },
     "SG1CHGA1": {
       "filename": "sg1chga1.wav",
@@ -4205,13 +4205,13 @@
       "stt_en": "You'll have to do better than that, Taffer.",
       "stt_en_annotated": "You'll have to do better than that, Taffer.",
       "loc_en": "You'll have to do better than that, taffer!",
-      "loc_pl": "Będziesz musiał się bardziej postarać, parszywcu!",
+      "loc_pl": "Będziesz musiał się bardziej postarać, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Będziesz musiał się bardziej postarać, parszywcu!"
+      "text_tts": "[angry] Będziesz musiał się bardziej postarać, szujo!"
     },
     "SG1LAR_1": {
       "filename": "sg1lar_1.wav",
@@ -5055,7 +5055,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jakiś drań bierze sobie, co mu się podoba. Zachowajcie czujność."
+      "text_tts": "[shouts] Jakaś szuja bierze sobie, co jej się podoba. Zachowajcie czujność."
     },
     "SG1ROTH1": {
       "filename": "sg1roth1.wav",

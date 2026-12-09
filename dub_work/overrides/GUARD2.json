@@ -1249,7 +1249,7 @@
       "stt_en": "Okay, you, Taffer. I'll find you.",
       "stt_en_annotated": "Okay, you, Taffer. [pause 0.64s] I'll find you.",
       "loc_en": "Okay, you taffer, I'll find you!",
-      "loc_pl": "Dobra, łajdaku, znajdę cię!",
+      "loc_pl": "Dobra, szujo, znajdę cię!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1266,7 +1266,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Dobra, łajdaku, znajdę cię!"
+      "text_tts": "[angry] Dobra, szujo, znajdę cię!"
     },
     "SG2A2SE2": {
       "filename": "SG2A2SE2.WAV",
@@ -1452,13 +1452,13 @@
       "stt_en": "Don't try to run, Tapper. Just surrender now.",
       "stt_en_annotated": "Don't try to run, Tapper. Just surrender now.",
       "loc_en": "Don't try to run, taffer! Just surrender now!",
-      "loc_pl": "Nie próbuj uciekać, parszywcu! Po prostu się poddaj!",
+      "loc_pl": "Nie próbuj uciekać, szujo! Po prostu się poddaj!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie próbuj uciekać, parszywcu! Po prostu się poddaj!"
+      "text_tts": "[shouts] Nie próbuj uciekać, szujo! Po prostu się poddaj!"
     },
     "SG2A3NA5": {
       "filename": "SG2A3NA5.WAV",
@@ -2521,7 +2521,7 @@
       "stt_en": "Shut up, you taffer. You want blood? You should have been there years ago. Tell you, the bears then, they were something to see. Those bears, they didn't need no cheek spikes and razor collars and paw hooks and all that knifery you strap to them now.",
       "stt_en_annotated": "Shut up, you taffer. [pause 0.72s] You want blood? [pause 0.64s] You should have been there years ago. [pause 0.80s] Tell you, [pause 0.86s] the bears then, [pause 0.48s] they were something to see. [pause 0.76s] Those bears, they didn't need no cheek spikes and razor collars and paw hooks and all that knifery you strap to them now.",
       "loc_en": "Shut up, you taffer! You want blood? You should've been there years ago! Tell ya... the bears then... They were something to see! Those bears, they didn't need no cheek-spikes, and razor collars, and paw hooks, and all that knifery you straps to 'em now!",
-      "loc_pl": "Zamknij się, draniu! Chcesz krwi? Trzeba było tam być lata temu! Powiem ci... tamte niedźwiedzie... To było coś! Tamte niedźwiedzie nie potrzebowały żadnych kolców na pysku, obroży z ostrzami, haków na łapach ani całego tego żelastwa, które im teraz przypinają!",
+      "loc_pl": "Zamknij się, szujo! Chcesz krwi? Trzeba było tam być lata temu! Powiem ci... tamte niedźwiedzie... To było coś! Tamte niedźwiedzie nie potrzebowały żadnych kolców na pysku, obroży z ostrzami, haków na łapach ani całego tego żelastwa, które im teraz przypinają!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2578,7 +2578,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zamknij się, draniu! Chcesz krwi? Trzeba było tam być lata temu! Powiem ci... tamte niedźwiedzie... To było coś! Tamte niedźwiedzie nie potrzebowały żadnych kolców na pysku, obroży z ostrzami, haków na łapach ani całego tego żelastwa, które im teraz przypinają!"
+      "text_tts": "Zamknij się, szujo! Chcesz krwi? Trzeba było tam być lata temu! Powiem ci... tamte niedźwiedzie... To było coś! Tamte niedźwiedzie nie potrzebowały żadnych kolców na pysku, obroży z ostrzami, haków na łapach ani całego tego żelastwa, które im teraz przypinają!"
     },
     "SG2C0108": {
       "filename": "SG2C0108.WAV",
@@ -3531,13 +3531,13 @@
       "stt_en": "Help me get this, Kaffa.",
       "stt_en_annotated": "Help me get this, Kaffa.",
       "loc_en": "Help me get this taffer!",
-      "loc_pl": "Pomóżcie mi dorwać tego łajdaka!",
+      "loc_pl": "Pomóżcie mi dorwać tę szuję!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomóżcie mi dorwać tego łajdaka!"
+      "text_tts": "[shouts] Pomóżcie mi dorwać tę szuję!"
     },
     "SG2CHGW4": {
       "filename": "SG2CHGW4.WAV",
@@ -4199,13 +4199,13 @@
       "stt_en": "Where'd that heifer go?",
       "stt_en_annotated": "Where'd that heifer go?",
       "loc_en": "Where'd that taffer go?",
-      "loc_pl": "Gdzie polazł ten parszywiec?",
+      "loc_pl": "Gdzie polazła ta szuja?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Gdzie polazł ten parszywiec?"
+      "text_tts": "[angry] Gdzie polazła ta szuja?"
     },
     "SG2LOS_3": {
       "filename": "SG2LOS_3.WAV",
@@ -4678,13 +4678,13 @@
       "stt_en": "Watch out. There's some taff running around.",
       "stt_en_annotated": "Watch out. There's some taff running around.",
       "loc_en": "Watch out! There's some taffer runnin' around.",
-      "loc_pl": "Uważajcie! Kręci się tu jakiś drań.",
+      "loc_pl": "Uważajcie! Kręci się tu jakaś szuja.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uważajcie! Kręci się tu jakiś drań."
+      "text_tts": "[shouts] Uważajcie! Kręci się tu jakaś szuja."
     },
     "SG2RINT2": {
       "filename": "SG2RINT2.WAV",
@@ -5241,13 +5241,13 @@
       "stt_en": "Got a taffer in the building.",
       "stt_en_annotated": "Got a taffer in the building.",
       "loc_en": "Got a taffer in the building!",
-      "loc_pl": "Mam łajdaka w budynku!",
+      "loc_pl": "Mam szuję w budynku!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mam łajdaka w budynku!"
+      "text_tts": "[shouts] Mam szuję w budynku!"
     },
     "SG2TELR3": {
       "filename": "SG2TELR3.WAV",

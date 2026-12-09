@@ -857,13 +857,13 @@
       "stt_en": "How did you get this number?",
       "stt_en_annotated": "How did you get this number?",
       "loc_en": "Help me get this taffer!",
-      "loc_pl": "Pomóżcie mi dorwać tego parszywca!",
+      "loc_pl": "Pomóżcie mi dorwać tę szuję!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomóżcie mi dorwać tego parszywca!"
+      "text_tts": "[shouts] Pomóżcie mi dorwać tę szuję!"
     },
     "SS1CHGW4": {
       "filename": "ss1chgw4.wav",

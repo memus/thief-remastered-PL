@@ -1454,13 +1454,13 @@
       "stt_en": "I've got you covered, Taffer.",
       "stt_en_annotated": "I've got you covered, Taffer.",
       "loc_en": "I've got you covered, taffer!",
-      "loc_pl": "Nigdzie nie uciekniesz, draniu!",
+      "loc_pl": "Nigdzie nie uciekniesz, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nigdzie nie uciekniesz, draniu!"
+      "text_tts": "[shouts] Nigdzie nie uciekniesz, szujo!"
     },
     "TH1A3NA4": {
       "filename": "TH1A3NA4.WAV",
@@ -1596,13 +1596,13 @@
       "stt_en": "You won't stay hidden for long, Taffer.",
       "stt_en_annotated": "You won't stay hidden for long, Taffer.",
       "loc_en": "You won't stay hidden for long, taffer!",
-      "loc_pl": "Nie ukryjesz się na długo, parszywcu!",
+      "loc_pl": "Nie ukryjesz się na długo, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie ukryjesz się na długo, parszywcu!"
+      "text_tts": "[shouts] Nie ukryjesz się na długo, szujo!"
     },
     "TH1ALMA1": {
       "filename": "TH1ALMA1.WAV",
@@ -2156,13 +2156,13 @@
       "stt_en": "I'm gonna rob you of your organs, Taffer boy.",
       "stt_en_annotated": "I'm gonna rob you of your organs, Taffer boy.",
       "loc_en": "I'm gonna rob you of your organs, taffer boy!",
-      "loc_pl": "Wypruję ci flaki, draniu!",
+      "loc_pl": "Wypruję ci flaki, szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wypruję ci flaki, draniu!"
+      "text_tts": "[shouts] Wypruję ci flaki, szujo!"
     },
     "TH1CHGA2": {
       "filename": "TH1CHGA2.WAV",

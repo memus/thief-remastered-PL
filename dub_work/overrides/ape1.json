@@ -687,13 +687,13 @@
       "stt_en": "Come out, noisy Taffer.",
       "stt_en_annotated": "Come out, noisy Taffer.",
       "loc_en": "Come out, noisy taffer!",
-      "loc_pl": "Wyłaź, hałaśliwy draniu!",
+      "loc_pl": "Wyłaź, hałaśliwa szujo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wyłaź, hałaśliwy draniu!"
+      "text_tts": "[angry] Wyłaź, hałaśliwa szujo!"
     },
     "AB1A2V_1": {
       "filename": "ab1a2v_1.wav",
@@ -1039,7 +1039,7 @@
       "stt_en": "Ah, you shadow lurksy, tougher.",
       "stt_en_annotated": "Ah, [pause 0.86s] you shadow lurksy, tougher.",
       "loc_en": "Aaagh! You shadow-lurksie taffer!",
-      "loc_pl": "Aaagh! Ty w cieniu skryty łajdaku!",
+      "loc_pl": "Aaagh! Ty w cieniu skryta szujo!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1056,7 +1056,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aaagh! Ty w cieniu skryty łajdaku!"
+      "text_tts": "[shouts] Aaagh! Ty w cieniu skryta szujo!"
     },
     "AB1AMB_3": {
       "filename": "ab1amb_3.wav",
