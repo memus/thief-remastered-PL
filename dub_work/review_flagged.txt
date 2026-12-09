@@ -1,0 +1,5 @@
+local/snd/Hammer1/Polish/HM1A1__1.WAV
+local/snd/Hammer1/Polish/HM1A3NA2.WAV
+local/snd/Hammer1/Polish/HM1RUNA1.WAV
+local/snd/Hammer1/Polish/HM1RUNA2.WAV
+local/snd/Hammer1/Polish/Hm1atp_2.wav

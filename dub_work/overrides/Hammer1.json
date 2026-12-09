@@ -933,7 +933,7 @@
       "stt_en": "Halt, thief! I see thee. Thou shalt not escape.",
       "stt_en_annotated": "Halt, thief! [pause 1.22s] I see thee. Thou shalt not escape.",
       "loc_en": "Halt thief! I see thee. Thou shalt not escape!",
-      "loc_pl": "Stój, złodzieju! Widzę cię. Nie ujdziesz!",
+      "loc_pl": "Stój, złodzieju! Widzę cię. Nie uciekniesz!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -950,7 +950,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój, złodzieju! Widzę cię. Nie ujdziesz!"
+      "text_tts": "[shouts] Stój, złodzieju! Widzę cię. Nie uciekniesz!"
     },
     "HM1A3NA4": {
       "filename": "HM1A3NA4.WAV",
@@ -1148,13 +1148,13 @@
       "stt_en": "Thou most foul cowardice!",
       "stt_en_annotated": "Thou most foul cowardice!",
       "loc_en": "Ahhh! Most foul cowardice!",
-      "loc_pl": "Aaa! Co za podłe tchórzostwo!",
+      "loc_pl": "Aaa! Jakie podłe tchórzostwo!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Aaa! Co za podłe tchórzostwo!"
+      "text_tts": "[shouts] Aaa! Jakie podłe tchórzostwo!"
     },
     "HM1AMB_2": {
       "filename": "HM1AMB_2.WAV",
@@ -1636,7 +1636,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wszystko zdaje się teraz spokojne."
+      "text_tts": "Wszystko zdaje się teraz spokojne."
     },
     "HM1BAK_3": {
       "filename": "HM1BAK_3.WAV",
