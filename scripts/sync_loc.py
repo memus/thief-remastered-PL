@@ -25,9 +25,11 @@ import zipfile
 from collections import OrderedDict
 from pathlib import Path
 
-DEFAULT_GAME_DIR = Path(
-    "/home/Gry/steamapps/common/Thief The Dark Project Remastered"
-)
+try:
+    from scripts.game_paths import missing_game_dir_message, resolve_game_dir
+except ImportError:
+    from game_paths import missing_game_dir_message, resolve_game_dir
+
 REPO_DIR = Path(__file__).resolve().parent.parent
 
 SECTION_RE = re.compile(r"^\[([^\]]+)\]\s*$")
@@ -410,7 +412,12 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="3-way sync and patch checker for Thief Remastered PL localization."
     )
-    parser.add_argument("--game-dir", type=Path, default=DEFAULT_GAME_DIR)
+    parser.add_argument(
+        "--game-dir",
+        type=Path,
+        default=None,
+        help="Game directory (default: auto-detect via THIEF_GAME_DIR / .env / Steam).",
+    )
     parser.add_argument("--repo-dir", type=Path, default=REPO_DIR)
     parser.add_argument("--baseline", type=Path, default=None)
     parser.add_argument("--checksum-file", type=Path, default=None)
@@ -434,7 +441,10 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     repo_dir: Path = args.repo_dir
-    game_dir: Path = args.game_dir
+    game_dir = resolve_game_dir(args.game_dir, repo_dir=repo_dir)
+    if game_dir is None:
+        print(missing_game_dir_message(), file=sys.stderr)
+        return 2
     baseline_path: Path = args.baseline or (repo_dir / "reference" / "loc_english.txt")
     checksum_path: Path = args.checksum_file or (repo_dir / "reference" / "base.kpf.sha256")
     polish_path: Path = args.polish or (repo_dir / "local" / "localization" / "loc_polish.txt")

@@ -15,6 +15,11 @@ import time
 import zipfile
 from pathlib import Path
 
+try:
+    from scripts.game_paths import resolve_game_dir
+except ImportError:
+    from game_paths import resolve_game_dir
+
 DEFAULT_ROOT = Path("local/snd")
 DEFAULT_STATE = Path("dub_work/review_state.json")
 DEFAULT_EXPORT = Path("dub_work/review_flagged.txt")
@@ -22,9 +27,6 @@ DEFAULT_MANIFEST = Path("dub_work/manifest.json")
 DEFAULT_STT_DIR = Path("dub_work/stt")
 DEFAULT_SRC_DIR = Path("dub_work/src")
 DEFAULT_REF_DIR = Path("dub_work/ref")
-DEFAULT_GAME_DIR = Path(
-    "/home/Gry/steamapps/common/Thief The Dark Project Remastered"
-)
 
 
 def parse_args() -> argparse.Namespace:
@@ -77,8 +79,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--game-dir",
         type=Path,
-        default=DEFAULT_GAME_DIR,
-        help=f"Katalog gry z archiwami .kpf do ekstrakcji brakujących WAV EN (domyślnie: {DEFAULT_GAME_DIR}).",
+        default=None,
+        help="Katalog gry z archiwami .kpf do ekstrakcji brakujących WAV EN (domyślnie: auto-detekcja THIEF_GAME_DIR / .env / Steam).",
     )
     parser.add_argument(
         "--voice",
@@ -189,7 +191,7 @@ def save_state(
 class EnglishWavResolver:
     """Znajduje (i w razie potrzeby wypakowuje z KPF) oryginalne pliki WAV EN."""
 
-    def __init__(self, src_dir: Path, ref_dir: Path, game_dir: Path) -> None:
+    def __init__(self, src_dir: Path, ref_dir: Path, game_dir: Path | None) -> None:
         self.src_dir = src_dir
         self.ref_dir = ref_dir
         self.game_dir = game_dir
@@ -244,6 +246,9 @@ class EnglishWavResolver:
         if self._kpf_index is not None:
             return self._kpf_index
         index: dict[str, tuple[Path, str, str, str]] = {}
+        if self.game_dir is None:
+            self._kpf_index = index
+            return index
         kpf_specs = [
             (self.game_dir / "thief.kpf", False),
             (self.game_dir / "fms" / "thief-ttm.kpf", True),
@@ -638,7 +643,7 @@ def main() -> int:
     en_resolver = EnglishWavResolver(
         src_dir=args.src_dir,
         ref_dir=args.ref_dir,
-        game_dir=args.game_dir,
+        game_dir=resolve_game_dir(args.game_dir),
     )
     curses.wrapper(
         lambda stdscr: WavReviewTUI(

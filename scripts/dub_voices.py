@@ -42,9 +42,11 @@ import zipfile
 from pathlib import Path
 from typing import Any
 
-DEFAULT_GAME_DIR = Path(
-    "/home/Gry/steamapps/common/Thief The Dark Project Remastered"
-)
+try:
+    from scripts.game_paths import missing_game_dir_message, read_env_var, resolve_game_dir
+except ImportError:
+    from game_paths import missing_game_dir_message, read_env_var, resolve_game_dir
+
 REPO_DIR = Path(__file__).resolve().parent.parent
 
 PAUSE_MEDIUM_SECONDS = 0.4
@@ -136,18 +138,7 @@ def now_iso() -> str:
 
 
 def load_api_key(repo_dir: Path) -> str | None:
-    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
-    if key:
-        return key
-    env_file = repo_dir / ".env"
-    if env_file.exists():
-        for line in env_file.read_text(encoding="utf-8").splitlines():
-            stripped = line.strip()
-            if stripped.startswith("ELEVENLABS_API_KEY="):
-                val = stripped.split("=", 1)[1].strip().strip('"').strip("'")
-                if val:
-                    return val
-    return None
+    return read_env_var("ELEVENLABS_API_KEY", repo_dir=repo_dir)
 
 
 def parse_subtitles(loc_path: Path) -> dict[str, str]:
@@ -239,8 +230,8 @@ def list_voice_entries(
     return results
 
 
-def build_case_insensitive_index(kpf_path: Path) -> dict[str, str]:
-    if not kpf_path.exists():
+def build_case_insensitive_index(kpf_path: Path | None) -> dict[str, str]:
+    if kpf_path is None or not kpf_path.exists():
         return {}
     with zipfile.ZipFile(kpf_path, "r") as zf:
         return {name.lower(): name for name in zf.namelist()}
@@ -974,7 +965,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--voice", required=True, help="Voice folder name (e.g. Cutty, Keeper2, KEEPER1, Garrett)")
     parser.add_argument("--kpf", default=None, help="Source KPF path or 'ttm' for fms/thief-ttm.kpf (default: thief.kpf)")
     parser.add_argument("--ref-kpf", default=None, help="Reference KPF for clean cloning samples (default: mods/t1rsfx.kpf)")
-    parser.add_argument("--game-dir", type=Path, default=DEFAULT_GAME_DIR)
+    parser.add_argument(
+        "--game-dir",
+        type=Path,
+        default=None,
+        help="Game directory (default: auto-detect via THIEF_GAME_DIR / .env / Steam).",
+    )
     parser.add_argument("--repo-dir", type=Path, default=REPO_DIR)
     parser.add_argument("--lang-dir", default="Polish", help="Target language subfolder under snd/<Voice>/ (default: Polish)")
     parser.add_argument("--voice-id", default=None, help="Explicit ElevenLabs voice_id (overrides voice_profiles.json)")
@@ -1015,22 +1011,33 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     repo_dir: Path = args.repo_dir
-    game_dir: Path = args.game_dir
+    game_dir = resolve_game_dir(args.game_dir, repo_dir=repo_dir)
     work_dir = repo_dir / "dub_work"
     manifest_path = args.manifest_path if args.manifest_path else (work_dir / "manifest.json")
     profiles_path = work_dir / "voice_profiles.json"
 
+    needs_game_kpf = args.kpf is None or args.kpf.lower() == "ttm"
+    if game_dir is None and (needs_game_kpf or not args.no_deploy):
+        print(missing_game_dir_message(), file=sys.stderr)
+        return 2
+
     is_ttm = False
     if args.kpf is None:
+        assert game_dir is not None
         kpf_path = game_dir / "thief.kpf"
     elif args.kpf.lower() == "ttm":
+        assert game_dir is not None
         kpf_path = game_dir / "fms" / "thief-ttm.kpf"
         is_ttm = True
     else:
         kpf_path = Path(args.kpf)
         is_ttm = "ttm" in kpf_path.name.lower()
 
-    ref_kpf_path = Path(args.ref_kpf) if args.ref_kpf else (game_dir / "mods" / "t1rsfx.kpf")
+    ref_kpf_path = (
+        Path(args.ref_kpf)
+        if args.ref_kpf
+        else (game_dir / "mods" / "t1rsfx.kpf" if game_dir is not None else None)
+    )
 
     if not kpf_path.exists():
         print(f"ERROR: Source KPF not found: {kpf_path}", file=sys.stderr)
@@ -1400,7 +1407,7 @@ def main(argv: list[str] | None = None) -> int:
         repo_out = repo_dir / "local" / item["target_rel"]
         try:
             metrics = postprocess_audio(raw_path, repo_out, target_mean_db)
-            if not args.no_deploy:
+            if not args.no_deploy and game_dir is not None:
                 game_out = game_dir / "local" / item["target_rel"]
                 game_out.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(repo_out, game_out)
