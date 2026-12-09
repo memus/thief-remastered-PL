@@ -1,2 +1,0 @@
-local/snd/Cutty/Polish/CUTM0301.WAV
-local/snd/Garrett/Polish/Gar045.wav

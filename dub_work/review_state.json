@@ -1,14 +1,12 @@
 {
-  "flagged": [
-    "local/snd/Cutty/Polish/CUTM0301.WAV",
-    "local/snd/Garrett/Polish/Gar045.wav"
-  ],
+  "flagged": [],
   "reviewed": [
     "local/snd/Cutty/Polish/CUTC0102.WAV",
     "local/snd/Cutty/Polish/CUTC0104.WAV",
     "local/snd/Cutty/Polish/CUTC0105.WAV",
     "local/snd/Cutty/Polish/CUTC0106.WAV",
     "local/snd/Cutty/Polish/CUTC0107.WAV",
+    "local/snd/Cutty/Polish/CUTM0301.WAV",
     "local/snd/Cutty/Polish/CUTM0302.WAV",
     "local/snd/GUARD1/Polish/SG106400.WAV",
     "local/snd/GUARD1/Polish/SG106402.WAV",
@@ -792,6 +790,7 @@
     "local/snd/Garrett/Polish/Gar042.wav",
     "local/snd/Garrett/Polish/Gar043.wav",
     "local/snd/Garrett/Polish/Gar044.wav",
+    "local/snd/Garrett/Polish/Gar045.wav",
     "local/snd/Garrett/Polish/Gar046.wav",
     "local/snd/Garrett/Polish/Gar047.wav",
     "local/snd/Garrett/Polish/Gar048.wav",
@@ -895,6 +894,6 @@
     "local/snd/Garrett/Polish/garm1407.wav",
     "local/snd/Garrett/Polish/garm1409.wav"
   ],
-  "last_file": "local/snd/GUARD3/Polish/SG3RUNA4.WAV",
-  "updated_at": "2026-12-09T22:51:09+0100"
+  "last_file": "local/snd/Cutty/Polish/CUTM0301.WAV",
+  "updated_at": "2026-12-09T22:58:00+0100"
 }
