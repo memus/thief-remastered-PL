@@ -6,12 +6,12 @@ Mod działa całkowicie bezinwazyjnie za pomocą parametru uruchomieniowego `-lo
 
 ---
 
-## Pobieranie (Paczki v1.1 / dubbing v1.0)
+## Pobieranie (Paczki v1.1.1 / dubbing v1.1)
 
 Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz zainstalować samo spolszczenie tekstowe albo połączyć je z polskim dubbingiem:
 
-1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.1.zip`)**
-   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.1/thief_remastered_pl_v1.1.zip)
+1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.1.1.zip`)**
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.1.1/thief_remastered_pl_v1.1.1.zip)
    - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
 
 2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.1.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
@@ -20,11 +20,11 @@ Projekt jest podzielony na **dwie niezależne paczki**, dzięki czemu możesz za
    - lepiej poczekać do v1.3 gdzie będzie poprawiony garret i guard 1-3. Natomiast w wersji 1.8 wszystkie głosy.
 
 > [!NOTE]
-> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.0` jest w pełni kompatybilna z paczką tekstową `v1.1` (regeneracja zmienionych kwestii audio trafi do kolejnej aktualizacji dubbingu).
+> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.1` jest w pełni kompatybilna z paczką tekstową `v1.1.1` (regeneracja zmienionych kwestii audio trafi do kolejnej aktualizacji dubbingu).
 
 > [!IMPORTANT]
 > **Stan prac nad dodatkiem *The Tarnished Mirror* (`thief-ttm`):**
-> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej `v1.1`.
+> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej `v1.1.1`.
 > **Brakuje jeszcze dubbingu audio dla *The Tarnished Mirror*** — kwestie mówione do tego dodatku są planowane w kolejnej aktualizacji paczki dubbingowej.
 
 ---
