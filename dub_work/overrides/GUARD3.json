@@ -274,7 +274,7 @@
       "stt_en": "Not the ticket office, 'cause if I were a thief, that's where I'd go.",
       "stt_en_annotated": "Not the ticket office, [pause 0.80s] 'cause [pause 0.50s] if I were a thief, that's where I'd go.",
       "loc_en": "Not the ticket office? 'cause... if I's were a thief, that's where I'd go!",
-      "loc_pl": "Nie kasy biletowej? Bo... gdybym był złodziejem, właśnie tam bym poszedł!",
+      "loc_pl": "A nie przy kasie biletowej? Bo... gdybym to ja był złodziejem, właśnie tam bym poszedł!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -299,7 +299,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie kasy biletowej? Bo... gdybym był złodziejem, właśnie tam bym poszedł!"
+      "text_tts": "A nie przy kasie biletowej? Bo... gdybym to ja był złodziejem, właśnie tam bym poszedł!"
     },
     "SG312303": {
       "filename": "sg312303.wav",
@@ -863,13 +863,13 @@
       "stt_en": "Over there.",
       "stt_en_annotated": "Over there.",
       "loc_en": "Over there!",
-      "loc_pl": "Tam!",
+      "loc_pl": "O tam!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Tam!"
+      "text_tts": "O tam!"
     },
     "SG3A1H_1": {
       "filename": "SG3A1H_1.WAV",
@@ -1286,7 +1286,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie każ mi po ciebie iść!"
+      "text_tts": "Nie każ mi po ciebie iść!"
     },
     "SG3A2SE3": {
       "filename": "Sg3a2se3.wav",
@@ -1414,7 +1414,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Dobra, teraz już po tobie, złodzieju!"
+      "text_tts": "Dobra, teraz już po tobie, złodzieju!"
     },
     "SG3A3NA4": {
       "filename": "SG3A3NA4.WAV",
@@ -1428,7 +1428,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ani drgnij!"
+      "text_tts": "Ani drgnij!"
     },
     "SG3A3S_1": {
       "filename": "SG3A3S_1.WAV",
@@ -1528,7 +1528,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wydaj choć jeden najmniejszy dźwięk!"
+      "text_tts": "Wydaj choć jeden najmniejszy dźwięk!"
     },
     "SG3A3SE2": {
       "filename": "Sg3a3se2.wav",
@@ -1639,13 +1639,13 @@
       "stt_en": "I'll get the alarm.",
       "stt_en_annotated": "I'll get the alarm.",
       "loc_en": "I'll get the alarm!",
-      "loc_pl": "Wszcznę alarm!",
+      "loc_pl": "Podniosę alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wszcznę alarm!"
+      "text_tts": "[shouts] Podniosę alarm!"
     },
     "SG3ALMW1": {
       "filename": "SG3ALMW1.WAV",
@@ -1653,7 +1653,7 @@
       "stt_en": "You sound the alarm. I'll hold him off.",
       "stt_en_annotated": "You sound the alarm. [pause 0.46s] I'll hold him off.",
       "loc_en": "You sound the alarm! I'll hold him off.",
-      "loc_pl": "Ty wszcznij alarm! Ja go zatrzymam.",
+      "loc_pl": "Ty włącz alarm! Ja go zatrzymam.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1670,7 +1670,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ty wszcznij alarm! Ja go zatrzymam."
+      "text_tts": "[shouts] Ty włącz alarm! Ja go zatrzymam."
     },
     "SG3ALMW2": {
       "filename": "SG3ALMW2.WAV",
@@ -1678,7 +1678,7 @@
       "stt_en": "You, along.",
       "stt_en_annotated": "You, [pause 0.44s] along.",
       "loc_en": "You! Alarm!",
-      "loc_pl": "Ty! Alarm!",
+      "loc_pl": "Hej, ty! Alarm!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1695,7 +1695,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ty! Alarm!"
+      "text_tts": "[shouts] Hej, ty! Alarm!"
     },
     "SG3AMB_1": {
       "filename": "SG3AMB_1.WAV",
@@ -1728,13 +1728,13 @@
       "stt_en": "Most treacherous villain.",
       "stt_en_annotated": "Most treacherous villain.",
       "loc_en": "Most treacherous villain!",
-      "loc_pl": "Najpodlejszy łotrze!",
+      "loc_pl": "Ty najpodlejszy łotrze!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Najpodlejszy łotrze!"
+      "text_tts": "[shouts] Ty najpodlejszy łotsze!"
     },
     "SG3AMB_3": {
       "filename": "SG3AMB_3.WAV",
@@ -1955,13 +1955,13 @@
       "stt_en": "Fall over.",
       "stt_en_annotated": "Fall over.",
       "loc_en": "Fall over!",
-      "loc_pl": "Padaj!",
+      "loc_pl": "Na ziemię!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Padaj!"
+      "text_tts": "[shouts] Na ziemię!"
     },
     "SG3ATN_2": {
       "filename": "SG3ATN_2.WAV",
@@ -2119,7 +2119,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] No cóż... Pewnie to nic takiego."
+      "text_tts": "No cóż... Pewnie to nic takiego."
     },
     "SG3BAK_2": {
       "filename": "SG3BAK_2.WAV",
@@ -2127,7 +2127,7 @@
       "stt_en": "Hello? Anyone there? Uh, guess not.",
       "stt_en_annotated": "Hello? Anyone there? [pause 1.46s] Uh, guess not.",
       "loc_en": "Hello? Anyone there? ...Hmm, guess not.",
-      "loc_pl": "Halo? Jest tam ktoś? ...Hmm, chyba nie.",
+      "loc_pl": "Hę? Jest tam ktoś? ...Hmm, chyba nie.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2144,7 +2144,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Halo? Jest tam ktoś? ...Hmm, chyba nie."
+      "text_tts": "Hę? Jest tam ktoś? ...Hmm, chyba nie."
     },
     "SG3BAK_3": {
       "filename": "SG3BAK_3.WAV",
@@ -2169,7 +2169,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] No cóż... Hmm, nie wiem, co to było."
+      "text_tts": "No cóż... Hmm, nie wiem, co to było."
     },
     "SG3BAK_4": {
       "filename": "SG3BAK_4.WAV",
@@ -2194,7 +2194,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hmm... Musiało mi się wydawać."
+      "text_tts": "Hmm... Musiało mi się wydawać."
     },
     "SG3BAK_5": {
       "filename": "SG3BAK_5.WAV",
@@ -2219,7 +2219,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz wydaje się tu dość cicho... No cóż."
+      "text_tts": "Teraz wydaje się tu dość cicho... No cóż."
     },
     "SG3BAK_6": {
       "filename": "SG3BAK_6.WAV",
@@ -2227,13 +2227,13 @@
       "stt_en": "Nothing making noise now.",
       "stt_en_annotated": "Nothing making noise now.",
       "loc_en": "Nothing making noise now.",
-      "loc_pl": "Nic już nie hałasuje.",
+      "loc_pl": "Już nic nie hałasuje.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nic już nie hałasuje."
+      "text_tts": "Już nic nie hałasuje."
     },
     "SG3BAK_7": {
       "filename": "SG3BAK_7.WAV",
@@ -2247,7 +2247,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz nic tu nie ma."
+      "text_tts": "Teraz nic tu nie ma."
     },
     "SG3BKD_1": {
       "filename": "SG3BKD_1.WAV",
@@ -2436,7 +2436,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] W-Wszystko w porządku...? Nie... nie, oczywiście, że nie w porządku, przepraszam."
+      "text_tts": "W-Wszystko w porządku...? Nie... nie, oczywiście, że nie w porządku, przepraszam."
     },
     "SG3BOD_2": {
       "filename": "SG3BOD_2.WAV",
@@ -2849,7 +2849,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cholera! Masz."
+      "text_tts": "Holera! Masz."
     },
     "SG3C0616": {
       "filename": "Sg3c0616.wav",
@@ -2882,7 +2882,7 @@
       "stt_en": "Don't worry, I won't spook and hit the alarm if I hear a rat, like I did last time.",
       "stt_en_annotated": "Don't worry, [pause 0.90s] I won't spook and hit the alarm if I hear a rat, [pause 0.52s] like I did last time.",
       "loc_en": "Don't worry. I won't spook and hit the alarm if I hear a rat... like I did last time.",
-      "loc_pl": "Nie martw się. Nie spłoszę się i nie wszczynę alarmu, jak usłyszę szczura... tak jak ostatnim razem.",
+      "loc_pl": "Nie martw się. Nie spłoszę się i nie podniosę alarmu, jak usłyszę szczura... tak jak ostatnim razem.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2907,7 +2907,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie martw się. Nie spłoszę się i nie wszcznę alarmu, jak usłyszę szczura... tak jak ostatnim razem."
+      "text_tts": "Nie martw się. Nie spłoszę się i nie podniosę alarmu, jak usłyszę szczura... tak jak ostatnim razem."
     },
     "SG3C1402": {
       "filename": "Sg3c1402.wav",
@@ -3033,7 +3033,7 @@
       "stt_en": "Yep, Sirik over Bond, three to two. And also, when the war ends.",
       "stt_en_annotated": "Yep, [pause 0.54s] Sirik over Bond, [pause 0.44s] three to two. [pause 0.92s] And also, when the war ends.",
       "loc_en": "Yep. Cyric over Bohn. three to two. And also when the war ends.",
-      "loc_pl": "Taa. Cyric na Bohn. Trzy do dwóch. A także kiedy skończy się wojna.",
+      "loc_pl": "Taa. Cyric kontra Bohn, trzy do dwóch. I kiedy skończy się wojna.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3066,7 +3066,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa. Cyric na Bohn. Trzy do dwóch. A także kiedy skończy się wojna."
+      "text_tts": "Taa. Cyric kontra Bohn, trzy do dwóch. I kiedy skończy się wojna."
     },
     "SG3C1604": {
       "filename": "Sg3c1604.wav",
@@ -3193,7 +3193,7 @@
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
-      "skip": false,
+      "skip": true,
       "text_tts": "Oooo."
     },
     "SG3C2002": {
@@ -3480,13 +3480,13 @@
       "stt_en": "Get him!",
       "stt_en_annotated": "Get him!",
       "loc_en": "Get him!",
-      "loc_pl": "Brać go!",
+      "loc_pl": "Łapać go!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Brać go!"
+      "text_tts": "[shouts] Łapać go!"
     },
     "SG3CHGW3": {
       "filename": "SG3CHGW3.WAV",
@@ -3494,13 +3494,13 @@
       "stt_en": "Get the tower.",
       "stt_en_annotated": "Get the tower.",
       "loc_en": "Get the taffer!",
-      "loc_pl": "Brać szuję!",
+      "loc_pl": "Łapać szuję!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Brać szuję!"
+      "text_tts": "[shouts] Łapać szuję!"
     },
     "SG3DET_1": {
       "filename": "SG3DET_1.WAV",
@@ -3508,13 +3508,13 @@
       "stt_en": "Ooh, turning turtle, are we?",
       "stt_en_annotated": "Ooh, turning turtle, are we?",
       "loc_en": "Oh, turning turtle are we?",
-      "loc_pl": "O, chowamy się w skorupie?",
+      "loc_pl": "Aha, chowasz się w skorupie?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] O, chowamy się w skorupie?"
+      "text_tts": "[angry] Aha, howasz się w skorupie?"
     },
     "SG3DET_2": {
       "filename": "SG3DET_2.WAV",
@@ -3547,13 +3547,13 @@
       "stt_en": "Running scared now?",
       "stt_en_annotated": "Running scared now?",
       "loc_en": "Running scared now?",
-      "loc_pl": "Teraz boimy się i uciekamy?",
+      "loc_pl": "Teraz się boisz i uciekasz?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz boimy się i uciekamy?"
+      "text_tts": "[angry] Teraz się boisz i uciekasz?"
     },
     "SG3DETW1": {
       "filename": "SG3DETW1.WAV",
@@ -3686,7 +3686,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Idź dalej..."
+      "text_tts": "[annoyed] Idź dalej..."
     },
     "SG3FRE_2": {
       "filename": "SG3FRE_2.WAV",
@@ -3711,7 +3711,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ruszaj, zjeżdżaj stąd."
+      "text_tts": "Ruszaj, zjeżdżaj stąd."
     },
     "SG3HHI_1": {
       "filename": "SG3HHI_1.WAV",
@@ -3777,7 +3777,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Krwawisz!"
+      "text_tts": "Krwawisz!"
     },
     "SG3HIT_2": {
       "filename": "SG3HIT_2.WAV",
@@ -3791,7 +3791,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Masz!"
+      "text_tts": "Masz!"
     },
     "SG3HIT_3": {
       "filename": "SG3HIT_3.WAV",
@@ -3805,7 +3805,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Gotów na śmierć?"
+      "text_tts": "Gotów na śmierć?"
     },
     "SG3HIT_4": {
       "filename": "SG3HIT_4.WAV",
@@ -3830,7 +3830,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Łohoho! Trochę zapiekło?"
+      "text_tts": "Łohoho! Trochę zapiekło?"
     },
     "SG3HITW1": {
       "filename": "SG3HITW1.WAV",
@@ -4123,7 +4123,7 @@
       "stt_en": "Uh-oh. He's around there somewhere.",
       "stt_en_annotated": "Uh-oh. [pause 0.78s] He's around there somewhere.",
       "loc_en": "Uh-oh, he's around there somewhere.",
-      "loc_pl": "O-ou, gdzieś tam jest.",
+      "loc_pl": "O-oł, gdzieś tam jest.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4140,7 +4140,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] O-ou, gdzieś tam jest."
+      "text_tts": "Uh-oh, gdzieś tam jest."
     },
     "SG3LOS_2": {
       "filename": "SG3LOS_2.WAV",
@@ -4243,7 +4243,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To powinno tu być."
+      "text_tts": "To powinno tu być."
     },
     "SG3MIS_2": {
       "filename": "SG3MIS_2.WAV",
@@ -4257,7 +4257,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jakaś szuja ukradła berło!"
+      "text_tts": "Jakaś szuja ukradła berło!"
     },
     "SG3MIS_3": {
       "filename": "SG3MIS_3.WAV",
@@ -4282,7 +4282,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej tu był!"
+      "text_tts": "Złodziej tu był!"
     },
     "SG3MUTT1": {
       "filename": "SG3MUTT1.WAV",
@@ -4364,7 +4364,7 @@
       "stt_en": "Hung up. What the hell is that lying down there?",
       "stt_en_annotated": "Hung up. What the [pause 0.44s] hell is that lying down there?",
       "loc_en": "(Muttering) ...What the hell is that lyin' down there...?",
-      "loc_pl": "(Mamrocze) ...Co u diabła tam leży...?",
+      "loc_pl": "(Mamrocze) Czekaj... Co u diabła tam leży...?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4381,7 +4381,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] ...Co u diabła tam leży...?"
+      "text_tts": "[whispers] Czekaj... Co u diabła tam leży...?"
     },
     "SG3RBOD1": {
       "filename": "SG3RBOD1.WAV",
@@ -4406,7 +4406,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Kryj plecy! Widziałem drugiego takiego samego z dziurą w brzuchu."
+      "text_tts": "[annoyed] Kryj plecy! Widziałem drugiego takiego samego z dziurą w brzuchu."
     },
     "SG3RBOD2": {
       "filename": "SG3RBOD2.WAV",
@@ -4431,7 +4431,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uważajcie! Intruz to zabójca!"
+      "text_tts": "[annoyed] Uważajcie! Intruz to zabójca!"
     },
     "SG3RBOD3": {
       "filename": "SG3RBOD3.WAV",
@@ -4456,7 +4456,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ostrożnie! Złodziej jest zabójcą."
+      "text_tts": "[annoyed] Ostrożnie! Złodziej jest zabójcą."
     },
     "SG3RBOD4": {
       "filename": "SG3RBOD4.WAV",
@@ -4481,7 +4481,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To on zabił szefa! Nie wyjdzie stąd żywy!"
+      "text_tts": "[annoyed] To on zabił szefa! Nie wyjdzie stąd żywy!"
     },
     "SG3RINT1": {
       "filename": "SG3RINT1.WAV",
@@ -4506,7 +4506,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wypatrujcie włamywaczy. Widziałem wcześniej kogoś."
+      "text_tts": "[annoyed] Wypatrujcie włamywaczy. Widziałem wcześniej kogoś."
     },
     "SG3RINT2": {
       "filename": "SG3RINT2.WAV",
@@ -4531,7 +4531,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zachowajcie czujność. W budynku jest intruz."
+      "text_tts": "[annoyed] Zachowajcie czujność. W budynku jest intruz."
     },
     "SG3RINT3": {
       "filename": "SG3RINT3.WAV",
@@ -4556,7 +4556,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej wszedł."
+      "text_tts": "[annoyed] Złodziej wszedł."
     },
     "SG3RMIS1": {
       "filename": "SG3RMIS1.WAV",
@@ -4581,7 +4581,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wypatrujcie złodzieja. Jaśnie Pan nas wynagrodzi, jeśli odzyskamy jego rzeczy."
+      "text_tts": "[annoyed] Wypatrujcie złodzieja. Jaśnie Pan nas wynagrodzi, jeśli odzyskamy jego rzeczy."
     },
     "SG3RMIS2": {
       "filename": "SG3RMIS2.WAV",
@@ -4614,7 +4614,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Powiedzcie reszcie. Skradziono kilka rzeczy."
+      "text_tts": "[annoyed] Powiedzcie reszcie. Skradziono kilka rzeczy."
     },
     "SG3RMIS3": {
       "filename": "SG3RMIS3.WAV",
@@ -4628,7 +4628,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej ma miecz."
+      "text_tts": "[annoyed] Złodziej ma miecz."
     },
     "SG3ROTH1": {
       "filename": "SG3ROTH1.WAV",
@@ -4773,7 +4773,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tutaj!"
+      "text_tts": "[shouts] Tutaj!!"
     },
     "SG3SEC_1": {
       "filename": "SG3SEC_1.WAV",
@@ -4901,13 +4901,13 @@
       "stt_en": "Got him. This way.",
       "stt_en_annotated": "Got him. This way.",
       "loc_en": "Got him! This way!",
-      "loc_pl": "Mam go! Tędy!",
+      "loc_pl": "Złapałem go! Tędy!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mam go! Tędy!"
+      "text_tts": "[shouts] Złapałem go! Tędy!"
     },
     "SG3TELC3": {
       "filename": "Sg3telc3.wav",

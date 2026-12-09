@@ -198,6 +198,10 @@ _Avoid_: Archaizmy, przesadny slang uliczny
 Jednolitym polskim odpowiednikiem angielskiego slangowego wyzwiska *taffer* (oraz jego odmian) jest słowo **szuja** (*szuja*, *szui*, *szuję*, *szujo*, *szuje*, *szuj*), z zachowaniem żeńskiej zgody gramatycznej (np. *jakaś szuja*, *tę szuję*, *ty tępa szujo*).
 _Avoid_: taffer, tafferze, tafferów, łacher, łacherze, łacherów, drań, łajdak, parszywiec (jako zamienniki *taffer*)
 
+**Podnoszenie alarmu** *(get / raise / sound the alarm)*:
+W dialogach strażników i postaci używamy naturalnego **„podnieść alarm”** / **„podniosę alarm”** (ewentualnie *„włączyć alarm”*), a nie czasownika *„wszcząć”* (trudna zbitka w mowie/TTS i nienaturalna kolokacja).
+_Avoid_: wszcząć alarm, wszczynam alarm, wszcznę alarm, wszcznij alarm
+
 ### Zasady fonetyczne i didaskalia w dubbingu (TTS)
 
 **Didaskalia i odgłosy w nawiasach** *(`(Kaszel)`, `(Mamrocze)`, `(Wzdycha)`, `(Odchrząkuje)`, `(Śmieje się)` itp.)*:
