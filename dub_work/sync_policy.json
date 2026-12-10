@@ -7,7 +7,7 @@
     "#7",
     "#8"
   ],
-  "must_sync_count": 197,
+  "must_sync_count": 194,
   "must_sync": [
     {
       "voice": "ConTrick",
@@ -643,24 +643,6 @@
       "voice": "Hammer2",
       "stem": "hm2c1503",
       "manifest_key": "thief.kpf:Hammer2/hm2c1503.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
-    },
-    {
-      "voice": "Hammer2",
-      "stem": "hm2c1901",
-      "manifest_key": "thief.kpf:Hammer2/hm2c1901.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
-    },
-    {
-      "voice": "Hammer2",
-      "stem": "hm2c2001",
-      "manifest_key": "thief.kpf:Hammer2/hm2c2001.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
-    },
-    {
-      "voice": "Hammer2",
-      "stem": "hm2c2101",
-      "manifest_key": "thief.kpf:Hammer2/hm2c2101.wav",
       "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
     },
     {

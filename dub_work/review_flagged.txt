@@ -1,0 +1,12 @@
+local/snd/Hammer2/Polish/hm2hlo_1.wav
+local/snd/Hammer2/Polish/hm2m1010.wav
+local/snd/Hammer2/Polish/hm2mis_2.wav
+local/snd/Hammer2/Polish/hm2rint1.wav
+local/snd/Hammer2/Polish/hm2rint3.wav
+local/snd/Hammer2/Polish/hm2roth3.wav
+local/snd/Hammer2/Polish/hm2runa3.wav
+local/snd/Hammer2/Polish/hm2sec_3.wav
+local/snd/Hammer2/Polish/hm2telc1.wav
+local/snd/MISC_VOS/Polish/Fac001.wav
+local/snd/MISC_VOS/Polish/Gh1gold.wav
+local/snd/MISC_VOS/Polish/Hh1m0401.wav

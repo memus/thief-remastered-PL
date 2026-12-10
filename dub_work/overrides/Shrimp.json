@@ -631,7 +631,7 @@
       "stt_en": "[screams]",
       "stt_en_annotated": "[event: screams]",
       "loc_en": "The-har!",
-      "loc_pl": "The-har!",
+      "loc_pl": "Ha-haa!",
       "detected_audio_events": [
         "[event: screams]"
       ],
@@ -641,7 +641,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": "The-har!"
+      "text_tts": "Ha-haa!"
     },
     "SS1ATN_3": {
       "filename": "ss1atn_3.wav",

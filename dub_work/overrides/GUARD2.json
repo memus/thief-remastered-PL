@@ -1978,7 +1978,7 @@
       "stt_en": "There!",
       "stt_en_annotated": "There!",
       "loc_en": "The-har!",
-      "loc_pl": "The-har!",
+      "loc_pl": "Ha-haa!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -1986,7 +1986,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "The-har!"
+      "text_tts": "Ha-haa!"
     },
     "SG2ATN_3": {
       "filename": "SG2ATN_3.WAV",

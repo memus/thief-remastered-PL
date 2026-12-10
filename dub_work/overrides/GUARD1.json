@@ -44,7 +44,7 @@
       "stt_en": "Donal and Ruben can kill each other for all I care. While they fight over the vase, they stay out of my way.",
       "stt_en_annotated": "Donal and Ruben can kill each other for all I care. [pause 0.54s] While they fight over the vase, they stay out of my way.",
       "loc_en": "Donal and Reuben can kill each other for all I care. While they fight over the vase, they stay out of my way.",
-      "loc_pl": "Donald i Reuben mogą się nawzajem pozabijać, co mnie to obchodzi. Dopóki żrą się o wazę, nie wchodzą mi w drogę.",
+      "loc_pl": "Donal i Reuben mogą się nawzajem pozabijać, co mnie to obchodzi. Dopóki żrą się o wazę, nie wchodzą mi w drogę.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -61,7 +61,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Donald i Reuben mogą się nawzajem pozabijać, co mnie to obchodzi. Dopóki żrą się o wazę, nie wchodzą mi w drogę."
+      "text_tts": "Donal i Reuben mogą się nawzajem pozabijać, co mnie to obchodzi. Dopóki żrą się o wazę, nie wchodzą mi w drogę."
     },
     "SG106402": {
       "filename": "SG106402.WAV",
@@ -69,13 +69,13 @@
       "stt_en": "Yeah, but it's not like it's doing Donald any good, since Lord Reuben has the key to the lockup.",
       "stt_en_annotated": "Yeah, but it's not like it's doing Donald any good, since Lord Reuben has the key to the lockup.",
       "loc_en": "Yeah but it's not like it's doing Donal any good, since Lord Reuben has the key to the lock up.",
-      "loc_pl": "Taa, ale niewiele to Donaldowi pomaga, skoro lord Reuben ma klucz do sejfu.",
+      "loc_pl": "Taa, ale niewiele to Donalowi pomaga, skoro lord Reuben ma klucz do sejfu.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa, ale niewiele to Donaldowi pomaga, skoro lord Reuben ma klucz do sejfu."
+      "text_tts": "Taa, ale niewiele to Donalowi pomaga, skoro lord Reuben ma klucz do sejfu."
     },
     "SG107100": {
       "filename": "SG107100.WAV",
@@ -4828,7 +4828,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ktoś zabił Kevela. Uważajcie!"
+      "text_tts": "[angry] Ktoś zabił Kevina. Uważajcie!"
     },
     "SG1RBOD4": {
       "filename": "sg1rbod4.wav",
@@ -4995,7 +4995,7 @@
       "stt_en": "Somebody snagged the vase. Looks like things are gonna get ugly.",
       "stt_en_annotated": "Somebody snagged the vase. [pause 0.70s] Looks like things are gonna get ugly.",
       "loc_en": null,
-      "loc_pl": null,
+      "loc_pl": "Ktoś zwędził wazę. Wygląda na to, że zrobi się nieciekawie.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -5013,7 +5013,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Ktoś zwędził wazę. Wygląda na to, że zrobi się nieciekawie."
+      "text_tts": "Ktoś zwędził wazę. Wygląda na to, że zrobi się nieciekawie."
     },
     "SG1RMIS6": {
       "filename": "SG1RMIS6.WAV",
@@ -5021,7 +5021,7 @@
       "stt_en": "Somebody's cutting into my action.",
       "stt_en_annotated": "Somebody's cutting into my action.",
       "loc_en": null,
-      "loc_pl": null,
+      "loc_pl": "Ktoś mi wchodzi w paradę.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [
@@ -5029,7 +5029,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Ktoś mi wchodzi w paradę."
+      "text_tts": "Ktoś mi wchodzi w paradę."
     },
     "SG1RMIS7": {
       "filename": "SG1RMIS7.WAV",
@@ -5037,7 +5037,7 @@
       "stt_en": "Some taffer is taking whatever he pleases. Keep alert.",
       "stt_en_annotated": "Some taffer is taking whatever he pleases. [pause 0.72s] Keep alert.",
       "loc_en": null,
-      "loc_pl": null,
+      "loc_pl": "Jakaś szuja bierze sobie, co jej się podoba. Zachowajcie czujność.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -5055,7 +5055,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Jakaś szuja bierze sobie, co jej się podoba. Zachowajcie czujność."
+      "text_tts": "Jakaś szuja bierze sobie, co jej się podoba. Zachowajcie czujność."
     },
     "SG1ROTH1": {
       "filename": "sg1roth1.wav",

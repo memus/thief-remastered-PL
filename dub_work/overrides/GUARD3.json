@@ -93,7 +93,7 @@
       "stt_en": "Yeah, but while they're squabbling, they ain't fencing the vase neither. That vase is just gonna stay locked up in Lord Donald's lair.",
       "stt_en_annotated": "Yeah, [pause 0.48s] but while they're squabbling, they ain't fencing the vase neither. [pause 0.66s] That vase is just gonna stay locked up in Lord Donald's lair.",
       "loc_en": "Yeah... but while they're squabblin', they ain't fencin' the vase, neither! That vase is just gonna stay locked up in Lord Donal's lair.",
-      "loc_pl": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donalda.",
+      "loc_pl": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donala.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -118,7 +118,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donalda."
+      "text_tts": "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donala."
     },
     "SG306403": {
       "filename": "SG306403.WAV",

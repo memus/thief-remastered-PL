@@ -36,17 +36,13 @@ _Avoid_: Pan Lasu, Władca Lasu, Leśny Władca
 
 ### Postacie i organizacje miejskie
 
-**Nazwy własne postaci — pisownia oryginalna** *(Garrett, lord Bafford, Ramirez, Cutty)*:
-Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Cutty’ego*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”** (żeby syntezator nie czytał podwojonego „tt” przed „c”), a *Cutty* jako **„Kati”** (*Cuttym* → **„Katim”**, żeby syntezator nie czytał go jako *„cari”*).
-_Avoid_: nieodmieniane formy; w dubbingu: dosłowna wymowa „Garrett-cie”, „Cutty” (czyt. „cari”)
+**Nazwy własne postaci — pisownia oryginalna** *(Garrett, lord Bafford, Ramirez, Cutty, Donal)*:
+Zachowują oryginalną pisownię angielską z naturalną polską odmianą przez przypadki (np. *Garretta*, *Garrettcie*, *Cutty’ego*, *Donala*, *Donalowi*). W dubbingu (skryptach TTS / fonetyce) wołacz *Garrettcie* podawać fonetycznie jako **„Garecie”** (żeby syntezator nie czytał podwojonego „tt” przed „c”), a *Cutty* jako **„Kati”** (*Cuttym* → **„Katim”**, żeby syntezator nie czytał go jako *„cari”*).
+_Avoid_: nieodmieniane formy; Donald (zamiast Donal); w dubbingu: dosłowna wymowa „Garrett-cie”, „Cutty” (czyt. „cari”)
 
 **Nazwy własne postaci — pisownia spolszczona (kanon pudełkowy)** *(Konstantyn, Wiktoria, Kwintus)*:
 Spolszczone imiona kluczowych postaci z oficjalnych wydań pudełkowych z naturalną polską odmianą (*Konstantyna*, *Wiktorii*, *Róg Kwintusa*).
 _Avoid_: Constantine, Viktoria, Quintus
-
-**Donald** *(Donal / Donald — lord Donald z misji Gildia Złodziei)*:
-Imię zapisujemy i wymawiamy jako **Donald** (*Donalda*, *Donaldowi*), zgodnie z angielskim udźwiękowieniem (*„Lord Donald's lair”*), mimo obocznego zapisu *Donal* w angielskich napisach.
-_Avoid_: Donal, Donala, Donalowi
 
 **Straż Miejska** *(The City Watch)*:
 Siły porządkowe patrolujące ulice Miasta.
@@ -94,11 +90,23 @@ _Avoid_: Róg Quintusa
 Cztery artefakty żywiołów otwierające pieczęć katedry.
 _Avoid_: Amulet
 
+**Modlitwa Konsekracji / Rytuał Konsekracji** *(Misja 11 — Powrót do Katedry)*:
+Kanoniczne nazwy modlitewnika oraz obrzędu odprawianego na grobie brata Murusa (spójne w księgach i dialogach).
+_Avoid_: Modlitwa Poświęcenia, Rytuał Poświęcenia
+
+**Lusterko / lusterko z rączką** *(kampania The Tarnished Mirror — TTM)*:
+W pierwszym opisie przedmiotu (`[books/m21contract]`, `[campaigninfo]`) używamy formy **lusterko z rączką** *(hand mirror)*, natomiast we wszystkich pozostałych księgach, dialogach i celach misji — samego słowa **lusterko**.
+_Avoid_: ręczne lusterko, lusterko ręczne
+
 ### Potwory i istoty
 
-**Nazwy gatunkowe potworów** *(burricki, craymeni, haunty, ape beasty, bugbeasty, ratmeni)*:
-Zachowują oryginalne rdzenie angielskie ze spolszczoną odmianą w liczbie pojedynczej i mnogiej (np. *burrick / burricki*, *craymen / craymeni*, *haunt / haunty*, *ape beast / ape beasty*, *bugbeast / bugbeasty*).
-_Avoid_: burrik / burriki, rakoludzie, zjawy Młotowców, małpoludy, owadzie bestie, szczuroludzie
+**Nazwy gatunkowe potworów** *(burricki, craymeni, haunty, bugbeasty, ratmeni)*:
+Zachowują oryginalne rdzenie angielskie ze spolszczoną odmianą w liczbie pojedynczej i mnogiej (np. *burrick / burricki*, *craymen / craymeni*, *haunt / haunty*, *bugbeast / bugbeasty*).
+_Avoid_: burrik / burriki, rakoludzie, zjawy Młotowców, owadzie bestie, szczuroludzie
+
+**Małpia bestia** *(Ape Beast)*:
+Wyjątek wśród nazw potworów — tłumaczona w pełni na język polski (m.in. `$name_APE_BEAST = "MAŁPIA BESTIA"`).
+_Avoid_: ape beast / ape beasty, małpolud / małpoludy
 
 ### Broń, strzały i ekwipunek
 
@@ -214,8 +222,11 @@ _Avoid_: Dosłowne czytanie didaskaliów przez lektora TTS
 - Wołacz *Garrettcie* w tekście przekazywanym do TTS podajemy fonetycznie jako **„Garecie”** (wymowa bez „t-c”), a słowo *Cholera / cholera* jako **„Holera / holera”** (automatycznie przez `PHONETIC_RULES` w `dub_voices.py`); przy poprawkach należy usunąć stare surowe `.mp3` z `dub_work/raw/`, aby `--force` faktycznie wygenerował plik na nowo.
 - Archaiczne **„Jam”** (np. *„Jam jest Budowniczy Murów”*, *„Jam jest Oko”* w `Garrett.json`, `EYE.json`) angielski klon TTS potrafi przeczytać jako angielskie *„Dżam”* zamiast polskiego **„Jam”** — w skryptach `text_tts` wymaga wymuszenia polskiej wymowy (np. IPA `/jam/` w `eleven_v4` lub alternatywnego zapisu).
 - Samodzielne, krótkie **„Szuja?”** (np. `GAR99103` w `Garrett.json`) angielski klon TTS w `eleven_v4` / `eleven_v4_turbo` potrafi przeczytać jako *„sudża”* / *„szudża”* / *„sędzia”* (nawet przy zapisie `Szuia?`). Aby uzyskać czystą polską wymowę z pytającą intonacją, należy wygenerować frazę z polskim kontekstem przed słowem docelowym (np. *„Jakaś szuja?”*), wyciąć prefiks w `ffmpeg` do `dub_work/raw/<Głos>/<STEM>.mp3` i przetworzyć przez `dub_voices.py --postprocess-only --force`.
+- Słowo **„krew”** angielski profil głosowy (np. `Hammer2` / Bill w `HM2HIT_3`) potrafi przeczytać z angielskim `-w` jako *„kreł”* — w `text_tts` zapisujemy je fonetycznie jako **`kref`** (zgodnie z polskim ubezdźwięcznieniem wygłosowym).
+- Nazwisko **„Shemenov”** (w angielskim nagraniu EN wymawiane jako *Shamanov*) polski TTS czyta z tekstu jako *„siemenow...”* — w `text_tts` podajemy zapis fonetyczny **`Szamanow`** (zachowując oryginalną pisownię *Shemenov* w `loc_polish.txt`).
+- Przy `stability=0.0` (np. `Hammer2`) nagłosowe *K* na początku wypowiedzi potrafi ulec zatarciu (np. *„Kolejne...”* → *„holejne”*); w takich przypadkach podnosimy `stability` (np. `0.55–0.6`) lub zmieniamy szyk zdania.
 - Dla głosów wymagających mocniejszej ekspresji/emocji (np. `Ramirez`) oraz linii z tagami audio (`[cough]` itp.) preferujemy model `eleven_v3` (`stability=0.5` dla ekspresji, `stability=1.0` przy długich kwestiach z tagami, `similarity_boost=0.85–0.9`). Przy długich kwestiach z wieloma tagami dzielimy wypowiedź na krótsze segmenty łączone w `ffmpeg`, aby uniknąć zmiany barwy głosu między zdaniami.
-_Avoid_: Łączenie wielu tagów `[cough]` z wielokropkami w jednej długiej linii `eleven_v3`; angielska wymowa „Jam” jako „Dżam”; wymowa „Szuja?” jako „sudża” / „szudża”
+_Avoid_: Łączenie wielu tagów `[cough]` z wielokropkami w jednej długiej linii `eleven_v3`; angielska wymowa „Jam” jako „Dżam”; wymowa „Szuja?” jako „sudża” / „szudża”; wymowa „krew” jako „kreł”; czytanie „Shemenov” jako „siemenow”
 
 **Selektywny limit czasu trwania plików WAV (`must-sync` vs `free-duration`)**:
 - Wymóg `duration_pl <= duration_en` obowiązuje **wyłącznie** dla kwestii oznaczonych jako `must-sync` w `dub_work/sync_policy.json` (sekwencje dialogowe i timery, gdzie kolejny plik audio uruchamiany jest bezpośrednio po zakończeniu bieżącego — dłuższe nagranie mogłoby się nałożyć na kolejną kwestię lub zostać ucięte).

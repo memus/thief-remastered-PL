@@ -278,7 +278,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] [muttering softly to himself] Może sprawimy jeno, by się potknęli... zboczyli ze ścieżki..."
+      "text_tts": "[whispers] [muttering softly to himself] Może sprawimy tylko, by się potknęli... zboczyli ze ścieżki..."
     },
     "HM2A0MU3": {
       "filename": "hm2a0mu3.wav",
@@ -548,13 +548,13 @@
       "stt_en": "What was that I heard?",
       "stt_en_annotated": "What was that I heard?",
       "loc_en": "What was that I heard?",
-      "loc_pl": "Cóżem to usłyszał?",
+      "loc_pl": "Co to za dźwięk?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cóżem to usłyszał?"
+      "text_tts": "Co to za dźwięk?"
     },
     "HM2A1H_2": {
       "filename": "HM2A1H_2.WAV",
@@ -562,13 +562,13 @@
       "stt_en": "Who made that noise?",
       "stt_en_annotated": "Who made that noise?",
       "loc_en": "Who made that noise?",
-      "loc_pl": "Kto uczynił ten hałas?",
+      "loc_pl": "Kto tam hałasuje?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kto uczynił ten hałas?"
+      "text_tts": "Kto tam hałasuje?"
     },
     "HM2A1HW1": {
       "filename": "HM2A1HW1.WAV",
@@ -715,13 +715,13 @@
       "stt_en": "I think I saw something over there.",
       "stt_en_annotated": "I think I saw something over there.",
       "loc_en": "I think I saw something over there.",
-      "loc_pl": "Zdaje mi się, żem coś tam ujrzał.",
+      "loc_pl": "Zdaje mi się, że coś tam widziałem.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zdaje mi się, żem coś tam ujrzał."
+      "text_tts": "Zdaje mi się, że coś tam widziałem."
     },
     "HM2A2__1": {
       "filename": "hm2a2__1.wav",
@@ -818,7 +818,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Co się tam dzieje?"
+      "text_tts": "Co się tam dzieje?"
     },
     "HM2A2H_1": {
       "filename": "hm2a2h_1.wav",
@@ -910,7 +910,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Twój cień nie będzie cię krył po wieczność!"
+      "text_tts": "[angry] [shouts] Twój cień nie będzie cię krył po wieczność!"
     },
     "HM2A2SE4": {
       "filename": "hm2a2se4.wav",
@@ -918,13 +918,13 @@
       "stt_en": "Come out again, whoever thou be.",
       "stt_en_annotated": "Come out again, whoever thou be.",
       "loc_en": "Come out again, whoever thou be!",
-      "loc_pl": "Wyjdź znów, ktokolwiek jesteś!",
+      "loc_pl": "Pokaż się, kimkolwiek jesteś!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wyjdź znów, ktokolwiek jesteś!"
+      "text_tts": "[angry] [shouts] Pokaż się, kimkolwiek jesteś!"
     },
     "HM2A2V_1": {
       "filename": "hm2a2v_1.wav",
@@ -957,7 +957,7 @@
       "stt_en": "What has thee done? Murder! Murder!",
       "stt_en_annotated": "What has thee done? [pause 0.76s] Murder! [pause 0.42s] Murder!",
       "loc_en": "What has thee done? Murder! Murder!",
-      "loc_pl": "Cóżeś uczynił? Morderstwo! Morderstwo!",
+      "loc_pl": "Coś ty zrobił? Morderstwo! Morderstwo!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -982,7 +982,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cóżeś uczynił? Morderstwo! Morderstwo!"
+      "text_tts": "[shouts] Coś ty zrobił? Morderstwo! Morderstwo!"
     },
     "HM2A3B_2": {
       "filename": "hm2a3b_2.wav",
@@ -1007,7 +1007,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zabiłeś Brata. Morderco!"
+      "text_tts": "[angry] Zabiłeś Brata. Morderco!"
     },
     "HM2A3NA1": {
       "filename": "hm2a3na1.wav",
@@ -1015,13 +1015,13 @@
       "stt_en": "Thou shalt regret having troubled me.",
       "stt_en_annotated": "Thou shalt regret having troubled me.",
       "loc_en": "Thou shalt regret having troubled me!",
-      "loc_pl": "Pożałujesz, żeś mnie niepokoił!",
+      "loc_pl": "Pożałujesz, że mnie niepokoiłeś!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pożałujesz, żeś mnie niepokoił!"
+      "text_tts": "[angry] Pożałujesz, że mnie niepokoiłeś!"
     },
     "HM2A3NA2": {
       "filename": "hm2a3na2.wav",
@@ -1174,7 +1174,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Porzuć te gry i zmierz się ze mną!"
+      "text_tts": "[shouts] Pożuć te gry i zmierz się ze mną!"
     },
     "HM2A3SE3": {
       "filename": "hm2a3se3.wav",
@@ -1302,7 +1302,7 @@
       "stt_en": "Coward. Bring thyself out.",
       "stt_en_annotated": "Coward. [pause 0.70s] Bring thyself out.",
       "loc_en": "Coward! Bring thyself out!",
-      "loc_pl": "Tchórzu! Wyjdź z ukrycia!",
+      "loc_pl": "Ty tchórzu! Wyjdź z ukrycia!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1319,7 +1319,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tchórzu! Wyjdź z ukrycia!"
+      "text_tts": "[shouts] Ty tchórzu! Wyjdź z ukrycia!"
     },
     "HM2AMB_3": {
       "filename": "hm2amb_3.wav",
@@ -1372,7 +1372,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jestem ranny! Czy widzisz tego człowieka?"
+      "text_tts": "[shouts] Jestem ran ny! [angry] Czy widzisz tego człowieka?"
     },
     "HM2AMBW2": {
       "filename": "hm2ambw2.wav",
@@ -1618,13 +1618,13 @@
       "stt_en": "I build thy retribution.",
       "stt_en_annotated": "I build thy retribution.",
       "loc_en": "I build thy retribution!",
-      "loc_pl": "Wykuwam twą odpłatę!",
+      "loc_pl": "Wykuję ci karę!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wykuwam twą odpłatę!"
+      "text_tts": "[angry] [shouts] Wykuję ci karę!"
     },
     "HM2ATN_8": {
       "filename": "hm2atn_8.wav",
@@ -1680,7 +1680,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie ujdziesz Młotowi Budowniczego!"
+      "text_tts": "[angry] Nie ujdziesz Młotowi Budowniczego!"
     },
     "HM2ATP_3": {
       "filename": "hm2atp_3.wav",
@@ -1688,13 +1688,13 @@
       "stt_en": "Fly swift and true.",
       "stt_en_annotated": "Fly swift and true.",
       "loc_en": "Fly swift and true!",
-      "loc_pl": "Leć chyżo i celnie!",
+      "loc_pl": "Leć szybko i celnie!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Leć chyżo i celnie!"
+      "text_tts": "[shouts] Leć szybko i celnie!"
     },
     "HM2ATW_1": {
       "filename": "hm2atw_1.wav",
@@ -1716,13 +1716,13 @@
       "stt_en": "Thy doom falls upon thee.",
       "stt_en_annotated": "Thy doom falls upon thee.",
       "loc_en": "Thy doom falls upon thee!",
-      "loc_pl": "Twa zguba spada na ciebie!",
+      "loc_pl": "Twoja zguba spada na ciebie!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twa zguba spada na ciebie!"
+      "text_tts": "[shouts] Twoja zguba spada na ciebie!"
     },
     "HM2ATWW1": {
       "filename": "hm2atww1.wav",
@@ -1839,13 +1839,13 @@
       "stt_en": "Thou shalt bleed yet, villain.",
       "stt_en_annotated": "Thou shalt bleed yet, villain.",
       "loc_en": "Thou shalt bleed yet, villain!",
-      "loc_pl": "Jeszcze zakrwawisz, niegodziwcze!",
+      "loc_pl": "Jeszcze będziesz krwawił, niegodziwcze!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jeszcze zakrwawisz, niegodziwcze!"
+      "text_tts": "[shouts] Jeszcze będziesz krwawił, niegodziwcze!"
     },
     "HM2BKD_2": {
       "filename": "hm2bkd_2.wav",
@@ -1867,13 +1867,13 @@
       "stt_en": "Shalt thou flee next?",
       "stt_en_annotated": "Shalt thou flee next?",
       "loc_en": "Shalt thou flee next?",
-      "loc_pl": "Czy teraz zbiegniesz?",
+      "loc_pl": "Czy teraz uciekniesz?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Czy teraz zbiegniesz?"
+      "text_tts": "[shouts] Czy teraz uciekniesz?"
     },
     "HM2BKDW1": {
       "filename": "hm2bkdw1.wav",
@@ -1976,7 +1976,7 @@
       "stt_en": "A body, a murder. The steel of vengeance is unsheathed and awake.",
       "stt_en_annotated": "A body, [pause 0.76s] a murder. [pause 0.78s] The steel of vengeance is unsheathed and awake.",
       "loc_en": "A body... A murder! The Steel of Vengeance is unsheathed and awake!",
-      "loc_pl": "Ciało... Morderstwo! Stal Pomsty została dobyta i zbudzona!",
+      "loc_pl": "Ciało... morderstwo. Dobyta stal pomsty już nie śpi.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2001,7 +2001,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ciało... Morderstwo! Stal Pomsty została dobyta i zbudzona!"
+      "text_tts": "[angry] Ciało... morderstwo. Dobyta stal pomsty już nie śpi."
     },
     "HM2C0702": {
       "filename": "hm2c0702.wav",
@@ -2097,7 +2097,8 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kolejne zalanie kanałów, słyszałem wczoraj."
+      "text_tts": "Słyszałem wczoraj, że mamy kolejne zalanie kanałów.",
+      "speed": 1.1
     },
     "HM2C1103": {
       "filename": "hm2c1103.wav",
@@ -2207,7 +2208,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ha. Shemenovowie to partacze — a Tarius dobrze się o tym przekonał."
+      "text_tts": "Ha. Szamanow to partacz — a Tarius dobrze się o tym przekonał.",
+      "speed": 1.1
     },
     "HM2C1501": {
       "filename": "hm2c1501.wav",
@@ -2315,7 +2317,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Niech Młot twój bije celnie.",
+      "text_tts": "Niech Twój młot bije celnie.",
       "speed": 1.15
     },
     "HM2C2101": {
@@ -2324,14 +2326,14 @@
       "stt_en": "Hey, old brother.",
       "stt_en_annotated": "Hey, old brother.",
       "loc_en": "Hail Brother.",
-      "loc_pl": "Witaj, Bracie.",
+      "loc_pl": "Hej, Bracie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Witaj, Bracie.",
-      "speed": 1.15
+      "text_tts": "Hej Bracie.",
+      "speed": 1.2
     },
     "HM2C2202": {
       "filename": "hm2c2202.wav",
@@ -2461,7 +2463,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Przedłużasz jeno swój los!"
+      "text_tts": "[shouts] Jedynie odwlekasz swój los!"
     },
     "HM2DET_3": {
       "filename": "hm2det_3.wav",
@@ -2700,7 +2702,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twa krew płynie coraz obficiej!"
+      "text_tts": "[shouts] Twoja kref leje się coraz mocniej!"
     },
     "HM2HIT_4": {
       "filename": "hm2hit_4.wav",
@@ -2728,7 +2730,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uderz i ty we wroga!"
+      "text_tts": "[shouts] Udeż i ty we wroga!"
     },
     "HM2HITW2": {
       "filename": "hm2hitw2.wav",
@@ -2742,7 +2744,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie ostoi się przeciw nam!"
+      "text_tts": "[shouts] Nie zdoła się nam oprzeć!"
     },
     "HM2HLO_1": {
       "filename": "hm2hlo_1.wav",
@@ -3130,7 +3132,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Twój pośpiech jest nieprzystojny, nowicjuszu. Nadaj swym krokom bardziej godny rytm."
+      "text_tts": "Twój pośpiech jest niestosowny, nowicjuszu. Stawiaj kroki w bardziej godnym tempie."
     },
     "HM2M1007": {
       "filename": "hm2m1007.wav",
@@ -3644,7 +3646,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej jest w pobliżu. Nie pozwól mu ujść!"
+      "text_tts": "[angry] Złodziej jest w pobliżu. Nie pozwól mu uciec."
     },
     "HM2TELC2": {
       "filename": "hm2telc2.wav",

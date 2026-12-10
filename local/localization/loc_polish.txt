@@ -1352,7 +1352,7 @@ $page_0 = "Krok pierwszy – umieść jedną z form na 4 kołkach przed kotłem 
 $page_0 = "Nowicjusz przechodzący wczorajszego wieczoru obok cmentarza powiedział, iż widział tam przechadzającą się dziwną, świecącą postać, lecz gdy podszedł bliżej, zjawa zniknęła.  Ci, którzy usłyszeli tę opowieść, wyśmiali go i złożyli widzenie na karb nadmiaru piwa, lecz ja nie jestem tak skory, by ją zbyć.  Pamiętam pogrzeb naszego umiłowanego brata Murusa w zeszłym tygodniu oraz przeczucie, że coś było nie tak.  Nie wspomnę o tej sprawie bratu Martellowi, gdyż był on wielce przywiązany do brata Murusa i wciąż opłakuje jego stratę."
 
 [books/m11murs2]
-$page_0 = "Targa mną męka wyrzutów sumienia.  Wielki Budowniczy nie może oszczędzić przeklętego tchórza, jakim się stałem.  Gdybym tylko zdołał zdobyć się na wyznanie tego, co wiem o śmierci brata Murusa.  Jego dusza nigdy nie zazna spoczynku, jeśli nie odprawimy na jego grobie Rytuału Poświęcenia.  Lecz kapłani z pewnością zapytają, czemu miałoby się to czynić, a ja jestem zbyt słabym sługą Budowniczego, by stawić czoła ich gniewowi."
+$page_0 = "Targa mną męka wyrzutów sumienia.  Wielki Budowniczy nie może oszczędzić przeklętego tchórza, jakim się stałem.  Gdybym tylko zdołał zdobyć się na wyznanie tego, co wiem o śmierci brata Murusa.  Jego dusza nigdy nie zazna spoczynku, jeśli nie odprawimy na jego grobie Rytuału Konsekracji.  Lecz kapłani z pewnością zapytają, czemu miałoby się to czynić, a ja jestem zbyt słabym sługą Budowniczego, by stawić czoła ich gniewowi."
 
 [books/m11obsrv]
 $page_0 = "Wielki Budowniczy z pewnością spogląda przychylnie na naszą krucjatę, by ujarzmić dzikie siły natury narzędziami zbudowanymi w Jego imię.  Tutaj, w tej wieży, dzięki tym maszynom optycznym wiele się nauczyłem o ruchach świateł, które Budowniczy umieścił na nieboskłonie.  Boska moc księżyca i gwiazd została skupiona w sadzawce wody, którą nazywam Księżycową Sadzawką.  Miałem nadzieję, iż woda ta będzie miała"
@@ -1362,7 +1362,7 @@ $page_1 = "te same właściwości co woda święcona, lecz tak nie jest.  Wszela
 $page_0 = "Księżycowa Sadzawka"
 
 [books/m11prayr]
-$page_0 = "Modlitwa Poświęcenia\n\nO Wielki Budowniczy!  Prosimy Cię, pobłogosław naszego brata, który poległ w Twej służbie.  Wybacz mu przewiny dni jego żywota i spójrz łaskawie na dzieła, jakich dokonał w Twe imię."
+$page_0 = "Modlitwa Konsekracji\n\nO Wielki Budowniczy!  Prosimy Cię, pobłogosław naszego brata, który poległ w Twej służbie.  Wybacz mu przewiny dni jego żywota i spójrz łaskawie na dzieła, jakich dokonał w Twe imię."
 $page_1 = "Pion i hebel, ogień i kuźnia — oczyść jego ducha i usuń z niego wszystko, co nie jest zgodne z Twym zamysłem. Przyjmij go na służbę przy Tobie w Twym Domu, gdzie zazna wiekuistego spokoju."
 
 [books/m11rgrv]
@@ -1412,13 +1412,13 @@ $Page_0 = "Po raz ostatni powtarzam: powiedz pokojówce, żeby trzymała się z 
 $Page_0 = "Wybraliśmy nasz fach w sprzeciwie wobec chciwości monarchii. Nie będziemy żyć po to, by z naszych podatków puchły sakiewki szlachty. Wybraliśmy jedyne życie dostępne tym, którzy pragną prawdziwej wolności. Jesteśmy Złodziejami.\n— Kredo Złodziei z Zawietrznej"
 
 [books/m15donalh]
-$Page_0 = "Dom Donalda: Wstęp wzbroniony\n\nDaniny należy składać w kwaterze Magrina, w południowo-wschodnich Łukach."
+$Page_0 = "Dom Donala: Wstęp wzbroniony\n\nDaniny należy składać w kwaterze Magrina, w południowo-wschodnich Łukach."
 
 [books/m15fight]
-$Page_0 = "Davey\n\nDopóki Donald i Reuben nie przestaną się żreć, lepiej trzymajmy się własnego terenu. Jestem zbyt blisko Donalda, żeby ryzykować wypad na północną stronę."
+$Page_0 = "Davey\n\nDopóki Donal i Reuben nie przestaną się żreć, lepiej trzymajmy się własnego terenu. Jestem zbyt blisko Donala, żeby ryzykować wypad na północną stronę."
 
 [books/m15key]
-$Page_0 = "Pilnuj tego klucza jak oka w głowie. Jeśli go zgubisz, robota u Randalla okaże się zwykłą wycieczką krajoznawczą. Przysięgam, ten Donald przynosi wstyd złodziejom!"
+$Page_0 = "Pilnuj tego klucza jak oka w głowie. Jeśli go zgubisz, robota u Randalla okaże się zwykłą wycieczką krajoznawczą. Przysięgam, ten Donal przynosi wstyd złodziejom!"
 
 [books/m15led1]
 $page_0 = "                         3/34 \n     100  Łapówka dla sługi Gilpena\n   1 000  Zlecenie na Gerwitza \n     124  Narzędzia\n     500  Premia dla Verrillego z Zawietrznej\n     864  Robota u lorda Brosiusa\n   1 500  Comiesięczna wpłata dla Szeryfa\n     172  Trutka na szczury\n   2 185  Rachunek za bar z imprezy gildii\n     600  Zlecenie na Steinkraussa\n     400  Premia dla Rafaela z Zawietrznej na łapówkę dla Młotowców\n      84  Pogrzeb Rafaela"
@@ -1430,10 +1430,10 @@ $page_0 = "                        4/33\n     768  Wydatki na rozrywkę\n     23
 $page_0 = "                         5/34\n     137  Robota u lady Lamer\n     123  Robota u księcia Leonarda\n     100  Łapówka dla lorda Churcha\n     300  Dola dla sędziego Gilby’ego\n      89  Robota u lorda Meuse’a\n     112  Obserwacja\n     167  Robota u lorda Randalla"
 
 [books/m15magrin]
-$Page_0 = "Magrin,\n\nJeśli musisz wpaść, użyj tylnych drzwi – nr 47. Mam w nosie, co się stanie z twoim ubraniem; nie będę ryzykował, że szumowiny Reubena pójdą za tobą do środka. Dopóki nie odzyskam mojego klucza, a waza nie stanie z powrotem na moim gzymsie kominkowym, będziesz musiał znosić tę niedogodność.\n\n                  Donald"
+$Page_0 = "Magrin,\n\nJeśli musisz wpaść, użyj tylnych drzwi – nr 47. Mam w nosie, co się stanie z twoim ubraniem; nie będę ryzykował, że szumowiny Reubena pójdą za tobą do środka. Dopóki nie odzyskam mojego klucza, a waza nie stanie z powrotem na moim gzymsie kominkowym, będziesz musiał znosić tę niedogodność.\n\n                  Donal"
 
 [books/m15rbkey]
-$Page_0 = "Thom,\n\nJesteś moim człowiekiem numer jeden. Zaufałem ci przy doborze mojej osobistej służby, a ty poręczyłeś za każdego z nich z osobna. Powierzyłem ci też jedyny klucz do mojej rezydencji ze względu na twą niezrównaną lojalność. Ale nie myśl, że moje zaufanie oznacza, iż przymknę oko na twoje obowiązki. Potraktuj to jako przyjacielskie przypomnienie...\nJeśli ludzie Donalda dostaną się do mojego domu i zdobędą klucz do jego Głównego Sejfu, TO TY PONIESIESZ ODPOWIEDZIALNOŚĆ! A wiesz, że zawsze ściągam swoje długi.\n\n— Reuben"
+$Page_0 = "Thom,\n\nJesteś moim człowiekiem numer jeden. Zaufałem ci przy doborze mojej osobistej służby, a ty poręczyłeś za każdego z nich z osobna. Powierzyłem ci też jedyny klucz do mojej rezydencji ze względu na twą niezrównaną lojalność. Ale nie myśl, że moje zaufanie oznacza, iż przymknę oko na twoje obowiązki. Potraktuj to jako przyjacielskie przypomnienie...\nJeśli ludzie Donala dostaną się do mojego domu i zdobędą klucz do jego Głównego Sejfu, TO TY PONIESIESZ ODPOWIEDZIALNOŚĆ! A wiesz, że zawsze ściągam swoje długi.\n\n— Reuben"
 
 [books/m15rest]
 $Page_0 = "Dostawy wyłącznie od tylnych drzwi."
@@ -1442,10 +1442,10 @@ $Page_0 = "Dostawy wyłącznie od tylnych drzwi."
 $Page_0 = "Dom Reubena. Wstęp wzbroniony.  \n\nDaniny należy składać w kwaterze Thoma, w pomieszczeniach gospodarczych po północnej stronie."
 
 [books/m15sdoor]
-$Page_0 = "\nNOTATKI DLA SIEBIE\n\n- Upłynnić łup z roboty u lorda Brosiusa\n- Przelać fundusze na zagraniczne konta\n- Kazać zabić Fredrika za nielojalność\n- Nakarmić kotka\n- Spotkać się z lady Vallerius w sprawie informacji o lordzie B.\n- Schować klucz do Głównego Sejfu Donalda za sekretnym panelem w moim pokoju"
+$Page_0 = "\nNOTATKI DLA SIEBIE\n\n- Upłynnić łup z roboty u lorda Brosiusa\n- Przelać fundusze na zagraniczne konta\n- Kazać zabić Fredrika za nielojalność\n- Nakarmić kotka\n- Spotkać się z lady Vallerius w sprawie informacji o lordzie B.\n- Schować klucz do Głównego Sejfu Donala za sekretnym panelem w moim pokoju"
 
 [books/m15taffer]
-$Page_0 = "Chyba za długo siedziałeś w kanałach. Rozum ci od tego gnije. Nawet gdybyś znalazł miejsce, gdzie Reuben ukrył klucz do Głównego Sejfu, i wyciągnął wazę od Donalda, byłbyś martwy przed świtem. Po prostu nie masz odpowiednich znajomości, żeby udźwignąć taką robotę. Poza tym nie masz pojęcia, gdzie jest Główny Sejf Donalda. Myślisz, że trzymałby go gdzieś, gdzie ludzie mogą go tak po prostu wypatrzeć? Słuchaj, spotkaj się ze mną w kasynie na drinka i zapomnij o wazie. Nie jest tego warta."
+$Page_0 = "Chyba za długo siedziałeś w kanałach. Rozum ci od tego gnije. Nawet gdybyś znalazł miejsce, gdzie Reuben ukrył klucz do Głównego Sejfu, i wyciągnął wazę od Donala, byłbyś martwy przed świtem. Po prostu nie masz odpowiednich znajomości, żeby udźwignąć taką robotę. Poza tym nie masz pojęcia, gdzie jest Główny Sejf Donala. Myślisz, że trzymałby go gdzieś, gdzie ludzie mogą go tak po prostu wypatrzeć? Słuchaj, spotkaj się ze mną w kasynie na drinka i zapomnij o wazie. Nie jest tego warta."
 
 [books/m15thom]
 $Page_0 = "Wystawisz Reubena, to skończysz jako karma dla robaków. Posłuchaj, Cavey, robota na własną rękę jest po prostu cholernie ryzykowna. Płacimy Reubenowi, a on trzyma od nas z daleka kłopoty, pomaga upłynnić towar i daje dach nad głową. Gwarantuję ci, że ulica nie da ci równie dobrego układu. A teraz ruszaj tyłek na północną stronę i zapłać swoją daninę."
@@ -1474,7 +1474,7 @@ $page_0 = "Notatki z posiedzenia rady Wewnętrznego Kręgu\n\n— Wskutek katast
 $page_1 = "Dlatego też magowie ognia będą przechowywać klucz do komnaty w Wieży Centralnej, w której spoczywa nasz najcenniejszy skarb. Klucz do Wieży Ziemi pozostanie w Wieży Wody, gdyż magowie wody jako jedyni potrafią przeżyć wejście do zalanych obszarów. \n\n— Arcymag Kreos"
 
 [books/m16b08exit]
-$page_0 = "Wreszcie mogę wrócić do pracy; przepraszam za opóźnienie w nowej turze wiwisekcji. Robotnicy w końcu się wynieśli, ukończywszy właśnie zamurowywanie ostatniego głównego wejścia do tych przeklętych kanałów.  Stare kanały wciąż są w dużej mierze niezbadane, lecz stanowią zbyt wielkie zagrożenie dla bezpieczeństwa, by zostawić je otwarte.  Zdumiewa mnie, że sięgają aż do Miasta mimo naszego oddalenia od niego.  Pozostało jeszcze jedno tajne wejście, którym możemy przemierzać kanały.  Patrolujący je strażnicy rozprawią się z każdym nieszczęśnikiem, któremu uda się wygrzebać z tego plugastwa.  \n\n— Adept Haseki Beyzar"
+$page_0 = "Wreszcie mogę wrócić do pracy; przepraszam za opóźnienie w nowej serii wiwisekcji. Robotnicy w końcu się wynieśli, ukończywszy właśnie zamurowywanie ostatniego głównego wejścia do tych przeklętych kanałów.  Stare kanały wciąż są w dużej mierze niezbadane, lecz stanowią zbyt wielkie zagrożenie dla bezpieczeństwa, by zostawić je otwarte.  Zdumiewa mnie, że sięgają aż do Miasta mimo naszego oddalenia od niego.  Pozostało jeszcze jedno tajne wejście, którym możemy przemierzać kanały.  Patrolujący je strażnicy rozprawią się z każdym nieszczęśnikiem, któremu uda się wygrzebać z tego plugastwa.  \n\n— Adept Haseki Beyzar"
 
 [books/m16b09medal]
 $page_0 = "Odzyskanie złotego medalionu św. Burringdena wynagrodzi mi cały pot wylany podczas niekończącego się polowania na te przeklęte talizmany.  Sprzedając go, z pewnością zarobię co nieco na tej mordędze. Przez wszystkie lata mojej służby dla Dłoni nigdy nie widziałem, by ich wysiłki zostały tak doszczętnie pokrzyżowane. To prawie tak, jakby ktoś spośród nich samych zabrał i ukrył talizmany tak dokładnie, że nawet arcymagowie nie potrafią ich odnaleźć. \n\n— kpt. E. F. Regalio"
@@ -1504,7 +1504,7 @@ $page_0 = "Ośmiu starców w wieży trwa,\nOśmiu starców, tylko jeden moc swą
 $page_0 = "Robota u Randalla poszła gładko, ale dlaczego to zawsze szefowie zgarniają wszystko?  Słyszałem, że Thom trzyma bransoletę lorda Randalla schowaną w swojej kwaterze, drań."
 
 [books/m16ttdprdonal]
-$page_0 = "Teren Donalda — trzymać się z daleka!"
+$page_0 = "Teren Donala — trzymać się z daleka!"
 
 [books/m16ttdprmagrin]
 $page_0 = "Kwatera Magrina"
@@ -1856,7 +1856,7 @@ $page_0 = "     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                
 $page_0 = "            ----- OBYWATELE DAYPORT ------\n\nZ rozkazu Lordów Komisarzy Admiralicji na północnych ulicach portowych Dayport wprowadzono godzinę policyjną.\nKażdy złapany na ulicy po zachodzie słońca zostanie aresztowany i ukarany.\n\nŚrodek ten ma na celu zapobieżenie dalszej przemocy i zniszczeniom w nocy do czasu zakończenia strajku.\nZamieszki, których byliśmy dziś świadkami, są w naszym Mieście niedopuszczalne.\n\n-Lord Admirał Charles H. Whitehall, Admiralicja"
 
 [books/m21contract]
-$page_0 = "Panie Garrett --\n\nOdzyskanie przez pana starożytnych nakryć głowy z Zaginionego Miasta Przodków dowodzi, że jest pan człowiekiem, na którym można polegać, w przeciwieństwie do Sangara, z którym nie zamierzam już robić interesów.\n\nW związku z tym zwracam się do pana z jeszcze bardziej lukratywnym zleceniem:\n\nW Dayport cumuje obecnie statek, którego ładownia skrywa niezwykle wyszukany antyk: ręczne lusterko w kształcie trójzębu, pokryte szmaragdową patyną.\n\nPrzedmiot ten musi zostać przejęty w sposób absolutnie dyskretny. Nikt nie może się o tym dowiedzieć,"
+$page_0 = "Panie Garrett --\n\nOdzyskanie przez pana starożytnych nakryć głowy z Zaginionego Miasta Przodków dowodzi, że jest pan człowiekiem, na którym można polegać, w przeciwieństwie do Sangara, z którym nie zamierzam już robić interesów.\n\nW związku z tym zwracam się do pana z jeszcze bardziej lukratywnym zleceniem:\n\nW Dayport cumuje obecnie statek, którego ładownia skrywa niezwykle wyszukany antyk: lusterko z rączką w kształcie trójzębu, pokryte szmaragdową patyną.\n\nPrzedmiot ten musi zostać przejęty w sposób absolutnie dyskretny. Nikt nie może się o tym dowiedzieć,"
 $page_1 = "zwłaszcza że statek znajduje się pod ochroną ludzi Webstera.\n\nNaprawy statku zakończą się lada dzień i choć moi doradcy nie omieszkali poinformować mnie o pochodzeniu lusterka, wciąż nie mamy pojęcia o jego miejscu przeznaczenia. Czas ma zatem kluczowe znaczenie. Słyszałem jednak, że dla kogoś o pańskim talencie nie powinno to stanowić problemu.\n\nWie pan już, że jestem człowiekiem słowa. Niech pan to załatwi, a wzbogacę pana dziesięciokrotnie ponad pański stan.\n\n                                         -- Bram Gervaisius"
 
 [books/m21crog]
@@ -1878,7 +1878,7 @@ $page_0 = "Kolejne z tych świecidełek w moich sieciach.\n\nTym razem to jakiś
 $page_0 = "KARCZMARZ"
 
 [books/m21ladytaker]
-$page_0 = "Ostatni podryg dla PORYWACZY DAM"
+$page_0 = "Ostatni podryg GWAŁCICIELI"
 
 [books/m21ledger]
 $page_0 = "3/35\n\n-60 - wymiana krzeseł po zeszłotygodniowej bójce ze strażą.\n-45 - wydatki na medyka dla Thomasa za złamaną rękę.\n-32 - nowy wykidajło na miejsce Thomasa; dobry chłopak z Newmarket.\n-140 - nowa partia gorzały. (wygórowana cena)\n-1000 - miesięczna opłata dla Webstera.\n+379 - napitki i jedzenie.\n+410 - czynsz.\n\n--------------------------------------------------\nWydatki: 1277\nZyski: 789"
@@ -1973,7 +1973,7 @@ $page_0 = "              LUSTERKO\n\nznów w domu tak długo samo z dala od\n   
 $page_0 = "Iwain,\n\nPowiem wprost: zupełnie mnie nie obchodzi, co wilgoć robi z twoimi płucami. Przyłapałem cię na kradzieży. To całkowicie sprawiedliwe, że przydzielono cię do pilnowania kopalni.\n\nNie traktuj tej kary jako wymówki do obijania się. Twoje zadanie jest ważne, bo podejrzewam, że ktoś — lub coś — próbuje wykorzystać kopalnie, by dostać się do posiadłości przez studnię. Informuj mnie o każdej podejrzanej aktywności. A jeśli natkniesz się na kogoś spoza Gildii, nie wdawaj się w walkę. Najpierw znajdź mnie.\n\n                               - Morten"
 
 [books/m22mirror]
-$page_0 = "To wciąż tylko poszlaki... ale te szczegóły od Verrecka, zarówno ostrożność, jak i zapał jej ludzi jednocześnie, oraz raport od Rogiera przy ostatnim nowiu... czy Księżna naprawdę odzyskała lusterko ręczne rodu Thyellas?\n\nStrażnicy szepczą opowieści o ich przebiegłości i czarach, a nasi szpiedzy co do jednego donoszą o nowych wrakach na rafach ciągnących się wzdłuż wybrzeża zamku. Choć sam rad bym poznać wyjaśnienie, Giełda ma rację — brak twardych dowodów. Zresztą jeśli lusterko daje władzę nad morzami, a dopiero co wróciło do rodu... to właśnie naturalnego wyjaśnienia potrzebujemy w sprawie tych wraków.\n\n...można jednak pomarzyć... cóż za wspaniała przewaga dla interesów kupieckich! Narzędzie gwarantujące przychylność wiatru i fal? Nie ma większego daru dla morskiego przedsiębiorstwa!"
+$page_0 = "To wciąż tylko poszlaki... ale te szczegóły od Verrecka, zarówno ostrożność, jak i zapał jej ludzi jednocześnie, oraz raport od Rogiera przy ostatnim nowiu... czy Księżna naprawdę odzyskała lusterko rodu Thyellas?\n\nStrażnicy szepczą opowieści o ich przebiegłości i czarach, a nasi szpiedzy co do jednego donoszą o nowych wrakach na rafach ciągnących się wzdłuż wybrzeża zamku. Choć sam rad bym poznać wyjaśnienie, Giełda ma rację — brak twardych dowodów. Zresztą jeśli lusterko daje władzę nad morzami, a dopiero co wróciło do rodu... to właśnie naturalnego wyjaśnienia potrzebujemy w sprawie tych wraków.\n\n...można jednak pomarzyć... cóż za wspaniała przewaga dla interesów kupieckich! Narzędzie gwarantujące przychylność wiatru i fal? Nie ma większego daru dla morskiego przedsiębiorstwa!"
 
 [books/m22morten]
 $page_0 = "Mój drogi, rozumiem cię. Nie stalibyśmy ramię w ramię jako kapitan i mistrz gildii, gdybym nie podzielał twoich obaw. Pozwól jednak, że wyjaśnię:\n\nCo do naszego nieszczelnego muru — traktuję go jako przynętę. Wiemy, że sygnał ogniowy jest zawodny, co czyni go idealnym do zwabiania złoczyńców w zasadzkę! To sygnał dla ludzi, by zachowali najwyższą czujność.\n\nCo do naszej tolerancji wobec kultu Thyellas... to nie zależy ode mnie. Giełda Gildii stanowczo podkreślała, że nie może zostać wmieszana w żadną otwartą przemoc, dopóki nie przedstawimy twardych dowodów, że utracone na morzu dusze i ładunki to jej sprawka. Dlaczego inaczej narażałbym chłopaków, których hart sprawdzono w szpiegowaniu i rozpoznaniu jej włości?"
@@ -2047,7 +2047,7 @@ $page_1 = "     Ten pyszny głupiec, którego usidliliśmy w naszej najbardziej 
 $page_0 = "          Niemogłem czekać\n           NIEMOGŁEM\n\n\nchceee   posmakowac miekiej skory tknietej falami\n      smaaaków potu strachu\n\nblisko jest TEN DZIEŃ swędzi i swęęędziii niemogę powstrzymać swędzenia aż DZIEŃ nadejdzie"
 
 [books/m23sword]
-$page_0 = "Sandro, Bracie Krwi,\n\nPrzynoszę złe wieści. Pamiętasz obcego, który wdarł się na mój statek i ośmielił się położyć swe splugawione palce na lusterku ręcznym naszej Pani? Ten wąż miał zostać złożony w ofierze Jej świętym wodom, lecz zdołał wymknąć się z uścisku naszej Drogiej Matki.\n\nNader osobliwe było jego ostrze, najwyraźniej zaklęte plugawą magią. Podobnie jak reszta jego dobytku, zostało zamknięte w zbrojowni. Lecz gdy nazajutrz po jego uwięzieniu robiliśmy spis, zniknęło. Przepadło w nocy, a Zwinny Szczur zapewnia mnie, że nikt nie przyszedł do niego po klucz."
+$page_0 = "Sandro, Bracie Krwi,\n\nPrzynoszę złe wieści. Pamiętasz obcego, który wdarł się na mój statek i ośmielił się położyć swe splugawione palce na lusterku naszej Pani? Ten wąż miał zostać złożony w ofierze Jej świętym wodom, lecz zdołał wymknąć się z uścisku naszej Drogiej Matki.\n\nNader osobliwe było jego ostrze, najwyraźniej zaklęte plugawą magią. Podobnie jak reszta jego dobytku, zostało zamknięte w zbrojowni. Lecz gdy nazajutrz po jego uwięzieniu robiliśmy spis, zniknęło. Przepadło w nocy, a Zwinny Szczur zapewnia mnie, że nikt nie przyszedł do niego po klucz."
 $page_1 = "Czuję, że ten czarownik jest niebezpieczny. Bez wątpienia rzucił jakieś mroczne zaklęcie, by odzyskać swój miecz, i użył go, by wyrwać się z Jej więzienia. Nie doceniliśmy jego przebiegłości.\n\nPodczas gdy ja przeczesuję wyspę w poszukiwaniu tego wroga, wzywam cię do czujności i ochrony naszej Pani oraz naszej Drogiej Matki z całego serca. Musimy być nieugięci.\n\n- Peraine"
 
 [books/m23tip]
@@ -2063,7 +2063,7 @@ $page_0 = "Pierwszy dzień -\n\nNędznik przyłapany na kręceniu się po tereni
 $page_0 = "SUBSOLACRUM AE CHZO"
 
 [books/m24deadfirst]
-$page_0 = "                             -=Iradic Thyellas=-\n                            --==PIERWSZY ODDANY==--\n\n          NIE MA PLUGAWSZEGO NADUŻYCIA WODY NIŻ ŁZY, \n                       I ŻADNE NIGDY NIE POPŁYNĘŁY.\n       OJCIEC HANDLUJE SWYM PIERWORODNYM ZA WIECZNĄ POTĘGĘ"
+$page_0 = "                             -=Iradic Thyellas=-\n                            --==PIERWSZY ODDANY==--\n\n          NIE MA PLUGAWSZEGO NADUŻYCIA WODY NIŻ ŁZY, \n                       I ŻADNE NIGDY NIE POPŁYNĘŁY.\n       OJCIEC ODDAJE SWEGO PIERWORODNEGO ZA WIECZNĄ POTĘGĘ"
 
 [books/m24father]
 $page_0 = "                          -=Wrenkarr Thyellas=-\n                           --==TWÓRCA PAKTU==--\n\nWODA ŻYCIA WYCISKANA KROPLA PO KROPLI, PADLINA\n       WSZYSTKO CO ZOSTAŁO, POŻARTE... NAJLEPSZA OFIARA"
@@ -2075,7 +2075,7 @@ $page_0 = "                         Gdy nas opuściła,\n                       
 $page_0 = "                         NAWAŁNICA CO PŁYNIE W GÓRZE,\n                        I FURIA CO PŁYNIE W DOLE,\nNASZA CZEŚĆ MA KOJĄCY BALSAM WÓD PŁYNĄCYCH POMIĘDZY"
 
 [books/m24pass]
-$page_0 = " =X= NIEGODNI PRZECHODZĄ ZEWNĄTRZ =X=\n      =I= GODNI PRZECHODZĄ WEWNĄTRZ =I="
+$page_0 = " =X= NIEGODNI IDĄ ZEWNĘTRZNĄ DROGĄ =X=\n      =I= GODNI IDĄ WEWNĘTRZNĄ DROGĄ =I="
 
 [books/m24rebuttal]
 $page_0 = "      Czcigodny MEYSRZE,\nŚmiesz prawić mi kazania o powinnościach i obowiązkach wobec ARCHTURXHA — Tego, Który Patrzy. !! Czternaście pokoleń wyniesionych przed moim czasem oddawało Służbę i Dobrą Wiarę w hołdzie — Tym, Którzy. Karanie kasty wojowników podejmuję wedle własnego uznania i nie lękam się klęsk głoszonych przez naszą obecną Prorokinię. Moi alchemeysrowie zapewniają mnie o jej przesadzie w sprawie „podstępu kobrodemona” i obawach przed ich zdradą. W ich umysłach nie zrodzi się myśl o uzurpacji, nim tysiąc lat przeminie.\n\n\n        --EMERIS Vyx\n               Pietyr Wobec — Tego, Który Patrzy"
@@ -3049,7 +3049,7 @@ $name = "{}: "
 $message = "{}"
 
 [subtitles/names]
-$name_APE_BEAST = "APE BEAST"
+$name_APE_BEAST = "MAŁPIA BESTIA"
 $name_APPARITION = "ZJAWA"
 $name_BROTHER_MURUS = "BRAT MURUS"
 $name_CUTTY = "CUTTY"
@@ -3460,7 +3460,7 @@ $GAR06102 = "Ach, tylne wejście."
 $GAR06103 = "Fuu... Kanały zdecydowanie nie należą do uroków tej roboty."
 $GAR06104 = "U lorda Randalla pachniałoby lepiej."
 $GAR06105 = "Są tak zajęci przegrywaniem pieniędzy, że nie zauważą, jak trochę podbiorę."
-$GAR06106 = "Teraz mogę zgarnąć mój wazon."
+$GAR06106 = "Teraz mogę zgarnąć moją wazę."
 $GAR06107 = "Właśnie to musiałem usłyszeć."
 $GAR06108 = "Uwielbiam, kiedy kasa sama wpada mi w ręce."
 $GAR100 = "Tu nie ma szczęścia."
@@ -3621,8 +3621,8 @@ $GAROT07 = "Nienawidzę współczesnych mód."
 $GAROT08 = "Myślę, że Bafford ma nie po kolei w głowie."
 $SG106201 = "Ale przynajmniej spowalnia intruzów."
 $SG106203 = "Ta sprawa z wazą da ci aż nadto wrażeń."
-$SG106400 = "Donald i Reuben mogą się nawzajem pozabijać, co mnie to obchodzi. Dopóki żrą się o wazę, nie wchodzą mi w drogę."
-$SG106402 = "Taa, ale niewiele to Donaldowi pomaga, skoro lord Reuben ma klucz do sejfu."
+$SG106400 = "Donal i Reuben mogą się nawzajem pozabijać, co mnie to obchodzi. Dopóki żrą się o wazę, nie wchodzą mi w drogę."
+$SG106402 = "Taa, ale niewiele to Donalowi pomaga, skoro lord Reuben ma klucz do sejfu."
 $SG107100 = "Hasło."
 $SG107102 = "Ochrona jest konieczna, by zapobiec ujawnieniu i rozproszeniu talentu. Chcesz się kłócić z lordami? A teraz: jakie jest hasło?"
 $SG107104 = "No cóż, jeszcze nie podał mi hasła."
@@ -3944,7 +3944,7 @@ $SG2ATB_1 = "Przed strzałą nie uciekniesz!"
 $SG2ATB_2 = "Prosto w serce!"
 $SG2ATB_3 = "Jak na strzelnicy!"
 $SG2ATN_1 = "Giń!"
-$SG2ATN_2 = "The-har!"
+$SG2ATN_2 = "Ha-haa!"
 $SG2ATW_1 = "Wybiję ci zęby!"
 $SG2ATW_2 = "Hahaaaa, masz za swoje!"
 $SG2ATWW1 = "Już mięknie!"
@@ -4097,7 +4097,7 @@ $SE3DETW1 = "Zmusiliśmy go do obrony."
 $SG306200 = "Te ciśnieniowe drzwi to przeklęte utrapienie. Trzeba nadłożyć drogi, żeby tylko znaleźć tę przeklętą dźwignię."
 $SG306202 = "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje uszczknąć coś ze szczytu."
 $SG306204 = "Hej, racja. Miło byłoby dla odmiany rozbić parę łbów! Hahahaha!"
-$SG306401 = "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donalda."
+$SG306401 = "Taa... ale dopóki się kłócą, też tej wazy nie opchną! Ta waza po prostu zostanie zamknięta w kryjówce lorda Donala."
 $SG306403 = "Mnie też to nic nie daje. Ta szafirowa waza jest warta więcej niż reszta łupu od Randalla razem wzięta. Nie zostałem Zawietrznym, żeby robić za darmo... chcę swoją dolę!"
 $SG310100 = "Ale czemu tylko Magowie Dłoni mają tam wstęp? Czemu nie wpuszczają nas do swoich wież?"
 $SG310102 = "Ale o co chodzi z tą całą tajemniczością? Nawet służbie nie wolno tam wchodzić. Czy ci czarodzieje w ogóle komuś ufają?"
@@ -4514,15 +4514,15 @@ $HM2A1__2 = "Kto tam przechodzi?"
 $HM2A1__3 = "Czy to ty?"
 $HM2A1__4 = "Cóż to? Kto idzie?"
 $HM2A1_W1 = "Czy coś tam było?"
-$HM2A1H_1 = "Cóżem to usłyszał?"
-$HM2A1H_2 = "Kto uczynił ten hałas?"
+$HM2A1H_1 = "Co to za dźwięk?"
+$HM2A1H_2 = "Kto tam hałasuje?"
 $HM2A1HW1 = "Coś wydało dźwięk. Słuchaj..."
 $HM2A1HW2 = "Też to słyszałeś? Chyba ktoś tam jest."
 $HM2A1HW3 = "Słyszałeś coś? Cóż to było?"
 $HM2A1V_1 = "Czyżby me oczy ukazały mi prawdę?"
 $HM2A1VW1 = "Cóż to było? Widziałeś to?"
 $HM2A1VW2 = "Tam... Czyś widział cokolwiek?"
-$HM2A1VW3 = "Zdaje mi się, żem coś tam ujrzał."
+$HM2A1VW3 = "Zdaje mi się, że coś tam widziałem."
 $HM2A2__1 = "Czyś ty... Nie, czekaj... Kto to?"
 $HM2A2__2 = "Czyżbyś chciał drwić ze mnie? Ukaż się!"
 $HM2A2__3 = "Kto tam idzie? Stój i ukaż swą twarz."
@@ -4532,11 +4532,11 @@ $HM2A2H_2 = "Kto tam idzie? Kto uczynił ten hałas?"
 $HM2A2SE1 = "Budowniczy cię wypatrzy, jeśli ja nie zdołam."
 $HM2A2SE2 = "Twe podstępne sztuczki nie potrwają długo."
 $HM2A2SE3 = "Twój cień nie będzie cię krył po wieczność!"
-$HM2A2SE4 = "Wyjdź znów, ktokolwiek jesteś!"
+$HM2A2SE4 = "Pokaż się, kimkolwiek jesteś!"
 $HM2A2V_1 = "Widzę cię tam. Kim jesteś?"
-$HM2A3B_1 = "Cóżeś uczynił? Morderstwo! Morderstwo!"
+$HM2A3B_1 = "Coś ty zrobił? Morderstwo! Morderstwo!"
 $HM2A3B_2 = "Zabiłeś Brata. Morderco!"
-$HM2A3NA1 = "Pożałujesz, żeś mnie niepokoił!"
+$HM2A3NA1 = "Pożałujesz, że mnie niepokoiłeś!"
 $HM2A3NA2 = "Nie myśl, że teraz znikniesz! Widzę cię tam."
 $HM2A3NA3 = "Podejdź bliżej, a poczujesz me ostrze."
 $HM2A3S_1 = "Stój! Kim jesteś?"
@@ -4551,7 +4551,7 @@ $HM2ALMA2 = "Wołajcie «Niegodziwiec!» Wołajcie «Ucieczka!» Niech zabrzmi a
 $HM2ALMA3 = "Wołajcie «Złodziej!» Wołajcie «Niegodziwiec!» Niech zabrzmi alarm!"
 $HM2ALMW1 = "Biegnij do alarmu. Ja utrzymam pozycję!"
 $HM2AMB_1 = "Wyjdź z cienia i staw czoła memu gniewowi!"
-$HM2AMB_2 = "Tchórzu! Wyjdź z ukrycia!"
+$HM2AMB_2 = "Ty tchórzu! Wyjdź z ukrycia!"
 $HM2AMB_3 = "Czyżbyś bał się stanąć ze mną jak mąż z mężem?"
 $HM2AMB_4 = "Wystąp ze swej kryjówki, łotrze!"
 $HM2AMBW1 = "Jestem ranny! Czy widzisz tego człowieka?"
@@ -4562,14 +4562,14 @@ $HM2ATL_2 = "Budowniczy, wspomóż swego sługę!"
 $HM2ATN_1 = "Twoja ścieżka grzechu kończy się tutaj, złodzieju."
 $HM2ATN_2 = "Młot Prawości spadnie na ciebie z całą mocą!"
 $HM2ATN_6 = "Twój grzech sprowadził twą śmierć!"
-$HM2ATN_7 = "Wykuwam twą odpłatę!"
+$HM2ATN_7 = "Wykuję ci karę!"
 $HM2ATN_8 = "Czy twe życie było tego warte, złodzieju?"
 $HM2ATN_9 = "Twój los jest zapisany w Księdze!"
 $HM2ATP_1 = "Patrz, jak zbliża się twa zguba!"
 $HM2ATP_2 = "Nie ujdziesz Młotowi Budowniczego!"
-$HM2ATP_3 = "Leć chyżo i celnie!"
+$HM2ATP_3 = "Leć szybko i celnie!"
 $HM2ATW_1 = "Twa śmierć jest już blisko!"
-$HM2ATW_2 = "Twa zguba spada na ciebie!"
+$HM2ATW_2 = "Twoja zguba spada na ciebie!"
 $HM2ATWW1 = "Uderz ze mną i zakończ życie tego łotra!"
 $HM2BAK_1 = "Teraz panuje tu Pokój Budowniczego."
 $HM2BAK_2 = "Muszę uspokoić swe nerwy."
@@ -4577,16 +4577,16 @@ $HM2BAK_3 = "Wszystko już w spokoju. To było nic."
 $HM2BAK_4 = "Hmm... Nie pomyślałbym, że szczury ośmielą się szczerzyć kły w Domu Budowniczego."
 $HM2BAK_5 = "Zaraza na te szczury!"
 $HM2BAK_6 = "Obawiam się, że nic tu już nie widać."
-$HM2BKD_1 = "Jeszcze zakrwawisz, niegodziwcze!"
+$HM2BKD_1 = "Jeszcze będziesz krwawił, niegodziwcze!"
 $HM2BKD_2 = "To nie ocali cię na długo!"
-$HM2BKD_3 = "Czy teraz zbiegniesz?"
+$HM2BKD_3 = "Czy teraz uciekniesz?"
 $HM2BKDW1 = "Łotr jest zwinny, lecz my zwyciężymy!"
 $HM2BLK_1 = "Jesteś zbyt powolny!"
 $HM2BLK_2 = "Twe ramiona nie dosięgną mnie!"
 $HM2BLKW1 = "He, jego ciosy są słabe, Bracie!"
 $HM2BOD_1 = "Zostaniesz... pomszczony!"
 $HM2BOD_2 = "Spuść gniew Budowniczego na tego, kto tego dokonał!"
-$HM2BOD_3 = "Ciało... Morderstwo! Stal Pomsty została dobyta i zbudzona!"
+$HM2BOD_3 = "Ciało... morderstwo. Dobyta stal pomsty już nie śpi."
 $HM2C0702 = "Tak już jest od czasu renowacji."
 $HM2C0704 = "Przyjdą deszcze, to minie."
 $HM2C0901 = "Nawet Baron staje przeciw złu, gdy go mocno przynaglić."
@@ -4602,7 +4602,7 @@ $HM2C1702 = "Niech i z tobą kroczy."
 $HM2C1802 = "Dobry wieczór."
 $HM2C1901 = "Chwała Budowniczemu."
 $HM2C2001 = "Niech Młot twój bije celnie."
-$HM2C2101 = "Witaj, Bracie."
+$HM2C2101 = "Hej, Bracie."
 $HM2C2202 = "Dzięki ci, Bracie."
 $HM2CHGA2 = "To było twe ostatnie ostrzeżenie!"
 $HM2CHGW1 = "Wznieś swój Młot Prawości przeciw temu intruzowi!"
@@ -5481,7 +5481,7 @@ $SV2TELC1 = "Jest właśnie tutaj! Pomocy!"
 $SV2TELC2 = "Tutaj! On ma miecz!"
 $SV2TELC3 = "Widzę go! Pomocy, tutaj!"
 $TH106100 = "Kłótnia wspólników nie wróży nic dobrego."
-$TH106102 = "Jeśli ci dwaj nie przestaną się żreć i tego nie załatwią, Reuben wyśle swoich chłopaków, żeby znaleźli sejf Donalda, a Donald ruszy szukać klucza Reubena. A wiesz, że łamacze knykci nie są zbyt wybredni w kwestii tego, czyje knykcie łamią."
+$TH106102 = "Jeśli ci dwaj nie przestaną się żreć i tego nie załatwią, Reuben wyśle swoich chłopaków, żeby znaleźli sejf Donala, a Donal ruszy szukać klucza Reubena. A wiesz, że łamacze knykci nie są zbyt wybredni w kwestii tego, czyje knykcie łamią."
 $TH106501 = "Ha! Łap to, Młotowcze!"
 $TH106600 = "Ponoć jakiś samotnik kręci grube roboty w Mieście."
 $TH106602 = "Czyli nie musimy się już nim przejmować!"
@@ -5629,7 +5629,7 @@ $TH1TELR2 = "Tutaj! To Garrett!"
 $TH1TELR3 = "Wypatrzyłem go!"
 $TH1TELR4 = "Hej, jest tutaj!"
 $TH1TELR5 = "Garrett wdarł się do środka!"
-$TH206101 = "Słyszałem. Na południu mamy Donalda, a na północy Reubena. Jeśli coś się zacznie, znajdziemy się w samym środku."
+$TH206101 = "Słyszałem. Na południu mamy Donala, a na północy Reubena. Jeśli coś się zacznie, znajdziemy się w samym środku."
 $TH206103 = "(Wzdycha) Nigdy nie powinienem był wstępować do Gildii."
 $TH206601 = "Taa. Nazywa się Garrett. Ramirez próbował go zwerbować jakiś czas temu, ale Garrett mu odmówił. Słyszałem, że Ramirez wysłał kilku czyścicieli, żeby posprzątali ten bałagan."
 $TH206701 = "To nie nasza robota, prawda?"
@@ -6320,7 +6320,7 @@ $SS1ATL_1 = "Aach!"
 $SS1ATL_2 = "Uuee-juuh!"
 $SS1ATL_3 = "Guuh!"
 $SS1ATN_1 = "Giń!"
-$SS1ATN_2 = "The-har!"
+$SS1ATN_2 = "Ha-haa!"
 $SS1ATN_3 = "Uuugh!"
 $SS1ATN_4 = "Roouh!"
 $SS1ATN_5 = "Roouh!"
@@ -6473,7 +6473,7 @@ $TH2HHI_3 = "Ach!"
 $TH2HLO_1 = "Uhuurgh!"
 $TH2HLO_2 = "Aaaaah!"
 $TH2HLO_3 = "Uhaaaa!"
-$GARM15X = "Czyli Donald ma wazę, a Reuben ma klucz. Chyba wiem, którego z tych skłóconych lordów powinienem odwiedzić najpierw."
+$GARM15X = "Czyli Donal ma wazę, a Reuben ma klucz. Chyba wiem, którego z tych skłóconych lordów powinienem odwiedzić najpierw."
 $GARM2101 = "Lepiej przeczytam ten list jeszcze raz."
 $GARM2102 = "Webster nie będzie z tego zadowolony."
 $GARM2103 = "Dobrze mu tak."
@@ -6584,7 +6584,7 @@ $DUCCHGA2 = "BEZDENNE GŁĘBINY CZEKAJĄ NA TWÓJ TRUP, PLUGAWCZE!"
 $DUCDET_1 = "Biegnij na wybrzeże, przyspiesz swą podróż do Niej!"
 $DUCDET_2 = "Ludzie ruszą w dwudziestu czterech szeregach!"
 $DUCDET_3 = "Przemierzaj w popłochu moje sale, szukaj jakiejś mrocznej szczeliny schronienia!"
-$DUCHND_1 = "Wszystkie napięte ścięgna w twoich ramionach zdobyły się tylko na TYLE?"
+$DUCHND_1 = "Cała ta napięta siła w twoich ramionach starczyła tylko na TYLE?"
 $DUCHND_2 = "Twoje siły już odpływają..."
 $DUCAMB_1 = "Po zabójcy spodziewałabym się mocniejszego ciosu..."
 $DUCAMB_2 = "Spójrz mi w oczy następnym razem, gdy zadasz cios, zobaczymy, czy zdołasz!"
@@ -6620,7 +6620,7 @@ $GLDA0__2 = "Co oni sobie wyobrażają, że tu robimy tak daleko od domu? Nie ma
 $GLDA0__3 = "Chłopaki są na skraju wytrzymałości, wiem o tym, wiem... słyszę o zaginięciach, o kończynach wyrzucanych na brzeg... ponure sprawy. Ale nie mogę ryzykować własności kompanii..."
 $GLDA0__4 = "Siedem cholernych lat... gdyby tylko ta placówka kiedykolwiek miała znaczenie albo coś dla mnie znaczyła. Nie mogłem być bardziej naiwny, myśląc o sobie jako o jakimś „odkrywcy na rubieżach handlu”..."
 $GLDA0__5 = "Nawet gdybym sabotował handel, zostałyby dowody... a przy okazji zgarniam kuszącą dziesięcinę, rzecz jasna, ale... w którym momencie ryzyko przestaje być tego warte?"
-$GLDA0__6 = "To lity metal, a rysy i wgniecenia sięgają dwóch cali w głąb... nie żałuję ani jednej monety wydanej na wzmocnienie murów, nawet z ludźmi ustawionymi tuzin w głąb."
+$GLDA0__6 = "To lity metal, a rysy i wgniecenia sięgają dwóch cali w głąb... nie żałuję ani jednej monety wydanej na wzmocnienie murów, nawet z ludźmi ustawionymi w dwunastu szeregach."
 $GLDSMA_1 = "Partacka robota, zostawiać rzeczy w takim stanie..."
 $GLDSMA_2 = "Chłopaki rzadko bywają tak nieostrożni..."
 $GLDA1__1 = "Ahoj, chłopcze? Podejdź bliżej."
@@ -7012,7 +7012,7 @@ $DC1M21C05E = "A, rozumiem, chodzi o tamtą grę w kości, co? Nadal mnie o to o
 $DC1M21C05G = "Hę? Ha, jasne, że nie, przecież wiesz, że nie odważyłbym się na taki numer... oczywiście... choć powiedziałbym, że sobie zasłużyłeś..."
 $DC2A0__1 = "Kiedy płynie po morzu, lubię patrzeć na bąbelki i wszystkie fale, co je robi, fajna sprawa. Jak spłacę dług, to wezmę trochę bąbelków ze sobą do domu..."
 $DC2A0__2 = "Ochmistrz powtarza w kółko... nie pij z wielkiej beczki... ale wszyscy idą do wielkiej beczki i świetnie się bawią, mówią mi, żebym się napił!"
-$DC2A0__3 = "Więc ręka do dłubania w nosie jest po lewej... albo JEST po lewej... a to znaczy, że prawa burta jest od ręki do podcierania tyłka... ale co, jak patrzę przez burtę, to która wtedy jest prawa?"
+$DC2A0__3 = "Więc ręka do dłubania w nosie to lewa... albo JEST po lewej... a to znaczy, że prawa burta jest od ręki do podcierania tyłka... ale co, jak patrzę przez burtę, to która wtedy jest prawa?"
 $DC2A0__4 = "Tamta dziewucha z ostatniego portu, słodsza od smakołyków... lubiła te małe chichoty i piski, co wydawała... u nas w domu takich nie ma."
 $DC2A0__5 = "Utknąłem w Dokach na miesiące, odrabiam pożyczkę, odsługuję mój czas... albo czy to oni dali mi czas? To mam ten czas, czy mi go zabrali, czy...?"
 $DC2A0__6 = "Nie wiem, czemu tak się na mnie wściekli... wszystkie chłopaki wrzucali za burtę wielkie rzeczy, ten wielki metalowy hak z łańcuchem, wszystkie te liny z doków... ale jak ja wrzucę wielką skrzynię do morza, to wszyscy zaczynają krzyczeć i robić hałas i w ogóle!"
@@ -7277,7 +7277,7 @@ $MF1A3B_1 = "K-kogo zabrałeś??"
 $MF1A3B_2 = "Z nas, oni są z nas, a nie twoi do zabrania!!"
 $MF1BAK_1 = "Strasznie na górze, nic nie leży spokojnie."
 $MF1BAK_2 = "Przejrzysta wilgoć dla mych oczu."
-$MF1BAK_3 = "Fascynujące przez hałas. Byłem."
+$MF1BAK_3 = "Zafascynowany hałasem. Byłem."
 $MF1BAK_4 = "Moje nerwy mrowią od powietrza."
 $MF1RUN_1 = "Pomóż mi! Nie chcę być pożarty!"
 $MF1RUN_2 = "Przyszło po mnie!"
@@ -7294,7 +7294,7 @@ $FF1A0__2 = "Spać... spać... chcę spać."
 $FF1A0__3 = "J-jestem cała w pyle... pyle... obrzydliwe..."
 $FF1A0__4 = "Pełzają, pełzają w n-nocy."
 $FF1A0__5 = "Kiedyś widziałam kolory... co, co się stało?"
-$FF1A0__6 = "Wiele wiedzących znałam kiedyś, a teraz nie znam już... gdzie odeszły, chciałabym wiedzieć, chciałabym wiedzieć na nowo."
+$FF1A0__6 = "Wiele rzeczy wiedziałam kiedyś, a teraz już nie wiem... dokąd odeszły, chciałabym wiedzieć, chciałabym wiedzieć na nowo."
 $FF1SMA_1 = "K-kiedy, zmieniło się to kiedy?"
 $FF1SMA_2 = "Kto zakłócił bieg rzeczy?"
 $FF1A1__1 = "Co-co się tu skrada?"
@@ -7330,7 +7330,7 @@ $FF1BAK_2 = "Nie ma czasu, rozpraszacze-rzeczy nie mają czasu!"
 $FF1BAK_3 = "Brak snu, przez to jestem nerwowa."
 $FF1BAK_4 = "Ble. Jakiś psotnik bawi się ze mną."
 $FF1RUN_1 = "Pomóż mi, tak bardzo!"
-$FF1RUN_2 = "Przydaj się, przydaj się mnie!"
+$FF1RUN_2 = "Przydaj się, przydaj mi się!"
 $FF1RUN_3 = "Tu! Tu wróg, pomocy!"
 $FF1RUN_4 = "Jej pokój jest zakłócony, ratujcie nas!"
 $FF1A1_W1 = "Czy to twoje?"
@@ -7341,8 +7341,8 @@ $FF1A1VW1 = "Spójrz tam!"
 $FF1A1VW2 = "Zobaczyć, zobacz to też!"
 
 [intrface/miss21/goals]
-$fiction_0 = "Odkąd robota u Konstantyna legła w gruzach, łapiesz się każdej amatorskiej robótki, jaka się nawinie. Ten kontrakt od Gervaisiusa powinien wreszcie z tym skończyć. Odzyskaj ze statku antyczne ręczne lusterko."
-$text_0 = "Odzyskaj lusterko ręczne ze statku."
+$fiction_0 = "Odkąd robota u Konstantyna legła w gruzach, łapiesz się każdej amatorskiej robótki, jaka się nawinie. Ten kontrakt od Gervaisiusa powinien wreszcie z tym skończyć. Odzyskaj ze statku antyczne lusterko."
+$text_0 = "Odzyskaj lusterko ze statku."
 $fiction_1 = "Czemu nie zgarnąć przy okazji trochę złota na pożegnanie? Ukradnij kosztowności o wartości 700, tak na pokaz."
 $text_1 = "Ukradnij kosztowności o wartości 700, tak na pokaz."
 $fiction_2 = "Dopóki zapłata nie leży w twojej kieszeni, zawsze warto mieć plan awaryjny. Ukradnij kosztowności o wartości 1400, tak na wszelki wypadek."
@@ -7377,13 +7377,13 @@ $text_7 = "Ten Mistrz Gildii kieruje tutejszą żeglugą... oraz siatką szpiego
 [intrface/miss23/goals]
 $fiction_0 = "Mapa zamku Thyellas od Mistrza Gildii nie zaznacza żadnego wejścia. Znajdź je sam."
 $text_0 = "Znajdź drogę do zamku Thyellas."
-$fiction_1 = "Po tym, jak próbowała cię utopić, Księżna wróciła tutaj ze swoim lusterkiem ręcznym. Teraz to twoja jedyna droga powrotna z wyspy. Znajdź je."
-$text_1 = "Znajdź lusterko ręczne."
-$fiction_2 = "Lord Gervaisius nie będzie zachwycony, jeśli wrócisz bez lusterka ręcznego. Może uda ci się wykupić... jeśli uzbierasz kosztowności o wartości 800."
+$fiction_1 = "Po tym, jak próbowała cię utopić, Księżna wróciła tutaj ze swoim lusterkiem. Teraz to twoja jedyna droga powrotna z wyspy. Znajdź je."
+$text_1 = "Znajdź lusterko."
+$fiction_2 = "Lord Gervaisius nie będzie zachwycony, jeśli wrócisz bez lusterka. Może uda ci się wykupić... jeśli uzbierasz kosztowności o wartości 800."
 $text_2 = "Ukradnij kosztowności o wartości 800."
-$fiction_3 = "Lord Gervaisius nie będzie zachwycony, jeśli wrócisz bez lusterka ręcznego. Może uda ci się wykupić... jeśli uzbierasz kosztowności o wartości 1300."
+$fiction_3 = "Lord Gervaisius nie będzie zachwycony, jeśli wrócisz bez lusterka. Może uda ci się wykupić... jeśli uzbierasz kosztowności o wartości 1300."
 $text_3 = "Ukradnij kosztowności o wartości 1300."
-$fiction_4 = "Lord Gervaisius nie będzie zachwycony, jeśli wrócisz bez lusterka ręcznego. Może uda ci się wykupić... jeśli uzbierasz kosztowności o wartości 1800."
+$fiction_4 = "Lord Gervaisius nie będzie zachwycony, jeśli wrócisz bez lusterka. Może uda ci się wykupić... jeśli uzbierasz kosztowności o wartości 1800."
 $text_4 = "Ukradnij kosztowności o wartości 1800."
 $fiction_5 = "Goście i służba w zamku nie muszą należeć do kultu Thyellas. Nie zabijaj nikogo, kto nie jest wobec ciebie wrogo nastawiony."
 $text_5 = "Nie zabijaj nikogo postronnego."
@@ -7391,12 +7391,12 @@ $fiction_6 = "Kto wie, jaki chaos rozpętasz, przelewając tu krew? Unikaj tego.
 $text_6 = "Nikogo nie zabijaj."
 $fiction_7 = "Gdy zdobędziesz lusterko, opuść teren zamku i wróć na ścieżkę na klifie."
 $text_7 = "Wróć na ścieżkę na klifie, gdy skończysz."
-$fiction_8 = "Księżna zeszła pod ziemię ze swoim lusterkiem ręcznym. W rodzinnym grobowcu znajduje się przejście. Znajdź sposób, by dostać się do środka."
-$text_8 = "Księżna zeszła pod ziemię ze swoim lusterkiem ręcznym. W rodzinnym grobowcu znajduje się przejście. Znajdź sposób, by dostać się do środka."
+$fiction_8 = "Księżna zeszła pod ziemię ze swoim lusterkiem. W rodzinnym grobowcu znajduje się przejście. Znajdź sposób, by dostać się do środka."
+$text_8 = "Księżna zeszła pod ziemię ze swoim lusterkiem. W rodzinnym grobowcu znajduje się przejście. Znajdź sposób, by dostać się do środka."
 
 [intrface/miss24/goals]
-$fiction_0 = "Lusterko ręczne jest totemem krwawego paktu między bogiem Mermetrą a rodem Thyellas... a Księżna próbuje je zwrócić. Niezależnie od tego, czy dopadniesz ją po drodze, czy po wymianie, musisz je zdobyć."
-$text_0 = "Odzyskaj lusterko ręczne."
+$fiction_0 = "Lusterko jest totemem krwawego paktu między bogiem Mermetrą a rodem Thyellas... a Księżna próbuje je zwrócić. Niezależnie od tego, czy dopadniesz ją po drodze, czy po wymianie, musisz je zdobyć."
+$text_0 = "Odzyskaj lusterko."
 $fiction_1 = "Może masz już dość, żeby spłacić Gervaisiusa... ale warto też wyjść na tym zamieszaniu na swoje. Zrabuj kosztowności warte 700 za fatygę, jeśli zdołasz."
 $text_1 = "Jeśli to możliwe, ukradnij kosztowności o wartości 700."
 $fiction_2 = "Może masz już dość, żeby spłacić Gervaisiusa... ale warto też wyjść na tym zamieszaniu na swoje. Zrabuj kosztowności warte 1200 za fatygę, jeśli zdołasz."
@@ -7405,10 +7405,10 @@ $fiction_3 = "Może masz już dość, żeby spłacić Gervaisiusa... ale warto t
 $text_3 = "Jeśli to możliwe, ukradnij kosztowności o wartości 1500."
 $fiction_4 = "Z tym nakryciem głowy na otarcie łez Gervaisius zastanowi się dwa razy, zanim zamieni twoją zapłatę w zlecenie na twoje żebra."
 $text_4 = "Z tym nakryciem głowy na otarcie łez Gervaisius zastanowi się dwa razy, zanim zamieni twoją zapłatę w zlecenie na twoje żebra."
-$fiction_5 = "Gdy odzyskasz lusterko ręczne, opuść rodzinny grobowiec."
+$fiction_5 = "Gdy odzyskasz lusterko, opuść rodzinny grobowiec."
 $text_5 = "Znajdź drogę powrotną."
 
 //TTM
 [campaigninfo]
 $the_dark_project = "Śledź swoje ofiary w pogoni za łupem, uzbrojony w blackjacka, miecz i arsenał wyjątkowych strzał. Kradnij dla pieniędzy i odkrywaj ukryte zamiary swoich sojuszników oraz wrogów, poznając zawiłą opowieść o zdradzie i zemście."
-$the_tarnished_mirror = "Po wydarzeniach z The Dark Project Garrett zostaje wystawiony przy zapłacie i wraca do drobnych zleceń, podczas gdy Miasto przeżywa polityczne i ideologiczne wstrząsy. Z pozoru prosta kradzież ręcznego lusterka Przodków wciąga go w niewyobrażalny spisek."
+$the_tarnished_mirror = "Po wydarzeniach z The Dark Project Garrett zostaje wystawiony przy zapłacie i wraca do drobnych zleceń, podczas gdy Miasto przeżywa polityczne i ideologiczne wstrząsy. Z pozoru prosta kradzież lusterka z rączką Przodków wciąga go w niewyobrażalny spisek."

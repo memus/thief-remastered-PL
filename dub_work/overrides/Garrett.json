@@ -987,13 +987,13 @@
       "stt_en": "Now I can get my vase.",
       "stt_en_annotated": "Now I can get my vase.",
       "loc_en": "Now I can get my vase.",
-      "loc_pl": "Teraz mogę zgarnąć mój wazon.",
+      "loc_pl": "Teraz mogę zgarnąć moją wazę.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Teraz mogę zgarnąć mój wazon."
+      "text_tts": "Teraz mogę zgarnąć moją wazę."
     },
     "GAR06107": {
       "filename": "gar06107.wav",
