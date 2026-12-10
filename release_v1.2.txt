@@ -1,0 +1,34 @@
+## Thief: The Dark Project Remastered — Polskie spolszczenie tekstowe i napisy (v1.2)
+
+Aktualizacja paczki tekstowej względem wydania `v1.1.1`. Mod działa całkowicie bezinwazyjnie przez parametr `-local` i nie modyfikuje oryginalnych plików gry (`base.kpf`, `thief.kpf`).
+
+> [!NOTE]
+> **Kompatybilność z dubbingiem:** To wydanie dotyczy wyłącznie warstwy tekstowej i napisów. Jest w pełni kompatybilne z paczką dubbingową [`dubbing-v1.3.1`](https://github.com/memus/thief-remastered-PL/releases/tag/dubbing-v1.3.1) (a także wcześniejszymi wydaniami dubbingu).
+
+---
+
+### Co się zmieniło od wersji v1.1.1
+
+#### 1. Korekty nazw własnych i terminologii
+- **Lord Donal** *(misja „Gildia Złodziei”)*: przywrócono oryginalną pisownię imienia (`Donal` zamiast `Donald`) w księgach, notatkach oraz napisach dialogowych.
+- **Misja „Powrót do Katedry”**: ujednolicono nazwę modlitewnika i obrzędu na **„Modlitwa Konsekracji”** oraz **„Rytuał Konsekracji”**.
+- **Nazwy przeciwników**: `Ape Beast` przetłumaczono jako **„Małpia bestia”** (m.in. w napisach dialogowych).
+- **Dodatek *The Tarnished Mirror***: ujednolicono nazewnictwo głównego artefaktu — w opisie kampanii oraz pierwszym opisie zlecenia użyto formy **„lusterko z rączką”**, a w pozostałych księgach i celach misji krótszej formy **„lusterko”**.
+- **Drobne poprawki nazewnictwa i dialogów**: ujednolicono wybrane okrzyki bojowe (*„Ha-haa!”*), poprawiono pojedyncze sformułowania w kwestiach Garretta (*„wazon”* → *„wazę”*) oraz w księgach dodatku *The Tarnished Mirror*.
+
+#### 2. Wygładzenie napisów dialogowych i ksiąg
+- Przejrzano i wygładzono kilkadziesiąt kwestii Młotowców, poprawiając naturalność polszczyzny, składnię oraz spójność z nagraniami dubbingowymi (usunięcie zbędnych archaizmów i zbyt sztywnych sformułowań).
+- Wprowadzono drobne poprawki stylistyczne w księgach oraz dialogach kampanii głównej i dodatku *The Tarnished Mirror*.
+
+---
+
+### Zawartość paczki (`thief_remastered_pl_v1.2.zip`)
+- Pełne tłumaczenie interfejsu, ksiąg, zwojów, celów misji oraz napisów dialogowych dla kampanii głównej, misji *Thief Gold* oraz dodatku *The Tarnished Mirror*.
+- 7 zestawów czcionek ksiąg i zwojów z pełną obsługą polskich znaków diakrytycznych.
+- Polskie napisy `.srt` do wszystkich przerywników filmowych (21 plików dla kampanii głównej oraz 6 plików dla dodatku *The Tarnished Mirror*).
+- `README_PL.txt` — instrukcja instalacji.
+
+### Instalacja
+1. Rozpakuj `thief_remastered_pl_v1.2.zip` bezpośrednio do głównego katalogu gry (tam, gdzie znajdują się `base.kpf` i `thief.kpf`). Jeśli aktualizujesz ze starszej wersji, nadpisz istniejące pliki.
+2. Dodaj parametr `-local` do opcji uruchamiania gry (na Steam: `%command% -local`).
+3. W grze wybierz `Options -> Game -> Language -> Polski` i włącz napisy (*Subtitles*).

@@ -1,0 +1,51 @@
+## Thief: The Dark Project Remastered — Polski dubbing AI (dubbing-v1.3.1)
+
+Aktualizacja poprawkowa paczki dubbingowej względem wydania `dubbing-v1.3`. Mod działa całkowicie bezinwazyjnie przez parametr `-local` i nie modyfikuje oryginalnych plików gry (`base.kpf`, `thief.kpf`).
+
+> [!NOTE]
+> **Kompatybilność:** To wydanie zawiera wyłącznie pliki audio (polskie głosy). Zalecana jest wcześniejsza instalacja paczki tekstowej [`v1.2`](https://github.com/memus/thief-remastered-PL/releases/tag/v1.2), z którą dubbing `dubbing-v1.3.1` jest w pełni kompatybilny.
+
+---
+
+### Co się zmieniło od wersji dubbing-v1.3
+
+#### 1. Przegląd i poprawki Młotowców
+- **Młotowiec 1 (`Hammer1`)**: pełny przegląd odsłuchowy i korekta brzmienia, wymowy oraz intonacji kwestii, a także dodany dyskretny pogłos lochów i kamiennych wnętrz.
+- **Młotowiec 2 (`Hammer2`, częściowo)**: wstępne poprawki wybranych kwestii (m.in. wymowa i wyraźniejszy początek wypowiedzi) — pełny przegląd tego głosu jest w toku.
+- Wygładzono treść części kwestii Młotowców, aby brzmiały naturalniej i były spójne z paczką tekstową `v1.2`.
+
+#### 2. Poprawki nazw własnych i wybranych kwestii
+- **Lord Donal**: zaktualizowano imię (`Donald` → `Donal`) w dialogach strażników i złodziei.
+- Poprawiono pojedyncze kwestie oraz wymowę u innych postaci:
+  - **Strażnik 1 (`GUARD1`)**: poprawka imienia (*Kevel* → *Kevin*) oraz korekta intonacji w części kwestii alarmowych.
+  - **Strażnik 2 (`GUARD2`)** i **Shrimp**: poprawka okrzyku bojowego (*„Ha-haa!”*).
+  - **Garrett**: korekta drobnej kwestii w misji „Gildia Złodziei” (*„wazon”* → *„wazę”*).
+- Dopracowano synchronizację długości wybranych kwestii dialogowych, aby nie nakładały się na kolejne wypowiedzi w rozmowach NPC.
+
+---
+
+### Stan poszczególnych zestawów głosów
+
+- **Gotowe (po pełnym przeglądzie odsłuchowym i korektach):**
+  - Garrett, Cutty, Strażnicy (`GUARD1`, `GUARD2`, `GUARD3`), Młotowiec 1 (`Hammer1`).
+- **W trakcie prac (częściowo poprawione):**
+  - Młotowiec 2 (`Hammer2`), Małpia bestia 1 (`ape1` — wybrane poprawki z `v1.3`).
+- **Wygenerowane (bazowa wersja AI — przed pełnym przeglądem i korektą):**
+  - Młotowcy: `Hammer3` *(planowane na `v1.4` wraz z dokończeniem `Hammer2`)*
+  - Złodzieje, Goście Opery, Opiekunowie *(planowane na `v1.5`)*
+  - Magowie i Służba *(planowane na `v1.6`)*
+  - Postacie pojedyncze i specjalne — m.in. Ramirez, Konstantyn, Oko, Brat Murus, Pustelnik *(planowane na `v1.7`)*
+  - Małpia bestia 2 (`ape2`) *(planowane na `v1.8` wraz z dokończeniem `ape1`)*
+- **Jeszcze brak dubbingu:**
+  - Dodatek *The Tarnished Mirror* (ok. 1388 kwestii — planowane na `v2.0`; obecnie działa z polskimi napisami z paczki tekstowej).
+
+---
+
+### Zawartość paczki (`thief_remastered_pl_dubbing_v1.3.1.zip`)
+- **27 zestawów głosów** dla kampanii głównej *Thief: The Dark Project* oraz misji *Thief Gold* (format WAV: PCM 16-bit, 22050 Hz, mono).
+- Dźwięki niewerbalne, śpiew operowy oraz głosy istot nieludzkich pozostają w oryginalnej angielskiej wersji językowej.
+
+### Instalacja
+1. Zainstaluj paczkę tekstową (`thief_remastered_pl_v1.2.zip`), jeśli jeszcze jej nie masz.
+2. Rozpakuj `thief_remastered_pl_dubbing_v1.3.1.zip` bezpośrednio do głównego katalogu gry (tam, gdzie znajdują się `base.kpf` i `thief.kpf`). Jeśli aktualizujesz ze starszej wersji dubbingu, nadpisz istniejące pliki.
+3. Upewnij się, że w opcjach uruchamiania gry ustawiony jest parametr `-local` (na Steam: `%command% -local`), a w grze wybrany jest język **Polski** oraz włączone są napisy (*Subtitles*, ważne m.in. dla dodatku *The Tarnished Mirror*).
