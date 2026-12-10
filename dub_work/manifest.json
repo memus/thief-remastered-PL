@@ -1,5 +1,5 @@
 {
-  "total_chars_used": 315152,
+  "total_chars_used": 315267,
   "items": {
     "thief.kpf:Cutty/CUTC0108.WAV": {
       "status": "skipped_override",
@@ -55299,6 +55299,25 @@
       "channels": 1,
       "updated_at": "2026-12-04T19:51:43+00:00",
       "atempo_factor": 1.3392
+    },
+    "t1fixed_garrett.kpf:Garrett/GARM15X.wav": {
+      "status": "done",
+      "source_path": "snd/Garrett/English/GARM15X.wav",
+      "target_rel_path": "snd/Garrett/Polish/GARM15X.wav",
+      "voice_id": "nDcvwRS8zmYoq8HiMRz1",
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "Czyli Donal ma wazę, a Reuben ma klucz. Chyba wiem, którego z tych skłóconych lordów powinienem odwiedzić najpierw.",
+      "text_tts": "Czyli Donal ma wazę, a Reuben ma klucz. Chyba wiem, którego z tych skłóconych lordów powinienem odwiedzić najpierw.",
+      "chars_used": 115,
+      "ref_mean_volume_db": -14.8,
+      "gain_db": 0.4,
+      "out_mean_volume_db": -16.6,
+      "out_max_volume_db": -0.5,
+      "duration_s": 7.756,
+      "codec": "pcm_s16le",
+      "sample_rate": 22050,
+      "channels": 1,
+      "updated_at": "2026-12-10T18:34:51+00:00"
     }
   },
   "errors": [

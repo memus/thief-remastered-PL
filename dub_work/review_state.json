@@ -751,6 +751,7 @@
     "local/snd/Garrett/Polish/GARM1301.WAV",
     "local/snd/Garrett/Polish/GARM1302.WAV",
     "local/snd/Garrett/Polish/GARM1408.WAV",
+    "local/snd/Garrett/Polish/GARM15X.wav",
     "local/snd/Garrett/Polish/GARm0502.wav",
     "local/snd/Garrett/Polish/GARm1101.wav",
     "local/snd/Garrett/Polish/GARm1102.wav",
@@ -820,6 +821,7 @@
     "local/snd/Garrett/Polish/gar06103.wav",
     "local/snd/Garrett/Polish/gar06104.wav",
     "local/snd/Garrett/Polish/gar06105.wav",
+    "local/snd/Garrett/Polish/gar06106.wav",
     "local/snd/Garrett/Polish/gar06107.wav",
     "local/snd/Garrett/Polish/gar06108.wav",
     "local/snd/Garrett/Polish/gar101.wav",
@@ -1265,6 +1267,6 @@
     "local/snd/MISC_VOS/Polish/STATUEMF.WAV",
     "local/snd/MISC_VOS/Polish/STATUEMW.WAV"
   ],
-  "last_file": "local/snd/GUARD1/Polish/sg1wrnf1.wav",
-  "updated_at": "2026-12-10T18:30:18+0100"
+  "last_file": "local/snd/Garrett/Polish/GARM15X.wav",
+  "updated_at": "2026-12-10T19:35:32+0100"
 }
