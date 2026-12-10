@@ -420,7 +420,7 @@
       "stt_en": "Identify thyself. Is someone there?",
       "stt_en_annotated": "Identify thyself. [pause 0.72s] Is someone there?",
       "loc_en": "Identify thyself. Is someone there?",
-      "loc_pl": "Oznajmij, ktoś zacz. Czy jest tam kto?",
+      "loc_pl": "Przedstaw się! Czy jest tam kto?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -437,7 +437,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Oznajmij, ktoś zacz. Czy jest tam kto?"
+      "text_tts": "Przedstaw się! Czy jest tam kto?"
     },
     "HM1A1__2": {
       "filename": "HM1A1__2.WAV",
@@ -919,13 +919,13 @@
       "stt_en": "Hold thy place.",
       "stt_en_annotated": "Hold thy place.",
       "loc_en": "Hold thy place.",
-      "loc_pl": "Ani drgnij.",
+      "loc_pl": "Nie ruszaj się!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ani drgnij."
+      "text_tts": "[angry] Nie ruszaj się!"
     },
     "HM1A3NA3": {
       "filename": "HM1A3NA3.WAV",
@@ -1541,7 +1541,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zsyłam na ciebie twą zgubę!"
+      "text_tts": "[shouts] /zsɨwam/ na ciebie twą zgubę!"
     },
     "HM1ATP_3": {
       "filename": "Hm1atp_3.wav",
@@ -1622,7 +1622,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hmm... Nic tam już nie ma."
+      "text_tts": "Hmm. Już nic tam nie ma."
     },
     "HM1BAK_2": {
       "filename": "HM1BAK_2.WAV",
@@ -1650,7 +1650,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zdaje się, że to nic."
+      "text_tts": "Zdaje się, że to nic."
     },
     "HM1BAK_4": {
       "filename": "HM1BAK_4.WAV",
@@ -1664,7 +1664,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ach, zaprawdę, to były tylko szczury."
+      "text_tts": "Ach, zaprawdę, to były tylko szczury."
     },
     "HM1BAK_5": {
       "filename": "HM1BAK_5.WAV",
@@ -1689,7 +1689,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Cóż, niczego już nie widzę."
+      "text_tts": "Cóż, niczego już nie widzę."
     },
     "HM1BAK_6": {
       "filename": "HM1BAK_6.WAV",
@@ -1697,13 +1697,13 @@
       "stt_en": "It was just the wind then.",
       "stt_en_annotated": "It was just the wind then.",
       "loc_en": "T'was just the wind then.",
-      "loc_pl": "To musiał być jeno wiatr.",
+      "loc_pl": "To musiał być tylko wiatr.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] To musiał być jeno wiatr."
+      "text_tts": "To musiał być tylko wiatr."
     },
     "HM1BAK_7": {
       "filename": "HM1BAK_7.WAV",
@@ -1728,7 +1728,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hmm... Hałas ustał. Z pewnością to nic takiego."
+      "text_tts": "Hmm... Hałas ustał. Z pewnością to nic takiego."
     },
     "HM1BAK_8": {
       "filename": "HM1BAK_8.WAV",
@@ -1753,7 +1753,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hmm, cóż to mogło być... lecz zdaje się, że już zniknęło."
+      "text_tts": "Hmm, cóż to mogło być... lecz zdaje się, że już zniknęło."
     },
     "HM1BKD_1": {
       "filename": "HM1BKD_1.WAV",
@@ -2081,13 +2081,13 @@
       "stt_en": "Say that thou dost.",
       "stt_en_annotated": "Say that thou dost.",
       "loc_en": "See that thou doest.",
-      "loc_pl": "Bacz, byś tak uczynił.",
+      "loc_pl": "Dopilnuj, byś tak uczynił.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Bacz, byś tak uczynił."
+      "text_tts": "Dopilnuj, byś tak uczynił."
     },
     "HM1C0321": {
       "filename": "HM1C0321.WAV",
@@ -2109,7 +2109,7 @@
       "stt_en": "Nay, it is not they who chart the building of the battle. They but put in force the will of the baron, and the baron chooseth not to press the attack.",
       "stt_en_annotated": "Nay, it is not they who chart the building of the battle. [pause 0.40s] They but put in force the will of the baron, and the baron [pause 0.56s] chooseth not to press the attack.",
       "loc_en": "Nay, 'tis not they who chart the building of the battle. They but put in force the will of the Baron, and the Baron chooseth not to press the attack.",
-      "loc_pl": "Nie, to nie oni kreślą plan bitwy. Wypełniają jeno wolę Barona, a Baron nie chce nacierać.",
+      "loc_pl": "Nie, to nie oni wytyczają kształt tej bitwy. Wypełniają jedynie wolę Barona, a Baron nie zamierza rozpoczynać szturmu.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2134,7 +2134,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie, to nie oni kreślą plan bitwy. Wypełniają jeno wolę Barona, a Baron nie chce nacierać."
+      "text_tts": "Nie, to nie oni wytyczają kształt tej bitwy. Wypełniają jedynie wolę Barona, a Baron nie zamierza rozpoczynać szturmu."
     },
     "HM1C0323": {
       "filename": "HM1C0323.WAV",
@@ -2200,7 +2200,7 @@
       "stt_en": "Ah, infant, 'tis truth. And ever so, the chisel cannot know the will of the hand it serves, nor should it judge whether the mark it makes be for well or ill. 'Tis enough for a tool to be sharp and well crafted. Only so canst it serve the builder.",
       "stt_en_annotated": "Ah, infant, 'tis truth. [pause 0.92s] And ever so, the chisel cannot know the will of the hand it serves, [pause 0.78s] nor should it judge whether the mark it makes be for well or ill. 'Tis enough for a tool to be sharp and well crafted. [pause 0.98s] Only so [pause 0.58s] canst it serve the builder.",
       "loc_en": "Dah, infant! 'Tis truth. And ever so the chisel cannot know the will of the hand it serves, nor should it judge whether the mark it makes be for well or ill. 'Tis enough for a tool to be sharp and well-crafted. Only so canst it serve The Builder.",
-      "loc_pl": "Ach, dzieciaku! Taka jest prawda. Tak też dłuto nie może znać woli dłoni, której służy, ani nie powinno osądzać, czy ślad przezeń zostawiony jest ku dobru, czy ku złemu. Dość, by narzędzie było ostre i dobrze wykute. Tylko tak może służyć Budowniczemu.",
+      "loc_pl": "Ach, dzieciaku! Taka jest prawda. Tak też dłuto nie może znać woli dłoni, której służy, ani nie powinno osądzać, czy ślad, który zostawia, jest ku dobru, czy ku złemu. Dość, by narzędzie było ostre i dobrze wykute. Tylko tak może służyć Budowniczemu.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2241,7 +2241,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ach, dzieciaku! Taka jest prawda. Tak też dłuto nie może znać woli dłoni, której służy, ani nie powinno osądzać, czy ślad przezeń zostawiony jest ku dobru, czy ku złemu. Dość, by narzędzie było ostre i dobrze wykute. Tylko tak może służyć Budowniczemu."
+      "text_tts": "Ach, dzieciaku! Taka jest prawda. Tak też dłuto nie może znać woli dłoni, której służy, ani nie powinno osądzać, czy ślad, który zostawia, jest ku dobru, czy ku złemu. Dość, by narzędzie było ostre i dobrze wykute. Tylko tak może służyć Budowniczemu."
     },
     "HM1C0331": {
       "filename": "HM1C0331.WAV",
@@ -2307,7 +2307,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Sam bym rzekł, iż to przez wojnę między Cyric a Bohn. Szlaki bitewne przetaczają się i pustoszą ziemie, które niegdyś były polami i pastwiskami."
+      "text_tts": "Sam bym rzekł, iż to przez wojnę między Sirakiem a Bonem. Szlaki bitewne przetaczają się i pustoszą ziemie, które niegdyś były polami i pastwiskami."
     },
     "HM1C0333": {
       "filename": "HM1C0333.WAV",
@@ -2510,7 +2510,7 @@
       "stt_en": "[coughing] Curse upon this dust.",
       "stt_en_annotated": "[cough] Curse upon this dust.",
       "loc_en": "(Coughs) ... Curse upon this dust!",
-      "loc_pl": "(Kaszle) ...Klątwa na ten pył!",
+      "loc_pl": "(Kaszle) ...Przeklęty ten pył!",
       "detected_audio_events": [
         "[cough]"
       ],
@@ -2518,7 +2518,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[cough] Klątwa na ten pył!"
+      "text_tts": "[cough] Przeklęty ten pył!"
     },
     "HM1C0703": {
       "filename": "hm1c0703.wav",
@@ -2631,13 +2631,13 @@
       "stt_en": "'Tis true, 'tis true.",
       "stt_en_annotated": "'Tis true, 'tis true.",
       "loc_en": "Tis true, 'tis true.",
-      "loc_pl": "To prawda, to prawda.",
+      "loc_pl": "Prawda, prawda.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To prawda, to prawda."
+      "text_tts": "Prawda, prawda."
     },
     "HM1C0902": {
       "filename": "Hm1c0902.wav",
@@ -2684,13 +2684,13 @@
       "stt_en": "The wretched man serves only the merchants and his own greed.",
       "stt_en_annotated": "The wretched man serves only the merchants and his own greed.",
       "loc_en": "The wretched man serves only the merchants in his own greed.",
-      "loc_pl": "Ten nędznik służy jeno kupcom i własnej chciwości.",
+      "loc_pl": "Ten nędznik służy tylko kupcom i własnej chciwości.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ten nędznik służy jeno kupcom i własnej chciwości."
+      "text_tts": "Ten nędznik służy tylko kupcom i własnej chciwości."
     },
     "HM1C1004": {
       "filename": "hm1c1004.wav",
@@ -2955,13 +2955,13 @@
       "stt_en": "Mine as well.",
       "stt_en_annotated": "Mine as well.",
       "loc_en": "Thine as well.",
-      "loc_pl": "I tobie również.",
+      "loc_pl": "Twoją również.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "I tobie również."
+      "text_tts": "Twoją również."
     },
     "HM1C2501": {
       "filename": "Hm1c2501.wav",
@@ -3111,13 +3111,13 @@
       "stt_en": "Seek not to block thy doom.",
       "stt_en_annotated": "Seek not to block thy doom.",
       "loc_en": "Seek not to block thy doom!",
-      "loc_pl": "Nie próbuj powstrzymać swej zguby!",
+      "loc_pl": "Nie powstrzymasz swej zguby!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie próbuj powstrzymać swej zguby!"
+      "text_tts": "[angry] Nie powstrzymasz swej zguby!"
     },
     "HM1DETW1": {
       "filename": "HM1DETW1.WAV",
@@ -3452,13 +3452,13 @@
       "stt_en": "Thy blood makes the builders mortar.",
       "stt_en_annotated": "Thy blood makes the builders mortar.",
       "loc_en": "Thy blood makes The Builder's mortar!",
-      "loc_pl": "Twa krew stanie się zaprawą Budowniczego!",
+      "loc_pl": "Twoja krew stanie się zaprawą Budowniczego!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twa krew stanie się zaprawą Budowniczego!"
+      "text_tts": "[shouts] Twoja krew stanie się zaprawą Budowniczego!"
     },
     "HM1HIT_2": {
       "filename": "HM1HIT_2.WAV",
@@ -3690,7 +3690,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cóż za kataklizm tu uderzył?"
+      "text_tts": "Cóż za kataklizm tu uderzył?"
     },
     "HM1LAR_2": {
       "filename": "HM1LAR_2.WAV",
@@ -3704,7 +3704,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cóż za zguba tu zagościła?"
+      "text_tts": "Cóż za zguba tu zagościła?"
     },
     "HM1LOS_1": {
       "filename": "HM1LOS_1.WAV",
@@ -3806,7 +3806,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Co ty wyprawiasz? Zaraz, kim ty jesteś? Chwila! Szpieg, intruz!"
+      "text_tts": "[angry] /t͡sɔ/ ty wyprawiasz? Zaraz, kim ty jesteś? Chwila! Szpieg, intruz!"
     },
     "HM1M1002": {
       "filename": "hm1m1002.wav",
@@ -3814,7 +3814,7 @@
       "stt_en": "Young novice, dost thou not have some work to which thou might attend?",
       "stt_en_annotated": "Young novice, [pause 0.72s] dost thou not have some work to which thou might attend?",
       "loc_en": "Young novice, dost thou not have some work to which thou might attend?",
-      "loc_pl": "Młody nowicjuszu, czy nie masz jakiejś pracy, którą winienbyś się zająć?",
+      "loc_pl": "Młody nowicjuszu, czy nie masz jakiejś pracy, którą powinieneś się zająć?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3831,7 +3831,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Młody nowicjuszu, czy nie masz jakiejś pracy, którą winienbyś się zająć?"
+      "text_tts": "Młody nowicjuszu, czy nie masz jakiejś pracy, którą powinieneś się zająć?"
     },
     "HM1M1003": {
       "filename": "hm1m1003.wav",
@@ -4033,7 +4033,7 @@
       "stt_en": "Ah, 'tis thee, the master thief. There is scant time to explain. The Trickster's foul beasts hath captured our high priest, and if we cannot retake him alive, all shall be lost. We dare not try a rescue. We lack thy skills of stealth and treachery, and our enemies must surely kill him should we make a bold attempt. Bring him back to us alive, and we may discuss how the Trickster himself can be defeated. He is held somewhere in the caverns and halls beyond that archway. May the Builder guide your steps.",
       "stt_en_annotated": "Ah, 'tis thee, [pause 0.56s] the master thief. [pause 0.82s] There is scant time to explain. The Trickster's foul beasts hath captured our high priest, and if we cannot retake him alive, all shall be lost. [pause 0.50s] We dare not try a rescue. [pause 0.46s] We lack thy skills of stealth and treachery, and our enemies must surely kill him should we make a bold attempt. [pause 0.70s] Bring him back to us alive, [pause 0.62s] and we may discuss how the Trickster himself can be defeated. [pause 0.90s] He is held somewhere in the caverns and halls beyond that archway. [pause 0.86s] May the Builder guide your steps.",
       "loc_en": "Ahh, 'tis thee, the master thief. There is scant time to explain. The Trickster's foul beasts hath captured our High Priest, and if we cannot retake him alive, all shall be lost. We dare not try a rescue; we lack thy skills of stealth and treachery, and our enemies must surely kill him should we make a bold attempt. Bring him back to us alive and we may discuss how the Trickster himself can be defeated. He is held somewhere in the caverns and halls beyond that archway. May The Builder guide your steps.",
-      "loc_pl": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Szachraja. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki.",
+      "loc_pl": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Te ohydne bestie Szachraja pojmały naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Szachraja. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4106,7 +4106,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Szachraja. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki."
+      "text_tts": "Ach, to ty, mistrzu złodziejstwa. Nie ma czasu na długie wyjaśnienia. Te ohydne bestie Szachraja pojmały naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie. Sami nie ważymy się na ratunek; brak nam twej skrytości i podstępu, a nasi wrogowie niechybnie go zabiją, jeśli uderzymy otwarcie. Sprowadź go do nas żywego, a pomówimy o tym, jak można pokonać samego Szachraja. Trzymają go gdzieś w jaskiniach i salach za tamtym łukiem. Niech Budowniczy prowadzi twe kroki."
     },
     "HM1M1302": {
       "filename": "HM1M1302.WAV",
@@ -4222,13 +4222,13 @@
       "stt_en": "The trickster's foul beasts have captured our high priest, and if we cannot retake him alive, all shall be lost.",
       "stt_en_annotated": "The trickster's foul beasts have captured our high priest, and if we cannot retake him alive, all shall be lost.",
       "loc_en": "The Trickster's foul beasts hath captured our High Priest, and if we cannot retake him alive, all shall be lost.",
-      "loc_pl": "Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie.",
+      "loc_pl": "Te ohydne bestie Szachraja pojmały naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Plugawa zgraja Szachraja pojmała naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie."
+      "text_tts": "Te ohydne bestie Szachraja pojmały naszego Arcykapłana i jeśli nie odbijemy go żywego, wszystko przepadnie."
     },
     "HM1M1307": {
       "filename": "HM1M1307.WAV",
@@ -4308,7 +4308,7 @@
       "stt_en": "Thou hast rescued our high priest, but thou hast not brought us the chisel. Recover our most holy of artifacts, or we are lost.",
       "stt_en_annotated": "Thou hast rescued our high priest, but thou hast not brought us the chisel. [pause 1.06s] Recover our most holy of artifacts, [pause 0.40s] or we are lost.",
       "loc_en": "Thou hast rescued our High Priest, but thou hast not brought us the Chisel. Recover our most holy of artifacts or we are lost.",
-      "loc_pl": "Ocaliłeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj najświętszy z naszych artefaktów, albo jesteśmy zgubieni.",
+      "loc_pl": "Uratowałeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj najświętszy z naszych artefaktów, albo jesteśmy zgubieni.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4333,7 +4333,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ocaliłeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj najświętszy z naszych artefaktów, albo jesteśmy zgubieni."
+      "text_tts": "[angry] Uratowałeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj najświętszy z naszych artefaktów, albo jesteśmy zgubieni."
     },
     "HM1M1311": {
       "filename": "HM1M1311.WAV",
@@ -4421,13 +4421,13 @@
       "stt_en": "Someone has been plundering that not his own.",
       "stt_en_annotated": "Someone has been plundering that not his own.",
       "loc_en": "Someone has been plundering that not his own.",
-      "loc_pl": "Ktoś grabił to, co nie do niego należy.",
+      "loc_pl": "Ktoś grabił to, co do niego nie należy.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ktoś grabił to, co nie do niego należy."
+      "text_tts": "Ktoś grabił to, co do niego nie należy."
     },
     "HM1MIS_2": {
       "filename": "HM1MIS_2.WAV",
@@ -4522,7 +4522,7 @@
       "stt_en": "The intruder is a killer as well. Watch your back.",
       "stt_en_annotated": "The intruder is a killer as well. [pause 0.74s] Watch your back.",
       "loc_en": "The intruder is a killer as well! Watch your back!",
-      "loc_pl": "Intruz jest także zabójcą! Miejcie się na baczności!",
+      "loc_pl": "Ten niegodziwiec jest także zabójcą! Miejcie się na baczności!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4539,7 +4539,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz jest także zabójcą! Miejcie się na baczności!"
+      "text_tts": "Ten niegodziwiec jest także zabójcą! Miejcie się na baczności!"
     },
     "HM1RBOD2": {
       "filename": "HM1RBOD2.WAV",
@@ -4661,7 +4661,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Powiedzcie Mistrzowi Kuźni... że go okradziono."
+      "text_tts": "Powiedzcie Mistrzowi Kuźni... że go okradziono."
     },
     "HM1ROTH1": {
       "filename": "HM1ROTH1.WAV",
@@ -4758,13 +4758,13 @@
       "stt_en": "Take arms and hither.",
       "stt_en_annotated": "Take arms and hither.",
       "loc_en": "Take arms and hither!",
-      "loc_pl": "Chwyćcie za broń i tutaj!",
+      "loc_pl": "Za broń i do mnie!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Chwyćcie za broń i tutaj!"
+      "text_tts": "[shouts] Za broń i do mnie!"
     },
     "HM1RUNA3": {
       "filename": "HM1RUNA3.WAV",
