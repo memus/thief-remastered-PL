@@ -1,7 +1,6 @@
 {
   "flagged": [
     "local/snd/Hammer3/Polish/HM3M1001.WAV",
-    "local/snd/Hammer3/Polish/HM3SEC_3.WAV",
     "local/snd/Hammer3/Polish/HM3TELC1.WAV",
     "local/snd/Hammer3/Polish/HM3TELR3.WAV",
     "local/snd/Hammer3/Polish/hm3m1011.wav",
@@ -1458,6 +1457,7 @@
     "local/snd/Hammer3/Polish/HM3RUNA3.WAV",
     "local/snd/Hammer3/Polish/HM3SEC_1.WAV",
     "local/snd/Hammer3/Polish/HM3SEC_2.WAV",
+    "local/snd/Hammer3/Polish/HM3SEC_3.WAV",
     "local/snd/Hammer3/Polish/HM3SMA_1.WAV",
     "local/snd/Hammer3/Polish/HM3SMA_2.WAV",
     "local/snd/Hammer3/Polish/HM3TELC2.WAV",
@@ -1552,6 +1552,6 @@
     "local/snd/murus/Polish/MURSYM2.WAV",
     "local/snd/murus/Polish/MURSYM3.WAV"
   ],
-  "last_file": "local/snd/Hammer3/Polish/HM3M1001.WAV",
-  "updated_at": "2026-12-14T18:25:52+0100"
+  "last_file": "local/snd/Hammer3/Polish/HM3TELR3.WAV",
+  "updated_at": "2026-12-14T18:44:48+0100"
 }

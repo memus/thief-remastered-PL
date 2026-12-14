@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T18:27:53+01:00",
+  "updated_at": "2026-12-14T18:35:15+01:00",
   "lines": {
     "hammer3/hm3a0ch1": {
       "path": "local/snd/Hammer3/Polish/HM3A0CH1.WAV",
@@ -3305,7 +3305,7 @@
       "status": "qa_passed",
       "attempt_budget": 3,
       "attempts_used_in_turn": 2,
-      "active_candidate": "cand_02",
+      "active_candidate": "cand_01",
       "deployed_candidate": "cand_02",
       "escalation_reason": null,
       "human_note": null,

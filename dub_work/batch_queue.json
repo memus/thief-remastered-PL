@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14T18:22:34+01:00",
   "voice": "Hammer3",
-  "updated_at": "2026-12-14T18:27:53+01:00",
+  "updated_at": "2026-12-14T18:44:44+0100",
   "items": [
     {
       "path": "local/snd/Hammer3/Polish/HM3MIS_1.WAV",
@@ -26,7 +26,7 @@
     },
     {
       "path": "local/snd/Hammer3/Polish/HM3SEC_3.WAV",
-      "status": "rework",
+      "status": "fixed",
       "ai_status": "qa_passed",
       "ai_note": "Rework: stability=0.55 dla czystego 'Siła intruza'"
     },
@@ -41,7 +41,7 @@
     },
     {
       "path": "local/snd/Hammer3/Polish/HM3TELC1.WAV",
-      "status": "ready_to_listen",
+      "status": "rework",
       "ai_status": "qa_passed",
       "ai_note": "CER 0.0",
       "note": "słysze brać goł zamiast brac go"
@@ -60,10 +60,10 @@
     },
     {
       "path": "local/snd/Hammer3/Polish/HM3TELR3.WAV",
-      "status": "ready_to_listen",
+      "status": "rework",
       "ai_status": "qa_passed",
       "ai_note": "stability=0.55 naprawilo Bąż->Wąż: CER 0.0, WER 0.0",
-      "note": "to brzmi dziwnie po polsku wąż się ujawnił - moze w angielskim to brzmi sensownie ale po polsku nie"
+      "note": "to brzmi dziwnie po polsku wąż się ujawnił - ta metafora brzmi dziwnie po polsku"
     }
   ]
 }

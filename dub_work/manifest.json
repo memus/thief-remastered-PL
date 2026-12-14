@@ -1,5 +1,5 @@
 {
-  "total_chars_used": 323114,
+  "total_chars_used": 323426,
   "items": {
     "thief.kpf:Cutty/CUTC0108.WAV": {
       "status": "skipped_override",
@@ -31564,19 +31564,19 @@
       "source_path": "snd/Hammer3/English/HM3SEC_3.WAV",
       "target_rel_path": "snd/Hammer3/Polish/HM3SEC_3.WAV",
       "voice_id": "N2lVS1w4EtoT3dr4eOWO",
-      "model_id": "eleven_v3",
-      "text_pl": "Siła intruza jest jak woda wobec naszego kamienia!",
-      "text_tts": "[gruff, slow, dim-witted, rough medieval zealot] Siła intruza jest jak woda wobec naszego kamienia!",
-      "chars_used": 99,
-      "ref_mean_volume_db": -20.85,
-      "gain_db": -3.55,
-      "out_mean_volume_db": -20.4,
-      "out_max_volume_db": -4.3,
-      "duration_s": 4.245,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "[angry] Wszelka siła intruza rozbije się jak woda o nasz kamień!",
+      "text_tts": "[angry] Wszelka siła intruza rozbije się jak woda o nasz kamień!",
+      "chars_used": 64,
+      "ref_mean_volume_db": -19.3,
+      "gain_db": 2.7,
+      "out_mean_volume_db": -18.9,
+      "out_max_volume_db": -2.3,
+      "duration_s": 3.756,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T16:21:20+00:00"
+      "updated_at": "2026-12-14T17:40:47+00:00"
     },
     "thief.kpf:Hammer3/HM3SMA_1.WAV": {
       "status": "done",

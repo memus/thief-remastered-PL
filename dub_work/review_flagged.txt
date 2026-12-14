@@ -1,5 +1,4 @@
 local/snd/Hammer3/Polish/HM3M1001.WAV
-local/snd/Hammer3/Polish/HM3SEC_3.WAV
 local/snd/Hammer3/Polish/HM3TELC1.WAV
 local/snd/Hammer3/Polish/HM3TELR3.WAV
 local/snd/Hammer3/Polish/hm3m1011.wav

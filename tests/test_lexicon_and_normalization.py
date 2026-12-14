@@ -201,6 +201,22 @@ class LexiconAndNormalizationTestCase(unittest.TestCase):
         self.assertEqual(sev, "high")
         self.assertIn("outdated_taffer_audio", flags)
 
+        # Niski CER (0.025), ale ucięte/podmienione pierwsze słowo -> minor + boundary_word_mismatch
+        ref_b = "co ty tu robisz chwila ach szpieg podnieść alarm"
+        hyp_b = "to ty tu robisz chwila ach szpieg podnieść alarm"
+        m_boundary = lex_mod.compute_metrics(ref_b, hyp_b)
+        sev_b, flags_b = lex_mod.classify_issue(m_boundary, ref_b, hyp_b)
+        self.assertEqual(sev_b, "minor")
+        self.assertIn("boundary_word_mismatch", flags_b)
+
+        # Obniżony próg minor_mismatch (cer >= 0.05 i wer >= 0.12)
+        ref_m = "to jest bardzo długie zdanie testowe bez błędu na brzegu"
+        hyp_m = "to jest bardzo dugie zdan testowe bez błędu na brzegu"
+        m_minor = lex_mod.compute_metrics(ref_m, hyp_m)
+        sev_m, flags_m = lex_mod.classify_issue(m_minor, ref_m, hyp_m)
+        self.assertEqual(sev_m, "minor")
+        self.assertIn("minor_mismatch", flags_m)
+
 
 if __name__ == "__main__":
     unittest.main()

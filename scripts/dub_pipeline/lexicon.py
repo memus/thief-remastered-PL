@@ -344,8 +344,21 @@ def classify_issue(metrics: dict[str, Any], ref_norm: str, hyp_norm: str) -> tup
         flags.append("high_mismatch")
     elif wer >= 0.30 and cer >= 0.18:
         flags.append("moderate_mismatch")
-    elif wer >= 0.20 and cer >= 0.12:
+    elif (wer >= 0.12 and cer >= 0.05) or cer >= 0.08:
         flags.append("minor_mismatch")
+
+    ref_tokens = ref_norm.split()
+    hyp_tokens = hyp_norm.split()
+    if (
+        cer > 0.0
+        and ref_tokens
+        and hyp_tokens
+        and (ref_tokens[0] != hyp_tokens[0] or ref_tokens[-1] != hyp_tokens[-1])
+        and "high_mismatch" not in flags
+        and "moderate_mismatch" not in flags
+        and "minor_mismatch" not in flags
+    ):
+        flags.append("boundary_word_mismatch")
 
     if any(
         f in flags

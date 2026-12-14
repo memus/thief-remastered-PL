@@ -31,8 +31,9 @@ Orchestrates 5-line dubbing QA batches using the `thief-dub-qa` MCP server (`./s
 For each line in `items`:
 
 1. **Draft base Polish `text_tts`**:
-   - Derive from `stt_en` + `loc_en` + `GLOSSARY.md`.
-   - Treat `loc_pl` and `current_text_tts` as hints only — **actively audit and rewrite** EN calques, literal word-for-word phrasing, and forced/awkward archaisms (e.g., *„jeno”*, *„wiatr na pochodniach”*, *„wyobraźnia nazbyt się rozbiegała”*) into natural, idiomatic Polish that fits the faction register (and translate from scratch when `overrides` has no entry).
+   - Derive from `stt_en` + `loc_en` + in-game context (stem prefix such as `SEC`, `BAK`, `AMB`, `ALR`) + `GLOSSARY.md`.
+   - Treat `loc_pl` and `current_text_tts` as hints only — **actively audit and rewrite** EN calques, literal word-for-word phrasing, opaque metaphors (e.g., *„woda wobec naszego kamienia”*), and forced/awkward archaisms (e.g., *„jeno”*, *„wiatr na pochodniach”*, *„wyobraźnia nazbyt się rozbiegała”*) into natural, idiomatic Polish that makes immediate sense to a Polish listener without knowing the English original and fits the faction register (translate from scratch when `overrides` has no entry).
+   - Never patch only a single word/phonetic detail when the whole Polish sentence is a literal calque or unclear; fix the phrasing of the whole line against `loc_en`/`stt_en`.
    - Match Audio Tags to the actual context of the line (e.g., `BAK` / calm-down lines use `[relieved]`, `[thoughtful]`, `[sighs]` rather than `[angry]`).
    - Use concise `eleven_v4` / `eleven_v4_turbo` Audio Tags (e.g., `[whispering]`, `[sternly]`, `[short pause]`). Never use SSML `<break>` tags.
 2. **Attempt loop (up to `attempt_budget`, default `3`, optionally `4`)**:
@@ -49,7 +50,7 @@ For each line in `items`:
       - **`(c)` Failure of `(b)` on the same word**:
         Check `GLOSSARY.md` and faction register words (*„Zaprawdę”*, *„ino”*, *„dyć”*).
         - If protected → **stop immediately** and deploy best candidate with `final_ai_status="manual_review"` (never substitute a protected term; `GLOSSARY_TERM_PROTECTED` also enforces this).
-        - Otherwise → substitute a single synonym *only* in `text_tts` (`loc_pl` stays untouched; pass `synonym_substitution={"original": ..., "replacement": ...}`; do **not** call `dub_lexicon_propose`) via `dub_synthesize_candidate(..., escalation_step="c_synonym", ...)`.
+        - Otherwise → substitute a single synonym *only* in `text_tts` (`loc_pl` stays untouched; pass `synonym_substitution={"original": ..., "replacement": ...}`; do **not** call `dub_lexicon_propose`) via `dub_synthesize_candidate(..., escalation_step="c_synonym", ...)`. Verify that the **entire** resulting Polish sentence remains natural, idiomatic, and faithful to `loc_en`/`stt_en` — if the surrounding phrasing is a literal EN calque, rewrite the whole phrase rather than swapping one word in isolation.
 3. **Deploy best candidate to KEX**:
    - Call `dub_deploy_candidate(voice=..., stem=..., candidate_id=null, final_ai_status="qa_passed" | "manual_review", ai_note=..., mark_ready_to_listen=true)`.
    - Runs `pcm_s16le 22050 Hz mono` → `sound_profile` (if configured) → `apply_atempo` → `apply_atempo --verify`, updates `dub_work/overrides/<Voice>.json`, and marks `batch_queue.json` as `ready_to_listen`.
