@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-14T16:30:00+01:00",
+  "entries": [
+    {
+      "id": "lex_garrettcie_garecie",
+      "canonical": "Garrettcie",
+      "target": "Garecie",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "GLOSSARY",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja z GLOSSARY.md i dub_voices.py — unika podwojonego 'tt' przed 'c'."
+    },
+    {
+      "id": "lex_garrett_garet",
+      "canonical": "Garrett",
+      "target": "Garet",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "dub_voices",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_RULES z scripts/dub_voices.py."
+    },
+    {
+      "id": "lex_cholera_holera",
+      "canonical": "Cholera",
+      "target": "Holera",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "dub_voices",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_RULES z scripts/dub_voices.py / GLOSSARY.md."
+    },
+    {
+      "id": "lex_cutty_kati",
+      "canonical": "Cutty",
+      "target": "Kati",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "GLOSSARY",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja z GLOSSARY.md — unika angielskiej wymowy 'cari'."
+    },
+    {
+      "id": "lex_cuttym_katim",
+      "canonical": "Cuttym",
+      "target": "Katim",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "GLOSSARY",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja z GLOSSARY.md — odmiana miejscownika/narzędnika dla Cutty."
+    },
+    {
+      "id": "lex_krew_kref_hammer2",
+      "canonical": "krew",
+      "target": "kref",
+      "kind": "respelling",
+      "scope": [
+        "Hammer2"
+      ],
+      "status": "approved",
+      "source": {
+        "voice": "Hammer2",
+        "stem": "HM2HIT_3",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja z GLOSSARY.md — angielski klon wymawiał '-w' jako 'kreł'."
+    },
+    {
+      "id": "lex_shemenov_szamanow",
+      "canonical": "Shemenov",
+      "target": "Szamanow",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "GLOSSARY",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja z GLOSSARY.md — wymowa nazwiska zgodna z angielskim dubbingiem."
+    },
+    {
+      "id": "lex_garrettcie_garetcie",
+      "canonical": "garrettcie",
+      "target": "garetcie",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_garretta_gareta",
+      "canonical": "garretta",
+      "target": "gareta",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_garrettowi_garetowi",
+      "canonical": "garrettowi",
+      "target": "garetowi",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_garrettem_garetem",
+      "canonical": "garrettem",
+      "target": "garetem",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_garrett_garret",
+      "canonical": "garrett",
+      "target": "garret",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_garretta_garreta",
+      "canonical": "garretta",
+      "target": "garreta",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_cuttyego_katiego",
+      "canonical": "cuttyego",
+      "target": "katiego",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_cuttyego_cutty_ego",
+      "canonical": "cuttyego",
+      "target": "cutty ego",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py (po usunięciu apostrofu)."
+    },
+    {
+      "id": "lex_cuttym_cutty_m",
+      "canonical": "cuttym",
+      "target": "cutty m",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py (po usunięciu apostrofu)."
+    },
+    {
+      "id": "lex_cholerny_holerny",
+      "canonical": "cholerny",
+      "target": "holerny",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_cholerna_holerna",
+      "canonical": "cholerna",
+      "target": "holerna",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_cholerne_holerne",
+      "canonical": "cholerne",
+      "target": "holerne",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_bafford_baford",
+      "canonical": "bafford",
+      "target": "baford",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py (dopasowanie prefiksowe).",
+      "match_mode": "prefix"
+    },
+    {
+      "id": "lex_cragscleft_kragskleft",
+      "canonical": "cragscleft",
+      "target": "kragskleft",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_dayport_dejport",
+      "canonical": "dayport",
+      "target": "dejport",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_kwintus_quintus",
+      "canonical": "kwintus",
+      "target": "quintus",
+      "kind": "stt_equivalent",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "GLOBAL",
+        "stem": "audit_whisper",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    }
+  ]
+}

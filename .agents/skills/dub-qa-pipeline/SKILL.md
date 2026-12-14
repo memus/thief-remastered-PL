@@ -1,0 +1,89 @@
+---
+name: dub-qa-pipeline
+description: >-
+  Automated Polish AI dubbing QA loop for Thief Remastered via MCP tools
+  (reconcile, next_batch, eleven_v4/v4_turbo synthesis, 3-layer local QA,
+  escalation rungs a/b/c, KEX deployment, and TUI batch handoff).
+---
+
+# Automated Polish Dubbing QA Pipeline
+
+Orchestrates 5-line dubbing QA batches using the `thief-dub-qa` MCP server (`./scripts/dub_mcp_server.py`, running in `.venv-qa`), with standalone CLI fallback in `scripts/dub_pipeline/`.
+
+> For manual single-voice CLI operations (`--stt-only`, `--prepare-merge`, manual `apply_sound_profile.py` / `apply_atempo.py`), continue using `.agents/skills/dub-voice/SKILL.md`.
+
+## Commands
+
+- **`kolejna piątka <Voice>`**: Start or top up a 5-line batch for `<Voice>` (`priority`: `rework` → `flagged` → `unreviewed`).
+- **`popraw <Voice>`**: Reconcile human feedback from `review_wavs.py --batch`, process `rework` items with human notes, and top up the batch to 5 lines.
+
+## Batch Loop Workflow
+
+### 1. Start Turn (`kolejna piątka <Voice>` / `popraw <Voice>`)
+
+1. Call MCP tool `dub_next_batch(voice=<Voice>, limit=5, mode="priority", run_reconcile=true, attempt_budget=3)`.
+   - This automatically runs `dub_reconcile` (promotes/rejects `proposed` lexicon entries, finalizes KEX if the user switched candidates with `C`, cleans `candidates/` for `human_accepted` lines, reopens `rework`/`flagged` lines, removes `fixed` items from `batch_queue.json`).
+2. Read `GLOSSARY.md` (once per session or when updated) for canonical terminology, *Avoid* forms, and faction style.
+3. If `items` is empty, call `dub_voice_status(voice=<Voice>)` and report completion.
+
+### 2. Per-Line QA Loop (3–4 attempts max per line)
+
+For each line in `items`:
+
+1. **Draft base Polish `text_tts`**:
+   - Derive from `stt_en` + `loc_en` + `GLOSSARY.md`.
+   - Treat `loc_pl` and `current_text_tts` as hints only — fix EN calques and translate from scratch when `overrides` has no entry.
+   - Use concise `eleven_v4` / `eleven_v4_turbo` Audio Tags (e.g., `[whispering]`, `[sternly]`, `[short pause]`). Never use SSML `<break>` tags.
+2. **Attempt loop (up to `attempt_budget`, default `3`, optionally `4`)**:
+   1. Call `dub_synthesize_candidate(...)` → writes raw WAV to `dub_work/candidates/<Voice>/<STEM>/cand_XX.wav` (automatically applies `approved` `respelling` rules from `tts_lexicon.json`).
+   2. Call `dub_evaluate_candidate(voice=..., stem=..., candidate_id=...)` → runs Layers 1–3 QA locally and updates lexicographic `ranking`.
+   3. If `passed == true` → stop loop (`qa_passed`).
+   4. **Free 2nd Whisper pass before `(b)`**: If `recommended_action == "confirm_local_error"` (1–2 suspect words), call `dub_evaluate_candidate(..., confirm_words_with_prompt=suspect_words)` (0 ElevenLabs credits).
+      - If `passed` becomes `true`, stop loop (`qa_passed`).
+   5. **Select escalation rung by error type**:
+      - **`(a)` Global error** (Layer 1 hard fail: clipping/empty/tail_clipped, hallucination, wrong register/prosody, or `predicted_atempo > 1.30`):
+        Call `dub_synthesize_candidate(..., escalation_step="a_params", ...)` adjusting `stability`, `similarity_boost`, `seed`, punctuation, Audio Tags, or shortening phrasing for `must_sync`.
+      - **`(b)` Confirmed local 1–2 word error**:
+        Apply phonetic respelling *only* in `text_tts` + call `dub_lexicon_propose(canonical=..., target=..., kind="respelling", scope=..., voice=..., stem=..., candidate_id=...)`, then `dub_synthesize_candidate(..., escalation_step="b_phonetic", applied_lexicon_rule_ids=[entry_id], ...)`.
+      - **`(c)` Failure of `(b)` on the same word**:
+        Check `GLOSSARY.md` and faction register words (*„Zaprawdę”*, *„ino”*, *„dyć”*).
+        - If protected → **stop immediately** and deploy best candidate with `final_ai_status="manual_review"` (never substitute a protected term; `GLOSSARY_TERM_PROTECTED` also enforces this).
+        - Otherwise → substitute a single synonym *only* in `text_tts` (`loc_pl` stays untouched; pass `synonym_substitution={"original": ..., "replacement": ...}`; do **not** call `dub_lexicon_propose`) via `dub_synthesize_candidate(..., escalation_step="c_synonym", ...)`.
+3. **Deploy best candidate to KEX**:
+   - Call `dub_deploy_candidate(voice=..., stem=..., candidate_id=null, final_ai_status="qa_passed" | "manual_review", ai_note=..., mark_ready_to_listen=true)`.
+   - Runs `pcm_s16le 22050 Hz mono` → `sound_profile` (if configured) → `apply_atempo` → `apply_atempo --verify`, updates `dub_work/overrides/<Voice>.json`, and marks `batch_queue.json` as `ready_to_listen`.
+
+### 3. Human Handoff
+
+Present a concise summary table (`stem`, `ai_status`, `attempts`, `lexicon_rules / synonyms`, `manual_review reason` if any) and instruct the user to run:
+
+```bash
+python3 ./scripts/review_wavs.py --batch
+```
+
+Remind the user of TUI controls:
+- `C` — cycle through raw candidates (`1 → 2 → … → N`) and audition them directly from `dub_work/candidates/`
+- `Spacja` — mark `fixed` (promotes winning candidate & `proposed` lexicon rules on next `reconcile`)
+- `X` — mark `rework`, `N` — attach/edit rework note
+
+## Hard Guardrails
+
+- **Never** edit `GLOSSARY.md` or `local/localization/loc_polish.txt`. Use `dub_glossary_propose` to suggest new glossary terms in `dub_work/glossary_proposals.md`.
+- **Never** set `status` to `"approved"` in `dub_work/tts_lexicon.json` manually; only `dub_reconcile` promotes `proposed` → `approved` after human acceptance.
+- **Never** synthesize or overwrite lines with `status == "human_accepted"`.
+- **Never** pass `style`, `speed`, `use_speaker_boost`, or SSML `<break>` tags to `eleven_v4` / `eleven_v4_turbo`.
+
+## CLI Fallback & MCP Launch
+
+Run the MCP server over `stdio`:
+
+```bash
+./.venv-qa/bin/python ./scripts/dub_mcp_server.py
+```
+
+If MCP is unavailable, equivalent standalone CLI commands exist in `scripts/dub_pipeline/`:
+- `./.venv-qa/bin/python -m scripts.dub_pipeline.state reconcile --voice <Voice>`
+- `./.venv-qa/bin/python -m scripts.dub_pipeline.state next-batch --voice <Voice> --limit 5`
+- `./.venv-qa/bin/python -m scripts.dub_pipeline.tts_client --voice <Voice> --stem <STEM> --text "..."`
+- `./.venv-qa/bin/python -m scripts.dub_pipeline.qa_engine --wav <CAND_WAV> --text "..." --voice <Voice> --stem <STEM>`
+- `./.venv-qa/bin/python -m scripts.dub_pipeline.kex_postprocess --raw-wav <CAND_WAV> --output-wav <OUT_WAV> --voice <Voice> --stem <STEM>`

@@ -11,10 +11,7 @@ from __future__ import annotations
 import argparse
 import ctypes
 import datetime as dt
-import difflib
 import json
-import os
-import re
 import sys
 import time
 import wave
@@ -24,41 +21,24 @@ from typing import Any
 import numpy as np
 
 REPO_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_SND_DIR = REPO_DIR / "local" / "snd"
-DEFAULT_OVERRIDES_DIR = REPO_DIR / "dub_work" / "overrides"
-DEFAULT_OUT_DIR = REPO_DIR / "dub_work" / "whisper_audit"
+if str(REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(REPO_DIR))
 
-V3_TAG_RE = re.compile(r"\[[^\]]+\]")
-STAGE_DIR_RE = re.compile(r"\([^)]*\)")
-PUNCT_RE = re.compile(r"[^\w\s]", re.UNICODE)
-WHITESPACE_RE = re.compile(r"\s+")
+from scripts.dub_pipeline.config import PipelineConfig  # noqa: E402
+from scripts.dub_pipeline.runtime import ensure_qa_venv  # noqa: E402
+from scripts.dub_pipeline.lexicon import (  # noqa: E402
+    FORBIDDEN_AUDIO_RE,
+    classify_issue,
+    compute_metrics,
+    levenshtein_distance,
+    load_lexicon,
+    normalize_text,
+)
 
-# Phonetic equivalents normalized on both expected (text_tts) and Whisper output
-# so intentional TTS phonetic spellings from GLOSSARY.md do not trigger false positives.
-PHONETIC_EQUIVALENTS: list[tuple[re.Pattern[str], str]] = [
-    (re.compile(r"\bgarecie\b"), "garrettcie"),
-    (re.compile(r"\bgaretcie\b"), "garrettcie"),
-    (re.compile(r"\bgareta\b"), "garretta"),
-    (re.compile(r"\bgaretowi\b"), "garrettowi"),
-    (re.compile(r"\bgaretem\b"), "garrettem"),
-    (re.compile(r"\bgaret\b"), "garrett"),
-    (re.compile(r"\bgarret\b"), "garrett"),
-    (re.compile(r"\bgarreta\b"), "garretta"),
-    (re.compile(r"\bkati\b"), "cutty"),
-    (re.compile(r"\bkatim\b"), "cuttym"),
-    (re.compile(r"\bkatiego\b"), "cuttyego"),
-    (re.compile(r"\bcutty['’]?ego\b"), "cuttyego"),
-    (re.compile(r"\bcutty['’]?m\b"), "cuttym"),
-    (re.compile(r"\bholera\b"), "cholera"),
-    (re.compile(r"\bholerny\b"), "cholerny"),
-    (re.compile(r"\bholerna\b"), "cholerna"),
-    (re.compile(r"\bholerne\b"), "cholerne"),
-    (re.compile(r"\bbaford\w*\b"), lambda m: m.group(0).replace("baford", "bafford")),  # type: ignore[arg-type]
-    (re.compile(r"\bkragskleft\b"), "cragscleft"),
-    (re.compile(r"\bdejport\b"), "dayport"),
-    (re.compile(r"\bkwintus\b"), "kwintus"),
-    (re.compile(r"\bquintus\b"), "kwintus"),
-]
+_CFG = PipelineConfig.from_env(repo_dir=REPO_DIR)
+DEFAULT_SND_DIR = _CFG.local_snd_dir
+DEFAULT_OVERRIDES_DIR = _CFG.overrides_dir
+DEFAULT_OUT_DIR = _CFG.dub_work_dir / "whisper_audit"
 
 
 def preload_nvidia_libs() -> None:
@@ -104,113 +84,6 @@ def decode_wav_16k(wav_path: Path) -> tuple[np.ndarray, float]:
         audio = np.interp(x_new, x_old, audio).astype(np.float32)
 
     return audio, duration_s
-
-
-def normalize_text(text: str, strip_tts_tags: bool = True) -> str:
-    """Normalize Polish text for comparison, applying phonetic equivalents."""
-    cleaned = text
-    if strip_tts_tags:
-        cleaned = V3_TAG_RE.sub(" ", cleaned)
-        cleaned = STAGE_DIR_RE.sub(" ", cleaned)
-    cleaned = cleaned.lower().replace("-", " ").replace("—", " ").replace("–", " ")
-    cleaned = PUNCT_RE.sub(" ", cleaned)
-    cleaned = WHITESPACE_RE.sub(" ", cleaned).strip()
-    for pattern, repl in PHONETIC_EQUIVALENTS:
-        cleaned = pattern.sub(repl, cleaned)
-    return WHITESPACE_RE.sub(" ", cleaned).strip()
-
-
-def levenshtein_distance(seq_a: list[str] | str, seq_b: list[str] | str) -> int:
-    """Compute Levenshtein edit distance between two sequences."""
-    len_a, len_b = len(seq_a), len(seq_b)
-    if len_a == 0:
-        return len_b
-    if len_b == 0:
-        return len_a
-    prev = list(range(len_b + 1))
-    for i, item_a in enumerate(seq_a, start=1):
-        curr = [i]
-        for j, item_b in enumerate(seq_b, start=1):
-            cost = 0 if item_a == item_b else 1
-            curr.append(min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost))
-        prev = curr
-    return prev[-1]
-
-
-def compute_metrics(ref_norm: str, hyp_norm: str) -> dict[str, Any]:
-    """Compute WER, CER, sequence similarity ratio, and word counts."""
-    ref_words = ref_norm.split() if ref_norm else []
-    hyp_words = hyp_norm.split() if hyp_norm else []
-    ref_chars = ref_norm.replace(" ", "")
-    hyp_chars = hyp_norm.replace(" ", "")
-
-    word_edits = levenshtein_distance(ref_words, hyp_words)
-    char_edits = levenshtein_distance(ref_chars, hyp_chars)
-
-    wer = word_edits / max(1, len(ref_words))
-    cer = char_edits / max(1, len(ref_chars))
-    seq_ratio = difflib.SequenceMatcher(None, ref_norm, hyp_norm).ratio() if (ref_norm or hyp_norm) else 1.0
-
-    return {
-        "wer": round(wer, 4),
-        "cer": round(cer, 4),
-        "seq_ratio": round(seq_ratio, 4),
-        "ref_words": len(ref_words),
-        "hyp_words": len(hyp_words),
-    }
-
-
-FORBIDDEN_AUDIO_RE = re.compile(r"\b(?:taff?er\w*|łacher\w*|lacher\w*)\b", re.IGNORECASE)
-
-
-def classify_issue(metrics: dict[str, Any], ref_norm: str, hyp_norm: str) -> tuple[str, list[str]]:
-    """Classify discrepancy severity ('ok', 'minor', 'high') and specific flags."""
-    flags: list[str] = []
-    wer = metrics["wer"]
-    cer = metrics["cer"]
-    seq_ratio = metrics["seq_ratio"]
-    ref_w = metrics["ref_words"]
-    hyp_w = metrics["hyp_words"]
-
-    if ref_w > 0 and hyp_w == 0:
-        flags.append("empty_stt")
-        return "high", flags
-
-    if ref_w == 0 and hyp_w > 0:
-        flags.append("unexpected_speech")
-        return "high", flags
-
-    if FORBIDDEN_AUDIO_RE.search(hyp_norm) and not FORBIDDEN_AUDIO_RE.search(ref_norm):
-        flags.append("outdated_taffer_audio")
-
-    if ref_w >= 3 and hyp_w < ref_w * 0.6:
-        flags.append("possible_truncation")
-
-    if hyp_w > max(ref_w * 1.6 + 2, ref_w + 4) or (len(hyp_norm) > len(ref_norm) * 1.8 + 15):
-        flags.append("possible_hallucination")
-
-    if cer >= 0.35 or (wer >= 0.55 and seq_ratio < 0.72):
-        flags.append("high_mismatch")
-    elif wer >= 0.30 and cer >= 0.18:
-        flags.append("moderate_mismatch")
-    elif wer >= 0.20 and cer >= 0.12:
-        flags.append("minor_mismatch")
-
-    if any(
-        f in flags
-        for f in (
-            "empty_stt",
-            "unexpected_speech",
-            "outdated_taffer_audio",
-            "possible_truncation",
-            "possible_hallucination",
-            "high_mismatch",
-        )
-    ):
-        return "high", flags
-    if flags:
-        return "minor", flags
-    return "ok", flags
 
 
 def load_voice_overrides(overrides_dir: Path) -> dict[str, dict[str, dict[str, Any]]]:
@@ -315,6 +188,7 @@ def generate_markdown_report(report: dict[str, Any]) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
+    ensure_qa_venv(("faster_whisper", "ctranslate2"), allow_whisper_venv=True)
     parser = argparse.ArgumentParser(description="Audit Polish WAV dubbing with local Whisper STT.")
     parser.add_argument("--model", default="large-v3-turbo", help="Whisper model name (default: large-v3-turbo)")
     parser.add_argument("--device", default="cuda", help="Inference device (default: cuda)")
@@ -392,6 +266,7 @@ def main(argv: list[str] | None = None) -> int:
     report_items: list[dict[str, Any]] = []
     by_voice: dict[str, dict[str, Any]] = {}
     missing_override = 0
+    lexicon_entries = load_lexicon(_CFG.tts_lexicon_path)
 
     for voice, wav_path in wav_pairs:
         rel_key = wav_path.relative_to(REPO_DIR).as_posix()
@@ -405,9 +280,19 @@ def main(argv: list[str] | None = None) -> int:
         else:
             expected_raw = str(ov_item.get("text_tts") or ov_item.get("loc_pl") or "").strip()
 
-        expected_norm = normalize_text(expected_raw, strip_tts_tags=True)
+        expected_norm = normalize_text(
+            expected_raw,
+            strip_tts_tags=True,
+            entries=lexicon_entries,
+            voice=voice,
+        )
         whisper_text = entry_stt["text"]
-        whisper_norm = normalize_text(whisper_text, strip_tts_tags=False)
+        whisper_norm = normalize_text(
+            whisper_text,
+            strip_tts_tags=False,
+            entries=lexicon_entries,
+            voice=voice,
+        )
 
         metrics = compute_metrics(expected_norm, whisper_norm)
         severity, flags = classify_issue(metrics, expected_norm, whisper_norm)

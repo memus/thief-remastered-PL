@@ -3,11 +3,29 @@
 
 from __future__ import annotations
 
+import sys
 import wave
 from pathlib import Path
 
 import numpy as np
 import pytest
+
+_REPO_DIR = Path(__file__).resolve().parent.parent
+if str(_REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(_REPO_DIR))
+
+from scripts.dub_pipeline.runtime import ensure_qa_venv, has_all_modules  # noqa: E402
+
+_QA_REQUIRED_MODULES = ("faster_whisper", "ctranslate2", "onnxruntime", "audonnx", "mcp")
+
+
+def pytest_configure(config: pytest.Config) -> None:
+    if has_all_modules(_QA_REQUIRED_MODULES):
+        return
+    capman = config.pluginmanager.get_plugin("capturemanager")
+    if capman is not None:
+        capman.suspend_global_capture(in_=True)
+    ensure_qa_venv(_QA_REQUIRED_MODULES, argv=["-m", "pytest", *sys.argv[1:]])
 
 GOLDEN_SAMPLE_RATE = 22050
 

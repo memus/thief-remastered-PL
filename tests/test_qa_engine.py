@@ -299,11 +299,6 @@ def test_whisper_second_pass_initial_prompt_confirms_or_resolves(
 
 
 def test_real_silero_vad_on_golden_wavs(golden_wavs: dict[str, Path]) -> None:
-    import importlib.util
-
-    if importlib.util.find_spec("faster_whisper") is None:
-        pytest.skip("faster_whisper not installed in current interpreter")
-
     from scripts.dub_pipeline.qa_engine import SileroVADBackend, decode_wav_audio, evaluate_layer1
 
     vad = SileroVADBackend()
@@ -430,3 +425,81 @@ def test_calibration_per_voice_and_global_fallback(
     assert res["summary"]["overall_false_warning_rate"] <= 0.05
     assert res["voices"]["Hammer3"]["uses_global_fallback"] is False
     assert res["voices"]["Cutty"]["uses_global_fallback"] is True
+
+
+def test_shared_lookups_and_module_split(tmp_path: Path, golden_wavs: dict[str, Path]) -> None:
+    from scripts.dub_pipeline import qa_backends, qa_dsp, qa_engine
+    from scripts.dub_pipeline.config import find_en_wav, lookup_sound_profile
+
+    cfg = _setup_repo(tmp_path)
+
+    # 1. Wspólny lookup sound_profile (case-insensitive) + estymacja ogona
+    prof = lookup_sound_profile(cfg.voice_profiles_path, "hammer3")
+    assert prof is not None
+    assert prof["preset_name"] == "cave_v2"
+    assert qa_engine.estimate_sound_profile_tail_s(cfg.voice_profiles_path, "HAMMER3") == pytest.approx(0.40)
+    assert lookup_sound_profile(cfg.voice_profiles_path, "Cutty") is None
+
+    # 2. Wspólny lookup EN WAV (case-insensitive katalog głosu i rozszerzenie)
+    en_wav = cfg.dub_work_dir / "src" / "Hammer3" / "hm3_case.WAV"
+    en_wav.parent.mkdir(parents=True, exist_ok=True)
+    en_wav.write_bytes(golden_wavs["en_ref_1_8s"].read_bytes())
+    found = find_en_wav(cfg, "hammer3", "HM3_CASE")
+    assert found == en_wav
+
+    # 3. Wsteczna kompatybilność re-eksportów z qa_engine po wydzieleniu qa_backends i qa_dsp
+    assert qa_engine.SileroVADBackend is qa_backends.SileroVADBackend
+    assert qa_engine.FasterWhisperBackend is qa_backends.FasterWhisperBackend
+    assert qa_engine.AudonnxSERBackend is qa_backends.AudonnxSERBackend
+    assert qa_engine.decode_wav_audio is qa_dsp.decode_wav_audio
+    assert qa_engine.extract_acoustic_features is qa_dsp.extract_acoustic_features
+
+    # 4. Kontrakt QAEvaluationResult.to_dict() zawiera warnings
+    res = evaluate_candidate(
+        candidate_id="cand_01",
+        wav_path=golden_wavs["short_bark"],
+        expected_text="Hej!",
+        voice="Cutty",
+        stem="CUT01",
+        config=cfg,
+        vad_backend=FakeVADBackend(),
+        whisper_backend=FakeWhisperBackend("e"),
+        ser_backend=FakeSERBackend(),
+    )
+    payload = res.to_dict(ranking=["cand_01"])
+    assert "warnings" in payload
+    assert "short_utterance_whisper_warning" in payload["warnings"]
+
+
+def test_ensure_qa_venv_reexec_and_guards(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import os
+    from scripts.dub_pipeline import runtime
+
+    fake_venv_py = tmp_path / ".venv-qa" / "bin" / "python"
+    fake_venv_py.parent.mkdir(parents=True, exist_ok=True)
+    fake_venv_py.write_text("#!/bin/sh\n", encoding="utf-8")
+
+    exec_calls: list[tuple[str, list[str]]] = []
+    monkeypatch.setattr(os, "execv", lambda path, argv: exec_calls.append((path, list(argv))))
+
+    # 1. Brakujący moduł i brak strażnika -> wywołuje os.execv na .venv-qa/bin/python
+    monkeypatch.delenv(runtime.REEXEC_ENV_VAR, raising=False)
+    monkeypatch.setattr(runtime, "_has_module", lambda name: name != "missing_mod")
+    runtime.ensure_qa_venv(
+        ("faster_whisper", "missing_mod"),
+        argv=["-m", "pytest", "-q"],
+        repo_dir=tmp_path,
+    )
+    assert exec_calls == [(str(fake_venv_py), [str(fake_venv_py), "-m", "pytest", "-q"])]
+    assert os.environ.get(runtime.REEXEC_ENV_VAR) == "1"
+
+    # 2. Strażnik THIEF_QA_REEXEC=1 blokuje ponowny re-exec (brak pętli)
+    exec_calls.clear()
+    runtime.ensure_qa_venv(("missing_mod",), argv=["-m", "pytest"], repo_dir=tmp_path)
+    assert exec_calls == []
+
+    # 3. Gdy wszystkie moduły są dostępne -> brak re-execu
+    monkeypatch.delenv(runtime.REEXEC_ENV_VAR, raising=False)
+    monkeypatch.setattr(runtime, "_has_module", lambda _name: True)
+    runtime.ensure_qa_venv(("faster_whisper",), argv=["-m", "pytest"], repo_dir=tmp_path)
+    assert exec_calls == []

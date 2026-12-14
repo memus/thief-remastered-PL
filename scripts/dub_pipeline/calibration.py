@@ -20,7 +20,12 @@ from typing import Any
 import numpy as np
 
 from scripts import batch_queue
-from scripts.dub_pipeline.config import PipelineConfig
+from scripts.dub_pipeline.config import (
+    PipelineConfig,
+    find_case_insensitive_dir,
+    find_case_insensitive_wav,
+    find_en_wav,
+)
 from scripts.dub_pipeline.qa_engine import (
     DEFAULT_AROUSAL_P95_MAX,
     DEFAULT_AROUSAL_P95_MIN,
@@ -47,26 +52,6 @@ REGISTER_FEATURE_KEYS = (
 )
 
 
-def _find_case_insensitive_file(directory: Path, target_stem: str) -> Path | None:
-    if not directory.is_dir():
-        return None
-    target_lower = f"{target_stem}.wav".lower()
-    for entry in directory.iterdir():
-        if entry.is_file() and entry.name.lower() == target_lower:
-            return entry
-    return None
-
-
-def _find_voice_dir(base_dir: Path, voice: str) -> Path | None:
-    if not base_dir.is_dir():
-        return None
-    voice_lower = voice.strip().lower()
-    for entry in base_dir.iterdir():
-        if entry.is_dir() and entry.name.lower() == voice_lower:
-            return entry
-    return None
-
-
 def _resolve_pair_paths(
     config: PipelineConfig,
     rel_path_str: str,
@@ -80,21 +65,18 @@ def _resolve_pair_paths(
     if not pl_candidate.is_absolute():
         pl_candidate = config.repo_dir / pl_candidate
     if not pl_candidate.is_file():
-        voice_snd_dir = _find_voice_dir(config.local_snd_dir, voice)
+        voice_snd_dir = find_case_insensitive_dir(config.local_snd_dir, voice)
         if voice_snd_dir is None:
             return None
-        polish_dir = _find_voice_dir(voice_snd_dir, "Polish")
+        polish_dir = find_case_insensitive_dir(voice_snd_dir, "Polish")
         if polish_dir is None:
             return None
-        found_pl = _find_case_insensitive_file(polish_dir, stem)
+        found_pl = find_case_insensitive_wav(polish_dir, stem)
         if found_pl is None:
             return None
         pl_candidate = found_pl
 
-    en_voice_dir = _find_voice_dir(config.dub_work_dir / "src", voice)
-    if en_voice_dir is None:
-        return None
-    en_candidate = _find_case_insensitive_file(en_voice_dir, stem)
+    en_candidate = find_en_wav(config, voice, stem)
     if en_candidate is None:
         return None
 

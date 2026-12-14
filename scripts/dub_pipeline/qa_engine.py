@@ -22,21 +22,27 @@ Oraz deterministyczny ranking leksykograficzny kandydatów.
 from __future__ import annotations
 
 import argparse
-import ctypes
 import difflib
 import json
 import math
-import os
 import sys
-import wave
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Iterable, Mapping, Protocol
+from typing import Any, Iterable, Mapping
 
 import numpy as np
 
-from scripts import apply_atempo, game_paths
-from scripts.dub_pipeline.config import PipelineConfig, build_arg_parser
+_REPO_DIR = Path(__file__).resolve().parents[2]
+if str(_REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(_REPO_DIR))
+
+from scripts import apply_atempo
+from scripts.dub_pipeline.runtime import ensure_qa_venv
+from scripts.dub_pipeline.config import (
+    PipelineConfig,
+    build_arg_parser,
+    lookup_sound_profile,
+)
 from scripts.dub_pipeline.lexicon import (
     LexiconEntry,
     classify_issue,
@@ -44,11 +50,25 @@ from scripts.dub_pipeline.lexicon import (
     load_lexicon,
     normalize_text,
 )
+from scripts.dub_pipeline.qa_backends import (
+    VAD_NEG_THRESHOLD,
+    VAD_THRESHOLD,
+    AudonnxSERBackend,
+    FasterWhisperBackend,
+    SERBackend,
+    SileroVADBackend,
+    VADBackend,
+    WhisperBackend,
+)
+from scripts.dub_pipeline.qa_dsp import (
+    SAMPLE_RATE_16K,
+    _frame_rms_db,
+    decode_wav_audio,
+    extract_acoustic_features,
+    highpass_filter,
+)
 
-SAMPLE_RATE_16K = 16000
 CLIPPING_THRESHOLD = 0.99
-VAD_THRESHOLD = 0.27
-VAD_NEG_THRESHOLD = 0.15
 ENERGY_SNR_DB = 10.0
 ENERGY_MIN_SPEECH_DB = -55.0
 MIN_ENERGY_SPEECH_S = 0.04
@@ -80,408 +100,8 @@ DEFAULT_AROUSAL_STATS: dict[str, float] = {
 }
 
 
-# ---------------------------------------------------------------------------
-# Backends (Protocols + production lazy loaders)
-# ---------------------------------------------------------------------------
-
-
-class VADBackend(Protocol):
-    """Protokół detektora aktywności mowy (zwraca segmenty w sekundach)."""
-
-    def detect_speech_segments(
-        self, audio_16k: np.ndarray, sample_rate: int = SAMPLE_RATE_16K
-    ) -> list[tuple[float, float]]:
-        ...
-
-
-class WhisperBackend(Protocol):
-    """Protokół lokalnego STT Whisper."""
-
-    def transcribe(
-        self,
-        audio_16k: np.ndarray,
-        *,
-        language: str = "pl",
-        initial_prompt: str | None = None,
-    ) -> str:
-        ...
-
-
-class SERBackend(Protocol):
-    """Protokół modelu SER zwracającego wartość Arousal."""
-
-    def predict_arousal(
-        self, audio_16k: np.ndarray, sample_rate: int = SAMPLE_RATE_16K
-    ) -> float:
-        ...
-
-
-class SileroVADBackend:
-    """Produkcyjny VAD oparty o silero_vad_v6.onnx (ONNXRuntime z faster_whisper.vad)."""
-
-    def __init__(
-        self,
-        threshold: float = VAD_THRESHOLD,
-        neg_threshold: float = VAD_NEG_THRESHOLD,
-        min_speech_duration_ms: int = 40,
-        min_silence_duration_ms: int = 100,
-        speech_pad_ms: int = 30,
-    ) -> None:
-        self.threshold = threshold
-        self.neg_threshold = neg_threshold
-        self.min_speech_duration_ms = min_speech_duration_ms
-        self.min_silence_duration_ms = min_silence_duration_ms
-        self.speech_pad_ms = speech_pad_ms
-
-    def detect_speech_segments(
-        self, audio_16k: np.ndarray, sample_rate: int = SAMPLE_RATE_16K
-    ) -> list[tuple[float, float]]:
-        if len(audio_16k) == 0:
-            return []
-        from faster_whisper.vad import VadOptions, get_speech_timestamps
-
-        opts = VadOptions(
-            threshold=self.threshold,
-            neg_threshold=self.neg_threshold,
-            min_speech_duration_ms=self.min_speech_duration_ms,
-            min_silence_duration_ms=self.min_silence_duration_ms,
-            speech_pad_ms=self.speech_pad_ms,
-        )
-        raw_segments = get_speech_timestamps(
-            audio_16k.astype(np.float32, copy=False),
-            vad_options=opts,
-            sampling_rate=sample_rate,
-        )
-        return [
-            (float(seg["start"]) / sample_rate, float(seg["end"]) / sample_rate)
-            for seg in raw_segments
-            if seg["end"] > seg["start"]
-        ]
-
-
-def _preload_nvidia_libs() -> None:
-    venv_lib = Path(sys.prefix) / "lib"
-    for lib_dir in venv_lib.glob("python*/site-packages/nvidia/*/lib"):
-        for so_name in ("libcublas.so.12", "libcublasLt.so.12", "libcudnn.so.9"):
-            candidate = lib_dir / so_name
-            if candidate.exists():
-                try:
-                    ctypes.CDLL(str(candidate), mode=ctypes.RTLD_GLOBAL)
-                except OSError:
-                    pass
-
-
-class FasterWhisperBackend:
-    """Leniwie ładowany lokalny faster-whisper (CUDA z fallbackiem na CPU)."""
-
-    def __init__(
-        self,
-        model_name: str = "large-v3-turbo",
-        device: str = "auto",
-        compute_type: str = "auto",
-    ) -> None:
-        self.model_name = model_name
-        self.device = device
-        self.compute_type = compute_type
-        self._model: Any = None
-
-    def _ensure_model(self) -> Any:
-        if self._model is not None:
-            return self._model
-        _preload_nvidia_libs()
-        from faster_whisper import WhisperModel
-
-        device = self.device
-        compute_type = self.compute_type
-        if device == "auto":
-            try:
-                import ctranslate2
-
-                device = "cuda" if ctranslate2.get_cuda_device_count() > 0 else "cpu"
-            except Exception:
-                device = "cpu"
-        if compute_type == "auto":
-            compute_type = "float16" if device == "cuda" else "int8"
-        try:
-            self._model = WhisperModel(self.model_name, device=device, compute_type=compute_type)
-        except Exception:
-            if device != "cpu":
-                self._model = WhisperModel(self.model_name, device="cpu", compute_type="int8")
-            else:
-                raise
-        return self._model
-
-    def transcribe(
-        self,
-        audio_16k: np.ndarray,
-        *,
-        language: str = "pl",
-        initial_prompt: str | None = None,
-    ) -> str:
-        if len(audio_16k) == 0:
-            return ""
-        model = self._ensure_model()
-        kwargs: dict[str, Any] = {
-            "language": language,
-            "beam_size": 5,
-            "vad_filter": False,
-            "condition_on_previous_text": False,
-        }
-        if initial_prompt:
-            kwargs["initial_prompt"] = initial_prompt
-        segments, _ = model.transcribe(audio_16k.astype(np.float32, copy=False), **kwargs)
-        return " ".join(seg.text.strip() for seg in segments if seg.text.strip()).strip()
-
-
-class AudonnxSERBackend:
-    """Leniwie ładowany model audEERING Arousal (ONNX via audonnx)."""
-
-    DEFAULT_CACHE_DIR = Path.home() / ".cache" / "audonnx" / "w2v2-L-robust-12"
-    ZENODO_URL = "https://zenodo.org/record/6221127/files/w2v2-L-robust-12.6bc4a7fd-1.1.0.zip"
-
-    def __init__(self, model_dir: Path | None = None) -> None:
-        env_dir = game_paths.read_env_var("THIEF_SER_MODEL_DIR")
-        if model_dir is not None:
-            self.model_dir = Path(model_dir)
-        elif env_dir:
-            self.model_dir = Path(env_dir).expanduser()
-        else:
-            self.model_dir = self.DEFAULT_CACHE_DIR
-        self._model: Any = None
-
-    def _ensure_model(self) -> Any:
-        if self._model is not None:
-            return self._model
-        import audonnx
-        import onnxruntime as ort
-
-        if not (self.model_dir / "model.yaml").is_file():
-            import audeer
-
-            self.model_dir.mkdir(parents=True, exist_ok=True)
-            zip_path = audeer.download_url(self.ZENODO_URL, str(self.model_dir), verbose=False)
-            audeer.extract_archive(zip_path, str(self.model_dir), verbose=False)
-
-        model = audonnx.load(str(self.model_dir))
-        available = ort.get_available_providers()
-        if "CUDAExecutionProvider" in available:
-            _preload_nvidia_libs()
-            try:
-                model.sess.set_providers(["CUDAExecutionProvider", "CPUExecutionProvider"])
-            except Exception:
-                pass
-        self._model = model
-        return self._model
-
-    def predict_arousal(
-        self, audio_16k: np.ndarray, sample_rate: int = SAMPLE_RATE_16K
-    ) -> float:
-        if len(audio_16k) == 0:
-            return 0.0
-        model = self._ensure_model()
-        # Model wymaga min. kilkuset próbek
-        sig = audio_16k.astype(np.float32, copy=False)
-        if len(sig) < 4000:
-            sig = np.pad(sig, (0, 4000 - len(sig)))
-        out = model(sig, sample_rate)
-        logits = out["logits"]
-        # Kolumny audEERING msp-dim: arousal (0), dominance (1), valence (2)
-        return float(np.asarray(logits).reshape(-1)[0])
-
-
-# ---------------------------------------------------------------------------
-# Audio decoding & acoustic features
-# ---------------------------------------------------------------------------
-
-
-def decode_wav_audio(wav_path: Path) -> tuple[np.ndarray, int, np.ndarray, float]:
-    """Dekoduje WAV (PCM lub ADPCM przez ffmpeg fallback) do `(native_mono_f64, native_sr, audio_16k_f32, duration_s)`."""
-    if not wav_path.is_file():
-        raise FileNotFoundError(f"Brak pliku WAV: {wav_path}")
-
-    try:
-        with wave.open(str(wav_path), "rb") as wf:
-            sr = wf.getframerate()
-            channels = wf.getnchannels()
-            sampwidth = wf.getsampwidth()
-            nframes = wf.getnframes()
-            raw = wf.readframes(nframes)
-
-        if sampwidth == 2:
-            audio = np.frombuffer(raw, dtype="<i2").astype(np.float64) / 32768.0
-        elif sampwidth == 4:
-            audio = np.frombuffer(raw, dtype="<i4").astype(np.float64) / 2147483648.0
-        elif sampwidth == 1:
-            audio = (np.frombuffer(raw, dtype=np.uint8).astype(np.float64) - 128.0) / 128.0
-        elif sampwidth == 3:
-            raw_u8 = np.frombuffer(raw, dtype=np.uint8).reshape(-1, 3)
-            padded = np.zeros((len(raw_u8), 4), dtype=np.uint8)
-            padded[:, 1:4] = raw_u8
-            vals = padded.view("<i4").reshape(-1) >> 8
-            audio = vals.astype(np.float64) / 8388608.0
-        else:
-            raise ValueError(f"Nieobsługiwana szerokość próbki {sampwidth} B w {wav_path}")
-
-        if channels > 1:
-            audio = audio.reshape(-1, channels).mean(axis=1)
-    except wave.Error:
-        import subprocess
-
-        sr = 22050
-        res = subprocess.run(
-            [
-                "ffmpeg",
-                "-v",
-                "error",
-                "-i",
-                str(wav_path),
-                "-f",
-                "s16le",
-                "-acodec",
-                "pcm_s16le",
-                "-ac",
-                "1",
-                "-ar",
-                str(sr),
-                "pipe:1",
-            ],
-            capture_output=True,
-            check=True,
-        )
-        audio = np.frombuffer(res.stdout, dtype="<i2").astype(np.float64) / 32768.0
-
-    duration_s = len(audio) / float(sr) if sr > 0 else 0.0
-    if sr == SAMPLE_RATE_16K or len(audio) == 0:
-        audio_16k = audio.astype(np.float32)
-    else:
-        target_len = max(1, int(round(len(audio) * SAMPLE_RATE_16K / float(sr))))
-        x_old = np.arange(len(audio), dtype=np.float64)
-        x_new = np.linspace(0.0, len(audio) - 1.0, target_len, dtype=np.float64)
-        audio_16k = np.interp(x_new, x_old, audio).astype(np.float32)
-
-    return audio, sr, audio_16k, duration_s
-
-
-def highpass_filter(
-    samples: np.ndarray, cutoff_hz: float = 85.0, sample_rate: int = SAMPLE_RATE_16K
-) -> np.ndarray:
-    """Wektorowy filtr górnoprzepustowy I rzędu (80–100 Hz) w dziedzinie częstotliwości."""
-    if len(samples) < 2 or cutoff_hz <= 0:
-        return samples.astype(np.float32, copy=True)
-    n = len(samples)
-    freqs = np.fft.rfftfreq(n, d=1.0 / float(sample_rate))
-    resp = freqs / np.sqrt(freqs**2 + cutoff_hz**2)
-    filtered = np.fft.irfft(np.fft.rfft(samples.astype(np.float64, copy=False)) * resp, n=n)
-    return filtered.astype(np.float32)
-
-
-def _frame_rms_db(
-    audio_16k: np.ndarray,
-    frame_len: int = 320,
-    hop_len: int = 160,
-) -> tuple[np.ndarray, np.ndarray]:
-    """Zwraca `(frame_rms_linear, frame_rms_db)` dla okien 20 ms co 10 ms."""
-    if len(audio_16k) == 0:
-        return np.array([], dtype=np.float64), np.array([], dtype=np.float64)
-    if len(audio_16k) < frame_len:
-        rms = float(np.sqrt(np.mean(audio_16k.astype(np.float64) ** 2)))
-        db = 20.0 * math.log10(max(rms, 1e-12))
-        return np.array([rms], dtype=np.float64), np.array([db], dtype=np.float64)
-
-    n_frames = 1 + (len(audio_16k) - frame_len) // hop_len
-    rms_arr = np.empty(n_frames, dtype=np.float64)
-    for i in range(n_frames):
-        start = i * hop_len
-        chunk = audio_16k[start : start + frame_len].astype(np.float64)
-        rms_arr[i] = math.sqrt(float(np.mean(chunk * chunk)))
-    db_arr = 20.0 * np.log10(np.maximum(rms_arr, 1e-12))
-    return rms_arr, db_arr
-
-
-def extract_acoustic_features(
-    audio_16k: np.ndarray,
-    vad_segments: list[tuple[float, float]] | None = None,
-    sample_rate: int = SAMPLE_RATE_16K,
-) -> dict[str, float]:
-    """Liczy cechy rejestru na klatkach aktywnych VAD po filtrze HP 85 Hz."""
-    if len(audio_16k) == 0:
-        return {
-            "rms_dbfs": -80.0,
-            "f0_median": 0.0,
-            "voiced_ratio": 0.0,
-            "spectral_flatness": 1.0,
-            "spectral_centroid": 0.0,
-        }
-
-    hp = highpass_filter(audio_16k, cutoff_hz=85.0, sample_rate=sample_rate)
-
-    if vad_segments:
-        chunks = [
-            hp[max(0, int(round(s * sample_rate))) : min(len(hp), int(round(e * sample_rate)))]
-            for s, e in vad_segments
-        ]
-        chunks = [c for c in chunks if len(c) > 0]
-        active = np.concatenate(chunks) if chunks else hp
-    else:
-        active = hp
-
-    rms_lin = float(np.sqrt(np.mean(active.astype(np.float64) ** 2)))
-    rms_dbfs = 20.0 * math.log10(max(rms_lin, 1e-12))
-
-    frame_len = int(0.025 * sample_rate)  # 400 próbek (25 ms)
-    hop_len = int(0.010 * sample_rate)    # 160 próbek (10 ms)
-    if len(active) < frame_len:
-        active = np.pad(active, (0, frame_len - len(active)))
-
-    min_lag = max(1, int(sample_rate / 450.0))
-    max_lag = min(frame_len - 1, int(sample_rate / 70.0))
-    window = np.hanning(frame_len)
-    freqs = np.fft.rfftfreq(frame_len, 1.0 / sample_rate)
-
-    f0_values: list[float] = []
-    flatness_values: list[float] = []
-    centroid_values: list[float] = []
-    n_frames = 1 + (len(active) - frame_len) // hop_len
-
-    for i in range(n_frames):
-        frame = active[i * hop_len : i * hop_len + frame_len].astype(np.float64)
-        frame_rms = math.sqrt(float(np.mean(frame * frame)))
-        if frame_rms < 1e-4:
-            continue
-
-        # Widmo (flatness + centroid)
-        mag2 = np.abs(np.fft.rfft(frame * window)) ** 2 + 1e-18
-        arith_mean = float(np.mean(mag2))
-        geom_mean = float(np.exp(np.mean(np.log(mag2))))
-        flatness_values.append(geom_mean / max(arith_mean, 1e-18))
-        mag = np.sqrt(mag2)
-        centroid_values.append(float(np.sum(freqs * mag) / max(np.sum(mag), 1e-18)))
-
-        # Autokorelacja F0
-        centered = frame - np.mean(frame)
-        energy0 = float(np.dot(centered, centered))
-        if energy0 <= 1e-12 or max_lag <= min_lag:
-            continue
-        acf = np.correlate(centered, centered, mode="full")[len(centered) - 1 :]
-        search = acf[min_lag : max_lag + 1] / energy0
-        best_idx = int(np.argmax(search))
-        if float(search[best_idx]) >= 0.35:
-            lag = min_lag + best_idx
-            f0_values.append(float(sample_rate) / float(lag))
-
-    total_evaluated = max(1, len(flatness_values))
-    voiced_ratio = len(f0_values) / float(total_evaluated)
-    f0_median = float(np.median(f0_values)) if f0_values else 0.0
-    spectral_flatness = float(np.mean(flatness_values)) if flatness_values else 1.0
-    spectral_centroid = float(np.mean(centroid_values)) if centroid_values else 0.0
-
-    return {
-        "rms_dbfs": round(rms_dbfs, 3),
-        "f0_median": round(f0_median, 2),
-        "voiced_ratio": round(voiced_ratio, 4),
-        "spectral_flatness": round(spectral_flatness, 5),
-        "spectral_centroid": round(spectral_centroid, 2),
-    }
+# Backends oraz DSP są wydzielone do `qa_backends.py` i `qa_dsp.py`
+# i re-eksportowane powyżej dla wstecznej kompatybilności.
 
 
 # ---------------------------------------------------------------------------
@@ -664,6 +284,7 @@ def evaluate_layer1(
         rms_tail_25 = float(np.sqrt(np.mean(audio_16k[-tail_25_n:].astype(np.float64) ** 2)))
         tail_50_db = 20.0 * math.log10(max(rms_tail_50, 1e-12))
 
+        # `energy_in_tail` uzupełnia `vad_in_tail` dla cichych szeptów poniżej progu VAD.
         vad_in_tail = any(end >= duration_s - TAIL_WINDOW_S for _, end in vad_segments)
         energy_in_tail = tail_50_db > max(noise_floor_db + ENERGY_SNR_DB, ENERGY_MIN_SPEECH_DB)
 
@@ -758,23 +379,15 @@ def estimate_sound_profile_tail_s(
     voice: str,
 ) -> float:
     """Szacuje ogon pogłosu (s) dodawany przez `sound_profile` dla danego głosu."""
-    if not voice_profiles_path.is_file():
+    profile = lookup_sound_profile(voice_profiles_path, voice)
+    if profile is None:
         return 0.0
-    data = json.loads(voice_profiles_path.read_text(encoding="utf-8"))
-    if not isinstance(data, dict):
-        return 0.0
-    voice_lower = voice.strip().lower()
-    for key, val in data.items():
-        if str(key).strip().lower() == voice_lower and isinstance(val, dict):
-            profile = val.get("sound_profile")
-            if not isinstance(profile, dict):
-                return 0.0
-            reverb = profile.get("fx_chain", {}).get("reverb", {})
-            if isinstance(reverb, dict):
-                if "tail_s" in reverb:
-                    return max(0.0, float(reverb["tail_s"]))
-                if "ir_length_s" in reverb:
-                    return max(0.0, float(reverb["ir_length_s"]) * 0.5)
+    reverb = profile.get("fx_chain", {}).get("reverb", {})
+    if isinstance(reverb, dict):
+        if "tail_s" in reverb:
+            return max(0.0, float(reverb["tail_s"]))
+        if "ir_length_s" in reverb:
+            return max(0.0, float(reverb["ir_length_s"]) * 0.5)
     return 0.0
 
 
@@ -1059,6 +672,7 @@ def rank_candidates(results: Iterable[QAEvaluationResult]) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    ensure_qa_venv(("faster_whisper", "ctranslate2", "onnxruntime", "audonnx"))
     parent = build_arg_parser(add_help=False)
     parser = argparse.ArgumentParser(
         parents=[parent],

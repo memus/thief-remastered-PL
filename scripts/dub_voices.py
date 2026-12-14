@@ -891,14 +891,75 @@ def load_overrides(path: Path) -> tuple[dict[str, str], set[str], dict[str, floa
     return text_map, skipped, speed_map
 
 
+DEFAULT_TTS_MODEL_ID = "eleven_v4_turbo"
+DEFAULT_STABILITY = 0.5
+DEFAULT_SIMILARITY_BOOST = 0.78
+
+
+def _first_not_none(*values: Any) -> Any:
+    for value in values:
+        if value is not None:
+            return value
+    return None
+
+
+def resolve_voice_settings(
+    profiles: dict[str, Any],
+    voice_name: str,
+    cli_model_id: str | None = None,
+    cli_stability: float | None = None,
+    cli_similarity_boost: float | None = None,
+) -> tuple[str, float, float]:
+    """Resolve (model_id, stability, similarity_boost): CLI > voice_profiles.json > defaults."""
+    profile = profiles.get(voice_name)
+    if not isinstance(profile, dict):
+        profile = {}
+    top_settings = profile.get("voice_settings")
+    if not isinstance(top_settings, dict):
+        top_settings = {}
+    sound_profile = profile.get("sound_profile")
+    sound_tts = sound_profile.get("tts") if isinstance(sound_profile, dict) else {}
+    if not isinstance(sound_tts, dict):
+        sound_tts = {}
+    nested_settings = sound_tts.get("voice_settings")
+    if not isinstance(nested_settings, dict):
+        nested_settings = {}
+
+    model_id = str(
+        _first_not_none(
+            cli_model_id,
+            top_settings.get("model_id"),
+            sound_tts.get("model_id"),
+            DEFAULT_TTS_MODEL_ID,
+        )
+    )
+    stability = float(
+        _first_not_none(
+            cli_stability,
+            top_settings.get("stability"),
+            nested_settings.get("stability"),
+            DEFAULT_STABILITY,
+        )
+    )
+    similarity_boost = float(
+        _first_not_none(
+            cli_similarity_boost,
+            top_settings.get("similarity_boost"),
+            nested_settings.get("similarity_boost"),
+            DEFAULT_SIMILARITY_BOOST,
+        )
+    )
+    return model_id, stability, similarity_boost
+
+
 def elevenlabs_tts(
     api_key: str,
     voice_id: str,
     text: str,
     out_mp3: Path,
-    model_id: str = "eleven_v4_turbo",
-    stability: float = 0.5,
-    similarity_boost: float = 0.78,
+    model_id: str = DEFAULT_TTS_MODEL_ID,
+    stability: float = DEFAULT_STABILITY,
+    similarity_boost: float = DEFAULT_SIMILARITY_BOOST,
     style: float = 0.0,
     speed: float | None = None,
 ) -> None:
@@ -978,9 +1039,23 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--clone-only", action="store_true", help="Extract ref samples, clone voice into voice_profiles.json if missing, and exit")
     parser.add_argument("--clone-samples", type=int, default=5, help="Number of longest clean reference samples for cloning")
     parser.add_argument("--manifest-path", type=Path, default=None, help="Custom manifest JSON path (for safe parallel runs)")
-    parser.add_argument("--model-id", default="eleven_v4_turbo", help="ElevenLabs TTS model (default: eleven_v4_turbo)")
-    parser.add_argument("--stability", type=float, default=0.5)
-    parser.add_argument("--similarity-boost", type=float, default=0.78)
+    parser.add_argument(
+        "--model-id",
+        default=None,
+        help=f"ElevenLabs TTS model (overrides voice_profiles.json; default: {DEFAULT_TTS_MODEL_ID})",
+    )
+    parser.add_argument(
+        "--stability",
+        type=float,
+        default=None,
+        help=f"ElevenLabs voice stability (overrides voice_profiles.json; default: {DEFAULT_STABILITY})",
+    )
+    parser.add_argument(
+        "--similarity-boost",
+        type=float,
+        default=None,
+        help=f"ElevenLabs similarity boost (overrides voice_profiles.json; default: {DEFAULT_SIMILARITY_BOOST})",
+    )
     parser.add_argument("--speed", type=float, default=None, help="Optional ElevenLabs speech speed (0.7-1.2); per-item 'speed' in overrides takes precedence")
     parser.add_argument("--tts-prefix", default="", help="Optional prefix (e.g. '[whispers]') prepended to text_tts")
     parser.add_argument("--files", default=None, help="Comma-separated list of file stems to process")
@@ -1075,6 +1150,13 @@ def main(argv: list[str] | None = None) -> int:
     manifest.setdefault("errors", [])
     manifest.setdefault("total_chars_used", 0)
     profiles: dict[str, Any] = load_json(profiles_path, {})
+    model_id, stability, similarity_boost = resolve_voice_settings(
+        profiles,
+        exact_voice_dir,
+        cli_model_id=args.model_id,
+        cli_stability=args.stability,
+        cli_similarity_boost=args.similarity_boost,
+    )
 
     src_dir = work_dir / "src" / exact_voice_dir
     ref_dir = work_dir / "ref" / exact_voice_dir
@@ -1254,8 +1336,8 @@ def main(argv: list[str] | None = None) -> int:
         tts_text = apply_phonetic_rules(
             pl_text,
             use_v3_tags=(
-                args.model_id.startswith("eleven_v3")
-                or args.model_id.startswith("eleven_v4")
+                model_id.startswith("eleven_v3")
+                or model_id.startswith("eleven_v4")
             ),
         )
         if args.tts_prefix:
@@ -1289,7 +1371,8 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"Voice={exact_voice_dir} | Total={len(entries)} | AlreadyDone={already_done} | "
         f"NonVerbalSkip={skipped_nv} | UntranslatedSkip={skipped_untr} | "
-        f"ToProcess={len(planned)} | EstChars={total_chars} | TargetMeanDB={target_mean_db}"
+        f"ToProcess={len(planned)} | EstChars={total_chars} | TargetMeanDB={target_mean_db} | "
+        f"Model={model_id} | Stability={stability} | SimilarityBoost={similarity_boost}"
     )
 
     if args.dry_run:
@@ -1376,9 +1459,9 @@ def main(argv: list[str] | None = None) -> int:
                     voice_id=voice_id,
                     text=item["text_tts"],
                     out_mp3=raw_mp3,
-                    model_id=args.model_id,
-                    stability=args.stability,
-                    similarity_boost=args.similarity_boost,
+                    model_id=model_id,
+                    stability=stability,
+                    similarity_boost=similarity_boost,
                     speed=item.get("speed"),
                 )
                 raw_path = raw_mp3
@@ -1417,7 +1500,7 @@ def main(argv: list[str] | None = None) -> int:
                 "source_path": item["archive_path"],
                 "target_rel_path": item["target_rel"],
                 "voice_id": voice_id or "external_mcp",
-                "model_id": args.model_id,
+                "model_id": model_id,
                 "text_pl": item["text_pl"],
                 "text_tts": item["text_tts"],
                 "chars_used": item["chars"],

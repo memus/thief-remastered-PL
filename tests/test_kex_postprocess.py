@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Testy regresji dla scripts/dub_pipeline/kex_postprocess.py (integracja z ffmpeg)."""
+
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+import wave
+from pathlib import Path
+
+import numpy as np
+
+from scripts import apply_atempo, apply_sound_profile
+from scripts.dub_pipeline.config import PipelineConfig
+from scripts.dub_pipeline.kex_postprocess import run_kex_postprocess
+
+
+def _write_pcm_wav(path: Path, duration_s: float, sr: int = 44100, channels: int = 2) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    n_samples = int(round(duration_s * sr))
+    t = np.arange(n_samples, dtype=np.float64) / sr
+    mono = 0.35 * np.sin(2.0 * np.pi * 220.0 * t)
+    if channels > 1:
+        data = np.column_stack([mono] * channels)
+    else:
+        data = mono
+    pcm = np.clip(np.round(data * 32767.0), -32768, 32767).astype("<i2")
+    with wave.open(str(path), "wb") as wf:
+        wf.setnchannels(channels)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(pcm.tobytes())
+
+
+class KexPostprocessTestCase(unittest.TestCase):
+    """Testy konwersji KEX, kolejności sound_profile -> atempo i weryfikacji."""
+
+    def setUp(self) -> None:
+        self.tmp_dir = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp_dir.name).resolve()
+        self.cfg = PipelineConfig.from_env(repo_dir=self.root)
+
+    def tearDown(self) -> None:
+        self.tmp_dir.cleanup()
+
+    def test_converts_raw_audio_to_kex_pcm_s16le_22050_mono(self) -> None:
+        raw_wav = self.root / "dub_work" / "candidates" / "Cutty" / "CUT01" / "cand_01.wav"
+        out_wav = self.root / "local" / "snd" / "Cutty" / "Polish" / "CUT01.WAV"
+        _write_pcm_wav(raw_wav, duration_s=1.0, sr=44100, channels=2)
+
+        res = run_kex_postprocess(
+            raw_wav=raw_wav,
+            output_wav=out_wav,
+            voice="Cutty",
+            stem="CUT01",
+            config=self.cfg,
+        )
+
+        self.assertTrue(res.kex_verified)
+        self.assertIsNone(res.applied_sound_profile)
+        self.assertEqual(res.applied_atempo, 1.0)
+        self.assertEqual(res.sync_mode, "free_duration")
+
+        dur, codec, sr, ch = apply_atempo.probe_wav(out_wav)
+        self.assertTrue(apply_atempo.is_valid_kex_format(codec, sr, ch))
+        self.assertAlmostEqual(dur, 1.0, delta=0.05)
+
+    def test_applies_sound_profile_before_must_sync_atempo(self) -> None:
+        self.cfg.dub_work_dir.mkdir(parents=True, exist_ok=True)
+        self.cfg.voice_profiles_path.write_text(
+            json.dumps(
+                {
+                    "Hammer3": {
+                        "voice_id": "v1",
+                        "sound_profile": apply_sound_profile.BUILTIN_PRESETS["cave_v2"],
+                    }
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        self.cfg.sync_policy_path.write_text(
+            json.dumps(
+                {"must_sync": [{"voice": "Hammer3", "stem": "HM3SYNC"}]},
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+        en_wav = self.cfg.dub_work_dir / "src" / "Hammer3" / "HM3SYNC.WAV"
+        _write_pcm_wav(en_wav, duration_s=1.5, sr=22050, channels=1)
+
+        raw_wav = self.cfg.candidates_dir / "Hammer3" / "HM3SYNC" / "cand_01.wav"
+        _write_pcm_wav(raw_wav, duration_s=1.4, sr=22050, channels=1)
+        # cave_v2 dodaje 0.40s ogona -> 1.80s > 1.50s EN, więc atempo musi przyśpieszyć po FX
+
+        out_wav = self.cfg.local_snd_dir / "Hammer3" / "Polish" / "HM3SYNC.WAV"
+        res = run_kex_postprocess(
+            raw_wav=raw_wav,
+            output_wav=out_wav,
+            voice="Hammer3",
+            stem="HM3SYNC",
+            config=self.cfg,
+        )
+
+        self.assertTrue(res.kex_verified)
+        self.assertEqual(res.applied_sound_profile, "cave_v2")
+        self.assertEqual(res.sync_mode, "must_sync")
+        self.assertGreater(res.applied_atempo, 1.0)
+        self.assertLessEqual(res.final_duration_s, 1.5)
+
+        _, codec, sr, ch = apply_atempo.probe_wav(out_wav)
+        self.assertTrue(apply_atempo.is_valid_kex_format(codec, sr, ch))
+
+
+if __name__ == "__main__":
+    unittest.main()
