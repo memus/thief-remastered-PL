@@ -88,7 +88,7 @@ Repozytorium zawiera źródła tłumaczenia oraz narzędzia używane do budowy i
   - `dub_voices.py` — generowanie kwestii dubbingowych (ElevenLabs) i konwersja do formatu KEX WAV,
   - `apply_atempo.py` — selektywne dopasowanie długości kwestii `must-sync` (FFmpeg `atempo`) oraz weryfikacja formatu i czasów WAV.
 - `dub_work/` — metadane i konfiguracje dla poszczególnych głosów (manifesty, mapowania, nadpisania).
-- `roadmap/` — mapa projektu (`map.md`), raporty badawcze (`research/`) oraz archiwum historycznych ticketów (`archive/tickets/`); bieżące zadania znajdują się w GitHub Issues.
+- `docs/` — dokumentacja projektu, specyfikacje (`specs/`) oraz wytyczne dla agentów (`agents/`); bieżące zadania znajdują się w GitHub Issues.
 - `GLOSSARY.md` — słownik pojęć, nazw własnych, zasad fonetycznych oraz stylu frakcji w świecie *Thief*.
 - `AGENTS.md` — przewodnik dla agentów AI ze wskazówkami, gdzie szukać dokumentacji, słownika, skryptów i otwartych zadań.
 
@@ -118,9 +118,6 @@ Repozytorium jest przygotowane do pracy wspomaganej przez modele AI (zarówno pr
   - `overrides/` — wygenerowane zestawy kwestii łączące STT i `loc_polish.txt`, w których można nanosić ręczne lub wspomagane przez AI poprawki tekstu, fonetyki i emocji przed ponowną syntezą;
   - `manifest.json` — rejestr postępu prac śledzący status każdego pojedynczego pliku `.wav` (idempotentne wznawianie generowania);
   - tymczasowe katalogi robocze (`raw/`, `src/`, `ref/`) są ignorowane przez Git (`.gitignore`).
-- **`roadmap/`** — katalog z dokumentacją planistyczną dla dalszego rozwoju projektu (w tym dla agentów AI):
-  - `map.md` — główna mapa projektu opisująca cel końcowy, podjęte decyzje architektoniczne, ograniczenia techniczne (np. limit długości WAV) oraz zakres prac;
-  - `archive/tickets/` — zarchiwizowane zadania historyczne (bieżące tickety prowadzone są w GitHub Issues).
 - **`AGENTS.md`** — punkt wejścia dla agentów AI wskazujący kluczowe pliki, skrypty oraz niezmienniki techniczne projektu.
 
 ---

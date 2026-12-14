@@ -186,9 +186,13 @@ _Avoid_: Kradzieże kieszonkowe
 
 ### Rejestr językowy frakcji i postaci
 
+**Naturalna polszczyzna zamiast dosłownych kalek (zasada nadrzędna)**:
+Każde tłumaczenie (w `loc_polish.txt`, księgach, napisach `.srt` oraz skryptach dubbingowych `text_tts`) musi brzmieć naturalnie i mieć sens po polsku w kontekście sceny oraz rejestru danej frakcji z tego słownika. Nie tłumaczymy słowo w słowo ani nie zostawiamy kalek z angielskiego (np. zamiast dosłownego *„Do mnie przeciw temu zagrożeniu!”* lub papierowego *„Stawmy czoła temu zagrożeniu!”* dla okrzyku Młotowca `'gainst this threat` wybieramy naturalny okrzyk bojowy w jego stylu, np. *„Do mnie, bracia! Na wroga!”*).
+_Avoid_: Dosłowne tłumaczenia słowo w słowo, kalki składniowe z EN, sztywne lub papierowe zwroty nienaturalne w mowie danej postaci
+
 **Styl Młotowców**:
-Umiarkowanie archaiczny, biblijno-kaznodziejski rejestr (*„Zaprawdę”*, *„W imię Budowniczego”*, *„heretyku”*, *„plugawe”*, *„niegodziwcu”*), zachowujący pełną czytelność w napisach podczas rozgrywki.
-_Avoid_: Ciężka staropolszczyzna z szykiem przestawnym utrudniającym szybkie czytanie, współczesny styl potoczny
+Umiarkowanie archaiczny, biblijno-kaznodziejski rejestr (*„Zaprawdę”*, *„W imię Budowniczego”*, *„heretyku”*, *„plugawe”*, *„niegodziwcu”*), zachowujący pełną czytelność w napisach podczas rozgrywki. W zwykłych, codziennych kwestiach strażników (np. uspokojenie po alarmie `BAK`) zachować naturalną polszczyznę (*„tylko”*, *„co to było”*, *„nikt tu już nie chodzi”*, *„za bardzo”*), o ile inne zaakceptowane wpisy nie stanowią inaczej.
+_Avoid_: Ciężka staropolszczyzna z szykiem przestawnym utrudniającym szybkie czytanie, współczesny styl potoczny; w mowie strażników: *„jeno”*, *„cóż to było”* (zamiast *„co to było”*), *„nie stąpa”*, *„nazbyt”*, kalki z EN (*„wiatr na pochodniach”*, *„wyobraźnia nazbyt się rozbiegała”*)
 
 **Styl Pogan**:
 Wyraźna stylizacja na polską gwarę wiejską / regionalną (*„ino”*, *„dyć”*, *„cłek”*, *„cłekogłupki”*, *„leśne”*) oddająca charakterystyczną, połamaną mowę z oryginału (*woodsies*, *manfools*, *t'be*).

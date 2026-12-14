@@ -1327,13 +1327,13 @@
       "stt_en": "Art thou feared to face me man-to-man?",
       "stt_en_annotated": "Art thou feared to face me man-to-man?",
       "loc_en": "Art thou feared to face me man-to-man?",
-      "loc_pl": "Czyżbyś bał się stanąć ze mną jak mąż z mężem?",
+      "loc_pl": "Czyżbyś lękał się stanąć ze mną jeden na jednego?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Czyżbyś bał się stanąć ze mną jak mąż z mężem?"
+      "text_tts": "[shouts] Czyżbyś lękał się stanąć ze mną jeden na jednego?"
     },
     "HM2AMB_4": {
       "filename": "hm2amb_4.wav",
@@ -1355,7 +1355,7 @@
       "stt_en": "I am wounded. Seize the other man.",
       "stt_en_annotated": "I am wounded. [pause 0.58s] Seize the other man.",
       "loc_en": "I am wounded! Sees thou the man?",
-      "loc_pl": "Jestem ranny! Czy widzisz tego człowieka?",
+      "loc_pl": "Zraniono mnie! Czy widzisz tego człowieka?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1372,7 +1372,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jestem ran ny! [angry] Czy widzisz tego człowieka?"
+      "text_tts": "[shouts] Zraniono mnie! [angry] Czy widzisz tego człowieka?"
     },
     "HM2AMBW2": {
       "filename": "hm2ambw2.wav",
@@ -1405,13 +1405,13 @@
       "stt_en": "Beware an archer in the shadows.",
       "stt_en_annotated": "Beware an archer in the shadows.",
       "loc_en": "Beware an archer in the shadows.",
-      "loc_pl": "Strzeż się łucznika w cieniach.",
+      "loc_pl": "Strzeżcie się łucznika w cieniach.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Strzeż się łucznika w cieniach."
+      "text_tts": "[firm] [commanding] Strzeżcie się łucznika w cieniach!"
     },
     "HM2ATL_1": {
       "filename": "hm2atl_1.wav",
@@ -1817,7 +1817,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zaraza na te szczury!"
+      "text_tts": "Zaraza na te szczury!"
     },
     "HM2BAK_6": {
       "filename": "hm2bak_6.wav",
@@ -2242,7 +2242,7 @@
       "stt_en": "Tell him say if the boy shall live, but may leave the order.",
       "stt_en_annotated": "Tell him say if the boy shall live, [pause 0.64s] but may leave the order.",
       "loc_en": "Dolan sayeth the boy shall live, but may leave The Order.",
-      "loc_pl": "Dolan rzecze, że chłopak przeżyje, lecz może odejść z Zakonu.",
+      "loc_pl": "Chłopak przeżyje, lecz może porzucić Zakon.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2259,8 +2259,8 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dolan rzecze, że chłopak przeżyje, lecz może odejść z Zakonu.",
-      "speed": 1.15
+      "text_tts": "Chłopak przeżyje, lecz może porzucić Zakon.",
+      "speed": 1.2
     },
     "HM2C1702": {
       "filename": "hm2c1702.wav",
@@ -2762,7 +2762,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[groans] Budowniczy, chroń mnie!"
+      "text_tts": "[groans, in pain, desperate] Budowniczy, chroń mnie!"
     },
     "HM2HLO_2": {
       "filename": "hm2hlo_2.wav",
@@ -3182,13 +3182,13 @@
       "stt_en": "Present thy credentials, lad.",
       "stt_en_annotated": "Present thy credentials, lad.",
       "loc_en": "Present thy credentials, lad.",
-      "loc_pl": "Okaż swe listy polecające, chłopcze.",
+      "loc_pl": "Pokaż swe listy polecające, chłopcze.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Okaż swe listy polecające, chłopcze."
+      "text_tts": "[stern] Pokaż swe listy polecające, chłopcze."
     },
     "HM2M1011": {
       "filename": "hm2m1011.wav",
@@ -3251,13 +3251,13 @@
       "stt_en": "The land of the heathen shall consume he who has stolen.",
       "stt_en_annotated": "The land of the heathen shall consume he who has stolen.",
       "loc_en": "The land of the heathen shall consume he who has stolen!",
-      "loc_pl": "Ziemia pogan pochłonie tego, kto ukradł!",
+      "loc_pl": "Niechaj ziemia pogan pożre tego, kto ukradł!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ziemia pogan pochłonie tego, kto ukradł!"
+      "text_tts": "[fervent, ominous, preaching] Niechaj ziemia pogan pożre tego, kto ukradł!"
     },
     "HM2RBOD1": {
       "filename": "hm2rbod1.wav",
@@ -3304,7 +3304,7 @@
       "stt_en": "There is an intruder among us. Let him not pass by thee.",
       "stt_en_annotated": "There is an intruder among us. [pause 0.68s] Let him not pass by thee.",
       "loc_en": "There is an intruder among us. Let him not pass by thee.",
-      "loc_pl": "Jest wśród nas intruz. Nie pozwól mu przejść obok siebie.",
+      "loc_pl": "Między nami czai się intruz. Nie daj mu się prześliznąć.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3321,7 +3321,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jest wśród nas intruz. Nie pozwól mu przejść obok siebie."
+      "text_tts": "[hushed, urgent] Między nami czai się intruz. Nie daj mu się prześliznąć."
     },
     "HM2RINT2": {
       "filename": "hm2rint2.wav",
@@ -3354,7 +3354,7 @@
       "stt_en": "Did the thief come by this way? Be thou careful, for he bears weapons.",
       "stt_en_annotated": "Did the thief come by this way? [pause 0.40s] Be thou careful, [pause 0.48s] for he bears weapons.",
       "loc_en": "Did the thief come by this way? Be thou careful, for he bears weapons.",
-      "loc_pl": "Czy złodziej szedł tą drogą? Bądź ostrożny, albowiem nosi broń.",
+      "loc_pl": "Czy złodziej tędy szedł? Bądź ostrożny, bo ma broń.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3379,7 +3379,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Czy złodziej szedł tą drogą? Bądź ostrożny, albowiem nosi broń."
+      "text_tts": "[suspicious] Czy złodziej tędy szedł? [cautious] Bądź ostrożny, bo ma broń."
     },
     "HM2RMIS2": {
       "filename": "hm2rmis2.wav",
@@ -3393,7 +3393,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wypatruj złodzieja. Niewiele na tym zyska w ostatecznym rozrachunku."
+      "text_tts": "[gruff, menacing] Wypatruj złodzieja. Niewiele na tym zyska w ostatecznym rozrachunku."
     },
     "HM2ROTH1": {
       "filename": "hm2roth1.wav",
@@ -3451,7 +3451,7 @@
       "stt_en": "Wake up, you laggard. I saw something strange a little while ago. Keep watch.",
       "stt_en_annotated": "Wake up, you laggard. [pause 0.72s] I saw something strange a little while ago. [pause 0.50s] Keep watch.",
       "loc_en": "Wake up, you laggard. I saw something strange, a little while ago. Keep watch.",
-      "loc_pl": "Obudź się, leniu. Widziałem przed chwilą coś dziwnego. Miej baczenie.",
+      "loc_pl": "Obudź się, leniu. Widziałem przed chwilą coś dziwnego. Miej się na baczności.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3476,7 +3476,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Obudź się, leniu. Widziałem przed chwilą coś dziwnego. Miej baczenie."
+      "text_tts": "[annoyed] Obudź się, leniu. [suspicious] Widziałem przed chwilą coś dziwnego. Miej się na baczności."
     },
     "HM2RUNA1": {
       "filename": "hm2runa1.wav",
@@ -3540,7 +3540,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Bracia moi, przybądźcie wesprzeć osaczonego towarzysza!"
+      "text_tts": "[desperate, shouting] Bracia moi, przybądźcie wesprzeć osaczonego towarzysza!"
     },
     "HM2SEC_1": {
       "filename": "hm2sec_1.wav",
@@ -3582,7 +3582,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wypatruj intruza."
+      "text_tts": "Wypatrujcie intruza."
     },
     "HM2SMA_1": {
       "filename": "hm2sma_1.wav",
@@ -3646,7 +3646,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Złodziej jest w pobliżu. Nie pozwól mu uciec."
+      "text_tts": "Złodziej jest w pobliżu. Nie pozwólcie mu uciec."
     },
     "HM2TELC2": {
       "filename": "hm2telc2.wav",
@@ -3746,7 +3746,7 @@
       "stt_en": "An intruder. Fall thee upon him.",
       "stt_en_annotated": "An intruder. [pause 0.66s] Fall thee upon him.",
       "loc_en": "An intruder! Fall thee upon him!",
-      "loc_pl": "Intruz! Rzućcie się na niego!",
+      "loc_pl": "Intruz! Pochwyćcie go!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3763,7 +3763,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz! Rzućcie się na niego!"
+      "text_tts": "[shouting, alarmed] Intruz! Pochwyćcie go!"
     }
   }
 }

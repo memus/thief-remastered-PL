@@ -23,7 +23,7 @@ Orchestrates 5-line dubbing QA batches using the `thief-dub-qa` MCP server (`./s
 
 1. Call MCP tool `dub_next_batch(voice=<Voice>, limit=5, mode="priority", run_reconcile=true, attempt_budget=3)`.
    - This automatically runs `dub_reconcile` (promotes/rejects `proposed` lexicon entries, finalizes KEX if the user switched candidates with `C`, cleans `candidates/` for `human_accepted` lines, reopens `rework`/`flagged` lines, removes `fixed` items from `batch_queue.json`).
-2. Read `GLOSSARY.md` (once per session or when updated) for canonical terminology, *Avoid* forms, and faction style.
+2. Read `GLOSSARY.md` (once per session or when updated) for canonical terminology, *Avoid* forms, and faction style, and check recent `human_note` feedback in `pipeline_state.json` / `batch_queue.json` so past phrasing corrections are not repeated.
 3. If `items` is empty, call `dub_voice_status(voice=<Voice>)` and report completion.
 
 ### 2. Per-Line QA Loop (3–4 attempts max per line)
@@ -32,7 +32,8 @@ For each line in `items`:
 
 1. **Draft base Polish `text_tts`**:
    - Derive from `stt_en` + `loc_en` + `GLOSSARY.md`.
-   - Treat `loc_pl` and `current_text_tts` as hints only — fix EN calques and translate from scratch when `overrides` has no entry.
+   - Treat `loc_pl` and `current_text_tts` as hints only — **actively audit and rewrite** EN calques, literal word-for-word phrasing, and forced/awkward archaisms (e.g., *„jeno”*, *„wiatr na pochodniach”*, *„wyobraźnia nazbyt się rozbiegała”*) into natural, idiomatic Polish that fits the faction register (and translate from scratch when `overrides` has no entry).
+   - Match Audio Tags to the actual context of the line (e.g., `BAK` / calm-down lines use `[relieved]`, `[thoughtful]`, `[sighs]` rather than `[angry]`).
    - Use concise `eleven_v4` / `eleven_v4_turbo` Audio Tags (e.g., `[whispering]`, `[sternly]`, `[short pause]`). Never use SSML `<break>` tags.
 2. **Attempt loop (up to `attempt_budget`, default `3`, optionally `4`)**:
    1. Call `dub_synthesize_candidate(...)` → writes raw WAV to `dub_work/candidates/<Voice>/<STEM>/cand_XX.wav` (automatically applies `approved` `respelling` rules from `tts_lexicon.json`).
@@ -87,3 +88,4 @@ If MCP is unavailable, equivalent standalone CLI commands exist in `scripts/dub_
 - `./.venv-qa/bin/python -m scripts.dub_pipeline.tts_client --voice <Voice> --stem <STEM> --text "..."`
 - `./.venv-qa/bin/python -m scripts.dub_pipeline.qa_engine --wav <CAND_WAV> --text "..." --voice <Voice> --stem <STEM>`
 - `./.venv-qa/bin/python -m scripts.dub_pipeline.kex_postprocess --raw-wav <CAND_WAV> --output-wav <OUT_WAV> --voice <Voice> --stem <STEM>`
+  - Note: `kex_postprocess` only converts/processes the WAV. When using the CLI fallback instead of `dub_deploy_candidate`, also sync `pipeline_state.json` (`deployed_candidate`, `status`), `overrides/<Voice>.json`, and `batch_queue.json` (`status: "ready_to_listen"`, `ai_status`) so `review_wavs.py --batch` shows `● [AI✓]` instead of `…`.

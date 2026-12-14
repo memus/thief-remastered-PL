@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T16:30:00+01:00",
+  "updated_at": "2026-12-14T18:23:48+01:00",
   "entries": [
     {
       "id": "lex_garrettcie_garecie",
@@ -349,6 +349,23 @@
       },
       "candidate_ref": null,
       "note": "Migracja PHONETIC_EQUIVALENTS z scripts/audit_whisper.py."
+    },
+    {
+      "id": "lex_bracia_braca_hammer3",
+      "canonical": "bracia",
+      "target": "braća",
+      "kind": "respelling",
+      "scope": [
+        "Hammer3"
+      ],
+      "status": "proposed",
+      "source": {
+        "voice": "Hammer3",
+        "stem": "HM3RUNA1",
+        "date": "2026-12-14"
+      },
+      "candidate_ref": null,
+      "note": "Zapobiega rozdzielaniu c+i na dwie sylaby przy krzyku"
     }
   ]
 }

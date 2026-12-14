@@ -4,7 +4,7 @@ Przewodnik po repozytorium dla agentów AI pracujących nad polskim spolszczenie
 
 ## Gdzie szukać (Context Pointers)
 
-- **Plan prac, architektura i otwarte zadania**: czytaj [`roadmap/map.md`](roadmap/map.md) przed rozpoczęciem nowej funkcji, planowaniem wydania lub sprawdzeniem podjętych decyzji architektonicznych. Otwarte zadania znajdują się w GitHub Issues (`memus/thief-remastered-PL`, zob. `docs/agents/issue-tracker.md`); historyczne tickety lokalne zostały zarchiwizowane w `roadmap/archive/tickets/`.
+- **Plan prac, specyfikacje i otwarte zadania**: otwarte zadania znajdują się w GitHub Issues (`memus/thief-remastered-PL`, zob. [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md)); specyfikacje techniczne i dokumentacja znajdują się w `docs/`.
 - **Terminologia, styl frakcji i fonetyka TTS**: czytaj [`GLOSSARY.md`](GLOSSARY.md) przed tłumaczeniem lub redakcją tekstu (`loc_polish.txt`, `movies/*_pl.srt`) oraz przed przygotowaniem lub korektą kwestii dubbingowych (`dub_work/overrides/`). Zawiera kanoniczne nazwy, listę form zakazanych (*Avoid*) i zapis fonetyczny dla syntezatora (np. *„Garecie”*).
 - **Tłumaczenie tekstu i synchronizacja po patchach gry**:
   - `local/localization/loc_polish.txt` — główne polskie tłumaczenie (UI, księgi, cele, napisy dialogowe `.SUB`).

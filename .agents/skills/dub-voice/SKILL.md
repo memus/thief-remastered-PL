@@ -20,7 +20,7 @@ End-to-end procedure for synthesizing, regenerating, and verifying Polish WAV fi
    - Edit `dub_work/overrides/<Voice>.json` for phonetic, pacing, or translation fixes.
 
 3. **Synthesize and convert to KEX WAV.**
-   Run `python3 ./scripts/dub_voices.py --voice <Voice>` with appropriate scope flags (e.g. `--files STEM1,STEM2 --force` for targeted regeneration, `--kpf ttm` for *The Tarnished Mirror*, `--no-deploy` to skip copying to the game directory).
+   Run `python3 ./scripts/dub_voices.py --voice <Voice> --overrides dub_work/overrides/<Voice>.json` with appropriate scope flags (e.g. `--files STEM1,STEM2 --force` for targeted regeneration, `--kpf ttm` for *The Tarnished Mirror*, `--no-deploy` to skip copying to the game directory).
    - Game directory resolves automatically via `--game-dir`, `THIEF_GAME_DIR` (env or `.env`), or Steam library discovery.
    - `dub_voices.py` skips `NON_HUMAN_VOICES`; keep non-verbal lines and opera singing in original EN.
 
@@ -44,6 +44,51 @@ End-to-end procedure for synthesizing, regenerating, and verifying Polish WAV fi
 6. **Audit quality (on request or after batch runs).**
    - Automated Polish STT check: `python3 ./scripts/audit_whisper.py --voice <Voice>` (reports in `dub_work/whisper_audit/`).
    - Human listening TUI: `python3 ./scripts/review_wavs.py --voice <Voice>`.
+
+## Batch Review Workflow (5-Line Batches)
+
+Hybrid workflow for fixing flagged lines in 5-line batches without manually copying WAV paths. State is shared via `dub_work/batch_queue.json`.
+
+### `kolejna piątka` (New 5-Line Batch)
+
+1. **Initialize batch.**
+   Run `python3 ./scripts/batch_queue.py init --voice <Voice> --limit 5` to pull up to 5 `flagged` paths from `dub_work/review_state.json` into `dub_work/batch_queue.json` with status `in_batch` (does not modify `review_state.json`).
+2. **Review and accept lines 1-by-1 (1/5…5/5).**
+   For each line, present:
+   - Stem and WAV path from `dub_work/batch_queue.json`
+   - EN STT (`dub_work/stt/<Voice>.json`)
+   - Current PL (`dub_work/overrides/<Voice>.json`)
+   - Proposed PL compliant with `GLOSSARY.md` and short `[...]` expression tags (supported by `eleven_v4` / `eleven_v4_turbo` / `eleven_v3`; tags are preserved without stripping, and TTS settings default to `dub_work/voice_profiles.json`)
+
+   Update `dub_work/overrides/<Voice>.json` as each line is accepted.
+3. **Regenerate the 5 stems together.**
+   Run the full chain for `STEM1,...,STEM5`:
+   - `python3 ./scripts/dub_voices.py --voice <Voice> --overrides dub_work/overrides/<Voice>.json --files STEM1,...,STEM5 --force`
+   - `python3 ./scripts/apply_sound_profile.py --voice <Voice> --files STEM1,...,STEM5` (only if the voice has `sound_profile` in `dub_work/voice_profiles.json`)
+   - `python3 ./scripts/apply_atempo.py --voice <Voice>`
+   - `python3 ./scripts/apply_atempo.py --voice <Voice> --verify`
+4. **Mark ready for listening.**
+   For each of the 5 paths, run:
+   ```bash
+   python3 ./scripts/batch_queue.py set-status --path <WAV_PATH> --status ready_to_listen
+   ```
+5. **User listening in TUI.**
+   Instruct the user to run (or switch to) `python3 ./scripts/review_wavs.py --batch` (auto-reloads `dub_work/batch_queue.json` every 100 ms):
+   - `Spacja` = `fixed` (also moves the path from `flagged` to `reviewed` in `dub_work/review_state.json`)
+   - `X` = `rework`
+   - `N` = `note` (attach/edit rework note)
+   - `B` = toggle between batch view and full file list
+
+### `popraw` (Rework Loop)
+
+1. **Inspect rework items.**
+   Run `python3 ./scripts/batch_queue.py status` (or `--json`) and collect every item with status `rework` along with its `note`.
+2. **Fix 1-by-1 and regenerate.**
+   Iterate through `rework` lines 1-by-1 with the user, update `dub_work/overrides/<Voice>.json`, and run the full regeneration chain (`dub_voices.py --voice <Voice> --overrides dub_work/overrides/<Voice>.json --files ... --force` → `apply_sound_profile.py` if configured → `apply_atempo.py` → `apply_atempo.py --verify`) *only* for the `rework` stems.
+3. **Drop `fixed` items and top up to 5.**
+   Remove any `fixed` items from `dub_work/batch_queue.json` so they are no longer displayed in `--batch` view. If fewer than 5 items remain and more `flagged` lines exist for `<Voice>` in `dub_work/review_state.json`, add the next `flagged` paths to bring the batch back to 5, then review and regenerate those newly added lines 1-by-1 (`kolejna piątka` steps 2–3).
+4. **Return to listening.**
+   Set each regenerated path (`rework` and newly added) to `ready_to_listen` and clear its `note` via `python3 ./scripts/batch_queue.py set-status --path <WAV_PATH> --status ready_to_listen --note ""`, then repeat until no `flagged` items remain.
 
 ## Completion Criteria
 

@@ -1,0 +1,69 @@
+{
+  "batch_id": "2026-12-14T18:22:34+01:00",
+  "voice": "Hammer3",
+  "updated_at": "2026-12-14T18:27:53+01:00",
+  "items": [
+    {
+      "path": "local/snd/Hammer3/Polish/HM3MIS_1.WAV",
+      "status": "fixed",
+      "note": "nie rozumiem to powinno sie odnosic do osoby ktora zniknela wiec cos w tym kierunku bym kombinował - zeby tez było zgodne z oryginałem",
+      "ai_status": "qa_passed",
+      "ai_note": "Rework: odniesienie do osoby (Gdzie on się podział?)"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3RMIS1.WAV",
+      "status": "fixed",
+      "note": "tutaj nie powinno byc krzyczenia bo oryginalnie nie krzyczy",
+      "ai_status": "qa_passed",
+      "ai_note": "Rework: usunięto [shouts] -> [sternly]"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3RUNA1.WAV",
+      "status": "fixed",
+      "note": "Na pomoc \"bracia\" slychac c a potem i litere moze lepiej zrobić \"Braća\"",
+      "ai_status": "qa_passed",
+      "ai_note": "Rework: fonetyka bracia -> braća"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3SEC_3.WAV",
+      "status": "rework",
+      "ai_status": "qa_passed",
+      "ai_note": "Rework: stability=0.55 dla czystego 'Siła intruza'"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3M1001.WAV",
+      "status": "rework",
+      "note": "całośc brzmi nienaturalnie po polsku i co ty wyprawiasz mowi tez chyba z błędnym akcentem"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3RUNA2.WAV",
+      "status": "fixed"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3TELC1.WAV",
+      "status": "ready_to_listen",
+      "ai_status": "qa_passed",
+      "ai_note": "CER 0.0",
+      "note": "słysze brać goł zamiast brac go"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3TELR1.WAV",
+      "status": "fixed",
+      "ai_status": "qa_passed",
+      "ai_note": "Redakcja: Złodziej wśród nas!"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3TELR2.WAV",
+      "status": "fixed",
+      "ai_status": "qa_passed",
+      "ai_note": "CER 0.0435"
+    },
+    {
+      "path": "local/snd/Hammer3/Polish/HM3TELR3.WAV",
+      "status": "ready_to_listen",
+      "ai_status": "qa_passed",
+      "ai_note": "stability=0.55 naprawilo Bąż->Wąż: CER 0.0, WER 0.0",
+      "note": "to brzmi dziwnie po polsku wąż się ujawnił - moze w angielskim to brzmi sensownie ale po polsku nie"
+    }
+  ]
+}
