@@ -217,6 +217,112 @@ class LexiconAndNormalizationTestCase(unittest.TestCase):
         self.assertEqual(sev_m, "minor")
         self.assertIn("minor_mismatch", flags_m)
 
+        # Wysokie WER z dużym seq_ratio (>= 0.72) i niskim CER (< 0.05) nie może dawać "ok"
+        ref_hi_wer = "strażnik w a i o u z stoi"
+        hyp_hi_wer = "strażnik w e y i o z stoi"
+        m_hi_wer = {
+            "wer": 0.625,
+            "cer": 0.04,
+            "seq_ratio": 0.88,
+            "ref_words": 8,
+            "hyp_words": 8,
+        }
+        sev_hw, flags_hw = lex_mod.classify_issue(m_hi_wer, ref_hi_wer, hyp_hi_wer)
+        self.assertNotEqual(sev_hw, "ok")
+        self.assertTrue(flags_hw)
+
+    def test_non_word_boundaries_and_single_pass_alternation(self) -> None:
+        entries = [
+            lex_mod.LexiconEntry(
+                id="lex_cpp",
+                canonical="C++",
+                target="ce plus plus",
+                kind="respelling",
+                scope="global",
+                status="approved",
+            ),
+            lex_mod.LexiconEntry(
+                id="lex_tis",
+                canonical="'tis",
+                target="to jest",
+                kind="respelling",
+                scope="global",
+                status="approved",
+            ),
+            lex_mod.LexiconEntry(
+                id="lex_a_to_b",
+                canonical="alfa",
+                target="beta",
+                kind="respelling",
+                scope="global",
+                status="approved",
+            ),
+            lex_mod.LexiconEntry(
+                id="lex_b_to_c",
+                canonical="beta",
+                target="gamma",
+                kind="respelling",
+                scope="global",
+                status="approved",
+            ),
+        ]
+        out, ids = lex_mod.apply_respelling("'tis C++ i alfa!", entries)
+        self.assertEqual(out, "to jest CE PLUS PLUS i beta!")
+        self.assertEqual(set(ids), {"lex_tis", "lex_cpp", "lex_a_to_b"})
+
+        # normalize_text single-pass alternation (no cascading replacement)
+        norm_entries = [
+            lex_mod.LexiconEntry(
+                id="lex_stt_1",
+                canonical="beta",
+                target="gamma",
+                kind="stt_equivalent",
+                scope="global",
+                status="approved",
+            ),
+            lex_mod.LexiconEntry(
+                id="lex_stt_2",
+                canonical="alfa",
+                target="beta",
+                kind="stt_equivalent",
+                scope="global",
+                status="approved",
+            ),
+        ]
+        self.assertEqual(lex_mod.normalize_text("Mam gamma w tekście", entries=norm_entries), "mam beta w tekście")
+
+    def test_lexicon_caching_and_invalidation(self) -> None:
+        from unittest import mock
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "tts_lexicon.json"
+            e1 = lex_mod.LexiconEntry(
+                id="lex_1",
+                canonical="Garrett",
+                target="Garet",
+                kind="respelling",
+                scope="global",
+                status="approved",
+            )
+            lex_mod.save_lexicon([e1], path=path)
+
+            with mock.patch("scripts.dub_pipeline.lexicon.json.loads", wraps=lex_mod.json.loads) as spy_loads:
+                self.assertEqual(lex_mod.normalize_text("Garet", lexicon_path=path), "garrett")
+                self.assertEqual(lex_mod.normalize_text("Garet", lexicon_path=path), "garrett")
+                self.assertEqual(spy_loads.call_count, 1)
+
+            # Updating lexicon invalidates cache immediately
+            e2 = lex_mod.LexiconEntry(
+                id="lex_2",
+                canonical="Bafford",
+                target="Baford",
+                kind="respelling",
+                scope="global",
+                status="approved",
+            )
+            lex_mod.save_lexicon([e1, e2], path=path)
+            self.assertEqual(lex_mod.normalize_text("Baford", lexicon_path=path), "bafford")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -80,8 +80,12 @@ FREE_DURATION_MAX_RATIO = 2.00
 DEFAULT_AROUSAL_P95_MIN = 1.2
 DEFAULT_AROUSAL_P95_MAX = 2.5
 DEFAULT_AROUSAL_P95 = 2.0
+DEFAULT_MIN_VOICE_SAMPLES = 15
 
 SEVERITY_ORDER = {"ok": 0, "minor": 1, "high": 2}
+NON_DOWNGRADABLE_HIGH_FLAGS = frozenset(
+    {"outdated_taffer_audio", "possible_truncation", "possible_hallucination"}
+)
 
 DEFAULT_REGISTER_STATS: dict[str, dict[str, float]] = {
     "rms_dbfs": {"median": -22.0, "mad": 4.0},
@@ -246,6 +250,12 @@ def evaluate_layer1(
     vad_backend: VADBackend,
 ) -> tuple[Layer1Result, list[tuple[float, float]]]:
     """Warstwa 1 (Hard Fail): clipping, pusta mowa (VAD + fallback), ucięta końcówka."""
+    if not math.isfinite(duration_s):
+        raise ValueError(f"duration_s must be finite (no NaN/Inf): {duration_s!r}")
+    if len(native_audio) > 0 and not np.all(np.isfinite(native_audio)):
+        raise ValueError("native_audio must contain only finite values (no NaN/Inf)")
+    if len(audio_16k) > 0 and not np.all(np.isfinite(audio_16k)):
+        raise ValueError("audio_16k must contain only finite values (no NaN/Inf)")
     flags: list[str] = []
     if len(native_audio) == 0:
         return (
@@ -278,21 +288,30 @@ def evaluate_layer1(
 
     tail_clipped = False
     if speech_present and duration_s >= 0.060:
-        tail_50_n = min(len(audio_16k), int(round(TAIL_WINDOW_S * SAMPLE_RATE_16K)))
-        tail_25_n = min(len(audio_16k), int(round(TAIL_END_WINDOW_S * SAMPLE_RATE_16K)))
-        rms_tail_50 = float(np.sqrt(np.mean(audio_16k[-tail_50_n:].astype(np.float64) ** 2)))
-        rms_tail_25 = float(np.sqrt(np.mean(audio_16k[-tail_25_n:].astype(np.float64) ** 2)))
+        audio_hp = highpass_filter(audio_16k, cutoff_hz=85.0, sample_rate=SAMPLE_RATE_16K)
+        hp_rms_arr, hp_db_arr = _frame_rms_db(audio_hp, frame_len=320, hop_len=160)
+        hp_noise_floor_db = float(np.percentile(hp_db_arr, 10)) if len(hp_db_arr) > 0 else -80.0
+        hp_energy_mask = (hp_db_arr > hp_noise_floor_db + ENERGY_SNR_DB) & (
+            hp_db_arr > ENERGY_MIN_SPEECH_DB
+        )
+
+        tail_50_n = min(len(audio_hp), int(round(TAIL_WINDOW_S * SAMPLE_RATE_16K)))
+        tail_25_n = min(len(audio_hp), int(round(TAIL_END_WINDOW_S * SAMPLE_RATE_16K)))
+        rms_tail_50 = float(np.sqrt(np.mean(audio_hp[-tail_50_n:].astype(np.float64) ** 2)))
+        rms_tail_25 = float(np.sqrt(np.mean(audio_hp[-tail_25_n:].astype(np.float64) ** 2)))
         tail_50_db = 20.0 * math.log10(max(rms_tail_50, 1e-12))
 
         # `energy_in_tail` uzupełnia `vad_in_tail` dla cichych szeptów poniżej progu VAD.
         vad_in_tail = any(end >= duration_s - TAIL_WINDOW_S for _, end in vad_segments)
-        energy_in_tail = tail_50_db > max(noise_floor_db + ENERGY_SNR_DB, ENERGY_MIN_SPEECH_DB)
+        energy_in_tail = tail_50_db > max(hp_noise_floor_db + ENERGY_SNR_DB, ENERGY_MIN_SPEECH_DB)
 
         if vad_in_tail or energy_in_tail:
-            if np.any(energy_mask):
-                active_rms = float(np.mean(rms_arr[energy_mask]))
+            if np.any(hp_energy_mask):
+                active_rms = float(np.mean(hp_rms_arr[hp_energy_mask]))
             else:
-                active_rms = float(np.percentile(rms_arr, 85)) if len(rms_arr) > 0 else rms_tail_50
+                active_rms = (
+                    float(np.percentile(hp_rms_arr, 85)) if len(hp_rms_arr) > 0 else rms_tail_50
+                )
             if active_rms > 1e-6 and rms_tail_50 >= 0.35 * active_rms and rms_tail_25 >= 0.25 * active_rms:
                 tail_clipped = True
                 flags.append("tail_clipped")
@@ -335,12 +354,17 @@ def load_qa_baselines(path: Path | None) -> dict[str, Any]:
 
 
 def _resolve_voice_baseline(baselines: Mapping[str, Any], voice: str) -> dict[str, Any]:
+    raw_min = baselines.get("min_voice_samples", DEFAULT_MIN_VOICE_SAMPLES)
+    try:
+        min_samples = max(1, int(raw_min))
+    except (TypeError, ValueError):
+        min_samples = DEFAULT_MIN_VOICE_SAMPLES
     voices = baselines.get("voices", {})
     if isinstance(voices, Mapping):
         voice_lower = voice.strip().lower()
         for k, v in voices.items():
             if str(k).strip().lower() == voice_lower and isinstance(v, Mapping):
-                if int(v.get("sample_count", 0)) >= 15:
+                if int(v.get("sample_count", 0)) >= min_samples:
                     return dict(v)
     global_def = baselines.get("GLOBAL_DEFAULT")
     if isinstance(global_def, Mapping) and global_def:
@@ -475,7 +499,7 @@ def evaluate_candidate(
     effective_severity = severity
     effective_metrics = metrics
 
-    if confirm_words_with_prompt and "empty_speech" not in layer1.flags:
+    if confirm_words_with_prompt and "empty_speech" not in layer1.flags and severity != "ok":
         prompt_text = " ".join(str(w).strip() for w in confirm_words_with_prompt if str(w).strip())
         if prompt_text:
             whisper_prompt_hyp = whisper.transcribe(
@@ -493,13 +517,17 @@ def evaluate_candidate(
             prompt_metrics = compute_metrics(ref_norm, prompt_hyp_norm)
             prompt_severity, _ = classify_issue(prompt_metrics, ref_norm, prompt_hyp_norm)
             prompt_suspect = _find_suspect_words(ref_norm, prompt_hyp_norm)
+            has_non_downgradable_high = any(
+                f in NON_DOWNGRADABLE_HIGH_FLAGS for f in _wflags
+            )
             whisper_prompt_confirmed = (
-                (severity != "ok") and (prompt_severity != "ok") and bool(prompt_suspect)
+                (prompt_severity != "ok") and bool(prompt_suspect)
             )
             if not whisper_prompt_confirmed:
-                effective_severity = "ok"
-                effective_metrics = prompt_metrics
-                suspect_words = []
+                if not has_non_downgradable_high:
+                    effective_severity = "ok"
+                    effective_metrics = prompt_metrics
+                    suspect_words = []
             else:
                 suspect_words = prompt_suspect
 
@@ -641,6 +669,14 @@ def rank_candidates(results: Iterable[QAEvaluationResult]) -> list[str]:
     """
 
     def _sort_key(res: QAEvaluationResult) -> tuple[Any, ...]:
+        for name, val in (
+            ("whisper_cer", res.layer2.whisper_cer),
+            ("predicted_atempo", res.layer2.predicted_atempo),
+            ("duration_ratio", res.duration_ratio),
+            ("arousal_z_delta", res.layer3.arousal_z_delta),
+        ):
+            if val is not None and not math.isfinite(val):
+                raise ValueError(f"Non-finite ranking metric {name}: {val!r}")
         hard_fail_rank = 1 if res.layer1.hard_fail else 0
         sev_rank = SEVERITY_ORDER.get(res.layer2.whisper_severity, 2)
         cer_rank = round(res.layer2.whisper_cer, 6)

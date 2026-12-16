@@ -13,6 +13,8 @@ from __future__ import annotations
 import concurrent.futures
 import datetime as dt
 import json
+import math
+import multiprocessing
 import os
 from pathlib import Path
 from typing import Any
@@ -102,6 +104,20 @@ def _extract_pair_metrics(
     arousal_pl = ser.predict_arousal(pl_16k, SAMPLE_RATE_16K)
     duration_ratio = (dur_pl / dur_en) if dur_en > 0 else 1.0
 
+    for name, val in (
+        ("dur_en", dur_en),
+        ("dur_pl", dur_pl),
+        ("arousal_en", arousal_en),
+        ("arousal_pl", arousal_pl),
+        ("duration_ratio", duration_ratio),
+    ):
+        if not math.isfinite(float(val)):
+            raise ValueError(f"Non-finite metric {name}: {val!r}")
+    for feat_dict_name, feat_dict in (("feats_pl", feats_pl), ("feats_en", feats_en)):
+        for k, v in feat_dict.items():
+            if not math.isfinite(float(v)):
+                raise ValueError(f"Non-finite {feat_dict_name}[{k!r}]: {v!r}")
+
     return {
         "feats_pl": feats_pl,
         "feats_en": feats_en,
@@ -115,8 +131,12 @@ def _compute_baseline_stats(samples: list[dict[str, Any]]) -> dict[str, Any]:
     register: dict[str, dict[str, float]] = {}
     for key in REGISTER_FEATURE_KEYS:
         vals = np.array([float(s["feats_pl"][key]) for s in samples], dtype=np.float64)
+        if not np.all(np.isfinite(vals)):
+            raise ValueError(f"Non-finite values in register feature {key!r}")
         med = float(np.median(vals))
         mad = float(np.median(np.abs(vals - med)))
+        if not (math.isfinite(med) and math.isfinite(mad)):
+            raise ValueError(f"Non-finite aggregate for register feature {key!r}")
         register[key] = {
             "median": round(med, 5),
             "mad": round(mad, 5),
@@ -124,6 +144,8 @@ def _compute_baseline_stats(samples: list[dict[str, Any]]) -> dict[str, Any]:
 
     ar_en = np.array([float(s["arousal_en"]) for s in samples], dtype=np.float64)
     ar_pl = np.array([float(s["arousal_pl"]) for s in samples], dtype=np.float64)
+    if not (np.all(np.isfinite(ar_en)) and np.all(np.isfinite(ar_pl))):
+        raise ValueError("Non-finite arousal values in calibration samples")
     en_mean = float(np.mean(ar_en))
     en_std = max(float(np.std(ar_en)), 1e-4)
     pl_mean = float(np.mean(ar_pl))
@@ -138,6 +160,8 @@ def _compute_baseline_stats(samples: list[dict[str, Any]]) -> dict[str, Any]:
     false_warn_count = int(np.sum(z_deltas > clamped_p95_rounded))
 
     dur_ratios = np.array([float(s["duration_ratio"]) for s in samples], dtype=np.float64)
+    if not np.all(np.isfinite(dur_ratios)):
+        raise ValueError("Non-finite duration_ratio values in calibration samples")
 
     return {
         "sample_count": len(samples),
@@ -209,8 +233,11 @@ def _extract_many_pairs(
     if not resolved_items:
         return []
 
+    if workers is not None and workers < 1:
+        raise ValueError(f"workers must be >= 1, got {workers}")
+
     gpu_available = False
-    if workers is None and vad_backend is None and ser_backend is None:
+    if vad_backend is None and ser_backend is None:
         try:
             import onnxruntime as ort
 
@@ -241,6 +268,7 @@ def _extract_many_pairs(
     ordered: list[tuple[str, dict[str, Any]] | None] = [None] * len(tasks)
     with concurrent.futures.ProcessPoolExecutor(
         max_workers=n_workers,
+        mp_context=multiprocessing.get_context("spawn"),
         initializer=_init_worker,
     ) as pool:
         for idx, voice, metrics in pool.map(_worker_extract, tasks, chunksize=8):
@@ -260,6 +288,13 @@ def calibrate_from_review_state(
     save: bool = True,
 ) -> dict[str, Any]:
     """Przeprowadza kalibrację progów QA na podstawie `dub_work/review_state.json`."""
+    if min_samples < 1:
+        raise ValueError(f"min_samples must be >= 1, got {min_samples}")
+    if max_pairs is not None and max_pairs < 1:
+        raise ValueError(f"max_pairs must be >= 1, got {max_pairs}")
+    if workers is not None and workers < 1:
+        raise ValueError(f"workers must be >= 1, got {workers}")
+
     cfg = config if config is not None else PipelineConfig.from_env()
     if not cfg.review_state_path.is_file():
         raise FileNotFoundError(f"Brak review_state.json: {cfg.review_state_path}")
@@ -388,6 +423,12 @@ def calibrate_from_review_state(
     }
 
     if save:
-        _atomic_write_json(cfg.qa_baselines_path, payload)
+        cfg.qa_baselines_path.parent.mkdir(parents=True, exist_ok=True)
+        tmp_path = cfg.qa_baselines_path.with_suffix(cfg.qa_baselines_path.suffix + ".tmp")
+        tmp_path.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
+            encoding="utf-8",
+        )
+        os.replace(tmp_path, cfg.qa_baselines_path)
 
     return payload
