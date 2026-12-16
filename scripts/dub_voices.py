@@ -34,6 +34,17 @@ import shutil
 import statistics
 import subprocess
 import sys
+from pathlib import Path
+
+_REPO_ROOT = str(Path(__file__).resolve().parent.parent)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+try:
+    from scripts.dub_pipeline.atomic_io import atomic_write_json
+except ImportError:
+    from dub_pipeline.atomic_io import atomic_write_json
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -1002,10 +1013,7 @@ def load_json(path: Path, default: Any) -> Any:
 
 
 def save_json(path: Path, data: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
+    atomic_write_json(path, data)
 
 
 def find_raw_audio(raw_dir: Path, stem: str) -> Path | None:

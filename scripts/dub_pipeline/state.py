@@ -8,10 +8,16 @@ import datetime as dt
 import json
 import os
 import shutil
+import subprocess
 from pathlib import Path
 from typing import Any, Mapping
 
 from scripts import apply_atempo, batch_queue
+from scripts.dub_pipeline.atomic_io import (
+    atomic_write_json,
+    file_lock,
+    locked_read_modify_write_json,
+)
 from scripts.dub_pipeline.config import PipelineConfig, find_en_wav
 from scripts.dub_pipeline.dialogue_context import DialogueContextIndex
 from scripts.dub_pipeline.kex_postprocess import run_kex_postprocess
@@ -56,10 +62,7 @@ def is_human_accepted(
     key: str,
     line: Mapping[str, Any] | None = None,
 ) -> bool:
-    """Sprawdza blokadę `human_accepted` w pipeline_state oraz wg predykatu §4.1 (review_state/batch_queue)."""
-    if line is not None and line.get("status") == "human_accepted":
-        return True
-
+    """Sprawdza blokadę `human_accepted` z priorytetem dla żywego review_state/batch_queue."""
     review_state = batch_queue.load_review_state(config.review_state_path)
     queue = batch_queue.load_batch_queue(config.batch_queue_path)
 
@@ -75,7 +78,13 @@ def is_human_accepted(
 
     in_reviewed = key in reviewed_keys
     in_flagged = key in flagged_keys
-    return (in_reviewed or q_status == "fixed") and (not in_flagged) and (q_status != "rework")
+    if in_flagged or q_status == "rework":
+        return False
+
+    if line is not None and line.get("status") == "human_accepted":
+        return True
+
+    return in_reviewed or q_status == "fixed"
 
 
 def key_from_wav_path(path: str | Path) -> str:
@@ -87,14 +96,7 @@ def key_from_wav_path(path: str | Path) -> str:
 
 
 def _atomic_write_json(path: Path, payload: dict[str, Any]) -> Path:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = path.with_suffix(path.suffix + ".tmp")
-    tmp_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    os.replace(tmp_path, path)
-    return path
+    return atomic_write_json(path, payload)
 
 
 def load_pipeline_state(path: Path | None = None) -> dict[str, Any]:
@@ -146,18 +148,23 @@ def _update_override_text_tts(
     text_tts: str,
 ) -> None:
     ov_path = _find_override_file(overrides_dir, voice)
-    if ov_path.is_file():
-        data = json.loads(ov_path.read_text(encoding="utf-8"))
-    else:
-        data = {"voice": voice, "items": {}}
 
-    items = data.setdefault("items", {})
-    matched_key = next((k for k in items if k.upper() == stem.upper()), stem.upper())
-    entry = items.setdefault(matched_key, {})
-    if isinstance(entry, dict):
-        entry.setdefault("filename", f"{stem}.WAV")
-        entry["text_tts"] = text_tts
-    _atomic_write_json(ov_path, data)
+    def _modify(data: Any) -> dict[str, Any]:
+        if not isinstance(data, dict):
+            data = {"voice": voice, "items": {}}
+        items = data.setdefault("items", {})
+        matched_key = next((k for k in items if k.upper() == stem.upper()), stem.upper())
+        entry = items.setdefault(matched_key, {})
+        if isinstance(entry, dict):
+            entry.setdefault("filename", f"{stem}.WAV")
+            entry["text_tts"] = text_tts
+        return data
+
+    locked_read_modify_write_json(
+        ov_path,
+        _modify,
+        default_factory=lambda: {"voice": voice, "items": {}},
+    )
 
 
 def _find_candidates_dir(candidates_dir: Path, voice: str, stem: str) -> Path | None:
@@ -227,7 +234,11 @@ def reconcile(
     pipeline_state = load_pipeline_state(cfg.pipeline_state_path)
     lexicon_entries = load_lexicon(cfg.tts_lexicon_path)
 
-    lines: dict[str, dict[str, Any]] = pipeline_state.setdefault("lines", {})
+    lines: dict[str, dict[str, Any]] = (
+        pipeline_state.get("lines")
+        if dry_run and isinstance(pipeline_state.get("lines"), dict)
+        else pipeline_state.setdefault("lines", {})
+    )
 
     reviewed_by_key: dict[str, str] = {}
     for p in review_state.get("reviewed", []):
@@ -278,20 +289,20 @@ def reconcile(
         if is_human_accepted:
             was_accepted = line is not None and line.get("status") == "human_accepted"
             if line is None:
-                raw_path = (
-                    (q_item.get("path") if q_item else None)
-                    or reviewed_by_key.get(key)
-                    or ""
-                )
-                line_voice = batch_queue.extract_voice(raw_path) or key_voice
-                line_stem = Path(raw_path).stem or key.split("/", 1)[1]
-                line = _default_line_record(
-                    path=raw_path,
-                    voice=line_voice,
-                    stem=line_stem,
-                    status="human_accepted",
-                )
-                lines[key] = line
+                if not dry_run:
+                    raw_path = (
+                        (q_item.get("path") if q_item else None)
+                        or reviewed_by_key.get(key)
+                        or ""
+                    )
+                    line_voice = batch_queue.extract_voice(raw_path) or key_voice
+                    line_stem = Path(raw_path).stem or key.split("/", 1)[1]
+                    lines[key] = _default_line_record(
+                        path=raw_path,
+                        voice=line_voice,
+                        stem=line_stem,
+                        status="human_accepted",
+                    )
                 state_dirty = True
                 newly_accepted.append(key)
                 continue
@@ -549,12 +560,16 @@ def next_batch(
         return line is not None and line.get("status") == "human_accepted"
 
     same_voice_queue_items: list[dict[str, Any]] = []
+    other_voice_queue_items: list[dict[str, Any]] = []
     if isinstance(queue, dict):
-        q_voice = str(queue.get("voice") or "")
-        if q_voice.lower() == canonical_voice.lower():
-            same_voice_queue_items = [
-                item for item in queue.get("items", []) if isinstance(item, dict) and item.get("path")
-            ]
+        for item in queue.get("items", []):
+            if not isinstance(item, dict) or not item.get("path"):
+                continue
+            item_voice = batch_queue.extract_voice(str(item["path"]))
+            if item_voice.lower() == canonical_voice.lower():
+                same_voice_queue_items.append(item)
+            elif item.get("status") in {"in_batch", "ready_to_listen", "rework"}:
+                other_voice_queue_items.append(dict(item))
 
     # 0. Zachowaj gotowe do odsłuchu (ready_to_listen) z aktywnego batch_queue.json,
     #    o ile nie zostały ponownie oflagowane ani zaakceptowane.
@@ -569,7 +584,7 @@ def next_batch(
         seen_keys.add(k)
 
     # 1. rework z aktywnego batch_queue.json
-    if mode in {"priority", "flagged_only"}:
+    if mode in {"priority", "flagged_only"} and len(preserved_ready) + len(selected) < limit:
         for item in same_voice_queue_items:
             if item.get("status") != "rework":
                 continue
@@ -579,7 +594,7 @@ def next_batch(
                 continue
             selected.append((k, p, "rework", item.get("note")))
             seen_keys.add(k)
-            if len(selected) >= limit:
+            if len(preserved_ready) + len(selected) >= limit:
                 break
 
     # 1b. niedokończone in_batch z aktywnego batch_queue.json
@@ -661,7 +676,10 @@ def next_batch(
         en_wav = find_en_wav(cfg, canonical_voice, stem)
         en_dur: float | None = None
         if en_wav is not None and en_wav.is_file():
-            en_dur, _, _, _ = apply_atempo.probe_wav(en_wav)
+            try:
+                en_dur, _, _, _ = apply_atempo.probe_wav(en_wav)
+            except (OSError, subprocess.SubprocessError, ValueError, RuntimeError):
+                en_dur = None
 
         sync_mode = (
             "must_sync"
@@ -703,6 +721,14 @@ def next_batch(
             }
         )
 
+    overflow_rework: list[dict[str, Any]] = [
+        dict(item)
+        for item in same_voice_queue_items
+        if item.get("status") == "rework"
+        and key_from_wav_path(str(item["path"])) not in seen_keys
+        and not is_locked(key_from_wav_path(str(item["path"])))
+    ]
+
     save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
     _atomic_write_json(
         cfg.batch_queue_path,
@@ -710,7 +736,7 @@ def next_batch(
             "batch_id": now,
             "voice": canonical_voice,
             "updated_at": now,
-            "items": preserved_ready + queue_items,
+            "items": other_voice_queue_items + preserved_ready + queue_items + overflow_rework,
         },
     )
 

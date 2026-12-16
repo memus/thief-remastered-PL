@@ -278,6 +278,28 @@ class BatchQueueTestCase(unittest.TestCase):
         parsed = json.loads(json_buf.getvalue())
         self.assertEqual(parsed["items"][0]["status"], "fixed")
 
+    def test_load_review_state_rejects_non_dict_json_root(self) -> None:
+        self.state_path.write_text('["not", "a", "dict"]', encoding="utf-8")
+        with self.assertRaises(ValueError):
+            batch_queue.load_review_state(self.state_path)
+
+    def test_load_batch_queue_rejects_non_dict_json_root(self) -> None:
+        self.queue_path.write_text('["not", "a", "dict"]', encoding="utf-8")
+        with self.assertRaises(ValueError):
+            batch_queue.load_batch_queue(self.queue_path)
+
+    def test_init_batch_strips_whitespace_from_voice(self) -> None:
+        batch = batch_queue.init_batch(
+            voice="  Hammer3  ",
+            limit=2,
+            queue_path=self.queue_path,
+            state_path=self.state_path,
+        )
+        self.assertEqual(batch["voice"], "Hammer3")
+        self.assertEqual(len(batch["items"]), 2)
+        persisted = batch_queue.load_batch_queue(self.queue_path)
+        self.assertEqual(persisted["voice"], "Hammer3")
+
 
 if __name__ == "__main__":
     unittest.main()

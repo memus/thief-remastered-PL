@@ -660,3 +660,46 @@ def test_deploy_qa_passed_clears_stale_escalation_reason(
     assert dep2["ok"] is True
     ps2 = json.loads(cfg.pipeline_state_path.read_text(encoding="utf-8"))
     assert ps2["lines"]["hammer3/hm3flg_1"]["escalation_reason"] is None
+
+
+def test_reflagged_human_accepted_line_unlocks_for_mcp_synthesis_without_reconcile(
+    tmp_path: Path, golden_wavs: dict[str, Path]
+) -> None:
+    cfg = _setup_repo(tmp_path, golden_wavs)
+    fake_tts = FakeTTSClient(default_wav=golden_wavs["clean_speech"])
+    server = create_mcp_server(config=cfg, tts_client_override=fake_tts)
+
+    # HM3REV_1 jest w pipeline_state jako human_accepted (z _setup_repo lub ręcznie)
+    ps = json.loads(cfg.pipeline_state_path.read_text(encoding="utf-8")) if cfg.pipeline_state_path.is_file() else {"schema_version": 1, "lines": {}}
+    ps.setdefault("lines", {})["hammer3/hm3rev_1"] = {
+        "path": "local/snd/Hammer3/Polish/HM3REV_1.WAV",
+        "voice": "Hammer3",
+        "stem": "HM3REV_1",
+        "status": "human_accepted",
+        "attempt_budget": 3,
+        "attempts_used_in_turn": 0,
+        "candidates": [],
+    }
+    cfg.pipeline_state_path.write_text(json.dumps(ps), encoding="utf-8")
+
+    # Zablokowane przed ponownym oflagowaniem
+    locked_res = _call_tool(
+        server,
+        "dub_synthesize_candidate",
+        {"voice": "Hammer3", "stem": "HM3REV_1", "text_tts": "Stój!"},
+    )
+    assert locked_res["ok"] is False
+    assert locked_res["error"]["code"] == "HUMAN_ACCEPTED_LOCKED"
+
+    # Ponowne oflagowanie w review_state.json bez wywołania dub_reconcile odblokowuje linię
+    rs = json.loads(cfg.review_state_path.read_text(encoding="utf-8"))
+    rs["reviewed"] = [p for p in rs.get("reviewed", []) if "HM3REV_1" not in p]
+    rs.setdefault("flagged", []).append("local/snd/Hammer3/Polish/HM3REV_1.WAV")
+    cfg.review_state_path.write_text(json.dumps(rs), encoding="utf-8")
+
+    unlocked_res = _call_tool(
+        server,
+        "dub_synthesize_candidate",
+        {"voice": "Hammer3", "stem": "HM3REV_1", "text_tts": "Stój!"},
+    )
+    assert unlocked_res["ok"] is True

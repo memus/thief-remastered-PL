@@ -21,11 +21,21 @@ if _REPO_ROOT not in sys.path:
 
 try:
     from scripts import batch_queue
+    from scripts.dub_pipeline.atomic_io import (
+        atomic_write_json,
+        atomic_write_text,
+        file_lock,
+    )
     from scripts.dub_pipeline.config import PipelineConfig
     from scripts.dub_pipeline.state import key_from_wav_path, load_pipeline_state, save_pipeline_state
     from scripts.game_paths import resolve_game_dir
 except ImportError:
     import batch_queue
+    from dub_pipeline.atomic_io import (
+        atomic_write_json,
+        atomic_write_text,
+        file_lock,
+    )
     from dub_pipeline.config import PipelineConfig
     from dub_pipeline.state import key_from_wav_path, load_pipeline_state, save_pipeline_state
     from game_paths import resolve_game_dir
@@ -218,13 +228,15 @@ def load_state(state_path: Path) -> dict:
         return {"flagged": [], "reviewed": [], "last_file": None}
     try:
         data = json.loads(state_path.read_text(encoding="utf-8"))
-        return {
-            "flagged": list(data.get("flagged", [])),
-            "reviewed": list(data.get("reviewed", [])),
-            "last_file": data.get("last_file"),
-        }
-    except (OSError, json.JSONDecodeError):
-        return {"flagged": [], "reviewed": [], "last_file": None}
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Uszkodzony plik review_state.json ({state_path}): {exc}") from exc
+    if not isinstance(data, dict):
+        raise ValueError(f"Nieprawidłowy format review_state.json (oczekiwano obiektu): {state_path}")
+    return {
+        "flagged": list(data.get("flagged", [])),
+        "reviewed": list(data.get("reviewed", [])),
+        "last_file": data.get("last_file"),
+    }
 
 
 def save_state(
@@ -234,24 +246,16 @@ def save_state(
     reviewed: set[str],
     last_file: str | None,
 ) -> None:
-    state_path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "flagged": sorted(flagged),
         "reviewed": sorted(reviewed),
         "last_file": last_file,
         "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
     }
-    tmp_state = state_path.with_suffix(".tmp")
-    tmp_state.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
-    os.replace(tmp_state, state_path)
-
-    export_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_export = export_path.with_suffix(".tmp")
     content = "\n".join(sorted(flagged)) + ("\n" if flagged else "")
-    tmp_export.write_text(content, encoding="utf-8")
-    os.replace(tmp_export, export_path)
+    with file_lock(state_path):
+        atomic_write_json(state_path, payload, lock=False)
+        atomic_write_text(export_path, content)
 
 
 class EnglishWavResolver:
@@ -412,6 +416,9 @@ class WavReviewTUI:
         state = load_state(state_path)
         self.flagged: set[str] = set(state["flagged"])
         self.reviewed: set[str] = set(state["reviewed"])
+        self._disk_flagged: set[str] = set(state["flagged"])
+        self._disk_reviewed: set[str] = set(state["reviewed"])
+        self._state_mtime: int | None = self._get_state_mtime()
 
         self.batch_queue: dict | None = self._safe_load_batch_queue()
         self._batch_mtime: int | None = self._get_batch_mtime()
@@ -427,6 +434,44 @@ class WavReviewTUI:
         self.lang = "pl"
         self.status_msg = "Gotowy"
         self.quit_btn_rect: tuple[int, int, int] | None = None  # (y, x1, x2)
+
+    def _get_state_mtime(self) -> int | None:
+        """Zwraca mtime_ns pliku review_state.json lub None, jeśli nie istnieje."""
+        try:
+            return self.state_path.stat().st_mtime_ns
+        except OSError:
+            return None
+
+    def _merge_review_state_from_disk(self, disk_state: dict) -> None:
+        """Scala zewnętrzne zmiany w review_state.json z lokalnymi zmianami w TUI (3-way merge)."""
+        disk_flagged = set(disk_state.get("flagged", []))
+        disk_reviewed = set(disk_state.get("reviewed", []))
+
+        added_flagged = self.flagged - self._disk_flagged
+        removed_flagged = self._disk_flagged - self.flagged
+        added_reviewed = self.reviewed - self._disk_reviewed
+        removed_reviewed = self._disk_reviewed - self.reviewed
+
+        self.flagged = (disk_flagged | added_flagged) - removed_flagged - added_reviewed
+        self.reviewed = (disk_reviewed | added_reviewed) - removed_reviewed - added_flagged
+        self._disk_flagged = disk_flagged
+        self._disk_reviewed = disk_reviewed
+
+    def _save_state_on_exit(self, last_file: str | None) -> None:
+        """Pod blokadą flock scala zewnętrzne zmiany z dysku i zapisuje stan przy wyjściu."""
+        with file_lock(self.state_path):
+            if self.state_path.exists():
+                disk_state = load_state(self.state_path)
+                self._merge_review_state_from_disk(disk_state)
+            payload = {
+                "flagged": sorted(self.flagged),
+                "reviewed": sorted(self.reviewed),
+                "last_file": last_file,
+                "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+            }
+            content = "\n".join(sorted(self.flagged)) + ("\n" if self.flagged else "")
+            atomic_write_json(self.state_path, payload, lock=False)
+            atomic_write_text(self.export_path, content)
 
     def _get_batch_mtime(self) -> int | None:
         """Zwraca mtime_ns pliku batch_queue.json lub None, jeśli nie istnieje."""
@@ -767,10 +812,16 @@ class WavReviewTUI:
         if status == "fixed":
             self.flagged.discard(path)
             self.reviewed.add(path)
+            self._disk_flagged.discard(path)
+            self._disk_reviewed.add(path)
+            self._state_mtime = self._get_state_mtime()
             self.status_msg = f"Oznaczono jako fixed: {path}"
         elif status == "rework":
             self.reviewed.discard(path)
             self.flagged.add(path)
+            self._disk_reviewed.discard(path)
+            self._disk_flagged.add(path)
+            self._state_mtime = self._get_state_mtime()
             self.status_msg = f"Oznaczono jako rework: {path}"
         else:
             self.status_msg = f"Status {status}: {path}"
@@ -806,7 +857,22 @@ class WavReviewTUI:
         return True
 
     def check_batch_reload(self) -> bool:
-        """Sprawdza mtime batch_queue.json i pipeline_state.json, przeładowując w tle."""
+        """Sprawdza mtime review_state.json, batch_queue.json i pipeline_state.json."""
+        state_mtime = self._get_state_mtime()
+        state_changed = False
+        if state_mtime != self._state_mtime:
+            if state_mtime is None:
+                self._state_mtime = None
+            else:
+                try:
+                    disk_state = load_state(self.state_path)
+                except (OSError, ValueError):
+                    self.status_msg = "Błąd odczytu review_state.json"
+                else:
+                    self._merge_review_state_from_disk(disk_state)
+                    self._state_mtime = state_mtime
+                    state_changed = True
+
         pipeline_mtime = self._get_pipeline_mtime()
         pipeline_changed = pipeline_mtime != self._pipeline_mtime
         if pipeline_changed:
@@ -815,7 +881,7 @@ class WavReviewTUI:
 
         current_mtime = self._get_batch_mtime()
         if current_mtime == self._batch_mtime:
-            return pipeline_changed
+            return state_changed or pipeline_changed
 
         prev_statuses = {
             path: item.get("status") for path, item in self._batch_items_by_path().items()
@@ -1208,13 +1274,7 @@ class WavReviewTUI:
         finally:
             self._stop_mpv()
             last_file = self.files[self.cursor] if self.files and 0 <= self.cursor < len(self.files) else None
-            save_state(
-                self.state_path,
-                self.export_path,
-                self.flagged,
-                self.reviewed,
-                last_file,
-            )
+            self._save_state_on_exit(last_file)
 
 
 def main() -> int:

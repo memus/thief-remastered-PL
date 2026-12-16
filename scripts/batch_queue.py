@@ -10,6 +10,23 @@ import sys
 import time
 from pathlib import Path
 
+_REPO_ROOT = str(Path(__file__).resolve().parent.parent)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+try:
+    from scripts.dub_pipeline.atomic_io import (
+        atomic_write_json,
+        atomic_write_text,
+        file_lock,
+    )
+except ImportError:
+    from dub_pipeline.atomic_io import (
+        atomic_write_json,
+        atomic_write_text,
+        file_lock,
+    )
+
 VALID_STATUSES = ("in_batch", "ready_to_listen", "fixed", "rework")
 
 DEFAULT_BATCH_QUEUE = Path("dub_work/batch_queue.json")
@@ -23,17 +40,13 @@ def _now_iso() -> str:
 
 
 def _atomic_write_text(path: Path, content: str) -> None:
-    """Zapisuje tekst atomowo przez plik tymczasowy .tmp i os.replace."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = path.with_suffix(".tmp")
-    tmp_path.write_text(content, encoding="utf-8")
-    os.replace(tmp_path, path)
+    """Zapisuje tekst atomowo przez NamedTemporaryFile + os.replace pod blokadą flock."""
+    atomic_write_text(path, content)
 
 
 def _atomic_write_json(path: Path, payload: dict) -> None:
-    """Serializuje słownik do JSON i zapisuje go atomowo."""
-    content = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    _atomic_write_text(path, content)
+    """Serializuje słownik do JSON i zapisuje go atomowo pod blokadą flock."""
+    atomic_write_json(path, payload)
 
 
 def extract_voice(path: str) -> str:
@@ -56,6 +69,8 @@ def load_review_state(state_path: Path = DEFAULT_REVIEW_STATE) -> dict:
     if not state_path.exists():
         return {"flagged": [], "reviewed": [], "last_file": None}
     data = json.loads(state_path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"Nieprawidłowy format review_state.json (oczekiwano obiektu): {state_path}")
     return {
         "flagged": list(data.get("flagged", [])),
         "reviewed": list(data.get("reviewed", [])),
@@ -70,24 +85,27 @@ def save_review_state(
     reviewed: set[str],
     last_file: str | None,
 ) -> None:
-    """Atomowo zapisuje review_state.json oraz review_flagged.txt."""
+    """Atomowo zapisuje review_state.json oraz review_flagged.txt pod blokadą flock."""
     payload = {
         "flagged": sorted(flagged),
         "reviewed": sorted(reviewed),
         "last_file": last_file,
         "updated_at": _now_iso(),
     }
-    _atomic_write_json(state_path, payload)
-
     export_content = "\n".join(sorted(flagged)) + ("\n" if flagged else "")
-    _atomic_write_text(export_path, export_content)
+    with file_lock(state_path):
+        atomic_write_json(state_path, payload, lock=False)
+        atomic_write_text(export_path, export_content)
 
 
 def load_batch_queue(queue_path: Path = DEFAULT_BATCH_QUEUE) -> dict | None:
     """Wczytuje aktywną paczkę z batch_queue.json lub zwraca None, jeśli brak pliku."""
     if not queue_path.exists():
         return None
-    return json.loads(queue_path.read_text(encoding="utf-8"))
+    data = json.loads(queue_path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"Nieprawidłowy format batch_queue.json (oczekiwano obiektu): {queue_path}")
+    return data
 
 
 def init_batch(
@@ -97,13 +115,14 @@ def init_batch(
     state_path: Path = DEFAULT_REVIEW_STATE,
 ) -> dict:
     """Inicjalizuje paczkę do `limit` oflagowanych linii dla głosu bez dotykania review_state.json."""
-    if not voice.strip():
+    clean_voice = voice.strip()
+    if not clean_voice:
         raise ValueError("Nazwa głosu nie może być pusta.")
     if limit <= 0:
         raise ValueError("Limit musi być liczbą dodatnią.")
 
     state = load_review_state(state_path)
-    target_voice = voice.lower()
+    target_voice = clean_voice.lower()
     selected = [
         path
         for path in state["flagged"]
@@ -113,7 +132,7 @@ def init_batch(
     now = _now_iso()
     batch = {
         "batch_id": now,
-        "voice": voice,
+        "voice": clean_voice,
         "updated_at": now,
         "items": [{"path": path, "status": "in_batch"} for path in selected],
     }
@@ -135,46 +154,50 @@ def set_item_status(
             f"Nieprawidłowy status '{status}'. Dozwolone: {', '.join(VALID_STATUSES)}"
         )
 
-    queue = load_batch_queue(queue_path)
-    if queue is None:
-        raise FileNotFoundError(f"Brak pliku kolejki paczki: {queue_path}")
+    with file_lock(queue_path):
+        queue = load_batch_queue(queue_path)
+        if queue is None:
+            raise FileNotFoundError(f"Brak pliku kolejki paczki: {queue_path}")
 
-    target_item = next(
-        (item for item in queue.get("items", []) if item.get("path") == path),
-        None,
-    )
-    if target_item is None:
-        raise ValueError(f"Ścieżka nie należy do aktywnej paczki: {path}")
+        target_item = next(
+            (item for item in queue.get("items", []) if item.get("path") == path),
+            None,
+        )
+        if target_item is None:
+            raise ValueError(f"Ścieżka nie należy do aktywnej paczki: {path}")
 
-    target_item["status"] = status
-    if note is not None:
-        if note:
-            target_item["note"] = note
-        else:
-            target_item.pop("note", None)
+        target_item["status"] = status
+        if note is not None:
+            if note:
+                target_item["note"] = note
+            else:
+                target_item.pop("note", None)
 
-    queue["updated_at"] = _now_iso()
-    _atomic_write_json(queue_path, queue)
+        queue["updated_at"] = _now_iso()
+        atomic_write_json(queue_path, queue, lock=False)
 
     if status in {"fixed", "rework"}:
-        state = load_review_state(state_path)
-        orig_flagged = set(state["flagged"])
-        orig_reviewed = set(state["reviewed"])
-        path_lower = path.lower()
-        flagged = {p for p in orig_flagged if p.lower() != path_lower}
-        reviewed = {p for p in orig_reviewed if p.lower() != path_lower}
-        if status == "fixed":
-            reviewed.add(path)
-        else:
-            flagged.add(path)
-        if flagged != orig_flagged or reviewed != orig_reviewed:
-            save_review_state(
-                state_path=state_path,
-                export_path=export_path,
-                flagged=flagged,
-                reviewed=reviewed,
-                last_file=state.get("last_file"),
-            )
+        with file_lock(state_path):
+            state = load_review_state(state_path)
+            orig_flagged = set(state["flagged"])
+            orig_reviewed = set(state["reviewed"])
+            path_lower = path.lower()
+            flagged = {p for p in orig_flagged if p.lower() != path_lower}
+            reviewed = {p for p in orig_reviewed if p.lower() != path_lower}
+            if status == "fixed":
+                reviewed.add(path)
+            else:
+                flagged.add(path)
+            if flagged != orig_flagged or reviewed != orig_reviewed:
+                payload = {
+                    "flagged": sorted(flagged),
+                    "reviewed": sorted(reviewed),
+                    "last_file": state.get("last_file"),
+                    "updated_at": _now_iso(),
+                }
+                export_content = "\n".join(sorted(flagged)) + ("\n" if flagged else "")
+                atomic_write_json(state_path, payload, lock=False)
+                atomic_write_text(export_path, export_content)
 
     return queue
 

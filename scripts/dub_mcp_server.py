@@ -35,6 +35,7 @@ from mcp.server.mcpserver import MCPServer  # noqa: E402
 
 from scripts import batch_queue
 from scripts.dub_pipeline import kex_postprocess, qa_engine, state, tts_client
+from scripts.dub_pipeline.atomic_io import file_lock
 from scripts.dub_pipeline.config import PipelineConfig, build_arg_parser, find_en_wav
 from scripts.dub_pipeline.lexicon import (
     LexiconEntry,
@@ -501,19 +502,21 @@ def create_mcp_server(
         state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
 
         bq_status: str | None = None
-        queue = batch_queue.load_batch_queue(cfg.batch_queue_path)
-        if isinstance(queue, dict) and isinstance(queue.get("items"), list):
-            for item in queue["items"]:
-                if isinstance(item, dict) and item.get("path") and state.key_from_wav_path(item["path"]) == key:
-                    if mark_ready_to_listen:
-                        item["status"] = "ready_to_listen"
-                    item["ai_status"] = final_ai_status
-                    if ai_note is not None:
-                        item["ai_note"] = ai_note[:120]
-                    bq_status = item.get("status")
-                    break
-            queue["updated_at"] = now
-            state._atomic_write_json(cfg.batch_queue_path, queue)
+        if cfg.batch_queue_path.is_file():
+            with file_lock(cfg.batch_queue_path):
+                queue = batch_queue.load_batch_queue(cfg.batch_queue_path)
+                if isinstance(queue, dict) and isinstance(queue.get("items"), list):
+                    for item in queue["items"]:
+                        if isinstance(item, dict) and item.get("path") and state.key_from_wav_path(item["path"]) == key:
+                            if mark_ready_to_listen:
+                                item["status"] = "ready_to_listen"
+                            item["ai_status"] = final_ai_status
+                            if ai_note is not None:
+                                item["ai_note"] = ai_note[:120]
+                            bq_status = item.get("status")
+                            break
+                    queue["updated_at"] = now
+                    state.atomic_write_json(cfg.batch_queue_path, queue, lock=False)
 
         return _ok(
             {
@@ -548,28 +551,29 @@ def create_mcp_server(
 
         norm_scope: str | list[str] = scope if isinstance(scope, list) else str(scope or "global")
         entry_id = make_entry_id(canonical.strip(), target.strip(), norm_scope)
-        entries = load_lexicon(cfg.tts_lexicon_path)
-        existing = next((e for e in entries if e.id == entry_id), None)
-        duplicate = existing is not None
+        with file_lock(cfg.tts_lexicon_path):
+            entries = load_lexicon(cfg.tts_lexicon_path)
+            existing = next((e for e in entries if e.id == entry_id), None)
+            duplicate = existing is not None
 
-        if not duplicate:
-            new_entry = LexiconEntry(
-                id=entry_id,
-                canonical=canonical.strip(),
-                target=target.strip(),
-                kind=kind,
-                scope=norm_scope,
-                status="proposed",
-                source={
-                    "voice": voice or "GLOBAL",
-                    "stem": stem or "manual",
-                    "date": _today_iso(),
-                },
-                candidate_ref=candidate_id,
-                note=note,
-            )
-            entries.append(new_entry)
-            save_lexicon(entries, cfg.tts_lexicon_path)
+            if not duplicate:
+                new_entry = LexiconEntry(
+                    id=entry_id,
+                    canonical=canonical.strip(),
+                    target=target.strip(),
+                    kind=kind,
+                    scope=norm_scope,
+                    status="proposed",
+                    source={
+                        "voice": voice or "GLOBAL",
+                        "stem": stem or "manual",
+                        "date": _today_iso(),
+                    },
+                    candidate_ref=candidate_id,
+                    note=note,
+                )
+                entries.append(new_entry)
+                save_lexicon(entries, cfg.tts_lexicon_path, lock=False)
 
         if voice and stem and candidate_id:
             canonical_voice = state._resolve_canonical_voice(cfg, voice)

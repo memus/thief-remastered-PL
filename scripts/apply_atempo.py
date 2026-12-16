@@ -11,6 +11,14 @@ import sys
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+if str(REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(REPO_DIR))
+
+try:
+    from scripts.dub_pipeline.atomic_io import locked_read_modify_write_json
+except ImportError:
+    from dub_pipeline.atomic_io import locked_read_modify_write_json
+
 DEFAULT_SYNC_CONFIG = REPO_DIR / "dub_work" / "sync_policy.json"
 
 
@@ -176,28 +184,30 @@ def update_manifest(
     """Update duration_s and atempo_factor in dub_work/manifest.json."""
     if not manifest_path.exists() or not updates:
         return 0
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    items = manifest.get("items", {})
-    lower_lookup = {
-        k.lower(): k
-        for k in items
-        if k.lower().startswith(f"thief.kpf:{voice.lower()}/")
-    }
     count = 0
-    for fname_lower, (new_dur, factor) in updates.items():
-        key = lower_lookup.get(f"thief.kpf:{voice.lower()}/{fname_lower}")
-        if not key:
-            continue
-        entry = items[key]
-        entry["duration_s"] = round(new_dur, 3)
-        entry["atempo_factor"] = round(factor, 4)
-        if isinstance(entry.get("postprocess"), dict):
-            entry["postprocess"]["duration_s"] = round(new_dur, 3)
-        count += 1
-    manifest_path.write_text(
-        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
+
+    def _modify(manifest: dict) -> dict:
+        nonlocal count
+        count = 0
+        items = manifest.get("items", {})
+        lower_lookup = {
+            k.lower(): k
+            for k in items
+            if k.lower().startswith(f"thief.kpf:{voice.lower()}/")
+        }
+        for fname_lower, (new_dur, factor) in updates.items():
+            key = lower_lookup.get(f"thief.kpf:{voice.lower()}/{fname_lower}")
+            if not key:
+                continue
+            entry = items[key]
+            entry["duration_s"] = round(new_dur, 3)
+            entry["atempo_factor"] = round(factor, 4)
+            if isinstance(entry.get("postprocess"), dict):
+                entry["postprocess"]["duration_s"] = round(new_dur, 3)
+            count += 1
+        return manifest
+
+    locked_read_modify_write_json(manifest_path, _modify)
     return count
 
 
