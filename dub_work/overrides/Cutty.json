@@ -26,7 +26,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] [cough] Obawiam się... że będziesz rozczarowany."
+      "text_tts": "[słabym głosem] [ochryple] [kaszle] Obawiam się... że będziesz rozczarowany."
     },
     "CUTC0104": {
       "filename": "CUTC0104.WAV",
@@ -70,7 +70,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Ostrożnie, szczeniaku... [cough] Ale jestem ci winien przysługę... [exhausted] więc — [cough] Felix poszedł po Róg Kwintusa — w dół, do Kościanego Skarbca... zostawił mi swoje zapiski."
+      "text_tts": "[słabym głosem] [ochryple] Ostrożnie, szczeniaku... [kaszle] Ale jestem ci winien przysługę... [wyczerpanym głosem] więc — [kaszle] Felix poszedł po Róg Kwintusa — w dół, do Kościanego Skarbca... zostawił mi swoje zapiski."
     },
     "CUTC0105": {
       "filename": "CUTC0105.WAV",
@@ -95,7 +95,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [breathy] Młotowcy je zgarnęli... Wsadzili do... skrzyni z dowodami."
+      "text_tts": "[słabym głosem] [z zadyszką] Młotowcy je zgarnęli... Wsadzili do... skrzyni z dowodami."
     },
     "CUTC0106": {
       "filename": "CUTC0106.WAV",
@@ -128,7 +128,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Raczej do kolekcji łupów... [exhausted] Na górze... Kwatera Oficerska."
+      "text_tts": "[słabym głosem] [ochryple] Raczej do kolekcji łupów... [wyczerpanym głosem] Na górze... Kwatera Oficerska."
     },
     "CUTC0107": {
       "filename": "CUTC0107.WAV",
@@ -156,7 +156,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [breathy] Jak już tam wejdziesz... [cough] ukryte przejście... [exhausted] Gdyby wilgoć nie zgniła mi płuc... [cough]"
+      "text_tts": "[słabym głosem] [z zadyszką] Jak już tam wejdziesz... [kaszle] ukryte przejście... [wyczerpanym głosem] Gdyby wilgoć nie zgniła mi płuc... [kaszle]"
     },
     "CUTC0108": {
       "filename": "CUTC0108.WAV",
@@ -209,7 +209,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Garecie! [cough] To ty?... Tutaj! Chodź tu, szczeniaku."
+      "text_tts": "[słabym głosem] [ochryple] Garecie! [kaszle] To ty?... Tutaj! Chodź tu, szczeniaku."
     },
     "CUTM0302": {
       "filename": "CUTM0302.WAV",
@@ -244,7 +244,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[weakly] [raspy] Garecie, przestań się skradać... [cough] Twoje podstępne sztuczki nie oszukają starego Katiego."
+      "text_tts": "[słabym głosem] [ochryple] Garecie, przestań się skradać... [kaszle] Twoje podstępne sztuczki nie oszukają starego Katiego."
     }
   }
 }

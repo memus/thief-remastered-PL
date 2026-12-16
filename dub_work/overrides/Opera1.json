@@ -274,7 +274,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[scoffs] Tsz! Czytałaś najnowsze dzieło Cribsa? Ten bełkot to marnotrawstwo mojej sztuki!"
+      "text_tts": "[prycha] Tsz! Czytałaś najnowsze dzieło Cribsa? Ten bełkot to marnotrawstwo mojej sztuki!"
     },
     "OP112502": {
       "filename": "OP112502.WAV",
@@ -328,7 +328,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Raz jeden zgadzam się z tobą, Christine. Pozbycie się niższej klasy z pewnością oczyściłoby tu atmosferę. [laughs] Ale skąd weźmiesz jedzenie i dach nad głową, gdy cię wyrzucą? [laughs] Ha ha ha ha!"
+      "text_tts": "Raz jeden zgadzam się z tobą, Christine. Pozbycie się niższej klasy z pewnością oczyściłoby tu atmosferę. [śmieje się] Ale skąd weźmiesz jedzenie i dach nad głową, gdy cię wyrzucą? [śmieje się] Ha ha ha ha!"
     },
     "OP112600": {
       "filename": "OP112600.WAV",
@@ -389,7 +389,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[scoffs] Tsz! Po prostu jesteś poirytowana, bo Cribs lubuje się w tragicznych zakończeniach."
+      "text_tts": "[prycha] Tsz! Po prostu jesteś poirytowana, bo Cribs lubuje się w tragicznych zakończeniach."
     },
     "OP112604": {
       "filename": "OP112604.WAV",
@@ -446,7 +446,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "OP1A0CO2": {
       "filename": "OP1A0CO2.WAV",
@@ -462,7 +462,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "OP1A0CO3": {
       "filename": "OP1A0CO3.WAV",
@@ -478,7 +478,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "OP1A0CO4": {
       "filename": "OP1A0CO4.WAV",
@@ -494,7 +494,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "OP1A0HU1": {
       "filename": "op1a0hu1.wav",
@@ -942,7 +942,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ach! Morderca! Straże!"
+      "text_tts": "[krzyczy] Ach! Morderca! Straże!"
     },
     "OP1A3S_1": {
       "filename": "OP1A3S_1.WAV",
@@ -960,7 +960,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[gasps] Kim jesteś?!"
+      "text_tts": "[łapie oddech] Kim jesteś?!"
     },
     "OP1A3S_2": {
       "filename": "OP1A3S_2.WAV",
@@ -985,7 +985,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Czy to złodzieja widzę przed sobą? Straże!"
+      "text_tts": "[krzyczy] Czy to złodzieja widzę przed sobą? Straże!"
     },
     "OP1A3S_3": {
       "filename": "op1a3s_3.wav",
@@ -999,7 +999,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże!"
+      "text_tts": "[krzyczy] Straże!"
     },
     "OP1ALMA1": {
       "filename": "OP1ALMA1.WAV",
@@ -1013,7 +1013,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Alarm! Szybko!"
+      "text_tts": "[krzyczy] Alarm! Szybko!"
     },
     "OP1BAK_1": {
       "filename": "OP1BAK_1.WAV",
@@ -1165,7 +1165,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[gasps] Ciało! [shouts] Pomocy! Pomocy!"
+      "text_tts": "[łapie oddech] Ciało! [krzyczy] Pomocy! Pomocy!"
     },
     "OP1BOD_2": {
       "filename": "OP1BOD_2.WAV",
@@ -1190,7 +1190,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże! Tu jest trup!"
+      "text_tts": "[krzyczy] Straże! Tu jest trup!"
     },
     "OP1DIEA1": {
       "filename": "OP1DIEA1.WAV",
@@ -1398,7 +1398,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cóż to wszystko znaczy? Straże!"
+      "text_tts": "[krzyczy] Cóż to wszystko znaczy? Straże!"
     },
     "OP1MIS_1": {
       "filename": "OP1MIS_1.WAV",
@@ -1431,7 +1431,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej! Ktoś musiał to ukraść! Straże!"
+      "text_tts": "[krzyczy] Hej! Ktoś musiał to ukraść! Straże!"
     },
     "OP1RBOD1": {
       "filename": "OP1RBOD1.WAV",
@@ -1555,7 +1555,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[sighs] Martwię się. Dzieją się dziwne rzeczy."
+      "text_tts": "[wzdycha] Martwię się. Dzieją się dziwne rzeczy."
     },
     "OP1RUNA1": {
       "filename": "OP1RUNA1.WAV",
@@ -1569,7 +1569,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże, jest tu intruz!"
+      "text_tts": "[krzyczy] Straże, jest tu intruz!"
     },
     "OP1RUNA2": {
       "filename": "OP1RUNA2.WAV",
@@ -1583,7 +1583,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jest uzbrojony! Niech ktoś go złapie!"
+      "text_tts": "[krzyczy] Jest uzbrojony! Niech ktoś go złapie!"
     },
     "OP1RUNA3": {
       "filename": "OP1RUNA3.WAV",
@@ -1616,7 +1616,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże! Złodziej! Nie pozwólcie mu uciec!"
+      "text_tts": "[krzyczy] Straże! Złodziej! Nie pozwólcie mu uciec!"
     },
     "OP1RUNA4": {
       "filename": "OP1RUNA4.WAV",
@@ -1641,7 +1641,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej! Zatrzymać go!"
+      "text_tts": "[krzyczy] Złodziej! Zatrzymać go!"
     },
     "OP1RUNA5": {
       "filename": "OP1RUNA5.WAV",
@@ -1666,7 +1666,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zdawało mi się, że widzę nadgorliwego wielbiciela... Albo coś gorszego!"
+      "text_tts": "[krzyczy] Zdawało mi się, że widzę nadgorliwego wielbiciela... Albo coś gorszego!"
     },
     "OP1SEC_1": {
       "filename": "OP1SEC_1.WAV",
@@ -1691,7 +1691,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomocy! Złodzieje!"
+      "text_tts": "[krzyczy] Pomocy! Złodzieje!"
     },
     "OP1SMA_1": {
       "filename": "OP1SMA_1.WAV",
@@ -1741,7 +1741,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Znalazłem go! Brać go!"
+      "text_tts": "[krzyczy] Znalazłem go! Brać go!"
     },
     "OP1TELC2": {
       "filename": "OP1TELC2.WAV",
@@ -1755,7 +1755,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże! Jest tutaj!"
+      "text_tts": "[krzyczy] Straże! Jest tutaj!"
     }
   }
 }

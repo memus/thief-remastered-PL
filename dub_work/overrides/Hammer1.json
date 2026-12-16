@@ -21,7 +21,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Na Budowniczego, znajdę cię i zbroczę ściany Cragscleft twoją krwią, złodzieju!"
+      "text_tts": "[ze złością] Na Budowniczego, znajdę cię i zbroczę ściany Cragscleft twoją krwią, złodzieju!"
     },
     "HM1A0CH1": {
       "filename": "HM1A0CH1.WAV",
@@ -109,7 +109,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HM1A0CO2": {
       "filename": "HM1A0CO2.WAV",
@@ -125,7 +125,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HM1A0CO3": {
       "filename": "HM1A0CO3.WAV",
@@ -141,7 +141,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HM1A0HU1": {
       "filename": "HM1A0HU1.WAV",
@@ -219,7 +219,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] ...Hmm, czemu to ja muszę tu na dole pilnować tego wszystkiego, kiedy..."
+      "text_tts": "[szeptem] ...Hmm, czemu to ja muszę tu na dole pilnować tego wszystkiego, kiedy..."
     },
     "HM1A0MU2": {
       "filename": "HM1A0MU2.WAV",
@@ -233,7 +233,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] ...Nie pojmuję, czemu akurat mnie tu postawiono, gdy wszyscy inni biegają po okolicy. Kiedy wreszcie dostanę wieczerzę? Oto, co chciałbym wiedzieć."
+      "text_tts": "[szeptem] ...Nie pojmuję, czemu akurat mnie tu postawiono, gdy wszyscy inni biegają po okolicy. Kiedy wreszcie dostanę wieczerzę? Oto, co chciałbym wiedzieć."
     },
     "HM1A0MU3": {
       "filename": "HM1A0MU3.WAV",
@@ -266,7 +266,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] ...Wszyscy ci ludzie, z którymi muszę pracować, są tak nieudolni, tak głupi, tak leniwi. Nie wiem, czemu skazano mnie na służbę wśród takich niedołęgów."
+      "text_tts": "[szeptem] ...Wszyscy ci ludzie, z którymi muszę pracować, są tak nieudolni, tak głupi, tak leniwi. Nie wiem, czemu skazano mnie na służbę wśród takich niedołęgów."
     },
     "HM1A0SN1": {
       "filename": "HM1A0SN1.WAV",
@@ -332,7 +332,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "HM1A0TH2": {
       "filename": "HM1A0TH2.WAV",
@@ -348,7 +348,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "HM1A0TH3": {
       "filename": "HM1A0TH3.WAV",
@@ -364,7 +364,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "HM1A0WH1": {
       "filename": "HM1A0WH1.WAV",
@@ -593,7 +593,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Ciszej. Ja... ja coś słyszę."
+      "text_tts": "[szeptem] Ciszej. Ja... ja coś słyszę."
     },
     "HM1A1V_1": {
       "filename": "HM1A1V_1.WAV",
@@ -674,7 +674,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tam? Odezwij się."
+      "text_tts": "[ze złością] Kto tam? Odezwij się."
     },
     "HM1A2__2": {
       "filename": "HM1A2__2.WAV",
@@ -699,7 +699,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Tam! Wystąp i wyjaw swe imię."
+      "text_tts": "[ze złością] Tam! Wystąp i wyjaw swe imię."
     },
     "HM1A2__3": {
       "filename": "HM1A2__3.WAV",
@@ -724,7 +724,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Stój! Cóż to tam jest?"
+      "text_tts": "[ze złością] Stój! Cóż to tam jest?"
     },
     "HM1A2__4": {
       "filename": "HM1A2__4.WAV",
@@ -738,7 +738,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Na Budowniczego, ukaż się."
+      "text_tts": "[ze złością] Na Budowniczego, ukaż się."
     },
     "HM1A2H_1": {
       "filename": "HM1A2H_1.WAV",
@@ -763,7 +763,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słyszę cię. Wyjdź na otwartą przestrzeń natychmiast."
+      "text_tts": "[ze złością] Słyszę cię. Wyjdź na otwartą przestrzeń natychmiast."
     },
     "HM1A2H_2": {
       "filename": "HM1A2H_2.WAV",
@@ -777,7 +777,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słyszałem to. Ani kroku dalej!"
+      "text_tts": "[ze złością] Słyszałem to. Ani kroku dalej!"
     },
     "HM1A2SE1": {
       "filename": "Hm1a2se1.wav",
@@ -791,7 +791,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Gdzieś się skrył, niegodziwcze?"
+      "text_tts": "[ze złością] Gdzieś się skrył, niegodziwcze?"
     },
     "HM1A2SE2": {
       "filename": "Hm1a2se2.wav",
@@ -805,7 +805,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie lękaj się, i tak cię wypatrzę."
+      "text_tts": "[ze złością] Nie lękaj się, i tak cię wypatrzę."
     },
     "HM1A2SE3": {
       "filename": "Hm1a2se3.wav",
@@ -819,7 +819,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie będziesz się ukrywać po wieczność."
+      "text_tts": "[ze złością] Nie będziesz się ukrywać po wieczność."
     },
     "HM1A2SE4": {
       "filename": "Hm1a2se4.wav",
@@ -833,7 +833,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kryjówka cię nie ocali."
+      "text_tts": "[ze złością] Kryjówka cię nie ocali."
     },
     "HM1A2V_1": {
       "filename": "HM1A2V_1.WAV",
@@ -847,7 +847,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Widzę cię tam. Kim jesteś?"
+      "text_tts": "[ze złością] Widzę cię tam. Kim jesteś?"
     },
     "HM1A3B_1": {
       "filename": "HM1A3B_1.WAV",
@@ -872,7 +872,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój! Cóż to za niegodziwy czyn?"
+      "text_tts": "[krzyczy] Stój! Cóż to za niegodziwy czyn?"
     },
     "HM1A3B_2": {
       "filename": "HM1A3B_2.WAV",
@@ -897,7 +897,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cóż to? Morderca! Teraz zapłacisz Budowniczemu!"
+      "text_tts": "[krzyczy] Cóż to? Morderca! Teraz zapłacisz Budowniczemu!"
     },
     "HM1A3NA1": {
       "filename": "HM1A3NA1.WAV",
@@ -911,7 +911,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój! Jesteś moim więźniem!"
+      "text_tts": "[krzyczy] Stój! Jesteś moim więźniem!"
     },
     "HM1A3NA2": {
       "filename": "HM1A3NA2.WAV",
@@ -925,7 +925,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie ruszaj się!"
+      "text_tts": "[ze złością] Nie ruszaj się!"
     },
     "HM1A3NA3": {
       "filename": "HM1A3NA3.WAV",
@@ -950,7 +950,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój, złodzieju! Widzę cię. Nie uciekniesz!"
+      "text_tts": "[krzyczy] Stój, złodzieju! Widzę cię. Nie uciekniesz!"
     },
     "HM1A3NA4": {
       "filename": "HM1A3NA4.WAV",
@@ -975,7 +975,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Rzuć broń! I nie ruszaj się."
+      "text_tts": "[krzyczy] Rzuć broń! I nie ruszaj się."
     },
     "HM1A3S_1": {
       "filename": "HM1A3S_1.WAV",
@@ -989,7 +989,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Na Budowniczego, skądżeś się tu wziął?"
+      "text_tts": "[krzyczy] Na Budowniczego, skądżeś się tu wziął?"
     },
     "HM1A3S_2": {
       "filename": "HM1A3S_2.WAV",
@@ -1003,7 +1003,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Z jakiego cienia wypełzłeś, niegodziwcze?"
+      "text_tts": "[krzyczy] Z jakiego cienia wypełzłeś, niegodziwcze?"
     },
     "HM1A3S_3": {
       "filename": "HM1A3S_3.WAV",
@@ -1017,7 +1017,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Na Rękę Budowniczego!"
+      "text_tts": "[krzyczy] Na Rękę Budowniczego!"
     },
     "HM1A3S_4": {
       "filename": "HM1A3S_4.WAV",
@@ -1031,7 +1031,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wracaj do celi, łotrze!"
+      "text_tts": "[krzyczy] Wracaj do celi, łotrze!"
     },
     "HM1A3SE1": {
       "filename": "Hm1a3se1.wav",
@@ -1045,7 +1045,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wnet cię wypatrzę, złodzieju!"
+      "text_tts": "[ze złością] Wnet cię wypatrzę, złodzieju!"
     },
     "HM1A3SE2": {
       "filename": "Hm1a3se2.wav",
@@ -1059,7 +1059,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie ujdziesz mi!"
+      "text_tts": "[ze złością] Nie ujdziesz mi!"
     },
     "HM1A3SE3": {
       "filename": "Hm1a3se3.wav",
@@ -1084,7 +1084,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Przestań się chować, tchórzu."
+      "text_tts": "[ze złością] Przestań się chować, tchórzu."
     },
     "HM1A3SE4": {
       "filename": "Hm1a3se4.wav",
@@ -1098,7 +1098,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie możesz trwać w cieniu na wieki!"
+      "text_tts": "[ze złością] Nie możesz trwać w cieniu na wieki!"
     },
     "HM1ALMA1": {
       "filename": "HM1ALMA1.WAV",
@@ -1112,7 +1112,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niechaj spiż Budowniczego obwieści twą zgubę!"
+      "text_tts": "[krzyczy] Niechaj spiż Budowniczego obwieści twą zgubę!"
     },
     "HM1ALMA2": {
       "filename": "HM1ALMA2.WAV",
@@ -1126,7 +1126,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Przemów, dzwonie, i wezwij swych stróżów!"
+      "text_tts": "[ze złością] Przemów, dzwonie, i wezwij swych stróżów!"
     },
     "HM1ALMW1": {
       "filename": "HM1ALMW1.WAV",
@@ -1140,7 +1140,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Idź i podnieś alarm!"
+      "text_tts": "[krzyczy] Idź i podnieś alarm!"
     },
     "HM1AMB_1": {
       "filename": "HM1AMB_1.WAV",
@@ -1154,7 +1154,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Aaa! Jakie podłe tchórzostwo!"
+      "text_tts": "[krzyczy] Aaa! Jakie podłe tchórzostwo!"
     },
     "HM1AMB_2": {
       "filename": "HM1AMB_2.WAV",
@@ -1168,7 +1168,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stań i zmierz się ze mną, łotrze!"
+      "text_tts": "[krzyczy] Stań i zmierz się ze mną, łotrze!"
     },
     "HM1AMB_3": {
       "filename": "HM1AMB_3.WAV",
@@ -1182,7 +1182,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wyjdź z cienia i staw czoła mej stali!"
+      "text_tts": "[krzyczy] Wyjdź z cienia i staw czoła mej stali!"
     },
     "HM1AMB_4": {
       "filename": "HM1AMB_4.WAV",
@@ -1207,7 +1207,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twa zdrada przypieczętuje twój los!"
+      "text_tts": "[krzyczy] Twa zdrada przypieczętuje twój los!"
     },
     "HM1AMBW1": {
       "filename": "HM1AMBW1.WAV",
@@ -1232,7 +1232,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stań przy mnie, bracie, albowiem jestem ranny!"
+      "text_tts": "[krzyczy] Stań przy mnie, bracie, albowiem jestem ranny!"
     },
     "HM1AMBW2": {
       "filename": "HM1AMBW2.WAV",
@@ -1246,7 +1246,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zostałem zaatakowany!"
+      "text_tts": "[krzyczy] Zostałem zaatakowany!"
     },
     "HM1AMBW3": {
       "filename": "Hm1ambw3.wav",
@@ -1260,7 +1260,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Widzisz, kto to uczynił?"
+      "text_tts": "[krzyczy] Widzisz, kto to uczynił?"
     },
     "HM1ATL_1": {
       "filename": "HM1ATL_1.WAV",
@@ -1274,7 +1274,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Budowniczy! Dodaj mi sił!"
+      "text_tts": "[ze złością] Budowniczy! Dodaj mi sił!"
     },
     "HM1ATL_2": {
       "filename": "HM1ATL_2.WAV",
@@ -1288,7 +1288,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Budowniczy! Wspomóż mój cios!"
+      "text_tts": "[ze złością] Budowniczy! Wspomóż mój cios!"
     },
     "HM1ATL_3": {
       "filename": "HM1ATL_3.WAV",
@@ -1368,7 +1368,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Kładź się na me kowadło, złodzieju!"
+      "text_tts": "[krzyczy] Kładź się na me kowadło, złodzieju!"
     },
     "HM1ATN_2": {
       "filename": "HM1ATN_2.WAV",
@@ -1382,7 +1382,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Rozłupię ci kości, nim stąd ujdziesz!"
+      "text_tts": "[krzyczy] Rozłupię ci kości, nim stąd ujdziesz!"
     },
     "HM1ATN_3": {
       "filename": "HM1ATN_3.WAV",
@@ -1444,7 +1444,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Rozpadnij się przed potęgą Budowniczego!"
+      "text_tts": "[krzyczy] Rozpadnij się przed potęgą Budowniczego!"
     },
     "HM1ATN_7": {
       "filename": "HM1ATN_7.WAV",
@@ -1458,7 +1458,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz przeleje się twa krew!"
+      "text_tts": "[krzyczy] Teraz przeleje się twa krew!"
     },
     "HM1ATN_8": {
       "filename": "HM1ATN_8.WAV",
@@ -1472,7 +1472,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Przyjmij należne ci ciosy!"
+      "text_tts": "[krzyczy] Przyjmij należne ci ciosy!"
     },
     "HM1ATN_9": {
       "filename": "HM1ATN_9.WAV",
@@ -1486,7 +1486,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Poczuj ostrze swego grzechu!"
+      "text_tts": "[krzyczy] Poczuj ostrze swego grzechu!"
     },
     "HM1ATN_A": {
       "filename": "HM1ATN_A.WAV",
@@ -1516,7 +1516,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ręka Budowniczego powali cię na me wezwanie!"
+      "text_tts": "[krzyczy] Ręka Budowniczego powali cię na me wezwanie!"
     },
     "HM1ATP_2": {
       "filename": "Hm1atp_2.wav",
@@ -1541,7 +1541,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] /zsɨwam/ na ciebie twą zgubę!"
+      "text_tts": "[krzyczy] /zsɨwam/ na ciebie twą zgubę!"
     },
     "HM1ATP_3": {
       "filename": "Hm1atp_3.wav",
@@ -1555,7 +1555,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Budowniczy, poraź tego niegodziwca!"
+      "text_tts": "[krzyczy] Budowniczy, poraź tego niegodziwca!"
     },
     "HM1ATW_1": {
       "filename": "HM1ATW_1.WAV",
@@ -1569,7 +1569,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ręka Budowniczego wnet da mi zwycięstwo!"
+      "text_tts": "[krzyczy] Ręka Budowniczego wnet da mi zwycięstwo!"
     },
     "HM1ATW_2": {
       "filename": "HM1ATW_2.WAV",
@@ -1583,7 +1583,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Słabniesz już!"
+      "text_tts": "[krzyczy] Słabniesz już!"
     },
     "HM1ATWW1": {
       "filename": "HM1ATWW1.WAV",
@@ -1597,7 +1597,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jeszcze jeden cios, mój bracie!"
+      "text_tts": "[krzyczy] Jeszcze jeden cios, mój bracie!"
     },
     "HM1BAK_1": {
       "filename": "HM1BAK_1.WAV",
@@ -1767,7 +1767,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Tym razem miałeś szczęście!"
+      "text_tts": "[ze złością] Tym razem miałeś szczęście!"
     },
     "HM1BKD_2": {
       "filename": "HM1BKD_2.WAV",
@@ -1781,7 +1781,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie zdołasz bronić się wiecznie!"
+      "text_tts": "[ze złością] Nie zdołasz bronić się wiecznie!"
     },
     "HM1BKD_3": {
       "filename": "HM1BKD_3.WAV",
@@ -1806,7 +1806,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jeśli nie ten cios, to następny cię dosięgnie!"
+      "text_tts": "[ze złością] Jeśli nie ten cios, to następny cię dosięgnie!"
     },
     "HM1BKDW1": {
       "filename": "HM1BKDW1.WAV",
@@ -1820,7 +1820,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Czy zdołasz przełamać jego gardę?"
+      "text_tts": "[ze złością] Czy zdołasz przełamać jego gardę?"
     },
     "HM1BLK_1": {
       "filename": "HM1BLK_1.WAV",
@@ -1834,7 +1834,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Twe ciosy są jak woda!"
+      "text_tts": "[ze złością] Twe ciosy są jak woda!"
     },
     "HM1BLK_2": {
       "filename": "HM1BLK_2.WAV",
@@ -1848,7 +1848,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie myśl, że zdołasz mnie zranić!"
+      "text_tts": "[ze złością] Nie myśl, że zdołasz mnie zranić!"
     },
     "HM1BLK_3": {
       "filename": "HM1BLK_3.WAV",
@@ -1862,7 +1862,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie możesz zwyciężyć!"
+      "text_tts": "[ze złością] Nie możesz zwyciężyć!"
     },
     "HM1BLKW1": {
       "filename": "HM1BLKW1.WAV",
@@ -1880,7 +1880,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ten łotr jest powolny! [laughs]"
+      "text_tts": "[ze złością] Ten łotr jest powolny! [śmieje się]"
     },
     "HM1BOD_1": {
       "filename": "HM1BOD_1.WAV",
@@ -1905,7 +1905,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Powstańcie! Morderstwo! Zabójca!"
+      "text_tts": "[ze złością] Powstańcie! Morderstwo! Zabójca!"
     },
     "HM1BOD_2": {
       "filename": "HM1BOD_2.WAV",
@@ -1919,7 +1919,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] I rzekli wierni: \"Oto berłem prawości wykuto sprawiedliwość\"."
+      "text_tts": "[ze złością] I rzekli wierni: \"Oto berłem prawości wykuto sprawiedliwość\"."
     },
     "HM1BOD_3": {
       "filename": "HM1BOD_3.WAV",
@@ -1944,7 +1944,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Na Budowniczego, do mnie! Jeden z naszych został złamany, a życie jego przelane!"
+      "text_tts": "[ze złością] Na Budowniczego, do mnie! Jeden z naszych został złamany, a życie jego przelane!"
     },
     "HM1C0311": {
       "filename": "HM1C0311.WAV",
@@ -2518,7 +2518,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[cough] Przeklęty ten pył!"
+      "text_tts": "[kaszle] Przeklęty ten pył!"
     },
     "HM1C0703": {
       "filename": "hm1c0703.wav",
@@ -3005,7 +3005,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz nie ujdzie ci płazem!"
+      "text_tts": "[krzyczy] Teraz nie ujdzie ci płazem!"
     },
     "HM1CHGA3": {
       "filename": "HM1CHGA3.WAV",
@@ -3019,7 +3019,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mój młot czeka na ciebie!"
+      "text_tts": "[krzyczy] Mój młot czeka na ciebie!"
     },
     "HM1CHGA4": {
       "filename": "HM1CHGA4.WAV",
@@ -3047,7 +3047,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Osłaniaj moje plecy!"
+      "text_tts": "[krzyczy] Osłaniaj moje plecy!"
     },
     "HM1CHGW2": {
       "filename": "HM1CHGW2.WAV",
@@ -3061,7 +3061,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stań ze mną przeciw wrogowi, a niechybnie zwyciężymy!"
+      "text_tts": "[krzyczy] Stań ze mną przeciw wrogowi, a niechybnie zwyciężymy!"
     },
     "HM1CHGW3": {
       "filename": "HM1CHGW3.WAV",
@@ -3075,7 +3075,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wesprzyj me ramię swym silnym ramieniem."
+      "text_tts": "[krzyczy] Wesprzyj me ramię swym silnym ramieniem."
     },
     "HM1DET_1": {
       "filename": "HM1DET_1.WAV",
@@ -3089,7 +3089,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Czyżbyś się lękał?"
+      "text_tts": "[ze złością] Czyżbyś się lękał?"
     },
     "HM1DET_2": {
       "filename": "HM1DET_2.WAV",
@@ -3103,7 +3103,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Tchórz!"
+      "text_tts": "[ze złością] Tchórz!"
     },
     "HM1DET_3": {
       "filename": "HM1DET_3.WAV",
@@ -3117,7 +3117,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie powstrzymasz swej zguby!"
+      "text_tts": "[ze złością] Nie powstrzymasz swej zguby!"
     },
     "HM1DETW1": {
       "filename": "HM1DETW1.WAV",
@@ -3142,7 +3142,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Możemy poczekać... niegodziwcze."
+      "text_tts": "[ze złością] Możemy poczekać... niegodziwcze."
     },
     "HM1DIEA1": {
       "filename": "HM1DIEA1.WAV",
@@ -3357,7 +3357,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HM1GAG_2": {
       "filename": "hm1gag_2.wav",
@@ -3376,7 +3376,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HM1GAG_3": {
       "filename": "hm1gag_3.wav",
@@ -3392,7 +3392,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HM1HHI_1": {
       "filename": "HM1HHI_1.WAV",
@@ -3458,7 +3458,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twoja krew stanie się zaprawą Budowniczego!"
+      "text_tts": "[krzyczy] Twoja krew stanie się zaprawą Budowniczego!"
     },
     "HM1HIT_2": {
       "filename": "HM1HIT_2.WAV",
@@ -3472,7 +3472,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Poczuj, jak uchodzi z ciebie siła!"
+      "text_tts": "[krzyczy] Poczuj, jak uchodzi z ciebie siła!"
     },
     "HM1HIT_3": {
       "filename": "HM1HIT_3.WAV",
@@ -3486,7 +3486,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twój ból da ci naukę!"
+      "text_tts": "[krzyczy] Twój ból da ci naukę!"
     },
     "HM1HIT_4": {
       "filename": "HM1HIT_4.WAV",
@@ -3500,7 +3500,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Poczuj, jak kruszy się twój opór!"
+      "text_tts": "[krzyczy] Poczuj, jak kruszy się twój opór!"
     },
     "HM1HITW1": {
       "filename": "HM1HITW1.WAV",
@@ -3514,7 +3514,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niegodziwiec chwieje się!"
+      "text_tts": "[krzyczy] Niegodziwiec chwieje się!"
     },
     "HM1HITW2": {
       "filename": "HM1HITW2.WAV",
@@ -3528,7 +3528,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niech twój cios wtóruje mojemu, bracie!"
+      "text_tts": "[krzyczy] Niech twój cios wtóruje mojemu, bracie!"
     },
     "HM1HLO_1": {
       "filename": "HM1HLO_1.WAV",
@@ -3634,7 +3634,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Osłaniaj mnie, bracie!"
+      "text_tts": "[krzyczy] Osłaniaj mnie, bracie!"
     },
     "HM1HND_1": {
       "filename": "HM1HND_1.WAV",
@@ -3648,7 +3648,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ten błąd przypłacisz życiem!"
+      "text_tts": "[ze złością] Ten błąd przypłacisz życiem!"
     },
     "HM1HND_2": {
       "filename": "HM1HND_2.WAV",
@@ -3662,7 +3662,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Oto Łaska Budowniczego okrywa mnie niczym zbroja!"
+      "text_tts": "[ze złością] Oto Łaska Budowniczego okrywa mnie niczym zbroja!"
     },
     "HM1HND_3": {
       "filename": "HM1HND_3.WAV",
@@ -3676,7 +3676,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Czy to miało mnie zaboleć?"
+      "text_tts": "[ze złością] Czy to miało mnie zaboleć?"
     },
     "HM1LAR_1": {
       "filename": "HM1LAR_1.WAV",
@@ -3729,7 +3729,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Przeklęte me słabnące oczy. Dokąd zbiegł intruz?"
+      "text_tts": "[ze złością] Przeklęte me słabnące oczy. Dokąd zbiegł intruz?"
     },
     "HM1LOS_2": {
       "filename": "HM1LOS_2.WAV",
@@ -3743,7 +3743,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Dokąd pobiegł?"
+      "text_tts": "[ze złością] Dokąd pobiegł?"
     },
     "HM1LOS_3": {
       "filename": "HM1LOS_3.WAV",
@@ -3757,7 +3757,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie umkniesz mi na długo, złodzieju!"
+      "text_tts": "[ze złością] Nie umkniesz mi na długo, złodzieju!"
     },
     "HM1M1001": {
       "filename": "HM1M1001.WAV",
@@ -3806,7 +3806,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] /t͡sɔ/ ty wyprawiasz? Zaraz, kim ty jesteś? Chwila! Szpieg, intruz!"
+      "text_tts": "[ze złością] /t͡sɔ/ ty wyprawiasz? Zaraz, kim ty jesteś? Chwila! Szpieg, intruz!"
     },
     "HM1M1002": {
       "filename": "hm1m1002.wav",
@@ -3856,7 +3856,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Reguły nie zezwalają nowicjuszom na wstęp do koszar, o czym dobrze powinieneś wiedzieć. Odejdź."
+      "text_tts": "[ze złością] Reguły nie zezwalają nowicjuszom na wstęp do koszar, o czym dobrze powinieneś wiedzieć. Odejdź."
     },
     "HM1M1004": {
       "filename": "hm1m1004.wav",
@@ -3944,7 +3944,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Cóż za nagła sprawa każe ci tak pędzić? Zwolnij, nowicjuszu!"
+      "text_tts": "[ze złością] Cóż za nagła sprawa każe ci tak pędzić? Zwolnij, nowicjuszu!"
     },
     "HM1M1007": {
       "filename": "hm1m1007.wav",
@@ -3986,7 +3986,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Otworzyć bramę!"
+      "text_tts": "[krzyczy] Otworzyć bramę!"
     },
     "HM1M1010": {
       "filename": "HM1M1010.WAV",
@@ -4025,7 +4025,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Co ty tu robisz, nowicjuszu? Czekaj, ty nie jesteś... Stój, łotrze!"
+      "text_tts": "[ze złością] Co ty tu robisz, nowicjuszu? Czekaj, ty nie jesteś... Stój, łotrze!"
     },
     "HM1M1301": {
       "filename": "hm1m1301.wav",
@@ -4131,7 +4131,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie trać więcej czasu. Sprowadź do nas Arcykapłana."
+      "text_tts": "[ze złością] Nie trać więcej czasu. Sprowadź do nas Arcykapłana."
     },
     "HM1M1303": {
       "filename": "HM1M1303.WAV",
@@ -4333,7 +4333,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Uratowałeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj najświętszy z naszych artefaktów, albo jesteśmy zgubieni."
+      "text_tts": "[ze złością] Uratowałeś naszego Arcykapłana, lecz nie przyniosłeś nam Dłuta. Odzyskaj najświętszy z naszych artefaktów, albo jesteśmy zgubieni."
     },
     "HM1M1311": {
       "filename": "HM1M1311.WAV",
@@ -4380,7 +4380,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Odzyskanie Dłuta jest opatrznościowe, lecz musimy mieć naszego Arcykapłana. Pospiesz się!"
+      "text_tts": "[ze złością] Odzyskanie Dłuta jest opatrznościowe, lecz musimy mieć naszego Arcykapłana. Pospiesz się!"
     },
     "HM1M1313": {
       "filename": "HM1M1313.WAV",
@@ -4452,7 +4452,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej! Rabusiu!"
+      "text_tts": "[krzyczy] Złodziej! Rabusiu!"
     },
     "HM1MUTT1": {
       "filename": "HM1MUTT1.WAV",
@@ -4564,7 +4564,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Grasuje tu morderca! Już doszło do jednej śmierci!"
+      "text_tts": "[krzyczy] Grasuje tu morderca! Już doszło do jednej śmierci!"
     },
     "HM1RINT1": {
       "filename": "HM1RINT1.WAV",
@@ -4597,7 +4597,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] W budynku jest uzbrojony złodziej! Rzućcie się na niego, gdy go ujrzycie!"
+      "text_tts": "[krzyczy] W budynku jest uzbrojony złodziej! Rzućcie się na niego, gdy go ujrzycie!"
     },
     "HM1RINT2": {
       "filename": "HM1RINT2.WAV",
@@ -4622,7 +4622,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Dostrzegłem kogoś, kto może być zbiegłym więźniem. Strzeżcie się!"
+      "text_tts": "[krzyczy] Dostrzegłem kogoś, kto może być zbiegłym więźniem. Strzeżcie się!"
     },
     "HM1RINT3": {
       "filename": "HM1RINT3.WAV",
@@ -4636,7 +4636,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Strzeżcie się włamywacza pośród dzieci Budowniczego."
+      "text_tts": "[krzyczy] Strzeżcie się włamywacza pośród dzieci Budowniczego."
     },
     "HM1RMIS1": {
       "filename": "HM1RMIS1.WAV",
@@ -4686,7 +4686,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ktoś tu był... bezprawnie. Miejcie oczy otwarte!"
+      "text_tts": "[ze złością] Ktoś tu był... bezprawnie. Miejcie oczy otwarte!"
     },
     "HM1ROTH2": {
       "filename": "HM1ROTH2.WAV",
@@ -4711,7 +4711,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Czyś zauważył cokolwiek? Przed chwilą coś się tu działo."
+      "text_tts": "[ze złością] Czyś zauważył cokolwiek? Przed chwilą coś się tu działo."
     },
     "HM1ROTH3": {
       "filename": "HM1ROTH3.WAV",
@@ -4736,7 +4736,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Podejrzewam, że ktoś jest w budynku. Zachowajcie czujność."
+      "text_tts": "[ze złością] Podejrzewam, że ktoś jest w budynku. Zachowajcie czujność."
     },
     "HM1RUNA1": {
       "filename": "HM1RUNA1.WAV",
@@ -4750,7 +4750,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Do mnie, bracia moi! Zagraża nam intruz!"
+      "text_tts": "[krzyczy] Do mnie, bracia moi! Zagraża nam intruz!"
     },
     "HM1RUNA2": {
       "filename": "HM1RUNA2.WAV",
@@ -4764,7 +4764,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Za broń i do mnie!"
+      "text_tts": "[krzyczy] Za broń i do mnie!"
     },
     "HM1RUNA3": {
       "filename": "HM1RUNA3.WAV",
@@ -4789,7 +4789,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nasza straż jest wystawiona na próbę! Do mnie!"
+      "text_tts": "[krzyczy] Nasza straż jest wystawiona na próbę! Do mnie!"
     },
     "HM1SEC_1": {
       "filename": "HM1SEC_1.WAV",
@@ -4803,7 +4803,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tędy przechodził?"
+      "text_tts": "[ze złością] Kto tędy przechodził?"
     },
     "HM1SEC_2": {
       "filename": "HM1SEC_2.WAV",
@@ -4817,7 +4817,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz wkradł się między nas!"
+      "text_tts": "[krzyczy] Intruz wkradł się między nas!"
     },
     "HM1SEC_3": {
       "filename": "HM1SEC_3.WAV",
@@ -4831,7 +4831,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Baczcie na intruza!"
+      "text_tts": "[krzyczy] Baczcie na intruza!"
     },
     "HM1SMA_1": {
       "filename": "HM1SMA_1.WAV",
@@ -4845,7 +4845,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tu czynił spustoszenie?"
+      "text_tts": "[ze złością] Kto tu czynił spustoszenie?"
     },
     "HM1SMA_2": {
       "filename": "HM1SMA_2.WAV",
@@ -4859,7 +4859,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ten nieład nie wróży nic dobrego."
+      "text_tts": "[ze złością] Ten nieład nie wróży nic dobrego."
     },
     "HM1TELC1": {
       "filename": "HM1TELC1.WAV",
@@ -4884,7 +4884,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Do mnie! Za nim!"
+      "text_tts": "[krzyczy] Do mnie! Za nim!"
     },
     "HM1TELC2": {
       "filename": "HM1TELC2.WAV",
@@ -4909,7 +4909,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tędy! Intruz ucieka!"
+      "text_tts": "[krzyczy] Tędy! Intruz ucieka!"
     },
     "HM1TELC3": {
       "filename": "HM1TELC3.WAV",
@@ -4923,7 +4923,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz jest tutaj!"
+      "text_tts": "[krzyczy] Intruz jest tutaj!"
     },
     "HM1TELR1": {
       "filename": "HM1TELR1.WAV",
@@ -4956,7 +4956,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mamy intruza! Szybko! Do mnie!"
+      "text_tts": "[krzyczy] Mamy intruza! Szybko! Do mnie!"
     },
     "HM1TELR2": {
       "filename": "HM1TELR2.WAV",
@@ -4970,7 +4970,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz wkradł się między nas!"
+      "text_tts": "[krzyczy] Intruz wkradł się między nas!"
     },
     "HM1TELR3": {
       "filename": "HM1TELR3.WAV",
@@ -4984,7 +4984,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Strzeżcie się tego łotra!"
+      "text_tts": "[krzyczy] Strzeżcie się tego łotra!"
     }
   }
 }

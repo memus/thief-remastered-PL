@@ -323,7 +323,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "MG1A0CO3": {
       "filename": "MG1A0CO3.WAV",
@@ -339,7 +339,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "MG1A0CO4": {
       "filename": "mg1a0co4.wav",
@@ -758,7 +758,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Krew mojego brata plami twe dłonie. Teraz twoja krew splami moje!"
+      "text_tts": "[krzyczy] Krew mojego brata plami twe dłonie. Teraz twoja krew splami moje!"
     },
     "MG1A3NA1": {
       "filename": "mg1a3na1.wav",
@@ -772,7 +772,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie podnoś na mnie broni, ostrzegam cię!"
+      "text_tts": "[krzyczy] Nie podnoś na mnie broni, ostrzegam cię!"
     },
     "MG1A3NA2": {
       "filename": "mg1a3na2.wav",
@@ -786,7 +786,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój spokojnie."
+      "text_tts": "[krzyczy] Stój spokojnie."
     },
     "MG1A3NA3": {
       "filename": "MG1A3NA3.WAV",
@@ -800,7 +800,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Atak nic ci nie da, człowieku!"
+      "text_tts": "[krzyczy] Atak nic ci nie da, człowieku!"
     },
     "MG1A3NA4": {
       "filename": "mg1a3na4.wav",
@@ -814,7 +814,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mądrze byłoby się poddać."
+      "text_tts": "[krzyczy] Mądrze byłoby się poddać."
     },
     "MG1A3S_1": {
       "filename": "mg1a3s_1.wav",
@@ -828,7 +828,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie uciekaj!"
+      "text_tts": "[krzyczy] Nie uciekaj!"
     },
     "MG1A3S_2": {
       "filename": "mg1a3s_2.wav",
@@ -842,7 +842,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie próbuj zbiec!"
+      "text_tts": "[krzyczy] Nie próbuj zbiec!"
     },
     "MG1A3S_3": {
       "filename": "mg1a3s_3.wav",
@@ -856,7 +856,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie należysz tutaj!"
+      "text_tts": "[krzyczy] Nie należysz tutaj!"
     },
     "MG1A3SE1": {
       "filename": "MG1A3SE1.WAV",
@@ -881,7 +881,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uciekaj, póki możesz! Pragniemy pozostać sami."
+      "text_tts": "[krzyczy] Uciekaj, póki możesz! Pragniemy pozostać sami."
     },
     "MG1A3SE2": {
       "filename": "MG1A3SE2.WAV",
@@ -895,7 +895,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ciemność nie ochroni cię na długo!"
+      "text_tts": "[krzyczy] Ciemność nie ochroni cię na długo!"
     },
     "MG1A3SE3": {
       "filename": "MG1A3SE3.WAV",
@@ -909,7 +909,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nie uciekniesz przed swym losem!"
+      "text_tts": "[krzyczy] Nie uciekniesz przed swym losem!"
     },
     "MG1ALMA1": {
       "filename": "MG1ALMA1.WAV",
@@ -923,7 +923,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ten alarm to twój dzwon pogrzebowy!"
+      "text_tts": "[krzyczy] Ten alarm to twój dzwon pogrzebowy!"
     },
     "MG1ALMW1": {
       "filename": "MG1ALMW1.WAV",
@@ -937,7 +937,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ostrzeż pozostałych, bracie magu!"
+      "text_tts": "[krzyczy] Ostrzeż pozostałych, bracie magu!"
     },
     "MG1AMB_1": {
       "filename": "MG1AMB_1.WAV",
@@ -962,7 +962,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[groans] Uuaach! Czuję ukłucie z mroku!"
+      "text_tts": "[jęczy] Uuaach! Czuję ukłucie z mroku!"
     },
     "MG1AMB_2": {
       "filename": "mg1amb_2.wav",
@@ -1004,7 +1004,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[groans] Uuch! Woda mego życia uchodzi ze mnie."
+      "text_tts": "[jęczy] Uuch! Woda mego życia uchodzi ze mnie."
     },
     "MG1ATB_1": {
       "filename": "mg1atb_1.wav",
@@ -1018,7 +1018,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Twój trup nakarmi ziemię!"
+      "text_tts": "[krzyczy] Twój trup nakarmi ziemię!"
     },
     "MG1ATB_2": {
       "filename": "MG1ATB_2.WAV",
@@ -1032,7 +1032,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wracaj do Wiecznego Ognia, najeźdźco!"
+      "text_tts": "[krzyczy] Wracaj do Wiecznego Ognia, najeźdźco!"
     },
     "MG1ATB_3": {
       "filename": "MG1ATB_3.WAV",
@@ -1046,7 +1046,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niech pochłonie cię ciemność!"
+      "text_tts": "[krzyczy] Niech pochłonie cię ciemność!"
     },
     "MG1BAK_1": {
       "filename": "mg1bak_1.wav",
@@ -1155,7 +1155,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niech mądrość prowadzi cię w twej podróży, poległy."
+      "text_tts": "[krzyczy] Niech mądrość prowadzi cię w twej podróży, poległy."
     },
     "MG1CHGA1": {
       "filename": "mg1chga1.wav",
@@ -1169,7 +1169,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Obrócę cię w popiół, łotrze!"
+      "text_tts": "[krzyczy] Obrócę cię w popiół, łotrze!"
     },
     "MG1CHGA2": {
       "filename": "MG1CHGA2.WAV",
@@ -1183,7 +1183,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zobaczę, jak krwawisz, złodzieju!"
+      "text_tts": "[krzyczy] Zobaczę, jak krwawisz, złodzieju!"
     },
     "MG1CHGW1": {
       "filename": "MG1CHGW1.WAV",
@@ -1197,7 +1197,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Musimy obezwładnić tego intruza!"
+      "text_tts": "[krzyczy] Musimy obezwładnić tego intruza!"
     },
     "MG1CHGW2": {
       "filename": "mg1chgw2.wav",
@@ -1222,7 +1222,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wyślemy cię na następną ścieżkę, fałszywy!"
+      "text_tts": "[krzyczy] Wyślemy cię na następną ścieżkę, fałszywy!"
     },
     "MG1DIEA1": {
       "filename": "mg1diea1.wav",
@@ -1302,7 +1302,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[screams] Nieeee!"
+      "text_tts": "[wrzeszczy] Nieeee!"
     },
     "MG1DIEC3": {
       "filename": "MG1DIEC3.WAV",
@@ -1447,7 +1447,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] Ha ha ha! Nie lękaj się swej śmierci!"
+      "text_tts": "[śmieje się] Ha ha ha! Nie lękaj się swej śmierci!"
     },
     "MG1HITW1": {
       "filename": "MG1HITW1.WAV",
@@ -1539,7 +1539,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[groans] Aach! Gasnę!"
+      "text_tts": "[jęczy] Aach! Gasnę!"
     },
     "MG1HND_1": {
       "filename": "MG1HND_1.WAV",
@@ -1578,7 +1578,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wielki znak konfliktu."
+      "text_tts": "[krzyczy] Wielki znak konfliktu."
     },
     "MG1LAR_2": {
       "filename": "MG1LAR_2.WAV",
@@ -1592,7 +1592,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To nie jest dzieło magów!"
+      "text_tts": "[krzyczy] To nie jest dzieło magów!"
     },
     "MG1LOS_1": {
       "filename": "mg1los_1.wav",
@@ -1698,7 +1698,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zabrał naszą własność i nasz spokój ducha."
+      "text_tts": "[krzyczy] Zabrał naszą własność i nasz spokój ducha."
     },
     "MG1MIS_2": {
       "filename": "mg1mis_2.wav",
@@ -1723,7 +1723,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Czegoś brakuje."
+      "text_tts": "[krzyczy] Czegoś brakuje."
     },
     "MG1RBOD1": {
       "filename": "MG1RBOD1.WAV",
@@ -1874,7 +1874,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wrócę z większą liczbą braci, intruzie!"
+      "text_tts": "[krzyczy] Wrócę z większą liczbą braci, intruzie!"
     },
     "MG1RUNA2": {
       "filename": "MG1RUNA2.WAV",
@@ -1899,7 +1899,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Magowie! Zjednoczcie się przeciw temu zagrożeniu!"
+      "text_tts": "[krzyczy] Magowie! Zjednoczcie się przeciw temu zagrożeniu!"
     },
     "MG1SEC_1": {
       "filename": "MG1SEC_1.WAV",
@@ -1913,7 +1913,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Nasze sanktuarium zostało najechane!"
+      "text_tts": "[krzyczy] Nasze sanktuarium zostało najechane!"
     },
     "MG1SEC_2": {
       "filename": "MG1SEC_2.WAV",
@@ -1927,7 +1927,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mury zostały sforsowane!"
+      "text_tts": "[krzyczy] Mury zostały sforsowane!"
     },
     "MG1SMA_1": {
       "filename": "MG1SMA_1.WAV",
@@ -1969,7 +1969,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz został ujawniony!"
+      "text_tts": "[krzyczy] Intruz został ujawniony!"
     },
     "MG1TELC2": {
       "filename": "MG1TELC2.WAV",
@@ -1994,7 +1994,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Me poszukiwania dobiegły końca! Widziałem intruza."
+      "text_tts": "[krzyczy] Me poszukiwania dobiegły końca! Widziałem intruza."
     },
     "MG1TELC3": {
       "filename": "mg1telc3.wav",
@@ -2008,7 +2008,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej wyszedł na światło."
+      "text_tts": "[krzyczy] Złodziej wyszedł na światło."
     },
     "MG1TELR1": {
       "filename": "mg1telr1.wav",

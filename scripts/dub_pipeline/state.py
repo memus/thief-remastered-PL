@@ -13,6 +13,7 @@ from typing import Any, Mapping
 
 from scripts import apply_atempo, batch_queue
 from scripts.dub_pipeline.config import PipelineConfig, find_en_wav
+from scripts.dub_pipeline.dialogue_context import DialogueContextIndex
 from scripts.dub_pipeline.kex_postprocess import run_kex_postprocess
 from scripts.dub_pipeline.lexicon import LexiconEntry, load_lexicon, save_lexicon
 
@@ -267,7 +268,11 @@ def reconcile(
         in_reviewed = key in reviewed_by_key
         in_flagged = key in flagged_by_key
 
-        is_human_accepted = (in_reviewed or q_status == "fixed") and (not in_flagged) and (q_status != "rework")
+        is_human_accepted = (
+            (in_reviewed or q_status == "fixed")
+            and (not in_flagged)
+            and (q_status not in {"rework", "in_batch", "ready_to_listen"})
+        )
         line = lines.get(key)
 
         if is_human_accepted:
@@ -525,6 +530,7 @@ def next_batch(
     lexicon_entries = load_lexicon(cfg.tts_lexicon_path)
     overrides = _load_overrides_for_voice(cfg.overrides_dir, canonical_voice)
     stt_en_cache = _load_stt_en_cache(cfg, canonical_voice)
+    dialogue_index = DialogueContextIndex.from_config(cfg)
 
     has_calibrated_baseline = False
     if cfg.qa_baselines_path.is_file():
@@ -536,29 +542,63 @@ def next_batch(
 
     selected: list[tuple[str, str, str, str | None]] = []  # (key, path, source_bucket, note)
     seen_keys: set[str] = set()
+    preserved_ready: list[dict[str, Any]] = []
 
     def is_locked(k: str) -> bool:
         line = lines.get(k)
         return line is not None and line.get("status") == "human_accepted"
 
-    # 1. rework z aktywnego batch_queue.json
-    if mode in {"priority", "flagged_only"} and isinstance(queue, dict):
+    same_voice_queue_items: list[dict[str, Any]] = []
+    if isinstance(queue, dict):
         q_voice = str(queue.get("voice") or "")
         if q_voice.lower() == canonical_voice.lower():
-            for item in queue.get("items", []):
-                if not isinstance(item, dict) or item.get("status") != "rework":
-                    continue
-                p = str(item.get("path") or "")
-                k = key_from_wav_path(p)
-                if k in seen_keys or is_locked(k):
-                    continue
-                selected.append((k, p, "rework", item.get("note")))
-                seen_keys.add(k)
-                if len(selected) >= limit:
-                    break
+            same_voice_queue_items = [
+                item for item in queue.get("items", []) if isinstance(item, dict) and item.get("path")
+            ]
+
+    # 0. Zachowaj gotowe do odsłuchu (ready_to_listen) z aktywnego batch_queue.json,
+    #    o ile nie zostały ponownie oflagowane ani zaakceptowane.
+    for item in same_voice_queue_items:
+        if item.get("status") != "ready_to_listen":
+            continue
+        p = str(item.get("path") or "")
+        k = key_from_wav_path(p)
+        if k in seen_keys or k in flagged_keys or is_locked(k):
+            continue
+        preserved_ready.append(dict(item))
+        seen_keys.add(k)
+
+    # 1. rework z aktywnego batch_queue.json
+    if mode in {"priority", "flagged_only"}:
+        for item in same_voice_queue_items:
+            if item.get("status") != "rework":
+                continue
+            p = str(item.get("path") or "")
+            k = key_from_wav_path(p)
+            if k in seen_keys or is_locked(k):
+                continue
+            selected.append((k, p, "rework", item.get("note")))
+            seen_keys.add(k)
+            if len(selected) >= limit:
+                break
+
+    # 1b. niedokończone in_batch z aktywnego batch_queue.json
+    if mode in {"priority", "flagged_only"} and len(preserved_ready) + len(selected) < limit:
+        for item in same_voice_queue_items:
+            if item.get("status") != "in_batch":
+                continue
+            p = str(item.get("path") or "")
+            k = key_from_wav_path(p)
+            if k in seen_keys or is_locked(k):
+                continue
+            bucket = "flagged" if k in flagged_keys else "in_batch"
+            selected.append((k, p, bucket, item.get("note")))
+            seen_keys.add(k)
+            if len(preserved_ready) + len(selected) >= limit:
+                break
 
     # 2. flagged z review_state.json
-    if mode in {"priority", "flagged_only"} and len(selected) < limit:
+    if mode in {"priority", "flagged_only"} and len(preserved_ready) + len(selected) < limit:
         for p in flagged_paths:
             if batch_queue.extract_voice(p).lower() != canonical_voice.lower():
                 continue
@@ -567,23 +607,17 @@ def next_batch(
                 continue
             selected.append((k, p, "flagged", None))
             seen_keys.add(k)
-            if len(selected) >= limit:
+            if len(preserved_ready) + len(selected) >= limit:
                 break
 
     # 3. unreviewed
-    active_queue_keys: set[str] = set()
-    if isinstance(queue, dict):
-        q_voice = str(queue.get("voice") or "")
-        if q_voice.lower() == canonical_voice.lower():
-            active_queue_keys = {
-                key_from_wav_path(item["path"])
-                for item in queue.get("items", [])
-                if isinstance(item, dict)
-                and item.get("status") in {"rework", "in_batch", "ready_to_listen"}
-                and item.get("path")
-            }
+    active_queue_keys: set[str] = {
+        key_from_wav_path(item["path"])
+        for item in same_voice_queue_items
+        if item.get("status") in {"rework", "in_batch", "ready_to_listen"}
+    }
 
-    if mode in {"priority", "unreviewed_only"} and len(selected) < limit:
+    if mode in {"priority", "unreviewed_only"} and len(preserved_ready) + len(selected) < limit:
         for p in _discover_unreviewed_wavs(cfg, canonical_voice):
             k = key_from_wav_path(p)
             if (
@@ -596,7 +630,7 @@ def next_batch(
                 continue
             selected.append((k, p, "unreviewed", None))
             seen_keys.add(k)
-            if len(selected) >= limit:
+            if len(preserved_ready) + len(selected) >= limit:
                 break
 
     now = _now_iso()
@@ -665,6 +699,7 @@ def next_batch(
                 "attempt_budget": attempt_budget,
                 "attempts_used": line.get("attempts_used_in_turn", 0),
                 "applicable_lexicon_rules": applicable_rules,
+                "dialogue_context": dialogue_index.get_context(stem, voice=canonical_voice),
             }
         )
 
@@ -675,7 +710,7 @@ def next_batch(
             "batch_id": now,
             "voice": canonical_voice,
             "updated_at": now,
-            "items": queue_items,
+            "items": preserved_ready + queue_items,
         },
     )
 

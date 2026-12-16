@@ -76,7 +76,7 @@
         "model_id": "eleven_v4_turbo",
         "language_code": "pl",
         "output_format": "mp3_44100_192",
-        "notes": "Dla emocjonalnych kwestii jak MURBAD stosować tagi ekspresji i stability=0.0 (np. '[shocked] O nie! [sighs] ...')."
+        "notes": "Dla emocjonalnych kwestii jak MURBAD stosować polskie tagi ekspresji i stability=0.0 (np. '[w szoku] O nie! [wzdycha] ...')."
       },
       "fx_chain": {
         "engine": "ffmpeg + numpy convolution IR",
@@ -187,11 +187,26 @@
         "reverb": {
           "type": "convolution_dungeon_discrete",
           "early_reflections_ms": [
-            [26.0, 1.0],
-            [44.0, 0.76],
-            [68.0, 0.58],
-            [98.0, 0.42],
-            [138.0, 0.28]
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
           ],
           "late_start_s": 0.065,
           "late_density": 0.05,
@@ -233,11 +248,26 @@
         "reverb": {
           "type": "convolution_dungeon_discrete",
           "early_reflections_ms": [
-            [26.0, 1.0],
-            [44.0, 0.76],
-            [68.0, 0.58],
-            [98.0, 0.42],
-            [138.0, 0.28]
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
           ],
           "late_start_s": 0.065,
           "late_density": 0.05,
@@ -279,11 +309,26 @@
         "reverb": {
           "type": "convolution_dungeon_discrete",
           "early_reflections_ms": [
-            [26.0, 1.0],
-            [44.0, 0.76],
-            [68.0, 0.58],
-            [98.0, 0.42],
-            [138.0, 0.28]
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
           ],
           "late_start_s": 0.065,
           "late_density": 0.05,
@@ -325,11 +370,26 @@
         "reverb": {
           "type": "convolution_dungeon_discrete",
           "early_reflections_ms": [
-            [26.0, 1.0],
-            [44.0, 0.76],
-            [68.0, 0.58],
-            [98.0, 0.42],
-            [138.0, 0.28]
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
           ],
           "late_start_s": 0.065,
           "late_density": 0.05,
@@ -352,7 +412,7 @@
   "Hammer2": {
     "voice_id": "pqHfZKP75CvOlQylNhV4",
     "source": "premade: Bill - Wise, Mature, Balanced",
-    "tts_prefix": "[gruff, slow, dim-witted, slurred, heavy medieval guard voice]",
+    "tts_prefix": "[szorstki, powolny, tępy, niewyraźny, ciężki głos średniowiecznego strażnika]",
     "voice_settings": {
       "model_id": "eleven_v4_turbo",
       "stability": 0.0,
@@ -367,11 +427,26 @@
         "reverb": {
           "type": "convolution_dungeon_discrete",
           "early_reflections_ms": [
-            [26.0, 1.0],
-            [44.0, 0.76],
-            [68.0, 0.58],
-            [98.0, 0.42],
-            [138.0, 0.28]
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
           ],
           "late_start_s": 0.065,
           "late_density": 0.05,
@@ -392,15 +467,14 @@
     }
   },
   "Hammer3": {
-    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
-    "source": "premade: Callum - Husky Trickster",
-    "tts_prefix": "[gruff, slow, dim-witted, rough medieval zealot]",
+    "voice_id": "gTixLx69tipZ6xMxGOE6",
+    "source": "generated: Hammer3",
     "voice_settings": {
       "model_id": "eleven_v4_turbo",
       "stability": 0.0,
       "similarity_boost": 0.8
     },
-    "updated_at": "2026-12-04T16:21:53+00:00",
+    "updated_at": "2026-12-15T16:18:00+00:00",
     "sound_profile": {
       "preset_name": "cave_v2",
       "description": "Młotowiec 3 (Hammer3): dyskretne echo lochów / kamiennego wyrobiska.",
@@ -409,11 +483,26 @@
         "reverb": {
           "type": "convolution_dungeon_discrete",
           "early_reflections_ms": [
-            [26.0, 1.0],
-            [44.0, 0.76],
-            [68.0, 0.58],
-            [98.0, 0.42],
-            [138.0, 0.28]
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
           ],
           "late_start_s": 0.065,
           "late_density": 0.05,
@@ -566,7 +655,7 @@
     "updated_at": "2026-12-04T19:45:30+00:00"
   },
   "thief2": {
-    "voice_id": "IGPCD1tQrvTuRA2wSAHv",
+    "voice_id": "Z0JpOv3vTStvvnMjvRVp",
     "cloned_from": [
       "TH206601.WAV",
       "TH206807.WAV",
@@ -574,17 +663,103 @@
       "TH206101.WAV",
       "TH2A0__1.WAV"
     ],
-    "updated_at": "2026-12-04T19:45:57+00:00"
+    "updated_at": "2026-12-16T16:55:00+01:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Złodziej 2 (thief2): dyskretny pogłos jaskini / kamiennego wyrobiska.",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "THIEF1": {
-    "voice_id": "kcfVW0p4AZpTiQE9DUPB",
-    "cloned_from": [
-      "TH106102.WAV",
-      "TH106907.WAV",
-      "TH1A0TK2.WAV",
-      "TH106905.WAV",
-      "TH106902.WAV"
-    ],
-    "updated_at": "2026-12-04T19:47:46+00:00"
+    "voice_id": "nY2ZUQaW28RgWsvZjLyv",
+    "source": "cloned: thief1",
+    "updated_at": "2026-12-15T18:48:06+01:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Złodziej 1 (THIEF1): dyskretny pogłos jaskini / kamiennego wyrobiska.",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   }
 }

@@ -318,6 +318,91 @@ class ReconcileAndBatchTestCase(unittest.TestCase):
         self.assertEqual(ov_after["items"]["HM3EXISTING"]["filename"], "CUSTOM.WAV")
         self.assertEqual(ov_after["items"]["HM3EXISTING"]["text_tts"], "Zaktualizowany")
 
+    def test_rework_clears_reviewed_adds_flagged_and_survives_next_batch(self) -> None:
+        p = "local/snd/Hammer3/Polish/HM3REW2.WAV"
+        _write_wav(self.root / p)
+        self._write_review_state(flagged=[], reviewed=[p])
+        self.cfg.batch_queue_path.write_text(
+            json.dumps(
+                {
+                    "batch_id": "b1",
+                    "voice": "Hammer3",
+                    "updated_at": "2026-12-15T18:00:00+0100",
+                    "items": [{"path": p, "status": "ready_to_listen"}],
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+        batch_queue.set_item_status(
+            path=p,
+            status="rework",
+            note="Popraw akcent",
+            queue_path=self.cfg.batch_queue_path,
+            state_path=self.cfg.review_state_path,
+            export_path=self.cfg.review_export_path,
+        )
+        rs = batch_queue.load_review_state(self.cfg.review_state_path)
+        self.assertEqual(rs["reviewed"], [])
+        self.assertEqual(rs["flagged"], [p])
+
+        res1 = state_mod.next_batch(self.cfg, voice="Hammer3", limit=5)
+        self.assertEqual([i["stem"] for i in res1["items"]], ["HM3REW2"])
+
+        # Drugie wywołanie next_batch (gdy w batch_queue jest już status in_batch)
+        # nie może przedwcześnie zamknąć linii jako human_accepted.
+        res2 = state_mod.next_batch(self.cfg, voice="Hammer3", limit=5)
+        self.assertEqual([i["stem"] for i in res2["items"]], ["HM3REW2"])
+        ps = state_mod.load_pipeline_state(self.cfg.pipeline_state_path)
+        self.assertNotEqual(ps["lines"]["hammer3/hm3rew2"]["status"], "human_accepted")
+
+    def test_next_batch_preserves_ready_to_listen_and_in_batch_items(self) -> None:
+        p_ready = "local/snd/Hammer3/Polish/HM3RDY.WAV"
+        p_inb = "local/snd/Hammer3/Polish/HM3INB.WAV"
+        p_unr = "local/snd/Hammer3/Polish/HM3NEW2.WAV"
+        _write_wav(self.root / p_ready)
+        _write_wav(self.root / p_inb)
+        _write_wav(self.root / p_unr)
+
+        # Nawet jeśli p_ready było kiedyś w reviewed, aktywny status ready_to_listen chroni przed lockiem
+        self._write_review_state(flagged=[], reviewed=[p_ready])
+        self.cfg.batch_queue_path.write_text(
+            json.dumps(
+                {
+                    "batch_id": "b1",
+                    "voice": "Hammer3",
+                    "updated_at": "2026-12-15T18:00:00+0100",
+                    "items": [
+                        {
+                            "path": p_ready,
+                            "status": "ready_to_listen",
+                            "ai_status": "qa_passed",
+                        },
+                        {
+                            "path": p_inb,
+                            "status": "in_batch",
+                            "note": "Dokończ",
+                        },
+                    ],
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+        res = state_mod.next_batch(self.cfg, voice="Hammer3", limit=5)
+        self.assertEqual([i["stem"] for i in res["items"]], ["HM3INB", "HM3NEW2"])
+
+        q_after = batch_queue.load_batch_queue(self.cfg.batch_queue_path)
+        self.assertEqual(
+            [(it["path"], it["status"]) for it in q_after["items"]],
+            [(p_ready, "ready_to_listen"), (p_inb, "in_batch"), (p_unr, "in_batch")],
+        )
+        self.assertEqual(q_after["items"][0]["ai_status"], "qa_passed")
+
 
 if __name__ == "__main__":
     unittest.main()

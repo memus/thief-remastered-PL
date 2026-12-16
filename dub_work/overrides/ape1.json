@@ -580,7 +580,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hhhgh... Teraz wiem, żeś tam jest."
+      "text_tts": "[ze złością] Hhhgh... Teraz wiem, żeś tam jest."
     },
     "AB1A2__2": {
       "filename": "ab1a2__2.wav",
@@ -594,7 +594,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kryj się dalej... i tak cię znajdę!"
+      "text_tts": "[ze złością] Kryj się dalej... i tak cię znajdę!"
     },
     "AB1A2__3": {
       "filename": "ab1a2__3.wav",
@@ -608,7 +608,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hhhgh! Cóż to znów?"
+      "text_tts": "[ze złością] Hhhgh! Cóż to znów?"
     },
     "AB1A2__4": {
       "filename": "ab1a2__4.wav",
@@ -622,7 +622,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto się tamoj skrada?"
+      "text_tts": "[ze złością] Kto się tamoj skrada?"
     },
     "AB1A2__5": {
       "filename": "ab1a2__5.wav",
@@ -636,7 +636,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hej, wyłaź zaraz!"
+      "text_tts": "[ze złością] Hej, wyłaź zaraz!"
     },
     "AB1A2__6": {
       "filename": "ab1a2__6.wav",
@@ -661,7 +661,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Kto tam? Tamoj!"
+      "text_tts": "[ze złością] Kto tam? Tamoj!"
     },
     "AB1A2H_1": {
       "filename": "ab1a2h_1.wav",
@@ -679,7 +679,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Słyszałem! [laughs] Wyłaź teraz!"
+      "text_tts": "[ze złością] Słyszałem! [śmieje się] Wyłaź teraz!"
     },
     "AB1A2H_2": {
       "filename": "ab1a2h_2.wav",
@@ -693,7 +693,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wyłaź, hałaśliwa szujo!"
+      "text_tts": "[ze złością] Wyłaź, hałaśliwa szujo!"
     },
     "AB1A2V_1": {
       "filename": "ab1a2v_1.wav",
@@ -707,7 +707,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Widzę cię już! Wyłaź!"
+      "text_tts": "[ze złością] Widzę cię już! Wyłaź!"
     },
     "AB1A2V_2": {
       "filename": "ab1a2v_2.wav",
@@ -721,7 +721,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kogoż to tam wypatrzyłem?"
+      "text_tts": "[ze złością] Kogoż to tam wypatrzyłem?"
     },
     "AB1A3B_1": {
       "filename": "ab1a3b_1.wav",
@@ -735,7 +735,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zabiłeś go? Teraz ja zabiję ciebie!"
+      "text_tts": "[krzyczy] Zabiłeś go? Teraz ja zabiję ciebie!"
     },
     "AB1A3NA1": {
       "filename": "ab1a3na1.wav",
@@ -749,7 +749,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój, złodzieju!"
+      "text_tts": "[krzyczy] Stój, złodzieju!"
     },
     "AB1A3NA2": {
       "filename": "ab1a3na2.wav",
@@ -765,7 +765,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hhhgggh! Mam cię!"
+      "text_tts": "[krzyczy] Hhhgggh! Mam cię!"
     },
     "AB1A3NA3": {
       "filename": "ab1a3na3.wav",
@@ -790,7 +790,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Hah! Znalazłem cię!"
+      "text_tts": "[krzyczy] Hah! Znalazłem cię!"
     },
     "AB1A3NA4": {
       "filename": "ab1a3na4.wav",
@@ -815,7 +815,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Ty tam! Stójże!"
+      "text_tts": "[krzyczy] Ty tam! Stójże!"
     },
     "AB1A3NA5": {
       "filename": "ab1a3na5.wav",
@@ -829,7 +829,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pokażże gębę, co?"
+      "text_tts": "[krzyczy] Pokażże gębę, co?"
     },
     "AB1A3NA6": {
       "filename": "ab1a3na6.wav",
@@ -845,7 +845,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] [growls] Gdzie są teraz twoje cienie, człecze mięcho!"
+      "text_tts": "[krzyczy] [warczy] Gdzie są teraz twoje cienie, człecze mięcho!"
     },
     "AB1A3S_1": {
       "filename": "ab1a3s_1.wav",
@@ -870,7 +870,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aaach! Ktoś ty tu?"
+      "text_tts": "[krzyczy] Aaach! Ktoś ty tu?"
     },
     "AB1A3S_2": {
       "filename": "ab1a3s_2.wav",
@@ -897,7 +897,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Hej! [groans]"
+      "text_tts": "[krzyczy] Hej! [jęczy]"
     },
     "AB1A3S_3": {
       "filename": "ab1a3s_3.wav",
@@ -911,7 +911,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jaa! Stójże!"
+      "text_tts": "[krzyczy] Jaa! Stójże!"
     },
     "AB1A3S_4": {
       "filename": "ab1a3s_4.wav",
@@ -936,7 +936,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Hah! Stój!"
+      "text_tts": "[krzyczy] Hah! Stój!"
     },
     "AB1A3S_5": {
       "filename": "ab1a3s_5.wav",
@@ -950,7 +950,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej, kto ty?!"
+      "text_tts": "[krzyczy] Hej, kto ty?!"
     },
     "AB1ALMA1": {
       "filename": "ab1alma1.wav",
@@ -964,7 +964,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Bić na alarm!"
+      "text_tts": "[krzyczy] Bić na alarm!"
     },
     "AB1ALMA2": {
       "filename": "ab1alma2.wav",
@@ -978,7 +978,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Na alarm, już!"
+      "text_tts": "[krzyczy] Na alarm, już!"
     },
     "AB1ALMA3": {
       "filename": "ab1alma3.wav",
@@ -1003,7 +1003,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Alarm! Po twoją śmierć!"
+      "text_tts": "[krzyczy] Alarm! Po twoją śmierć!"
     },
     "AB1ALMW1": {
       "filename": "ab1almw1.wav",
@@ -1031,7 +1031,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Biij się ze mną, skradajku tchórzliwy!"
+      "text_tts": "[krzyczy] Biij się ze mną, skradajku tchórzliwy!"
     },
     "AB1AMB_2": {
       "filename": "ab1amb_2.wav",
@@ -1056,7 +1056,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aaagh! Ty w cieniu skryta szujo!"
+      "text_tts": "[krzyczy] Aaagh! Ty w cieniu skryta szujo!"
     },
     "AB1AMB_3": {
       "filename": "ab1amb_3.wav",
@@ -1070,7 +1070,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Chodź, przelej dla mnie krew, tchórzu!"
+      "text_tts": "[krzyczy] Chodź, przelej dla mnie krew, tchórzu!"
     },
     "AB1AMB_4": {
       "filename": "ab1amb_4.wav",
@@ -1086,7 +1086,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Aaagh! Wyłaź i walcz!"
+      "text_tts": "[krzyczy] Aaagh! Wyłaź i walcz!"
     },
     "AB1AMBW1": {
       "filename": "ab1ambw1.wav",
@@ -1111,7 +1111,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aaagh! Skrytobójca w cieniu mnie trafił!"
+      "text_tts": "[krzyczy] Aaagh! Skrytobójca w cieniu mnie trafił!"
     },
     "AB1AMBW2": {
       "filename": "ab1ambw2.wav",
@@ -1125,7 +1125,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zasadzka na nas!"
+      "text_tts": "[krzyczy] Zasadzka na nas!"
     },
     "AB1AMBW3": {
       "filename": "ab1ambw3.wav",
@@ -1139,7 +1139,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tchórzliwe cłecze miącho z ukrycia strzela!"
+      "text_tts": "[krzyczy] Tchórzliwe cłecze miącho z ukrycia strzela!"
     },
     "AB1ATN_1": {
       "filename": "ab1atn_1.wav",
@@ -1205,7 +1205,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zdychaj, skradajku!"
+      "text_tts": "[krzyczy] Zdychaj, skradajku!"
     },
     "AB1ATW_2": {
       "filename": "ab1atw_2.wav",
@@ -1219,7 +1219,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Za Leśnego Pana!"
+      "text_tts": "[krzyczy] Za Leśnego Pana!"
     },
     "AB1ATWW1": {
       "filename": "ab1atww1.wav",
@@ -1233,7 +1233,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Bierzemy go!"
+      "text_tts": "[krzyczy] Bierzemy go!"
     },
     "AB1BAK_1": {
       "filename": "ab1bak_1.wav",
@@ -1392,7 +1392,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Następnym razem puszczę ci krew!"
+      "text_tts": "[ze złością] Następnym razem puszczę ci krew!"
     },
     "AB1BKD_2": {
       "filename": "ab1bkd_2.wav",
@@ -1406,7 +1406,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Szybkie to cłecze miącho."
+      "text_tts": "[ze złością] Szybkie to cłecze miącho."
     },
     "AB1BKD_3": {
       "filename": "ab1bkd_3.wav",
@@ -1420,7 +1420,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jeszcze popłynie twoja krew!"
+      "text_tts": "[ze złością] Jeszcze popłynie twoja krew!"
     },
     "AB1BKDW1": {
       "filename": "ab1bkdw1.wav",
@@ -1434,7 +1434,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Szybki jest, to cłecze miącho!"
+      "text_tts": "[ze złością] Szybki jest, to cłecze miącho!"
     },
     "AB1BLK_1": {
       "filename": "ab1blk_1.wav",
@@ -1459,7 +1459,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hah! Chybiłeś!"
+      "text_tts": "[ze złością] Hah! Chybiłeś!"
     },
     "AB1BLK_2": {
       "filename": "ab1blk_2.wav",
@@ -1473,7 +1473,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słabe ramię ma cłecze miącho!"
+      "text_tts": "[ze złością] Słabe ramię ma cłecze miącho!"
     },
     "AB1BLK_3": {
       "filename": "ab1blk_3.wav",
@@ -1487,7 +1487,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Równie dobrze mógłbym bić się z małą myszą!"
+      "text_tts": "[ze złością] Równie dobrze mógłbym bić się z małą myszą!"
     },
     "AB1BLK_4": {
       "filename": "ab1blk_4.wav",
@@ -1501,7 +1501,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie udało ci się!"
+      "text_tts": "[ze złością] Nie udało ci się!"
     },
     "AB1BLKW1": {
       "filename": "ab1blkw1.wav",
@@ -1515,7 +1515,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nits nam nie robi!"
+      "text_tts": "[ze złością] Nits nam nie robi!"
     },
     "AB1BOD_1": {
       "filename": "ab1bod_1.wav",
@@ -1556,7 +1556,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Haaggh! Naszą krew przelewa!"
+      "text_tts": "[krzyczy] Haaggh! Naszą krew przelewa!"
     },
     "AB1CHGA1": {
       "filename": "ab1chga1.wav",
@@ -1606,7 +1606,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz będzie zabawa!"
+      "text_tts": "[krzyczy] Teraz będzie zabawa!"
     },
     "AB1CHGW1": {
       "filename": "ab1chgw1.wav",
@@ -1620,7 +1620,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Za nim!"
+      "text_tts": "[krzyczy] Za nim!"
     },
     "AB1CHGW2": {
       "filename": "ab1chgw2.wav",
@@ -1634,7 +1634,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomóżcie rozszarpać cłecze miącho!"
+      "text_tts": "[krzyczy] Pomóżcie rozszarpać cłecze miącho!"
     },
     "AB1CHGW3": {
       "filename": "ab1chgw3.wav",
@@ -1648,7 +1648,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Na niego!"
+      "text_tts": "[krzyczy] Na niego!"
     },
     "AB1CHGW4": {
       "filename": "ab1chgw4.wav",
@@ -1662,7 +1662,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomóżcie mi dorwać cłeka!"
+      "text_tts": "[krzyczy] Pomóżcie mi dorwać cłeka!"
     },
     "AB1CHGW5": {
       "filename": "ab1chgw5.wav",
@@ -1676,7 +1676,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zabijemy go, pobratymcy!"
+      "text_tts": "[krzyczy] Zabijemy go, pobratymcy!"
     },
     "AB1DET_1": {
       "filename": "ab1det_1.wav",
@@ -1701,7 +1701,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hah! Strach obleciał?"
+      "text_tts": "[ze złością] Hah! Strach obleciał?"
     },
     "AB1DET_2": {
       "filename": "ab1det_2.wav",
@@ -1715,7 +1715,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ojej! Cłecze miącho się kuli!"
+      "text_tts": "[ze złością] Ojej! Cłecze miącho się kuli!"
     },
     "AB1DET_3": {
       "filename": "ab1det_3.wav",
@@ -1729,7 +1729,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Drżysz, co?"
+      "text_tts": "[ze złością] Drżysz, co?"
     },
     "AB1DET_4": {
       "filename": "ab1det_4.wav",
@@ -1743,7 +1743,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Uciekasz i się kryjesz?"
+      "text_tts": "[ze złością] Uciekasz i się kryjesz?"
     },
     "AB1DETW1": {
       "filename": "ab1detw1.wav",
@@ -1757,7 +1757,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nastraszyliśmy biednego cłeczynę!"
+      "text_tts": "[ze złością] Nastraszyliśmy biednego cłeczynę!"
     },
     "AB1DIEA1": {
       "filename": "ab1diea1.wav",
@@ -1938,7 +1938,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[groans] Przeklęty bądź!"
+      "text_tts": "[jęczy] Przeklęty bądź!"
     },
     "AB1HIT_1": {
       "filename": "ab1hit_1.wav",
@@ -1963,7 +1963,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hah! Widzę, jak krwawisz!"
+      "text_tts": "[ze złością] Hah! Widzę, jak krwawisz!"
     },
     "AB1HIT_2": {
       "filename": "ab1hit_2.wav",
@@ -1977,7 +1977,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Płyniesz czerwienią dla naszego Pana!"
+      "text_tts": "[ze złością] Płyniesz czerwienią dla naszego Pana!"
     },
     "AB1HIT_3": {
       "filename": "ab1hit_3.wav",
@@ -1991,7 +1991,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Twoja krew nakarmi trawę!"
+      "text_tts": "[ze złością] Twoja krew nakarmi trawę!"
     },
     "AB1HIT_4": {
       "filename": "ab1hit_4.wav",
@@ -2005,7 +2005,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Gotów już uciekać?"
+      "text_tts": "[ze złością] Gotów już uciekać?"
     },
     "AB1HIT_5": {
       "filename": "ab1hit_5.wav",
@@ -2019,7 +2019,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Lej krew, cłecze miącho!"
+      "text_tts": "[ze złością] Lej krew, cłecze miącho!"
     },
     "AB1HIT_6": {
       "filename": "ab1hit_6.wav",
@@ -2033,7 +2033,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Następnym razem trafię w serce!"
+      "text_tts": "[ze złością] Następnym razem trafię w serce!"
     },
     "AB1HITW1": {
       "filename": "ab1hitw1.wav",
@@ -2047,7 +2047,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Chwieje się, pobratymcy!"
+      "text_tts": "[ze złością] Chwieje się, pobratymcy!"
     },
     "AB1HITW2": {
       "filename": "ab1hitw2.wav",
@@ -2061,7 +2061,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zepchniemy go!"
+      "text_tts": "[ze złością] Zepchniemy go!"
     },
     "AB1HITW3": {
       "filename": "ab1hitw3.wav",
@@ -2075,7 +2075,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Tnę to miącho!"
+      "text_tts": "[ze złością] Tnę to miącho!"
     },
     "AB1HLO_1": {
       "filename": "ab1hlo_1.wav",
@@ -2150,7 +2150,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Aaach! Krwawię, pobratymcy!"
+      "text_tts": "[ze złością] Aaach! Krwawię, pobratymcy!"
     },
     "AB1HND_1": {
       "filename": "ab1hnd_1.wav",
@@ -2175,7 +2175,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hah! Ze mnie krwi nie upuścisz!"
+      "text_tts": "[ze złością] Hah! Ze mnie krwi nie upuścisz!"
     },
     "AB1HND_2": {
       "filename": "ab1hnd_2.wav",
@@ -2189,7 +2189,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Chciał cłek mnie skrzywdzić?"
+      "text_tts": "[ze złością] Chciał cłek mnie skrzywdzić?"
     },
     "AB1HND_3": {
       "filename": "ab1hnd_3.wav",
@@ -2203,7 +2203,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Moja skóra twardsza niż twoje żelazo!"
+      "text_tts": "[ze złością] Moja skóra twardsza niż twoje żelazo!"
     },
     "AB1LAR_1": {
       "filename": "ab1lar_1.wav",
@@ -2228,7 +2228,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hej! Widzisz to?"
+      "text_tts": "[ze złością] Hej! Widzisz to?"
     },
     "AB1LAR_2": {
       "filename": "ab1lar_2.wav",
@@ -2253,7 +2253,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Patrzaj tu! Wołaj pomoc!"
+      "text_tts": "[ze złością] Patrzaj tu! Wołaj pomoc!"
     },
     "AB1LAR_3": {
       "filename": "ab1lar_3.wav",
@@ -2278,7 +2278,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Pomocy! Patrzajcie tu!"
+      "text_tts": "[ze złością] Pomocy! Patrzajcie tu!"
     },
     "AB1LOS_1": {
       "filename": "ab1los_1.wav",
@@ -2294,7 +2294,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hrrr! Ugh! Kaj on uciekł?!"
+      "text_tts": "[ze złością] Hrrr! Ugh! Kaj on uciekł?!"
     },
     "AB1LOS_2": {
       "filename": "ab1los_2.wav",
@@ -2374,7 +2374,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Złodziej! Podstępny złodziej tu wlazł!"
+      "text_tts": "[ze złością] Złodziej! Podstępny złodziej tu wlazł!"
     },
     "AB1MIS_2": {
       "filename": "ab1mis_2.wav",
@@ -2399,7 +2399,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Hej! Kaj to się podziało?"
+      "text_tts": "[ze złością] Hej! Kaj to się podziało?"
     },
     "AB1MIS_3": {
       "filename": "ab1mis_3.wav",
@@ -2424,7 +2424,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Gdzie on poszedł?... Złodziej!"
+      "text_tts": "[ze złością] Gdzie on poszedł?... Złodziej!"
     },
     "AB1RBOD1": {
       "filename": "ab1rbod1.wav",
@@ -2438,7 +2438,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Cłecze miącho nas zabija, pobratymcy!"
+      "text_tts": "[ze złością] Cłecze miącho nas zabija, pobratymcy!"
     },
     "AB1RBOD2": {
       "filename": "ab1rbod2.wav",
@@ -2452,7 +2452,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Widzę jednego z nas już ubitego!"
+      "text_tts": "[ze złością] Widzę jednego z nas już ubitego!"
     },
     "AB1RBOD3": {
       "filename": "ab1rbod3.wav",
@@ -2466,7 +2466,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Uważajcie na cłeka, co nas zabija!"
+      "text_tts": "[ze złością] Uważajcie na cłeka, co nas zabija!"
     },
     "AB1RINT1": {
       "filename": "ab1rint1.wav",
@@ -2480,7 +2480,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Rozglądaj się za skradajkiem w okolicy."
+      "text_tts": "[ze złością] Rozglądaj się za skradajkiem w okolicy."
     },
     "AB1RINT2": {
       "filename": "ab1rint2.wav",
@@ -2505,7 +2505,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Widziałem niedawno skradajka. Miej się na baczności."
+      "text_tts": "[ze złością] Widziałem niedawno skradajka. Miej się na baczności."
     },
     "AB1RINT3": {
       "filename": "ab1rint3.wav",
@@ -2530,7 +2530,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Uważaj na skrytych cłeków. Widziałem kogoś."
+      "text_tts": "[ze złością] Uważaj na skrytych cłeków. Widziałem kogoś."
     },
     "AB1RMIS1": {
       "filename": "ab1rmis1.wav",
@@ -2544,7 +2544,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Podstępny złodziej nas okrada."
+      "text_tts": "[ze złością] Podstępny złodziej nas okrada."
     },
     "AB1RMIS2": {
       "filename": "ab1rmis2.wav",
@@ -2569,7 +2569,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Powiedz innym! Pilnujcie złodzieja, co zabiera nasze rzeczy!"
+      "text_tts": "[ze złością] Powiedz innym! Pilnujcie złodzieja, co zabiera nasze rzeczy!"
     },
     "AB1RMIS3": {
       "filename": "ab1rmis3.wav",
@@ -2594,7 +2594,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Złodziej przylazł, żeby nas ograbić!"
+      "text_tts": "[ze złością] Złodziej przylazł, żeby nas ograbić!"
     },
     "AB1ROTH1": {
       "filename": "ab1roth1.wav",
@@ -2608,7 +2608,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Widzę ślady, co je skradajek zostawił!"
+      "text_tts": "[ze złością] Widzę ślady, co je skradajek zostawił!"
     },
     "AB1ROTH2": {
       "filename": "ab1roth2.wav",
@@ -2633,7 +2633,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Pilnuj bacznie. Coś widzę!"
+      "text_tts": "[ze złością] Pilnuj bacznie. Coś widzę!"
     },
     "AB1ROTH3": {
       "filename": "ab1roth3.wav",
@@ -2658,7 +2658,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Ktoś się tu między nami skrada! Uważaj!"
+      "text_tts": "[ze złością] Ktoś się tu między nami skrada! Uważaj!"
     },
     "AB1ROTH4": {
       "filename": "ab1roth4.wav",
@@ -2683,7 +2683,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Bądź czujny, ty! Zdaje się, że coś się święci!"
+      "text_tts": "[ze złością] Bądź czujny, ty! Zdaje się, że coś się święci!"
     },
     "AB1ROTH5": {
       "filename": "ab1roth5.wav",
@@ -2708,7 +2708,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[angry] Widzę różne rzeczy! Też uważaj!"
+      "text_tts": "[ze złością] Widzę różne rzeczy! Też uważaj!"
     },
     "AB1RUNA1": {
       "filename": "ab1runa1.wav",
@@ -2722,7 +2722,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tutaj!"
+      "text_tts": "[krzyczy] Tutaj!"
     },
     "AB1RUNA2": {
       "filename": "ab1runa2.wav",
@@ -2747,7 +2747,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Tędy! Słyszałem... strzał... Cłecze miącho!"
+      "text_tts": "[krzyczy] Tędy! Słyszałem... strzał... Cłecze miącho!"
     },
     "AB1RUNA3": {
       "filename": "ab1runa3.wav",
@@ -2772,7 +2772,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Hej! Tutaj! Pomocy!"
+      "text_tts": "[krzyczy] Hej! Tutaj! Pomocy!"
     },
     "AB1RUNA4": {
       "filename": "ab1runa4.wav",
@@ -2797,7 +2797,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Aj!... Cłecze miącho nam mieczem grozi!"
+      "text_tts": "[krzyczy] Aj!... Cłecze miącho nam mieczem grozi!"
     },
     "AB1RUNA5": {
       "filename": "ab1runa5.wav",
@@ -2811,7 +2811,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Brońcie mnie! Pomocy!"
+      "text_tts": "[krzyczy] Brońcie mnie! Pomocy!"
     },
     "AB1SEC_1": {
       "filename": "ab1sec_1.wav",
@@ -2827,7 +2827,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cłecze miącho tędy łaziło!"
+      "text_tts": "[krzyczy] Cłecze miącho tędy łaziło!"
     },
     "AB1SEC_2": {
       "filename": "ab1sec_2.wav",
@@ -2841,7 +2841,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Kto to narobił?"
+      "text_tts": "[krzyczy] Kto to narobił?"
     },
     "AB1SEC_3": {
       "filename": "ab1sec_3.wav",
@@ -2855,7 +2855,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tutaj!"
+      "text_tts": "[krzyczy] Tutaj!"
     },
     "AB1SEC_4": {
       "filename": "ab1sec_4.wav",
@@ -2880,7 +2880,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Patrzaj na to! Ktoś się włamał!"
+      "text_tts": "[krzyczy] Patrzaj na to! Ktoś się włamał!"
     },
     "AB1SMA_1": {
       "filename": "ab1sma_1.wav",
@@ -3018,7 +3018,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Znalazłem cłecze miącho!"
+      "text_tts": "[krzyczy] Znalazłem cłecze miącho!"
     },
     "AB1TELC2": {
       "filename": "ab1telc2.wav",
@@ -3032,7 +3032,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cłecze miącho tamoj!"
+      "text_tts": "[krzyczy] Cłecze miącho tamoj!"
     },
     "AB1TELC3": {
       "filename": "ab1telc3.wav",
@@ -3046,7 +3046,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cłecze miącho tutaj!"
+      "text_tts": "[krzyczy] Cłecze miącho tutaj!"
     },
     "AB1TELC4": {
       "filename": "ab1telc4.wav",
@@ -3060,7 +3060,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Znów go widzę!"
+      "text_tts": "[krzyczy] Znów go widzę!"
     },
     "AB1TELC5": {
       "filename": "ab1telc5.wav",
@@ -3085,7 +3085,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Tutaj! Cłek, tutaj!"
+      "text_tts": "[krzyczy] Tutaj! Cłek, tutaj!"
     },
     "AB1TELC6": {
       "filename": "ab1telc6.wav",
@@ -3099,7 +3099,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Znalazłem go!"
+      "text_tts": "[krzyczy] Znalazłem go!"
     },
     "AB1TELR1": {
       "filename": "ab1telr1.wav",
@@ -3113,7 +3113,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cłecze miącho między nami!"
+      "text_tts": "[krzyczy] Cłecze miącho między nami!"
     },
     "AB1TELR2": {
       "filename": "ab1telr2.wav",
@@ -3127,7 +3127,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cłek tu przylazł!"
+      "text_tts": "[krzyczy] Cłek tu przylazł!"
     },
     "AB1TELR3": {
       "filename": "ab1telr3.wav",
@@ -3152,7 +3152,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Patrzaj tam! Intruz!"
+      "text_tts": "[krzyczy] Patrzaj tam! Intruz!"
     },
     "AB1TELR4": {
       "filename": "ab1telr4.wav",
@@ -3177,7 +3177,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Hej! Ktoś tu jest!"
+      "text_tts": "[krzyczy] Hej! Ktoś tu jest!"
     },
     "AB1TELR5": {
       "filename": "ab1telr5.wav",
@@ -3202,7 +3202,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[shouts] Patrz tam! Skradajek!"
+      "text_tts": "[krzyczy] Patrz tam! Skradajek!"
     }
   }
 }

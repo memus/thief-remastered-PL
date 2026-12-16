@@ -410,7 +410,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "OP2A0CO2": {
       "filename": "op2a0co2.wav",
@@ -426,7 +426,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "OP2A0HU1": {
       "filename": "op2a0hu1.wav",
@@ -803,7 +803,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ach! Intruz!"
+      "text_tts": "[krzyczy] Ach! Intruz!"
     },
     "OP2A3S_2": {
       "filename": "op2a3s_2.wav",
@@ -817,7 +817,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże!"
+      "text_tts": "[krzyczy] Straże!"
     },
     "OP2ALMA1": {
       "filename": "op2alma1.wav",
@@ -831,7 +831,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Podnieść alarm!"
+      "text_tts": "[krzyczy] Podnieść alarm!"
     },
     "OP2BAK_1": {
       "filename": "op2bak_1.wav",
@@ -887,7 +887,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Dobry Boże! Trup!"
+      "text_tts": "[krzyczy] Dobry Boże! Trup!"
     },
     "OP2BOD_2": {
       "filename": "op2bod_2.wav",
@@ -912,7 +912,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Och! Dzieło Żniwiarza! Straże!"
+      "text_tts": "[krzyczy] Och! Dzieło Żniwiarza! Straże!"
     },
     "OP2DIEA1": {
       "filename": "op2diea1.wav",
@@ -1081,7 +1081,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[groans] Uch! Pomóżcie mi!"
+      "text_tts": "[jęczy] Uch! Pomóżcie mi!"
     },
     "OP2HLOW2": {
       "filename": "op2hlow2.wav",
@@ -1106,7 +1106,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[groans] Oooch! Czy na sali jest lekarz?"
+      "text_tts": "[jęczy] Oooch! Czy na sali jest lekarz?"
     },
     "OP2LAR_1": {
       "filename": "op2lar_1.wav",
@@ -1131,7 +1131,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Co za bałagan! Straże!"
+      "text_tts": "[krzyczy] Co za bałagan! Straże!"
     },
     "OP2MIS_1": {
       "filename": "op2mis_1.wav",
@@ -1156,7 +1156,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Cóż to za rabunek? Straże!"
+      "text_tts": "[krzyczy] Cóż to za rabunek? Straże!"
     },
     "OP2RBOD1": {
       "filename": "op2rbod1.wav",
@@ -1226,7 +1226,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże, kręci się tu złodziej!"
+      "text_tts": "[krzyczy] Straże, kręci się tu złodziej!"
     },
     "OP2RUNA2": {
       "filename": "op2runa2.wav",
@@ -1240,7 +1240,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomocy, ktokolwiek! Jest tu intruz!"
+      "text_tts": "[krzyczy] Pomocy, ktokolwiek! Jest tu intruz!"
     },
     "OP2RUNA3": {
       "filename": "op2runa3.wav",
@@ -1273,7 +1273,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże! Złodziej! Nie pozwólcie mu ujść sprawiedliwości!"
+      "text_tts": "[krzyczy] Straże! Złodziej! Nie pozwólcie mu ujść sprawiedliwości!"
     },
     "OP2RUNA4": {
       "filename": "op2runa4.wav",
@@ -1298,7 +1298,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej! Za nim!"
+      "text_tts": "[krzyczy] Złodziej! Za nim!"
     },
     "OP2SEC_1": {
       "filename": "op2sec_1.wav",
@@ -1312,7 +1312,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomocy! Jest wśród nas łotr!"
+      "text_tts": "[krzyczy] Pomocy! Jest wśród nas łotr!"
     },
     "OP2SMA_1": {
       "filename": "op2sma_1.wav",
@@ -1351,7 +1351,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zauważyłam go!"
+      "text_tts": "[krzyczy] Zauważyłam go!"
     },
     "OP2TELC2": {
       "filename": "op2telc2.wav",
@@ -1365,7 +1365,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże! Jest tutaj!"
+      "text_tts": "[krzyczy] Straże! Jest tutaj!"
     }
   }
 }

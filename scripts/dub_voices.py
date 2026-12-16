@@ -92,44 +92,44 @@ PHONETIC_RULES: list[tuple[re.Pattern[str], str]] = [
 ]
 
 STAGE_DIRECTION_V3_MAP: list[tuple[re.Pattern[str], str]] = [
-    (re.compile(r"\((?:Kaszel|Kaszle|Kaszle w oddali|Coughs|Krztusi się)\)", re.IGNORECASE), " [cough] "),
-    (re.compile(r"\((?:Odchrząkuje,\s*kaszle)\)", re.IGNORECASE), " [clears throat] [cough] "),
-    (re.compile(r"\((?:Odchrząkuje|Odchrząkuje w oddali)\)", re.IGNORECASE), " [clears throat] "),
-    (re.compile(r"\((?:Wzdycha|Wzdycha z irytacją|Sigh)\)", re.IGNORECASE), " [sighs] "),
-    (re.compile(r"\((?:Chichocze|Śmieje się pod nosem)\)", re.IGNORECASE), " [chuckles] "),
-    (re.compile(r"\((?:Śmieje się|Szaleńczy śmiech)\)", re.IGNORECASE), " [laughs] "),
-    (re.compile(r"\((?:Ziewa)\)", re.IGNORECASE), " [yawn] "),
-    (re.compile(r"\((?:Prycha)\)", re.IGNORECASE), " [scoffs] "),
-    (re.compile(r"\((?:Jęczy|Stęka z wysiłkiem|Stęknięcie)\)", re.IGNORECASE), " [groans] "),
+    (re.compile(r"\((?:Kaszel|Kaszle|Kaszle w oddali|Coughs|Krztusi się)\)", re.IGNORECASE), " [kaszle] "),
+    (re.compile(r"\((?:Odchrząkuje,\s*kaszle)\)", re.IGNORECASE), " [odchrząkuje] [kaszle] "),
+    (re.compile(r"\((?:Odchrząkuje|Odchrząkuje w oddali)\)", re.IGNORECASE), " [odchrząkuje] "),
+    (re.compile(r"\((?:Wzdycha|Wzdycha z irytacją|Sigh)\)", re.IGNORECASE), " [wzdycha] "),
+    (re.compile(r"\((?:Chichocze|Śmieje się pod nosem)\)", re.IGNORECASE), " [chichocze] "),
+    (re.compile(r"\((?:Śmieje się|Szaleńczy śmiech)\)", re.IGNORECASE), " [śmieje się] "),
+    (re.compile(r"\((?:Ziewa)\)", re.IGNORECASE), " [ziewa] "),
+    (re.compile(r"\((?:Prycha)\)", re.IGNORECASE), " [prycha] "),
+    (re.compile(r"\((?:Jęczy|Stęka z wysiłkiem|Stęknięcie)\)", re.IGNORECASE), " [jęczy] "),
     (re.compile(r"\([^)]*\)"), ""),
 ]
 
 STAGE_DIRECTION_STRIP_RE = re.compile(r"\([^)]*\)")
 
 STT_AUDIO_EVENT_V3_MAP: list[tuple[re.Pattern[str], str]] = [
-    (re.compile(r"clear\w*\s+throat|throat\s+clear", re.IGNORECASE), "[clears throat]"),
-    (re.compile(r"cough|hack(?:s|ing)?|wheez", re.IGNORECASE), "[cough]"),
-    (re.compile(r"chuckl|snicker|snigger", re.IGNORECASE), "[chuckles]"),
-    (re.compile(r"laugh|giggl|cackl", re.IGNORECASE), "[laughs]"),
-    (re.compile(r"sigh|exhal", re.IGNORECASE), "[sighs]"),
-    (re.compile(r"groan|moan|grunt", re.IGNORECASE), "[groans]"),
-    (re.compile(r"yawn", re.IGNORECASE), "[yawn]"),
-    (re.compile(r"scoff|snort", re.IGNORECASE), "[scoffs]"),
-    (re.compile(r"gasp|pant", re.IGNORECASE), "[gasps]"),
-    (re.compile(r"whisper", re.IGNORECASE), "[whispers]"),
+    (re.compile(r"clear\w*\s+throat|throat\s+clear", re.IGNORECASE), "[odchrząkuje]"),
+    (re.compile(r"cough|hack(?:s|ing)?|wheez", re.IGNORECASE), "[kaszle]"),
+    (re.compile(r"chuckl|snicker|snigger", re.IGNORECASE), "[chichocze]"),
+    (re.compile(r"laugh|giggl|cackl", re.IGNORECASE), "[śmieje się]"),
+    (re.compile(r"sigh|exhal", re.IGNORECASE), "[wzdycha]"),
+    (re.compile(r"groan|moan|grunt", re.IGNORECASE), "[jęczy]"),
+    (re.compile(r"yawn", re.IGNORECASE), "[ziewa]"),
+    (re.compile(r"scoff|snort", re.IGNORECASE), "[prycha]"),
+    (re.compile(r"gasp|pant", re.IGNORECASE), "[łapie oddech]"),
+    (re.compile(r"whisper", re.IGNORECASE), "[szeptem]"),
 ]
 
 KNOWN_V3_EVENT_TAGS = {
-    "[clears throat]",
-    "[cough]",
-    "[chuckles]",
-    "[laughs]",
-    "[sighs]",
-    "[groans]",
-    "[yawn]",
-    "[scoffs]",
-    "[gasps]",
-    "[whispers]",
+    "[odchrząkuje]",
+    "[kaszle]",
+    "[chichocze]",
+    "[śmieje się]",
+    "[wzdycha]",
+    "[jęczy]",
+    "[ziewa]",
+    "[prycha]",
+    "[łapie oddech]",
+    "[szeptem]",
 }
 
 
@@ -1057,7 +1057,7 @@ def main(argv: list[str] | None = None) -> int:
         help=f"ElevenLabs similarity boost (overrides voice_profiles.json; default: {DEFAULT_SIMILARITY_BOOST})",
     )
     parser.add_argument("--speed", type=float, default=None, help="Optional ElevenLabs speech speed (0.7-1.2); per-item 'speed' in overrides takes precedence")
-    parser.add_argument("--tts-prefix", default="", help="Optional prefix (e.g. '[whispers]') prepended to text_tts")
+    parser.add_argument("--tts-prefix", default="", help="Optional prefix (e.g. '[szeptem]') prepended to text_tts")
     parser.add_argument("--files", default=None, help="Comma-separated list of file stems to process")
     parser.add_argument("--limit", type=int, default=None, help="Max number of files to process")
     parser.add_argument("--overrides", type=Path, default=None, help="JSON map {STEM: text} or structured dub_work/overrides/<Voice>.json")

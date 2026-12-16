@@ -156,19 +156,25 @@ def set_item_status(
     queue["updated_at"] = _now_iso()
     _atomic_write_json(queue_path, queue)
 
-    if status == "fixed":
+    if status in {"fixed", "rework"}:
         state = load_review_state(state_path)
-        flagged = set(state["flagged"])
-        reviewed = set(state["reviewed"])
-        flagged.discard(path)
-        reviewed.add(path)
-        save_review_state(
-            state_path=state_path,
-            export_path=export_path,
-            flagged=flagged,
-            reviewed=reviewed,
-            last_file=state.get("last_file"),
-        )
+        orig_flagged = set(state["flagged"])
+        orig_reviewed = set(state["reviewed"])
+        path_lower = path.lower()
+        flagged = {p for p in orig_flagged if p.lower() != path_lower}
+        reviewed = {p for p in orig_reviewed if p.lower() != path_lower}
+        if status == "fixed":
+            reviewed.add(path)
+        else:
+            flagged.add(path)
+        if flagged != orig_flagged or reviewed != orig_reviewed:
+            save_review_state(
+                state_path=state_path,
+                export_path=export_path,
+                flagged=flagged,
+                reviewed=reviewed,
+                last_file=state.get("last_file"),
+            )
 
     return queue
 

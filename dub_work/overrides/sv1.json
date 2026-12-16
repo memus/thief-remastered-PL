@@ -52,7 +52,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[whispers] Oby Szachraj dopadł cię w ciemności..."
+      "text_tts": "[szeptem] Oby Szachraj dopadł cię w ciemności..."
     },
     "SV106306": {
       "filename": "sv106306.wav",
@@ -750,7 +750,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[gasps] O-och... Co to było?"
+      "text_tts": "[łapie oddech] O-och... Co to było?"
     },
     "SV1A3B_1": {
       "filename": "SV1A3B_1.WAV",
@@ -775,7 +775,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Hej! Co tu się dzieje?"
+      "text_tts": "[w panice] Hej! Co tu się dzieje?"
     },
     "SV1A3S_1": {
       "filename": "SV1A3S_1.WAV",
@@ -800,7 +800,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Ach! K-kim jesteś?"
+      "text_tts": "[w panice] Ach! K-kim jesteś?"
     },
     "SV1A3S_2": {
       "filename": "SV1A3S_2.WAV",
@@ -814,7 +814,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Nie rób mi krzywdy!"
+      "text_tts": "[w panice] Nie rób mi krzywdy!"
     },
     "SV1A3S_3": {
       "filename": "SV1A3S_3.WAV",
@@ -828,7 +828,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] N-nic nie zrobiłem! Zostaw mnie w spokoju!"
+      "text_tts": "[w panice] N-nic nie zrobiłem! Zostaw mnie w spokoju!"
     },
     "SV1A3S_4": {
       "filename": "SV1A3S_4.WAV",
@@ -853,7 +853,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy! Pomocy!"
+      "text_tts": "[w panice] Pomocy! Pomocy!"
     },
     "SV1ALMW1": {
       "filename": "SV1ALMW1.WAV",
@@ -878,7 +878,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Idź, podnieś alarm! Szybko!"
+      "text_tts": "[w panice] Idź, podnieś alarm! Szybko!"
     },
     "SV1BAK_1": {
       "filename": "SV1BAK_1.WAV",
@@ -1091,7 +1091,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Aaa! Trup! Pomocy! Pomocy!"
+      "text_tts": "[w panice] Aaa! Trup! Pomocy! Pomocy!"
     },
     "SV1BOD_2": {
       "filename": "SV1BOD_2.WAV",
@@ -1124,7 +1124,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] O nie! Pomocy! Pomocy!"
+      "text_tts": "[w panice] O nie! Pomocy! Pomocy!"
     },
     "SV1BOD_3": {
       "filename": "SV1BOD_3.WAV",
@@ -1157,7 +1157,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy! Morderstwo! Tutaj!"
+      "text_tts": "[w panice] Pomocy! Morderstwo! Tutaj!"
     },
     "SV1BOD_4": {
       "filename": "SV1BOD_4.WAV",
@@ -1190,7 +1190,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Zabójca! Morderstwo! Tutaj leży ciało!"
+      "text_tts": "[w panice] Zabójca! Morderstwo! Tutaj leży ciało!"
     },
     "SV1C0101": {
       "filename": "SV1C0101.WAV",
@@ -1250,7 +1250,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] Ależ by się w New Market ucieszyli!"
+      "text_tts": "[śmieje się] Ależ by się w New Market ucieszyli!"
     },
     "SV1C0301": {
       "filename": "SV1C0301.WAV",
@@ -1438,7 +1438,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Och, [laughs] akurat Felicia wie, czy Baron mówi poważnie."
+      "text_tts": "Och, [śmieje się] akurat Felicia wie, czy Baron mówi poważnie."
     },
     "SV1C0701": {
       "filename": "SV1C0701.WAV",
@@ -2045,7 +2045,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Aaaach! Pomocy!"
+      "text_tts": "[w panice] Aaaach! Pomocy!"
     },
     "SV1LAR_1": {
       "filename": "SV1LAR_1.WAV",
@@ -2070,7 +2070,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Co to wszystko ma znaczyć? To niedobrze... Pomocy!"
+      "text_tts": "[w panice] Co to wszystko ma znaczyć? To niedobrze... Pomocy!"
     },
     "SV1LAR_2": {
       "filename": "SV1LAR_2.WAV",
@@ -2103,7 +2103,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Hej! Pomocy! Spójrzcie tutaj!"
+      "text_tts": "[w panice] Hej! Pomocy! Spójrzcie tutaj!"
     },
     "SV1M0201": {
       "filename": "SV1M0201.WAV",
@@ -2300,7 +2300,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Hej, j-jakiś facet z łukiem kręci się po okolicy."
+      "text_tts": "[w panice] Hej, j-jakiś facet z łukiem kręci się po okolicy."
     },
     "SV1RINT2": {
       "filename": "SV1RINT2.WAV",
@@ -2325,7 +2325,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] W budynku jest intruz! Chrońcie mnie!"
+      "text_tts": "[w panice] W budynku jest intruz! Chrońcie mnie!"
     },
     "SV1RINT3": {
       "filename": "SV1RINT3.WAV",
@@ -2350,7 +2350,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy! Przed chwilą kogoś widziałem!"
+      "text_tts": "[w panice] Pomocy! Przed chwilą kogoś widziałem!"
     },
     "SV1RMIS1": {
       "filename": "SV1RMIS1.WAV",
@@ -2364,7 +2364,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Skradziono jakieś rzeczy."
+      "text_tts": "[w panice] Skradziono jakieś rzeczy."
     },
     "SV1RMIS2": {
       "filename": "SV1RMIS2.WAV",
@@ -2389,7 +2389,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Och, berło zniknęło! Pan nas zabije!"
+      "text_tts": "[w panice] Och, berło zniknęło! Pan nas zabije!"
     },
     "SV1ROTH1": {
       "filename": "SV1ROTH1.WAV",
@@ -2469,7 +2469,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy! Ratujcie mnie! Ktoś tu jest!"
+      "text_tts": "[w panice] Pomocy! Ratujcie mnie! Ktoś tu jest!"
     },
     "SV1RUN_2": {
       "filename": "SV1RUN_2.WAV",
@@ -2483,7 +2483,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Tutaj jest jakiś facet! Pomocy!"
+      "text_tts": "[w panice] Tutaj jest jakiś facet! Pomocy!"
     },
     "SV1RUN_3": {
       "filename": "SV1RUN_3.WAV",
@@ -2508,7 +2508,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy, pomocy! Nie pozwólcie, żeby mnie dopadł!"
+      "text_tts": "[w panice] Pomocy, pomocy! Nie pozwólcie, żeby mnie dopadł!"
     },
     "SV1RUN_4": {
       "filename": "SV1RUN_4.WAV",
@@ -2522,7 +2522,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Pomocy, pomocy!"
+      "text_tts": "[w panice] Pomocy, pomocy!"
     },
     "SV1RUN_5": {
       "filename": "SV1RUN_5.WAV",
@@ -2536,7 +2536,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Patrzcie tam! Ma łuk!"
+      "text_tts": "[w panice] Patrzcie tam! Ma łuk!"
     },
     "SV1RUN_6": {
       "filename": "SV1RUN_6.WAV",
@@ -2569,7 +2569,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Szybko! Tutaj! Ratujcie mnie!"
+      "text_tts": "[w panice] Szybko! Tutaj! Ratujcie mnie!"
     },
     "SV1SEC_1": {
       "filename": "SV1SEC_1.WAV",
@@ -2594,7 +2594,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Ach! Ktoś się tu włamał!"
+      "text_tts": "[w panice] Ach! Ktoś się tu włamał!"
     },
     "SV1SEC_2": {
       "filename": "SV1SEC_2.WAV",
@@ -2619,7 +2619,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy! Włamywacze!"
+      "text_tts": "[w panice] Pomocy! Włamywacze!"
     },
     "SV1SMA_1": {
       "filename": "SV1SMA_1.WAV",
@@ -2683,7 +2683,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Pomocy! Pomocy! Nie pozwólcie, żeby mnie dopadł!"
+      "text_tts": "[w panice] Pomocy! Pomocy! Nie pozwólcie, żeby mnie dopadł!"
     },
     "SV1TELC2": {
       "filename": "SV1TELC2.WAV",
@@ -2697,7 +2697,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Niech go ktoś złapie!"
+      "text_tts": "[w panice] Niech go ktoś złapie!"
     }
   }
 }

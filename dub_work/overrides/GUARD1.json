@@ -545,7 +545,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "SG1A0CO2": {
       "filename": "sg1a0co2.wav",
@@ -561,7 +561,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "SG1A0CO3": {
       "filename": "sg1a0co3.wav",
@@ -579,7 +579,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "SG1A0CO4": {
       "filename": "sg1a0co4.wav",
@@ -595,7 +595,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "SG1A0HU1": {
       "filename": "sg1a0hu1.wav",
@@ -817,7 +817,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[sighs]"
+      "text_tts": "[wzdycha]"
     },
     "SG1A0TC3": {
       "filename": "sg1a0tc3.wav",
@@ -849,7 +849,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "SG1A0TH2": {
       "filename": "sg1a0th2.wav",
@@ -865,7 +865,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "SG1A0TH3": {
       "filename": "sg1a0th3.wav",
@@ -883,7 +883,7 @@
       ],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "SG1A0WH1": {
       "filename": "sg1a0wh1.wav",
@@ -1111,7 +1111,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Psst! Taam!"
+      "text_tts": "[szeptem] Psst! Taam!"
     },
     "SG1A1H_1": {
       "filename": "sg1a1h_1.wav",
@@ -1217,7 +1217,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Cicho. Coś słyszę."
+      "text_tts": "[szeptem] Cicho. Coś słyszę."
     },
     "SG1A1HW4": {
       "filename": "sg1a1hw4.wav",
@@ -1362,7 +1362,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Kto tam jest? [shouts] Przedstaw się!"
+      "text_tts": "[z irytacją] Kto tam jest? [krzyczy] Przedstaw się!"
     },
     "SG1A2__2": {
       "filename": "sg1a2__2.wav",
@@ -1387,7 +1387,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Tam! Wystąp i podaj swe imię!"
+      "text_tts": "[ze złością] Tam! Wystąp i podaj swe imię!"
     },
     "SG1A2__3": {
       "filename": "sg1a2__3.wav",
@@ -1401,7 +1401,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Dobra, co to jest?"
+      "text_tts": "[z irytacją] Dobra, co to jest?"
     },
     "SG1A2__4": {
       "filename": "sg1a2__4.wav",
@@ -1415,7 +1415,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto się tam skrada?"
+      "text_tts": "[ze złością] Kto się tam skrada?"
     },
     "SG1A2__5": {
       "filename": "sg1a2__5.wav",
@@ -1429,7 +1429,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Pokaż się!"
+      "text_tts": "[ze złością] Pokaż się!"
     },
     "SG1A2H_1": {
       "filename": "sg1a2h_1.wav",
@@ -1462,7 +1462,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Dobra, słyszę cię! Wyjdź na otwartą przestrzeń natychmiast!"
+      "text_tts": "[ze złością] Dobra, słyszę cię! Wyjdź na otwartą przestrzeń natychmiast!"
     },
     "SG1A2H_2": {
       "filename": "sg1a2h_2.wav",
@@ -1487,7 +1487,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słyszałem to! Stój!"
+      "text_tts": "[ze złością] Słyszałem to! Stój!"
     },
     "SG1A2H_3": {
       "filename": "sg1a2h_3.wav",
@@ -1501,7 +1501,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wyłaź! Słyszałem to!"
+      "text_tts": "[ze złością] Wyłaź! Słyszałem to!"
     },
     "SG1A2SE1": {
       "filename": "sg1a2se1.wav",
@@ -1515,7 +1515,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie myśl, że długo się ukryjesz!"
+      "text_tts": "[ze złością] Nie myśl, że długo się ukryjesz!"
     },
     "SG1A2SE2": {
       "filename": "sg1a2se2.wav",
@@ -1529,7 +1529,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] No dalej, wyłaź!"
+      "text_tts": "[ze złością] No dalej, wyłaź!"
     },
     "SG1A2SE3": {
       "filename": "sg1a2se3.wav",
@@ -1543,7 +1543,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wiem, że gdzieś tu jesteś."
+      "text_tts": "[ze złością] Wiem, że gdzieś tu jesteś."
     },
     "SG1A2SE4": {
       "filename": "sg1a2se4.wav",
@@ -1568,7 +1568,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie martw się, znajdę cię!"
+      "text_tts": "[ze złością] Nie martw się, znajdę cię!"
     },
     "SG1A2V_1": {
       "filename": "sg1a2v_1.wav",
@@ -1593,7 +1593,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Widzę cię tam! Wyłaź!"
+      "text_tts": "[ze złością] Widzę cię tam! Wyłaź!"
     },
     "SG1A3__1": {
       "filename": "SG1A3__1.WAV",
@@ -1607,7 +1607,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[shouts] Ach!"
+      "text_tts": "[krzyczy] Ach!"
     },
     "SG1A3__2": {
       "filename": "sg1a3__2.wav",
@@ -1621,7 +1621,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej!"
+      "text_tts": "[krzyczy] Hej!"
     },
     "SG1A3B_1": {
       "filename": "sg1a3b_1.wav",
@@ -1646,7 +1646,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To ty go zabiłeś! Zostań na miejscu."
+      "text_tts": "[krzyczy] To ty go zabiłeś! Zostań na miejscu."
     },
     "SG1A3NA1": {
       "filename": "sg1a3na1.wav",
@@ -1660,7 +1660,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój natychmiast i ręce do góry!"
+      "text_tts": "[krzyczy] Stój natychmiast i ręce do góry!"
     },
     "SG1A3NA2": {
       "filename": "sg1a3na2.wav",
@@ -1685,7 +1685,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Odwróć się bardzo powoli i połóż ręce na głowie!"
+      "text_tts": "[krzyczy] Odwróć się bardzo powoli i połóż ręce na głowie!"
     },
     "SG1A3NA3": {
       "filename": "sg1a3na3.wav",
@@ -1710,7 +1710,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Rzuć broń! Ani drgnij!"
+      "text_tts": "[krzyczy] Rzuć broń! Ani drgnij!"
     },
     "SG1A3NA4": {
       "filename": "sg1a3na4.wav",
@@ -1724,7 +1724,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój!"
+      "text_tts": "[krzyczy] Stój!"
     },
     "SG1A3NA5": {
       "filename": "sg1a3na5.wav",
@@ -1757,7 +1757,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej! Ty tam. Ani drgnij!"
+      "text_tts": "[krzyczy] Hej! Ty tam. Ani drgnij!"
     },
     "SG1A3NA6": {
       "filename": "sg1a3na6.wav",
@@ -1782,7 +1782,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Stój, złodzieju, widzę cię tam!"
+      "text_tts": "[krzyczy] Stój, złodzieju, widzę cię tam!"
     },
     "SG1A3NA7": {
       "filename": "SG1A3NA7.WAV",
@@ -1807,7 +1807,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ani kroku dalej, Garrett! Ruszysz się i jesteś martwy!"
+      "text_tts": "[krzyczy] Ani kroku dalej, Garrett! Ruszysz się i jesteś martwy!"
     },
     "SG1A3S_1": {
       "filename": "sg1a3s_1.wav",
@@ -1832,7 +1832,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ha! Kim jesteś?!"
+      "text_tts": "[krzyczy] Ha! Kim jesteś?!"
     },
     "SG1A3S_2": {
       "filename": "sg1a3s_2.wav",
@@ -1857,7 +1857,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej, skąd się tu wziąłeś?"
+      "text_tts": "[krzyczy] Hej, skąd się tu wziąłeś?"
     },
     "SG1A3S_3": {
       "filename": "sg1a3s_3.wav",
@@ -1882,7 +1882,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej! Stój na miejscu, szujo!"
+      "text_tts": "[krzyczy] Hej! Stój na miejscu, szujo!"
     },
     "SG1A3S_4": {
       "filename": "sg1a3s_4.wav",
@@ -1896,7 +1896,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej!"
+      "text_tts": "[krzyczy] Hej!"
     },
     "SG1A3SE1": {
       "filename": "sg1a3se1.wav",
@@ -1910,7 +1910,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wyjdź i walcz ze mną!"
+      "text_tts": "[ze złością] Wyjdź i walcz ze mną!"
     },
     "SG1A3SE2": {
       "filename": "sg1a3se2.wav",
@@ -1924,7 +1924,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jak tylko cię znajdę, jesteś martwy!"
+      "text_tts": "[ze złością] Jak tylko cię znajdę, jesteś martwy!"
     },
     "SG1A3SE3": {
       "filename": "sg1a3se3.wav",
@@ -1938,7 +1938,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wracaj tu, szujo!"
+      "text_tts": "[ze złością] Wracaj tu, szujo!"
     },
     "SG1A3SE4": {
       "filename": "sg1a3se4.wav",
@@ -1963,7 +1963,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Znajdę cię... niech cię szlag!"
+      "text_tts": "[ze złością] Znajdę cię... niech cię szlag!"
     },
     "SG1ALMA1": {
       "filename": "sg1alma1.wav",
@@ -1977,7 +1977,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Do broni, wszyscy!"
+      "text_tts": "[krzyczy] Do broni, wszyscy!"
     },
     "SG1ALMA2": {
       "filename": "sg1alma2.wav",
@@ -1991,7 +1991,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wszcząć alarm!"
+      "text_tts": "[krzyczy] Wszcząć alarm!"
     },
     "SG1ALMA3": {
       "filename": "sg1alma3.wav",
@@ -2005,7 +2005,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Alarm!"
+      "text_tts": "[krzyczy] Alarm!"
     },
     "SG1ALMW1": {
       "filename": "sg1almw1.wav",
@@ -2019,7 +2019,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ogłoś alarm!"
+      "text_tts": "[krzyczy] Ogłoś alarm!"
     },
     "SG1ALMW2": {
       "filename": "sg1almw2.wav",
@@ -2033,7 +2033,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wszcząć alarm!"
+      "text_tts": "[krzyczy] Wszcząć alarm!"
     },
     "SG1AMB_1": {
       "filename": "sg1amb_1.wav",
@@ -2047,7 +2047,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wyjdź i walcz!"
+      "text_tts": "[krzyczy] Wyjdź i walcz!"
     },
     "SG1AMB_2": {
       "filename": "sg1amb_2.wav",
@@ -2061,7 +2061,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Walcz ze mną jak mężczyzna, tchórzu!"
+      "text_tts": "[krzyczy] Walcz ze mną jak mężczyzna, tchórzu!"
     },
     "SG1AMB_3": {
       "filename": "sg1amb_3.wav",
@@ -2075,7 +2075,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Gdzie jesteś, tchórzu?"
+      "text_tts": "[krzyczy] Gdzie jesteś, tchórzu?"
     },
     "SG1AMB_4": {
       "filename": "sg1amb_4.wav",
@@ -2089,7 +2089,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wyjdź na otwartą przestrzeń i spróbuj jeszcze raz!"
+      "text_tts": "[krzyczy] Wyjdź na otwartą przestrzeń i spróbuj jeszcze raz!"
     },
     "SG1AMBW1": {
       "filename": "sg1ambw1.wav",
@@ -2114,7 +2114,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomocy, oberwałem!"
+      "text_tts": "[krzyczy] Pomocy, oberwałem!"
     },
     "SG1AMBW2": {
       "filename": "sg1ambw2.wav",
@@ -2139,7 +2139,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Pomocy, postrzelili mnie!"
+      "text_tts": "[krzyczy] Pomocy, postrzelili mnie!"
     },
     "SG1AMBW3": {
       "filename": "sg1ambw3.wav",
@@ -2157,7 +2157,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Strzelec!"
+      "text_tts": "[krzyczy] Strzelec!"
     },
     "SG1ATB_1": {
       "filename": "sg1atb_1.wav",
@@ -2171,7 +2171,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zaraz będziesz jak poduszeczka na szpilki, szujo!"
+      "text_tts": "[krzyczy] Zaraz będziesz jak poduszeczka na szpilki, szujo!"
     },
     "SG1ATB_2": {
       "filename": "sg1atb_2.wav",
@@ -2185,7 +2185,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Masz tu strzałę!"
+      "text_tts": "[krzyczy] Masz tu strzałę!"
     },
     "SG1ATB_3": {
       "filename": "sg1atb_3.wav",
@@ -2199,7 +2199,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Zaraz będziesz pełen dziur!"
+      "text_tts": "[krzyczy] Zaraz będziesz pełen dziur!"
     },
     "SG1ATL_1": {
       "filename": "sg1atl_1.wav",
@@ -2267,7 +2267,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Masz!"
+      "text_tts": "[krzyczy] Masz!"
     },
     "SG1ATN_2": {
       "filename": "sg1atn_2.wav",
@@ -2281,7 +2281,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Broń się!"
+      "text_tts": "[krzyczy] Broń się!"
     },
     "SG1ATN_3": {
       "filename": "sg1atn_3.wav",
@@ -2347,7 +2347,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Giń, szuio!"
+      "text_tts": "[krzyczy] Giń, szuio!"
     },
     "SG1ATW_2": {
       "filename": "sg1atw_2.wav",
@@ -2361,7 +2361,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jak ci się to podoba?"
+      "text_tts": "[krzyczy] Jak ci się to podoba?"
     },
     "SG1ATWW1": {
       "filename": "sg1atww1.wav",
@@ -2375,7 +2375,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz go mamy!"
+      "text_tts": "[krzyczy] Teraz go mamy!"
     },
     "SG1BAK_1": {
       "filename": "sg1bak_1.wav",
@@ -2400,7 +2400,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Hmm... Teraz nic tam nie ma."
+      "text_tts": "[z irytacją] Hmm... Teraz nic tam nie ma."
     },
     "SG1BAK_2": {
       "filename": "sg1bak_2.wav",
@@ -2414,7 +2414,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Teraz wydaje się tu dość spokojnie."
+      "text_tts": "[z irytacją] Teraz wydaje się tu dość spokojnie."
     },
     "SG1BAK_3": {
       "filename": "sg1bak_3.wav",
@@ -2439,7 +2439,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] No cóż... To pewnie nic takiego."
+      "text_tts": "[z irytacją] No cóż... To pewnie nic takiego."
     },
     "SG1BAK_4": {
       "filename": "sg1bak_4.wav",
@@ -2464,7 +2464,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Hmm... To musiały być szczury."
+      "text_tts": "[z irytacją] Hmm... To musiały być szczury."
     },
     "SG1BAK_5": {
       "filename": "sg1bak_5.wav",
@@ -2489,7 +2489,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Ach... Teraz nic nie widzę."
+      "text_tts": "[z irytacją] Ach... Teraz nic nie widzę."
     },
     "SG1BAK_6": {
       "filename": "sg1bak_6.wav",
@@ -2503,7 +2503,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Pewnie tylko wiatr."
+      "text_tts": "[z irytacją] Pewnie tylko wiatr."
     },
     "SG1BAK_7": {
       "filename": "sg1bak_7.wav",
@@ -2536,7 +2536,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Hmm... Hałas ustał. Pewnie to nic takiego."
+      "text_tts": "[z irytacją] Hmm... Hałas ustał. Pewnie to nic takiego."
     },
     "SG1BAK_8": {
       "filename": "sg1bak_8.wav",
@@ -2550,7 +2550,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Teraz nic."
+      "text_tts": "[z irytacją] Teraz nic."
     },
     "SG1BKD_1": {
       "filename": "sg1bkd_1.wav",
@@ -2564,7 +2564,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Następnym razem zobaczę krew!"
+      "text_tts": "[ze złością] Następnym razem zobaczę krew!"
     },
     "SG1BKD_2": {
       "filename": "sg1bkd_2.wav",
@@ -2578,7 +2578,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Myślisz, że jesteś taki sprytny!"
+      "text_tts": "[ze złością] Myślisz, że jesteś taki sprytny!"
     },
     "SG1BKD_3": {
       "filename": "sg1bkd_3.wav",
@@ -2592,7 +2592,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Cholera, szybki jesteś!"
+      "text_tts": "[ze złością] Cholera, szybki jesteś!"
     },
     "SG1BKDW1": {
       "filename": "sg1bkdw1.wav",
@@ -2606,7 +2606,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie możemy się przebić."
+      "text_tts": "[ze złością] Nie możemy się przebić."
     },
     "SG1BLK_1": {
       "filename": "sg1blk_1.wav",
@@ -2620,7 +2620,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie tak prędko, co?"
+      "text_tts": "[ze złością] Nie tak prędko, co?"
     },
     "SG1BLK_2": {
       "filename": "sg1blk_2.wav",
@@ -2634,7 +2634,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Myślałeś, że mnie masz!"
+      "text_tts": "[ze złością] Myślałeś, że mnie masz!"
     },
     "SG1BLK_3": {
       "filename": "sg1blk_3.wav",
@@ -2648,7 +2648,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie tym razem!"
+      "text_tts": "[ze złością] Nie tym razem!"
     },
     "SG1BLKW1": {
       "filename": "sg1blkw1.wav",
@@ -2662,7 +2662,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Wcale nie jest taki twardy, prawda?"
+      "text_tts": "[ze złością] Wcale nie jest taki twardy, prawda?"
     },
     "SG1BOD_1": {
       "filename": "sg1bod_1.wav",
@@ -2687,7 +2687,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Czekaj! Czekaj! Morderstwo!"
+      "text_tts": "[krzyczy] Czekaj! Czekaj! Morderstwo!"
     },
     "SG1BOD_2": {
       "filename": "sg1bod_2.wav",
@@ -2720,7 +2720,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hej! Zabójca! Morderstwo!"
+      "text_tts": "[ze złością] Hej! Zabójca! Morderstwo!"
     },
     "SG1BOD_3": {
       "filename": "sg1bod_3.wav",
@@ -2734,7 +2734,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Morderstwo!"
+      "text_tts": "[ze złością] Morderstwo!"
     },
     "SG1C0601": {
       "filename": "sg1c0601.wav",
@@ -2937,7 +2937,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[sighs] Nuda, nuda, nuda."
+      "text_tts": "[wzdycha] Nuda, nuda, nuda."
     },
     "SG1C0801": {
       "filename": "sg1c0801.wav",
@@ -2994,7 +2994,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] Niee, kucharz zatrzymuje resztki!"
+      "text_tts": "[śmieje się] Niee, kucharz zatrzymuje resztki!"
     },
     "SG1C0807": {
       "filename": "sg1c0807.wav",
@@ -3010,7 +3010,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[laughs]"
+      "text_tts": "[śmieje się]"
     },
     "SG1C0901": {
       "filename": "sg1c0901.wav",
@@ -3193,7 +3193,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] Wybiłbyś sobie oko."
+      "text_tts": "[śmieje się] Wybiłbyś sobie oko."
     },
     "SG1C1401": {
       "filename": "sg1c1401.wav",
@@ -3251,7 +3251,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[laughs] To by ich nauczyło!"
+      "text_tts": "[śmieje się] To by ich nauczyło!"
     },
     "SG1C1502": {
       "filename": "sg1c1502.wav",
@@ -3741,7 +3741,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Dość tego! Masz za swoje!"
+      "text_tts": "[krzyczy] Dość tego! Masz za swoje!"
     },
     "SG1CHGA2": {
       "filename": "sg1chga2.wav",
@@ -3755,7 +3755,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Przerobię cię na psią karmę!"
+      "text_tts": "[krzyczy] Przerobię cię na psią karmę!"
     },
     "SG1CHGW1": {
       "filename": "sg1chgw1.wav",
@@ -3769,7 +3769,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Na-uczymy go, jak to jest z nami zadzierać!"
+      "text_tts": "[ze złością] Na-uczymy go, jak to jest z nami zadzierać!"
     },
     "SG1CHGW2": {
       "filename": "sg1chgw2.wav",
@@ -3783,7 +3783,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Łapać go!"
+      "text_tts": "[krzyczy] Łapać go!"
     },
     "SG1CHGW3": {
       "filename": "sg1chgw3.wav",
@@ -3797,7 +3797,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Za nim!"
+      "text_tts": "[krzyczy] Za nim!"
     },
     "SG1DET_1": {
       "filename": "sg1det_1.wav",
@@ -3811,7 +3811,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Boimy się, co?"
+      "text_tts": "[ze złością] Boimy się, co?"
     },
     "SG1DET_2": {
       "filename": "sg1det_2.wav",
@@ -3825,7 +3825,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zaraz odwrócisz się i uciekniesz!"
+      "text_tts": "[ze złością] Zaraz odwrócisz się i uciekniesz!"
     },
     "SG1DET_3": {
       "filename": "sg1det_3.wav",
@@ -3839,7 +3839,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie chcesz oberwać, szujo?"
+      "text_tts": "[ze złością] Nie chcesz oberwać, szujo?"
     },
     "SG1DETW1": {
       "filename": "sg1detw1.wav",
@@ -3853,7 +3853,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Teraz się tylko broni!"
+      "text_tts": "[ze złością] Teraz się tylko broni!"
     },
     "SG1DIEA1": {
       "filename": "sg1diea1.wav",
@@ -4029,7 +4029,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Jak ci się to podoba?"
+      "text_tts": "[krzyczy] Jak ci się to podoba?"
     },
     "SG1HIT_2": {
       "filename": "sg1hit_2.wav",
@@ -4043,7 +4043,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Widzisz krew?"
+      "text_tts": "[krzyczy] Widzisz krew?"
     },
     "SG1HIT_3": {
       "filename": "sg1hit_3.wav",
@@ -4057,7 +4057,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To cię nauczy!"
+      "text_tts": "[krzyczy] To cię nauczy!"
     },
     "SG1HIT_4": {
       "filename": "sg1hit_4.wav",
@@ -4075,7 +4075,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Masz!"
+      "text_tts": "[krzyczy] Masz!"
     },
     "SG1HITW1": {
       "filename": "sg1hitw1.wav",
@@ -4089,7 +4089,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złapaliśmy go!"
+      "text_tts": "[krzyczy] Złapaliśmy go!"
     },
     "SG1HITW2": {
       "filename": "sg1hitw2.wav",
@@ -4103,7 +4103,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Teraz jest nasz!"
+      "text_tts": "[krzyczy] Teraz jest nasz!"
     },
     "SG1HLO_1": {
       "filename": "sg1hlo_1.wav",
@@ -4169,7 +4169,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Ech! Pomocy!"
+      "text_tts": "[krzyczy] Ech! Pomocy!"
     },
     "SG1HND_1": {
       "filename": "sg1hnd_1.wav",
@@ -4183,7 +4183,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nawet nie drasnęło!"
+      "text_tts": "[ze złością] Nawet nie drasnęło!"
     },
     "SG1HND_2": {
       "filename": "sg1hnd_2.wav",
@@ -4197,7 +4197,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Oooo! Chyba dziobnął mnie mały ptaszek!"
+      "text_tts": "[ze złością] Oooo! Chyba dziobnął mnie mały ptaszek!"
     },
     "SG1HND_3": {
       "filename": "sg1hnd_3.wav",
@@ -4211,7 +4211,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Będziesz musiał się bardziej postarać, szujo!"
+      "text_tts": "[ze złością] Będziesz musiał się bardziej postarać, szujo!"
     },
     "SG1LAR_1": {
       "filename": "sg1lar_1.wav",
@@ -4236,7 +4236,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To jakaś katastrofa... Pomocy!"
+      "text_tts": "[krzyczy] To jakaś katastrofa... Pomocy!"
     },
     "SG1LAR_2": {
       "filename": "sg1lar_2.wav",
@@ -4261,7 +4261,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] O nie! Jaśnie Pan urwie nam głowy!"
+      "text_tts": "[krzyczy] O nie! Jaśnie Pan urwie nam głowy!"
     },
     "SG1LAR_3": {
       "filename": "sg1lar_3.wav",
@@ -4286,7 +4286,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Niech to szlag. Sprowadźcie tu pomoc!"
+      "text_tts": "[krzyczy] Niech to szlag. Sprowadźcie tu pomoc!"
     },
     "SG1LOS_1": {
       "filename": "sg1los_1.wav",
@@ -4311,7 +4311,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Cholera, gdzie on polazł?"
+      "text_tts": "[ze złością] Cholera, gdzie on polazł?"
     },
     "SG1LOS_2": {
       "filename": "sg1los_2.wav",
@@ -4336,7 +4336,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Przed chwilą tu był! Gdzie on jest?"
+      "text_tts": "[ze złością] Przed chwilą tu był! Gdzie on jest?"
     },
     "SG1LOS_3": {
       "filename": "sg1los_3.wav",
@@ -4361,7 +4361,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Zgubiłem go! Niedobrze."
+      "text_tts": "[ze złością] Zgubiłem go! Niedobrze."
     },
     "SG1LOS_4": {
       "filename": "sg1los_4.wav",
@@ -4386,7 +4386,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Cholera! Zgubiłem go."
+      "text_tts": "[ze złością] Cholera! Zgubiłem go."
     },
     "SG1M0201": {
       "filename": "sg1m0201.wav",
@@ -4661,7 +4661,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej! Złodziej w domu!"
+      "text_tts": "[krzyczy] Złodziej! Złodziej w domu!"
     },
     "SG1MIS_2": {
       "filename": "sg1mis_2.wav",
@@ -4686,7 +4686,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej... gdzie to się podziało?"
+      "text_tts": "[krzyczy] Hej... gdzie to się podziało?"
     },
     "SG1MIS_3": {
       "filename": "sg1mis_3.wav",
@@ -4711,7 +4711,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Berło zniknęło! Jaśnie Pan urwie mi głowę!"
+      "text_tts": "[krzyczy] Berło zniknęło! Jaśnie Pan urwie mi głowę!"
     },
     "SG1MIS_4": {
       "filename": "sg1mis_4.wav",
@@ -4725,7 +4725,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej ma miecz!"
+      "text_tts": "[krzyczy] Złodziej ma miecz!"
     },
     "SG1MIS_5": {
       "filename": "SG1MIS_5.WAV",
@@ -4739,7 +4739,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Waza została zwędzona!"
+      "text_tts": "[krzyczy] Waza została zwędzona!"
     },
     "SG1MIS_6": {
       "filename": "SG1MIS_6.WAV",
@@ -4753,7 +4753,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Chyba czegoś tu brakuje."
+      "text_tts": "[krzyczy] Chyba czegoś tu brakuje."
     },
     "SG1RBOD1": {
       "filename": "sg1rbod1.wav",
@@ -4778,7 +4778,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Na wolności jest zabójca. Doszło już do morderstwa."
+      "text_tts": "[krzyczy] Na wolności jest zabójca. Doszło już do morderstwa."
     },
     "SG1RBOD2": {
       "filename": "sg1rbod2.wav",
@@ -4803,7 +4803,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Uważajcie na skrytobójców. Tej nocy przelało się już dość krwi."
+      "text_tts": "[krzyczy] Uważajcie na skrytobójców. Tej nocy przelało się już dość krwi."
     },
     "SG1RBOD3": {
       "filename": "sg1rbod3.wav",
@@ -4828,7 +4828,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ktoś zabił Kevina. Uważajcie!"
+      "text_tts": "[ze złością] Ktoś zabił Kevina. Uważajcie!"
     },
     "SG1RBOD4": {
       "filename": "sg1rbod4.wav",
@@ -4853,7 +4853,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Złodziej dopuścił się morderstwa. Miejcie się na baczności."
+      "text_tts": "[ze złością] Złodziej dopuścił się morderstwa. Miejcie się na baczności."
     },
     "SG1RINT1": {
       "filename": "sg1rint1.wav",
@@ -4867,7 +4867,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Miejcie oczy otwarte. Po okolicy kręci się włamywacz."
+      "text_tts": "[ze złością] Miejcie oczy otwarte. Po okolicy kręci się włamywacz."
     },
     "SG1RINT2": {
       "filename": "sg1rint2.wav",
@@ -4892,7 +4892,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Widziałem wcześniej intruza. Zachowajcie czujność."
+      "text_tts": "[ze złością] Widziałem wcześniej intruza. Zachowajcie czujność."
     },
     "SG1RINT3": {
       "filename": "sg1rint3.wav",
@@ -4906,7 +4906,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Złodziej jest w budynku."
+      "text_tts": "[ze złością] Złodziej jest w budynku."
     },
     "SG1RINT4": {
       "filename": "SG1RINT4.WAV",
@@ -4931,7 +4931,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Jakiś obcy robi zamieszanie. Miejcie oczy szeroko otwarte."
+      "text_tts": "[ze złością] Jakiś obcy robi zamieszanie. Miejcie oczy szeroko otwarte."
     },
     "SG1RMIS1": {
       "filename": "sg1rmis1.wav",
@@ -4945,7 +4945,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Powiedzcie Jaśnie Panu, że został okradziony!"
+      "text_tts": "[z irytacją] Powiedzcie Jaśnie Panu, że został okradziony!"
     },
     "SG1RMIS2": {
       "filename": "sg1rmis2.wav",
@@ -4959,7 +4959,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Powiedzcie reszcie, że kręci się tu złodziej. Okradziono nas!"
+      "text_tts": "[z irytacją] Powiedzcie reszcie, że kręci się tu złodziej. Okradziono nas!"
     },
     "SG1RMIS3": {
       "filename": "sg1rmis3.wav",
@@ -4973,7 +4973,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Czemu to nie TY powiesz Jaśnie Panu, że berło zniknęło?"
+      "text_tts": "[z irytacją] Czemu to nie TY powiesz Jaśnie Panu, że berło zniknęło?"
     },
     "SG1RMIS4": {
       "filename": "sg1rmis4.wav",
@@ -4987,7 +4987,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Miecz zniknął!"
+      "text_tts": "[z irytacją] Miecz zniknął!"
     },
     "SG1RMIS5": {
       "filename": "SG1RMIS5.WAV",
@@ -5080,7 +5080,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Jest tu coś? Chwilę temu coś tu było."
+      "text_tts": "[z irytacją] Jest tu coś? Chwilę temu coś tu było."
     },
     "SG1ROTH2": {
       "filename": "sg1roth2.wav",
@@ -5105,7 +5105,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Zachowajcie czujność. Chyba coś widziałem."
+      "text_tts": "[z irytacją] Zachowajcie czujność. Chyba coś widziałem."
     },
     "SG1ROTH3": {
       "filename": "sg1roth3.wav",
@@ -5119,7 +5119,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Jestem niemal pewien, że w budynku ktoś jest."
+      "text_tts": "[z irytacją] Jestem niemal pewien, że w budynku ktoś jest."
     },
     "SG1ROTH4": {
       "filename": "sg1roth4.wav",
@@ -5133,7 +5133,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[annoyed] Złodziej wszedł do środka!"
+      "text_tts": "[z irytacją] Złodziej wszedł do środka!"
     },
     "SG1RUNA1": {
       "filename": "sg1runa1.wav",
@@ -5147,7 +5147,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tutaj! Straż!"
+      "text_tts": "[krzyczy] Tutaj! Straż!"
     },
     "SG1RUNA2": {
       "filename": "sg1runa2.wav",
@@ -5161,7 +5161,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tędy! Uwaga na intruza!"
+      "text_tts": "[krzyczy] Tędy! Uwaga na intruza!"
     },
     "SG1RUNA3": {
       "filename": "sg1runa3.wav",
@@ -5186,7 +5186,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straż! Wsparcie! Tutaj!"
+      "text_tts": "[krzyczy] Straż! Wsparcie! Tutaj!"
     },
     "SG1RUNA4": {
       "filename": "sg1runa4.wav",
@@ -5200,7 +5200,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tędy! Złodziej!"
+      "text_tts": "[krzyczy] Tędy! Złodziej!"
     },
     "SG1SEC_1": {
       "filename": "sg1sec_1.wav",
@@ -5225,7 +5225,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hej, mamy tu intruza!"
+      "text_tts": "[ze złością] Hej, mamy tu intruza!"
     },
     "SG1SEC_2": {
       "filename": "sg1sec_2.wav",
@@ -5239,7 +5239,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Co z tym jest?"
+      "text_tts": "[ze złością] Co z tym jest?"
     },
     "SG1SEC_3": {
       "filename": "sg1sec_3.wav",
@@ -5253,7 +5253,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tutaj!"
+      "text_tts": "[krzyczy] Tutaj!"
     },
     "SG1SEC_4": {
       "filename": "sg1sec_4.wav",
@@ -5267,7 +5267,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej w budynku!"
+      "text_tts": "[krzyczy] Złodziej w budynku!"
     },
     "SG1SMA_1": {
       "filename": "sg1sma_1.wav",
@@ -5281,7 +5281,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Rano to tak nie wyglądało."
+      "text_tts": "[ze złością] Rano to tak nie wyglądało."
     },
     "SG1SMA_2": {
       "filename": "sg1sma_2.wav",
@@ -5295,7 +5295,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Ktoś się tu aż za dobrze bawił..."
+      "text_tts": "[ze złością] Ktoś się tu aż za dobrze bawił..."
     },
     "SG1SMA_3": {
       "filename": "sg1sma_3.wav",
@@ -5309,7 +5309,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tu był?"
+      "text_tts": "[ze złością] Kto tu był?"
     },
     "SG1SMA_4": {
       "filename": "sg1sma_4.wav",
@@ -5323,7 +5323,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Co to jest?"
+      "text_tts": "[ze złością] Co to jest?"
     },
     "SG1TELC1": {
       "filename": "sg1telc1.wav",
@@ -5348,7 +5348,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Widzisz go? Uważaj, żeby cię nie postrzelił!"
+      "text_tts": "[krzyczy] Widzisz go? Uważaj, żeby cię nie postrzelił!"
     },
     "SG1TELC2": {
       "filename": "sg1telc2.wav",
@@ -5373,7 +5373,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tędy! Intruz ucieka!"
+      "text_tts": "[krzyczy] Tędy! Intruz ucieka!"
     },
     "SG1TELC3": {
       "filename": "sg1telc3.wav",
@@ -5387,7 +5387,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Wypatrzyłem go!"
+      "text_tts": "[krzyczy] Wypatrzyłem go!"
     },
     "SG1TELC4": {
       "filename": "sg1telc4.wav",
@@ -5401,7 +5401,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej jest tam!"
+      "text_tts": "[krzyczy] Złodziej jest tam!"
     },
     "SG1TELC5": {
       "filename": "sg1telc5.wav",
@@ -5415,7 +5415,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz jest tutaj!"
+      "text_tts": "[krzyczy] Intruz jest tutaj!"
     },
     "SG1TELC6": {
       "filename": "sg1telc6.wav",
@@ -5429,7 +5429,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Złodziej jest tutaj!"
+      "text_tts": "[krzyczy] Złodziej jest tutaj!"
     },
     "SG1TELC7": {
       "filename": "sg1telc7.wav",
@@ -5443,7 +5443,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] To Garet!"
+      "text_tts": "[krzyczy] To Garet!"
     },
     "SG1TELR1": {
       "filename": "sg1telr1.wav",
@@ -5457,7 +5457,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Tutaj! Mamy złodzieja!"
+      "text_tts": "[krzyczy] Tutaj! Mamy złodzieja!"
     },
     "SG1TELR2": {
       "filename": "sg1telr2.wav",
@@ -5471,7 +5471,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mam tu złodzieja!"
+      "text_tts": "[krzyczy] Mam tu złodzieja!"
     },
     "SG1TELR3": {
       "filename": "sg1telr3.wav",
@@ -5496,7 +5496,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Intruz! Tam jest jakiś włamywacz!"
+      "text_tts": "[krzyczy] Intruz! Tam jest jakiś włamywacz!"
     },
     "SG1TELR4": {
       "filename": "sg1telr4.wav",
@@ -5521,7 +5521,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mamy intruza! Szybko, jest tuż tutaj!"
+      "text_tts": "[krzyczy] Mamy intruza! Szybko, jest tuż tutaj!"
     },
     "SG1TELR5": {
       "filename": "sg1telr5.wav",
@@ -5546,7 +5546,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Hej, mam tu jakiegoś obcego!"
+      "text_tts": "[krzyczy] Hej, mam tu jakiegoś obcego!"
     },
     "SG1TELR6": {
       "filename": "sg1telr6.wav",
@@ -5560,7 +5560,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Garrett jest na terenie. Za nim!"
+      "text_tts": "[krzyczy] Garrett jest na terenie. Za nim!"
     },
     "SG1TELR7": {
       "filename": "sg1telr7.wav",
@@ -5574,7 +5574,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Mamy problem!"
+      "text_tts": "[krzyczy] Mamy problem!"
     },
     "SG1WRN11": {
       "filename": "sg1wrn11.wav",
@@ -5588,7 +5588,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] To teren prywatny. Proszę natychmiast odejść."
+      "text_tts": "[ze złością] To teren prywatny. Proszę natychmiast odejść."
     },
     "SG1WRN21": {
       "filename": "sg1wrn21.wav",
@@ -5613,7 +5613,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Nie będę powtarzać, łotrze: zjeżdżaj stąd, jeśli życie ci miłe!"
+      "text_tts": "[ze złością] Nie będę powtarzać, łotrze: zjeżdżaj stąd, jeśli życie ci miłe!"
     },
     "SG1WRNF1": {
       "filename": "sg1wrnf1.wav",
@@ -5627,7 +5627,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Dobra, draniu, sam się o to prosiłeś!"
+      "text_tts": "[krzyczy] Dobra, draniu, sam się o to prosiłeś!"
     }
   }
 }

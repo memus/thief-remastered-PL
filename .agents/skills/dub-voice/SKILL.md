@@ -17,7 +17,7 @@ End-to-end procedure for synthesizing, regenerating, and verifying Polish WAV fi
 
 2. **Prepare or update the line script.**
    - For a new voice or refreshed STT: run `python3 ./scripts/dub_voices.py --voice <Voice> --stt-only` (or `--prepare-merge` if `dub_work/stt/<Voice>.json` already exists).
-   - Edit `dub_work/overrides/<Voice>.json` for phonetic, pacing, or translation fixes.
+   - Edit `dub_work/overrides/<Voice>.json` for phonetic, pacing, or translation fixes. Before translating or rewriting a line, check whether it belongs to a larger conversation or sequential monologue via `python3 -m scripts.dub_pipeline.dialogue_context --stem <STEM>` so pronouns, register (*ty*/*pan*), callbacks, and tone match the surrounding turns.
 
 3. **Synthesize and convert to KEX WAV.**
    Run `python3 ./scripts/dub_voices.py --voice <Voice> --overrides dub_work/overrides/<Voice>.json` with appropriate scope flags (e.g. `--files STEM1,STEM2 --force` for targeted regeneration, `--kpf ttm` for *The Tarnished Mirror*, `--no-deploy` to skip copying to the game directory).
@@ -57,8 +57,9 @@ Hybrid workflow for fixing flagged lines in 5-line batches without manually copy
    For each line, present:
    - Stem and WAV path from `dub_work/batch_queue.json`
    - EN STT (`dub_work/stt/<Voice>.json`)
+   - Conversation context from `python3 -m scripts.dub_pipeline.dialogue_context --stem <STEM>` (whenever the line belongs to a larger dialogue or sequential monologue)
    - Current PL (`dub_work/overrides/<Voice>.json`)
-   - Proposed PL compliant with `GLOSSARY.md` and short `[...]` expression tags (supported by `eleven_v4` / `eleven_v4_turbo` / `eleven_v3`; tags are preserved without stripping, and TTS settings default to `dub_work/voice_profiles.json`). Always translate from `loc_en`/`stt_en` + in-game context (stem prefix) into natural, idiomatic Polish that makes immediate sense without knowing the English original — actively rewrite literal EN calques and opaque metaphors rather than only patching single words.
+   - Proposed PL compliant with `GLOSSARY.md` and short Polish `[...]` expression tags (e.g. `[szeptem]`, `[krzyczy]`, `[wzdycha]`, `[ze złością]`, supported by `eleven_v4` / `eleven_v4_turbo` / `eleven_v3`; tags are preserved without stripping, and TTS settings default to `dub_work/voice_profiles.json`). Always translate from `loc_en`/`stt_en` + in-game context (stem prefix and `dialogue_context` when present) into natural, idiomatic Polish that makes immediate sense without knowing the English original — actively rewrite literal EN calques and opaque metaphors rather than only patching single words, and keep register, pronouns, callbacks, and interrupted phrases (`--`) consistent with surrounding turns.
 
    Update `dub_work/overrides/<Voice>.json` as each line is accepted.
 3. **Regenerate the 5 stems together.**
@@ -84,7 +85,7 @@ Hybrid workflow for fixing flagged lines in 5-line batches without manually copy
 1. **Inspect rework items.**
    Run `python3 ./scripts/batch_queue.py status` (or `--json`) and collect every item with status `rework` along with its `note`.
 2. **Fix 1-by-1 and regenerate.**
-   Iterate through `rework` lines 1-by-1 with the user, evaluating the full sentence against `loc_en`/`stt_en` and in-game context (rewrite literal EN calques or unclear phrasing as a whole rather than only swapping one word/phonetic spelling), update `dub_work/overrides/<Voice>.json`, and run the full regeneration chain (`dub_voices.py --voice <Voice> --overrides dub_work/overrides/<Voice>.json --files ... --force` → `apply_sound_profile.py` if configured → `apply_atempo.py` → `apply_atempo.py --verify`) *only* for the `rework` stems.
+   Iterate through `rework` lines 1-by-1 with the user, checking `python3 -m scripts.dub_pipeline.dialogue_context --stem <STEM>` for multi-line conversation context and evaluating the full sentence against `loc_en`/`stt_en` and in-game context (rewrite literal EN calques or unclear phrasing as a whole rather than only swapping one word/phonetic spelling), update `dub_work/overrides/<Voice>.json`, and run the full regeneration chain (`dub_voices.py --voice <Voice> --overrides dub_work/overrides/<Voice>.json --files ... --force` → `apply_sound_profile.py` if configured → `apply_atempo.py` → `apply_atempo.py --verify`) *only* for the `rework` stems.
 3. **Drop `fixed` items and top up to 5.**
    Remove any `fixed` items from `dub_work/batch_queue.json` so they are no longer displayed in `--batch` view. If fewer than 5 items remain and more `flagged` lines exist for `<Voice>` in `dub_work/review_state.json`, add the next `flagged` paths to bring the batch back to 5, then review and regenerate those newly added lines 1-by-1 (`kolejna piątka` steps 2–3).
 4. **Return to listening.**

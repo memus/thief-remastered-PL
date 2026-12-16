@@ -32,10 +32,11 @@ For each line in `items`:
 
 1. **Draft base Polish `text_tts`**:
    - Derive from `stt_en` + `loc_en` + in-game context (stem prefix such as `SEC`, `BAK`, `AMB`, `ALR`) + `GLOSSARY.md`.
+   - When `dialogue_context` is present (non-null) in the `dub_next_batch` item, read the full surrounding exchange (`turns[].en` and `turns[].pl`) before drafting `text_tts` so register (*ty*/*pan*), pronouns, callbacks, interrupted phrases (`--`), and emotional tone fit the whole conversation (for ad-hoc lookups outside a batch, run `python3 -m scripts.dub_pipeline.dialogue_context --stem <STEM>`).
    - Treat `loc_pl` and `current_text_tts` as hints only — **actively audit and rewrite** EN calques, literal word-for-word phrasing, opaque metaphors (e.g., *„woda wobec naszego kamienia”*), and forced/awkward archaisms (e.g., *„jeno”*, *„wiatr na pochodniach”*, *„wyobraźnia nazbyt się rozbiegała”*) into natural, idiomatic Polish that makes immediate sense to a Polish listener without knowing the English original and fits the faction register (translate from scratch when `overrides` has no entry).
    - Never patch only a single word/phonetic detail when the whole Polish sentence is a literal calque or unclear; fix the phrasing of the whole line against `loc_en`/`stt_en`.
-   - Match Audio Tags to the actual context of the line (e.g., `BAK` / calm-down lines use `[relieved]`, `[thoughtful]`, `[sighs]` rather than `[angry]`).
-   - Use concise `eleven_v4` / `eleven_v4_turbo` Audio Tags (e.g., `[whispering]`, `[sternly]`, `[short pause]`). Never use SSML `<break>` tags.
+   - Match Polish Audio Tags to the actual context of the line (e.g., `BAK` / calm-down lines use `[z ulgą]`, `[z namysłem]`, `[wzdycha]` rather than `[ze złością]`).
+   - Use concise Polish `eleven_v4` / `eleven_v4_turbo` Audio Tags (e.g., `[szeptem]`, `[surowo]`, `[krótka pauza]`) — English tags can degrade Polish pronunciation on short utterances. Never use SSML `<break>` tags.
 2. **Attempt loop (up to `attempt_budget`, default `3`, optionally `4`)**:
    1. Call `dub_synthesize_candidate(...)` → writes raw WAV to `dub_work/candidates/<Voice>/<STEM>/cand_XX.wav` (automatically applies `approved` `respelling` rules from `tts_lexicon.json`).
    2. Call `dub_evaluate_candidate(voice=..., stem=..., candidate_id=...)` → runs Layers 1–3 QA locally and updates lexicographic `ranking`.

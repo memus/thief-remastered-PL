@@ -769,6 +769,8 @@ class WavReviewTUI:
             self.reviewed.add(path)
             self.status_msg = f"Oznaczono jako fixed: {path}"
         elif status == "rework":
+            self.reviewed.discard(path)
+            self.flagged.add(path)
             self.status_msg = f"Oznaczono jako rework: {path}"
         else:
             self.status_msg = f"Status {status}: {path}"

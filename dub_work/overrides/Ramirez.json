@@ -40,7 +40,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[whispers] Może powinienem nasłać paru osiłków na ludzi Stone’a... Chyba podatki pokryje się z funduszu... Trzeba połamać Joffowi nogę. Nie będzie mi się tak stawiał."
+      "text_tts": "[szeptem] Może powinienem nasłać paru osiłków na ludzi Stone’a... Chyba podatki pokryje się z funduszu... Trzeba połamać Joffowi nogę. Nie będzie mi się tak stawiał."
     },
     "RMZA0WH1": {
       "filename": "RMZA0WH1.WAV",
@@ -192,7 +192,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Hej... pokaż się!"
+      "text_tts": "[ze złością] Hej... pokaż się!"
     },
     "RMZA2H_1": {
       "filename": "rmza2h_1.wav",
@@ -225,7 +225,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Słuchaj no — przestań się tam czaić... Nie będę tolerował czającej się służby."
+      "text_tts": "[ze złością] Słuchaj no — przestań się tam czaić... Nie będę tolerował czającej się służby."
     },
     "RMZA2V_1": {
       "filename": "rmza2v_1.wav",
@@ -250,7 +250,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tam jest?... Wyjdź z cienia, ty!"
+      "text_tts": "[ze złością] Kto tam jest?... Wyjdź z cienia, ty!"
     },
     "RMZA3NA1": {
       "filename": "rmza3na1.wav",
@@ -291,7 +291,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked, shouts] Ach!... Słuchaj, k-kimkolwiek jesteś... ja — mogę ci się sowicie odwdzięczyć, jeśli nie narobisz kłopotów!"
+      "text_tts": "[w panice, krzyczy] Ach!... Słuchaj, k-kimkolwiek jesteś... ja — mogę ci się sowicie odwdzięczyć, jeśli nie narobisz kłopotów!"
     },
     "RMZA3S_1": {
       "filename": "rmza3s_1.wav",
@@ -316,7 +316,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked, shouts] Ach!... Kim jesteś i jak tu wszedłeś?"
+      "text_tts": "[w panice, krzyczy] Ach!... Kim jesteś i jak tu wszedłeś?"
     },
     "RMZALMA1": {
       "filename": "rmzalma1.wav",
@@ -330,7 +330,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry, shouts] Nie będziesz miał takiej bezczelnej miny, gdy zjawią się moi strażnicy!"
+      "text_tts": "[ze złością, krzyczy] Nie będziesz miał takiej bezczelnej miny, gdy zjawią się moi strażnicy!"
     },
     "RMZBAK_1": {
       "filename": "rmzbak_1.wav",
@@ -396,7 +396,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked, shouts] Na złoto Budowniczego... Zabójca... Straże! — Straże!"
+      "text_tts": "[w panice, krzyczy] Na złoto Budowniczego... Zabójca... Straże! — Straże!"
     },
     "RMZCHG_1": {
       "filename": "RMZCHG_1.WAV",
@@ -421,7 +421,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry, shouts] Więc to ty, tak?... Sam cię wykończę, złodziejski szakalu!"
+      "text_tts": "[ze złością, krzyczy] Więc to ty, tak?... Sam cię wykończę, złodziejski szakalu!"
     },
     "RMZDIEA1": {
       "filename": "RMZDIEA1.WAV",
@@ -587,7 +587,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked, shouts] Och... och, pomóż mi, idioto!"
+      "text_tts": "[w panice, krzyczy] Och... och, pomóż mi, idioto!"
     },
     "RMZLAR_1": {
       "filename": "rmzlar_1.wav",
@@ -612,7 +612,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry, shouts] Straże, zajmijcie się tym natychmiast... Szukajcie intruza!"
+      "text_tts": "[ze złością, krzyczy] Straże, zajmijcie się tym natychmiast... Szukajcie intruza!"
     },
     "RMZLOS_1": {
       "filename": "rmzlos_1.wav",
@@ -637,7 +637,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[sighs] Cholera... Gdzie on poszedł?"
+      "text_tts": "[wzdycha] Cholera... Gdzie on poszedł?"
     },
     "RMZMIS_1": {
       "filename": "rmzmis_1.wav",
@@ -662,7 +662,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto to zabrał?... Każę go zakopać żywcem!"
+      "text_tts": "[ze złością] Kto to zabrał?... Każę go zakopać żywcem!"
     },
     "RMZRUNA1": {
       "filename": "rmzruna1.wav",
@@ -695,7 +695,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked, shouts] Straże, straże — tutaj... Chcę, żeby ten człowiek był martwy!"
+      "text_tts": "[w panice, krzyczy] Straże, straże — tutaj... Chcę, żeby ten człowiek był martwy!"
     },
     "RMZSEC_1": {
       "filename": "rmzsec_1.wav",
@@ -728,7 +728,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[shouts] Straże... w domu jest intruz — sprawdźcie tutaj!"
+      "text_tts": "[krzyczy] Straże... w domu jest intruz — sprawdźcie tutaj!"
     },
     "RMZSMA_1": {
       "filename": "rmzsma_1.wav",

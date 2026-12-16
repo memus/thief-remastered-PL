@@ -34,7 +34,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią."
+      "text_tts": "[śpiewa] Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią."
     },
     "HMA12101": {
       "filename": "hmA12101.wav",
@@ -62,7 +62,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnie?"
+      "text_tts": "[śpiewa] Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnie?"
     },
     "HMA12102": {
       "filename": "hmA12102.wav",
@@ -87,7 +87,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w środku!"
+      "text_tts": "[śpiewa] Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w środku!"
     },
     "HMA12103": {
       "filename": "hmA12103.wav",
@@ -105,7 +105,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] La la la la lu! Haha haha, huuu!"
+      "text_tts": "[śpiewa] La la la la lu! Haha haha, huuu!"
     },
     "HMA12104": {
       "filename": "hmA12104.wav",
@@ -138,7 +138,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
+      "text_tts": "[śpiewa] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
     },
     "HMAA0CO1": {
       "filename": "hmAa0co1.wav",
@@ -166,7 +166,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMAA0CO2": {
       "filename": "hmAa0co2.wav",
@@ -182,7 +182,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMAA0CO3": {
       "filename": "hmAa0co3.wav",
@@ -200,7 +200,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "HMAA0CO4": {
       "filename": "hmAa0co4.wav",
@@ -218,7 +218,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMAA0CO5": {
       "filename": "hmAa0co5.wav",
@@ -236,7 +236,7 @@
       ],
       "needs_review": true,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMAA0HU1": {
       "filename": "HmAa0hu1.wav",
@@ -273,7 +273,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "...O tak, to bardzo dobre, prawda? Tak, [laughs] tak..."
+      "text_tts": "...O tak, to bardzo dobre, prawda? Tak, [śmieje się] tak..."
     },
     "HMAA0HU2": {
       "filename": "hmAa0hu2.wav",
@@ -322,7 +322,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[laughs] ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, [laughs]"
+      "text_tts": "[śmieje się] ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, [śmieje się]"
     },
     "HMAA0SI1": {
       "filename": "hmAa0si1.wav",
@@ -432,7 +432,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[singing] Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią."
+      "text_tts": "[śpiewa] Znam drogę do opery tajemną! Bądź cicho jak myszka maleńka pod ziemią."
     },
     "HMT12101": {
       "filename": "HMT12101.WAV",
@@ -446,7 +446,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[singing] Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnie?"
+      "text_tts": "[śpiewa] Och, Lady Valerius, okrutna i krwiożercza, czy sądzisz, że pokonałaś mnie?"
     },
     "HMT12102": {
       "filename": "HMT12102.WAV",
@@ -471,7 +471,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w środku!"
+      "text_tts": "[śpiewa] Skręć w lewo w kanałach, choć w prawo nowsza zdaje się ścieżka. Skręć w lewo w kanałach i już jesteś w środku! Tak, jesteś w środku!"
     },
     "HMT12103": {
       "filename": "HMT12103.WAV",
@@ -497,7 +497,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] La la la la lu! Haha haha, huuu!"
+      "text_tts": "[śpiewa] La la la la lu! Haha haha, huuu!"
     },
     "HMT12104": {
       "filename": "HMT12104.WAV",
@@ -530,7 +530,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[singing] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
+      "text_tts": "[śpiewa] Och, najokrutniejsza Lady! Możesz zabrać skarb ze starej kapliczki Opiekunów, lecz zła, zła Lady, czemu, ach czemu zabrałaś wszystko, co było moje?"
     },
     "HMT12201": {
       "filename": "HMT12201.WAV",
@@ -615,7 +615,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Wtedy Lady Valerius śpiewa: „Ja, Lady Valerius, zdobyłam operę, tak! Sprzed samego twego nosa; musisz całować ziemię u mych stóp!” Mieszkam tu, pod operą, ale wracam! Kradnę jedzenie i co mi potrzebne. Nie może mnie wyrzucić, nie Raoula [laughs]... Potem zeszli na dół, szukając pająków... ale zamiast nich znaleźli skarb z kapliczki..."
+      "text_tts": "Wtedy Lady Valerius śpiewa: „Ja, Lady Valerius, zdobyłam operę, tak! Sprzed samego twego nosa; musisz całować ziemię u mych stóp!” Mieszkam tu, pod operą, ale wracam! Kradnę jedzenie i co mi potrzebne. Nie może mnie wyrzucić, nie Raoula [śmieje się]... Potem zeszli na dół, szukając pająków... ale zamiast nich znaleźli skarb z kapliczki..."
     },
     "HMT12203": {
       "filename": "HMT12203.WAV",
@@ -852,7 +852,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMTA0CO2": {
       "filename": "HMTA0CO2.WAV",
@@ -868,7 +868,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMTA0CO3": {
       "filename": "HMTA0CO3.WAV",
@@ -884,7 +884,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat]"
+      "text_tts": "[odchrząkuje]"
     },
     "HMTA0CO4": {
       "filename": "HMTA0CO4.WAV",
@@ -900,7 +900,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[cough]"
+      "text_tts": "[kaszle]"
     },
     "HMTA0CO5": {
       "filename": "HMTA0CO5.WAV",
@@ -916,7 +916,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[clears throat] [cough]"
+      "text_tts": "[odchrząkuje] [kaszle]"
     },
     "HMTA0HU1": {
       "filename": "HMTA0HU1.WAV",
@@ -933,7 +933,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "...O tak, to bardzo dobre, prawda? Tak, [laughs] tak..."
+      "text_tts": "...O tak, to bardzo dobre, prawda? Tak, [śmieje się] tak..."
     },
     "HMTA0HU2": {
       "filename": "HMTA0HU2.WAV",
@@ -971,7 +971,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "...O tak, [clears throat] mam dziś trochę suche gardło... tu na dole, w tej wilgoci..."
+      "text_tts": "...O tak, [odchrząkuje] mam dziś trochę suche gardło... tu na dole, w tej wilgoci..."
     },
     "HMTA0HU3": {
       "filename": "HMTA0HU3.WAV",
@@ -1000,7 +1000,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[laughs] ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, [chuckles]"
+      "text_tts": "[śmieje się] ...Och, nie usłyszysz, jak Rodrigo wyciąga te niskie dźwięki, prawda? O nie, nie on, nigdy, [chichocze]"
     },
     "HMTA0SI1": {
       "filename": "HMTA0SI1.WAV",
@@ -1086,7 +1086,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "...O tak, to dobre, prawda? [chuckles]"
+      "text_tts": "...O tak, to dobre, prawda? [chichocze]"
     },
     "HMTA1__1": {
       "filename": "hmta1__1.wav",
@@ -1164,7 +1164,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Kto tam?"
+      "text_tts": "[ze złością] Kto tam?"
     },
     "HMTA3__1": {
       "filename": "hmta3__1.wav",
@@ -1197,7 +1197,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[panicked] Nie... krzywdź mnie... proszę!"
+      "text_tts": "[w panice] Nie... krzywdź mnie... proszę!"
     },
     "HMTBAK_1": {
       "filename": "hmtbak_1.wav",

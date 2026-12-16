@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T18:23:48+01:00",
+  "updated_at": "2026-12-15T17:44:36+01:00",
   "entries": [
     {
       "id": "lex_garrettcie_garecie",
@@ -358,7 +358,7 @@
       "scope": [
         "Hammer3"
       ],
-      "status": "proposed",
+      "status": "approved",
       "source": {
         "voice": "Hammer3",
         "stem": "HM3RUNA1",
@@ -366,6 +366,51 @@
       },
       "candidate_ref": null,
       "note": "Zapobiega rozdzielaniu c+i na dwie sylaby przy krzyku"
+    },
+    {
+      "id": "lex_rozpaszcz_rozpasz_cz",
+      "canonical": "Rozpłaszcz",
+      "target": "Rozpłasz-cz",
+      "kind": "respelling",
+      "scope": "line",
+      "status": "rejected",
+      "source": {
+        "voice": "Hammer3",
+        "stem": "HM3CHGW2",
+        "date": "2026-12-15"
+      },
+      "candidate_ref": "cand_01",
+      "note": ""
+    },
+    {
+      "id": "lex_zatocz_zato_cz",
+      "canonical": "Zatocz",
+      "target": "Zato-cz",
+      "kind": "respelling",
+      "scope": "line",
+      "status": "approved",
+      "source": {
+        "voice": "Hammer3",
+        "stem": "HM3HIT_1",
+        "date": "2026-12-15"
+      },
+      "candidate_ref": "cand_01",
+      "note": ""
+    },
+    {
+      "id": "lex_uderzaj_udezaj",
+      "canonical": "Uderzaj",
+      "target": "Udeżaj",
+      "kind": "respelling",
+      "scope": "voice",
+      "status": "approved",
+      "source": {
+        "voice": "Hammer3",
+        "stem": "HM3HITW2",
+        "date": "2026-12-15"
+      },
+      "candidate_ref": "cand_01",
+      "note": ""
     }
   ]
 }

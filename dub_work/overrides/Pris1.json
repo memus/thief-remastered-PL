@@ -72,7 +72,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[laughs]"
+      "text_tts": "[śmieje się]"
     },
     "PR1A0LA2": {
       "filename": "PR1A0LA2.WAV",
@@ -88,7 +88,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[laughs]"
+      "text_tts": "[śmieje się]"
     },
     "PR1A0LA3": {
       "filename": "PR1A0LA3.WAV",
@@ -104,7 +104,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": true,
-      "text_tts": "[laughs]"
+      "text_tts": "[śmieje się]"
     },
     "PR1A0MU1": {
       "filename": "PR1A0MU1.WAV",
@@ -138,7 +138,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[sighs] [sad] Uuuuch, biada mi..."
+      "text_tts": "[wzdycha] [smutno] Uuuuch, biada mi..."
     },
     "PR1A0MU3": {
       "filename": "PR1A0MU3.WAV",
@@ -269,7 +269,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[sad] Biada mi!"
+      "text_tts": "[smutno] Biada mi!"
     },
     "PR1A3__1": {
       "filename": "PR1A3__1.WAV",
@@ -302,7 +302,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Hę? ... Kim jesteś? ... Odejdź!"
+      "text_tts": "[w panice] Hę? ... Kim jesteś? ... Odejdź!"
     },
     "PR1A3__2": {
       "filename": "PR1A3__2.WAV",
@@ -316,7 +316,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[panicked] Przepraszam! Przepraszam! Przepraszam, przepraszam! Nie bij mnieeee!"
+      "text_tts": "[w panice] Przepraszam! Przepraszam! Przepraszam, przepraszam! Nie bij mnieeee!"
     },
     "PR1A3__3": {
       "filename": "PR1A3__3.WAV",
@@ -341,7 +341,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[pleading] Hej! ... Możesz mnie stąd wyciągnąć?"
+      "text_tts": "[błagalnie] Hej! ... Możesz mnie stąd wyciągnąć?"
     },
     "PR1BAK_1": {
       "filename": "PR1BAK_1.WAV",
@@ -380,7 +380,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[disgusted] Szczury. ... Zawsze szczury."
+      "text_tts": "[z obrzydzeniem] Szczury. ... Zawsze szczury."
     },
     "PR1DIEA1": {
       "filename": "PR1DIEA1.WAV",
@@ -445,7 +445,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[angry] Skurwy..."
+      "text_tts": "[ze złością] Skurwy..."
     },
     "PR1HLO_1": {
       "filename": "PR1HLO_1.WAV",

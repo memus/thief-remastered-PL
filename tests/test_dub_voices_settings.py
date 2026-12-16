@@ -130,10 +130,10 @@ class TestTagPreservation(unittest.TestCase):
     """Ensure expression tags [...] are preserved for v3/v4 models."""
 
     def test_bracket_tags_are_not_stripped(self) -> None:
-        text = "[whispers] Cicho bądź, Garrett! (Wzdycha)"
+        text = "[szeptem] Cicho bądź, Garrett! (Wzdycha)"
         result = dub_voices.apply_phonetic_rules(text, use_v3_tags=True)
-        self.assertIn("[whispers]", result)
-        self.assertIn("[sighs]", result)
+        self.assertIn("[szeptem]", result)
+        self.assertIn("[wzdycha]", result)
         self.assertIn("Garet", result)
 
 
@@ -148,7 +148,7 @@ class TestDryRunCliIntegration(unittest.TestCase):
         loc_dir = root / "local" / "localization"
         loc_dir.mkdir(parents=True)
         (loc_dir / "loc_polish.txt").write_text(
-            '[subtitles]\nCUTC0104 = "[sighs] Co za noc..."\n',
+            '[subtitles]\nCUTC0104 = "[wzdycha] Co za noc..."\n',
             encoding="utf-8",
         )
         (root / "reference").mkdir(parents=True)
@@ -198,7 +198,7 @@ class TestDryRunCliIntegration(unittest.TestCase):
             self.assertIn("Model=eleven_v4", out)
             self.assertIn("Stability=0.0", out)
             self.assertIn("SimilarityBoost=0.82", out)
-            self.assertIn("[sighs]", out)
+            self.assertIn("[wzdycha]", out)
 
     def test_dry_run_cli_overrides_voice_profiles_settings(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
