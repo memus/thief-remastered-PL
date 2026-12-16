@@ -81,6 +81,20 @@ class BatchQueueTestCase(unittest.TestCase):
                 "Hammer3", limit=0, queue_path=self.queue_path, state_path=self.state_path
             )
 
+    def test_extract_voice_handles_backslashes_and_nested_snd_parent_dir(self) -> None:
+        self.assertEqual(
+            batch_queue.extract_voice(r"local\snd\Hammer3\Polish\HM3AMB01.WAV"),
+            "Hammer3",
+        )
+        self.assertEqual(
+            batch_queue.extract_voice("/tmp/snd/workspace/local/snd/Hammer3/Polish/HM3AMB01.WAV"),
+            "Hammer3",
+        )
+        self.assertEqual(
+            batch_queue.extract_voice("snd/Garrett/English/GAR01.WAV"),
+            "Garrett",
+        )
+
     def test_ready_to_listen_and_rework_do_not_modify_review_state(self) -> None:
         batch_queue.init_batch(
             voice="Hammer3",
@@ -277,6 +291,28 @@ class BatchQueueTestCase(unittest.TestCase):
         self.assertEqual(rc, 0)
         parsed = json.loads(json_buf.getvalue())
         self.assertEqual(parsed["items"][0]["status"], "fixed")
+
+    def test_load_review_state_rejects_non_dict_json_root(self) -> None:
+        self.state_path.write_text('["not", "a", "dict"]', encoding="utf-8")
+        with self.assertRaises(ValueError):
+            batch_queue.load_review_state(self.state_path)
+
+    def test_load_batch_queue_rejects_non_dict_json_root(self) -> None:
+        self.queue_path.write_text('["not", "a", "dict"]', encoding="utf-8")
+        with self.assertRaises(ValueError):
+            batch_queue.load_batch_queue(self.queue_path)
+
+    def test_init_batch_strips_whitespace_from_voice(self) -> None:
+        batch = batch_queue.init_batch(
+            voice="  Hammer3  ",
+            limit=2,
+            queue_path=self.queue_path,
+            state_path=self.state_path,
+        )
+        self.assertEqual(batch["voice"], "Hammer3")
+        self.assertEqual(len(batch["items"]), 2)
+        persisted = batch_queue.load_batch_queue(self.queue_path)
+        self.assertEqual(persisted["voice"], "Hammer3")
 
 
 if __name__ == "__main__":

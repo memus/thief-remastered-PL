@@ -52,6 +52,13 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
+    if args.min_samples < 1:
+        parser.error("--min-samples must be a positive integer (>= 1)")
+    if args.max_pairs is not None and args.max_pairs < 1:
+        parser.error("--max-pairs must be a positive integer (>= 1)")
+    if args.workers is not None and args.workers < 1:
+        parser.error("--workers must be a positive integer (>= 1)")
+
     overrides = {
         k: v
         for k, v in vars(args).items()

@@ -11,6 +11,16 @@ import sys
 from pathlib import Path
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+if str(REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(REPO_DIR))
+
+try:
+    from scripts.dub_pipeline.atomic_io import locked_read_modify_write_json
+    from scripts.dub_pipeline.runtime import run_media_subprocess
+except ImportError:
+    from dub_pipeline.atomic_io import locked_read_modify_write_json
+    from dub_pipeline.runtime import run_media_subprocess
+
 DEFAULT_SYNC_CONFIG = REPO_DIR / "dub_work" / "sync_policy.json"
 
 
@@ -31,7 +41,7 @@ class VoiceStats:
 
 def probe_wav(path: Path) -> tuple[float, str, int, int]:
     """Return (duration_s, codec, sample_rate, channels) via ffprobe."""
-    res = subprocess.run(
+    res = run_media_subprocess(
         [
             "ffprobe",
             "-v",
@@ -44,19 +54,29 @@ def probe_wav(path: Path) -> tuple[float, str, int, int]:
             "json",
             str(path),
         ],
-        capture_output=True,
         text=True,
-        check=True,
     )
-    data = json.loads(res.stdout)
-    stream = data["streams"][0]
-    dur = float(data["format"]["duration"])
-    return (
-        dur,
-        str(stream["codec_name"]),
-        int(stream["sample_rate"]),
-        int(stream["channels"]),
-    )
+    try:
+        data = json.loads(res.stdout)
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Malformed ffprobe JSON for {path}: {exc}") from exc
+    if not isinstance(data, dict):
+        raise ValueError(f"Malformed ffprobe output for {path}: expected JSON object")
+    streams = data.get("streams")
+    if not isinstance(streams, list) or not streams or not isinstance(streams[0], dict):
+        raise ValueError(f"Malformed ffprobe output for {path}: missing audio stream")
+    stream = streams[0]
+    fmt = data.get("format")
+    if not isinstance(fmt, dict) or fmt.get("duration") is None:
+        raise ValueError(f"Malformed ffprobe output for {path}: missing format.duration")
+    try:
+        dur = float(fmt["duration"])
+        codec = str(stream["codec_name"])
+        sample_rate = int(stream["sample_rate"])
+        channels = int(stream["channels"])
+    except (KeyError, TypeError, ValueError) as exc:
+        raise ValueError(f"Malformed ffprobe stream fields for {path}: {exc}") from exc
+    return dur, codec, sample_rate, channels
 
 
 def _load_must_sync_entries(config_path: Path) -> list[dict[str, object]]:
@@ -138,12 +158,28 @@ def build_atempo_chain(factor: float) -> str:
     return ",".join(parts)
 
 
-def apply_atempo(wav_path: Path, factor: float) -> None:
-    """Speed up wav_path in-place using ffmpeg atempo, preserving KEX format."""
-    tmp_path = wav_path.with_suffix(".atempo.tmp.wav")
-    af = build_atempo_chain(factor)
+def compute_atempo_target_and_factor(
+    pl_dur: float, effective_limit: float
+) -> tuple[float, float]:
+    """Compute (target_dur, atempo_factor) strictly below effective_limit even when < 0.05s."""
+    if effective_limit <= 0.0:
+        raise ValueError(f"effective_limit must be > 0, got {effective_limit}")
+    raw_target = (
+        min(effective_limit - 0.03, effective_limit * 0.985)
+        if effective_limit > 0.2
+        else effective_limit * 0.96
+    )
+    min_target = min(effective_limit * 0.5, 0.001)
+    target_dur = max(raw_target, min_target)
+    factor = pl_dur / target_dur
+    return target_dur, factor
+
+
+def _run_ffmpeg_inplace(wav_path: Path, tmp_suffix: str, extra_args: list[str]) -> None:
+    """Run ffmpeg on wav_path into a temp file enforcing KEX PCM format, then replace atomically."""
+    tmp_path = wav_path.with_suffix(tmp_suffix)
     try:
-        subprocess.run(
+        run_media_subprocess(
             [
                 "ffmpeg",
                 "-y",
@@ -152,8 +188,7 @@ def apply_atempo(wav_path: Path, factor: float) -> None:
                 "error",
                 "-i",
                 str(wav_path),
-                "-af",
-                af,
+                *extra_args,
                 "-ar",
                 "22050",
                 "-ac",
@@ -162,12 +197,22 @@ def apply_atempo(wav_path: Path, factor: float) -> None:
                 "pcm_s16le",
                 str(tmp_path),
             ],
-            check=True,
+            text=True,
         )
         tmp_path.replace(wav_path)
     except BaseException:
         tmp_path.unlink(missing_ok=True)
         raise
+
+
+def apply_atempo(wav_path: Path, factor: float) -> None:
+    """Speed up wav_path in-place using ffmpeg atempo, preserving KEX format."""
+    _run_ffmpeg_inplace(wav_path, ".atempo.tmp.wav", ["-af", build_atempo_chain(factor)])
+
+
+def trim_wav_duration(wav_path: Path, target_dur: float) -> None:
+    """Trim wav_path in-place to target_dur seconds, preserving KEX PCM format."""
+    _run_ffmpeg_inplace(wav_path, ".trim.tmp.wav", ["-t", f"{target_dur:.6f}"])
 
 
 def update_manifest(
@@ -176,28 +221,32 @@ def update_manifest(
     """Update duration_s and atempo_factor in dub_work/manifest.json."""
     if not manifest_path.exists() or not updates:
         return 0
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    items = manifest.get("items", {})
-    lower_lookup = {
-        k.lower(): k
-        for k in items
-        if k.lower().startswith(f"thief.kpf:{voice.lower()}/")
-    }
     count = 0
-    for fname_lower, (new_dur, factor) in updates.items():
-        key = lower_lookup.get(f"thief.kpf:{voice.lower()}/{fname_lower}")
-        if not key:
-            continue
-        entry = items[key]
-        entry["duration_s"] = round(new_dur, 3)
-        entry["atempo_factor"] = round(factor, 4)
-        if isinstance(entry.get("postprocess"), dict):
-            entry["postprocess"]["duration_s"] = round(new_dur, 3)
-        count += 1
-    manifest_path.write_text(
-        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
-        encoding="utf-8",
-    )
+    prefixes = (f"thief.kpf:{voice.lower()}/", f"thief-ttm.kpf:{voice.lower()}/")
+
+    def _modify(manifest: dict) -> dict:
+        nonlocal count
+        count = 0
+        items = manifest.get("items", {})
+        lower_lookup = {
+            k.lower(): k
+            for k in items
+            if k.lower().startswith(prefixes)
+        }
+        for fname_lower, (new_dur, factor) in updates.items():
+            for prefix in prefixes:
+                key = lower_lookup.get(f"{prefix}{fname_lower}")
+                if not key:
+                    continue
+                entry = items[key]
+                entry["duration_s"] = round(new_dur, 3)
+                entry["atempo_factor"] = round(factor, 4)
+                if isinstance(entry.get("postprocess"), dict):
+                    entry["postprocess"]["duration_s"] = round(new_dur, 3)
+                count += 1
+        return manifest
+
+    locked_read_modify_write_json(manifest_path, _modify)
     return count
 
 
@@ -251,7 +300,13 @@ def process_voice(
         else:
             stats.free_duration += 1
 
-        pl_dur, codec, sr, ch = probe_wav(pl_path)
+        try:
+            pl_dur, codec, sr, ch = probe_wav(pl_path)
+        except (ValueError, subprocess.SubprocessError, OSError) as exc:
+            stats.bad_format += 1
+            print(f"BADFMT {voice}/{pl_path.name}: {exc}", file=sys.stderr)
+            continue
+
         initial_bad_format = not is_valid_kex_format(codec, sr, ch)
 
         def report_initial_bad_format() -> None:
@@ -260,7 +315,12 @@ def process_voice(
                 print(f"BADFMT {voice}/{pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
 
         en_path = en_by_lower.get(pl_path.name.lower())
-        en_dur: float | None = probe_wav(en_path)[0] if en_path else None
+        en_dur: float | None = None
+        if en_path:
+            try:
+                en_dur = probe_wav(en_path)[0]
+            except (ValueError, subprocess.SubprocessError, OSError) as exc:
+                print(f"WARN {voice}/{pl_path.name}: EN probe failed ({exc})", file=sys.stderr)
 
         if not is_must_sync:
             report_initial_bad_format()
@@ -293,12 +353,7 @@ def process_voice(
             stats.ok += 1
             continue
 
-        target_dur = (
-            min(limit_dur - 0.03, limit_dur * 0.985)
-            if limit_dur > 0.2
-            else limit_dur * 0.96
-        )
-        factor = pl_dur / max(target_dur, 0.05)
+        target_dur, factor = compute_atempo_target_and_factor(pl_dur, limit_dur)
         stats.max_factor = max(stats.max_factor, factor)
 
         if en_dur is not None:
@@ -329,7 +384,7 @@ def process_voice(
         new_dur, codec, sr, ch = probe_wav(pl_path)
         if new_dur > limit_dur:
             # Second pass if ffmpeg frame rounding left it slightly over
-            factor2 = new_dur / max(target_dur, 0.05)
+            factor2 = new_dur / target_dur
             apply_atempo(pl_path, factor2)
             new_dur, codec, sr, ch = probe_wav(pl_path)
             factor *= factor2

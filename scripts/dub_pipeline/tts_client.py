@@ -7,10 +7,14 @@ import argparse
 import datetime as dt
 import json
 import logging
+import math
 import os
+import re
 import shutil
 import subprocess
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import wave
 from dataclasses import dataclass, field
@@ -19,6 +23,7 @@ from typing import Any, Callable, Mapping, Protocol
 
 import numpy as np
 
+from scripts.dub_pipeline.atomic_io import file_lock
 from scripts.dub_pipeline.config import PipelineConfig
 from scripts.dub_pipeline.lexicon import apply_respelling, load_lexicon
 from scripts.dub_pipeline.state import (
@@ -116,7 +121,17 @@ def sanitize_voice_settings(
     for key, value in raw_settings.items():
         if key in SUPPORTED_VOICE_SETTINGS:
             if value is not None:
-                filtered[key] = value
+                if isinstance(value, bool) or not isinstance(value, (int, float)):
+                    raise ValueError(
+                        f"Nieprawidłowa wartość voice_settings[{key!r}]={value!r}; "
+                        "wymagana liczba z zakresu [0.0, 1.0]."
+                    )
+                num = float(value)
+                if not math.isfinite(num) or not (0.0 <= num <= 1.0):
+                    raise ValueError(
+                        f"Wartość voice_settings[{key!r}]={value!r} poza zakresem [0.0, 1.0]."
+                    )
+                filtered[key] = num
         elif key in IGNORED_VOICE_SETTINGS:
             msg = f"Ignorowane pole voice_settings dla eleven_v4/v4_turbo: {key}"
             warnings.append(msg)
@@ -132,7 +147,12 @@ def _now_iso() -> str:
     return dt.datetime.now().astimezone().isoformat(timespec="seconds")
 
 
-def _decode_mp3_bytes_to_raw_wav(mp3_bytes: bytes, output_wav: Path) -> None:
+def _decode_mp3_bytes_to_raw_wav(
+    mp3_bytes: bytes,
+    output_wav: Path,
+    *,
+    timeout_s: float = 60.0,
+) -> None:
     """Dekoduje strumień MP3 do surowego WAV (bez silenceremove i alimiter)."""
     output_wav.parent.mkdir(parents=True, exist_ok=True)
     tmp_wav = output_wav.with_suffix(".raw.tmp.wav")
@@ -153,6 +173,7 @@ def _decode_mp3_bytes_to_raw_wav(mp3_bytes: bytes, output_wav: Path) -> None:
                 str(tmp_wav),
             ],
             input=mp3_bytes,
+            timeout=timeout_s,
             check=True,
         )
         os.replace(tmp_wav, output_wav)
@@ -164,6 +185,9 @@ def _decode_mp3_bytes_to_raw_wav(mp3_bytes: bytes, output_wav: Path) -> None:
 class ElevenLabsTTSClient:
     """Produkcyjny klient ElevenLabs dla eleven_v4 / eleven_v4_turbo."""
 
+    _RETRYABLE_HTTP_CODES = frozenset({429, 500, 502, 503, 504})
+    _MAX_ERROR_BODY_CHARS = 500
+
     def __init__(
         self,
         api_key: str,
@@ -171,6 +195,10 @@ class ElevenLabsTTSClient:
         base_url: str = "https://api.elevenlabs.io",
         timeout_s: float = 120.0,
         transport: Callable[[urllib.request.Request, float], bytes] | None = None,
+        max_retries: int = 3,
+        backoff_base_s: float = 1.0,
+        backoff_max_s: float = 30.0,
+        sleep_fn: Callable[[float], None] | None = None,
     ) -> None:
         if not api_key or not api_key.strip():
             raise TTSConfigError("Brak klucza ELEVENLABS_API_KEY.")
@@ -178,38 +206,74 @@ class ElevenLabsTTSClient:
         self._base_url = base_url.rstrip("/")
         self._timeout_s = timeout_s
         self._transport = transport
+        self._max_retries = max(0, int(max_retries))
+        self._backoff_base_s = max(0.0, float(backoff_base_s))
+        self._backoff_max_s = max(0.0, float(backoff_max_s))
+        self._sleep_fn = sleep_fn
+
+    def _sleep(self, delay_s: float) -> None:
+        if self._sleep_fn is not None:
+            self._sleep_fn(delay_s)
+        else:
+            time.sleep(delay_s)
+
+    def _retry_delay(self, headers: Any, attempt: int) -> float:
+        if headers is not None:
+            raw_retry_after = headers.get("Retry-After")
+            if raw_retry_after is not None:
+                try:
+                    parsed = float(str(raw_retry_after).strip())
+                    if math.isfinite(parsed) and parsed >= 0.0:
+                        return min(self._backoff_max_s, parsed)
+                except ValueError:
+                    pass
+        return min(self._backoff_max_s, self._backoff_base_s * (2**attempt))
+
+    def _read_truncated_error_body(self, exc: urllib.error.HTTPError) -> str:
+        try:
+            raw = exc.read(4096)
+        except Exception:
+            return ""
+        text = raw.decode("utf-8", errors="replace")
+        if len(text) > self._MAX_ERROR_BODY_CHARS:
+            return text[: self._MAX_ERROR_BODY_CHARS] + "..."
+        return text
 
     def _post(self, url: str, body: bytes) -> bytes:
-        req = urllib.request.Request(
-            url,
-            data=body,
-            method="POST",
-            headers={
-                "xi-api-key": self._api_key,
-                "Content-Type": "application/json",
-                "Accept": "audio/mpeg",
-            },
-        )
-        try:
-            if self._transport is not None:
-                return self._transport(req, self._timeout_s)
-            with urllib.request.urlopen(req, timeout=self._timeout_s) as resp:
-                return resp.read()
-        except urllib.error.HTTPError as exc:
-            err_body = ""
+        for attempt in range(self._max_retries + 1):
+            req = urllib.request.Request(
+                url,
+                data=body,
+                method="POST",
+                headers={
+                    "xi-api-key": self._api_key,
+                    "Content-Type": "application/json",
+                    "Accept": "audio/mpeg",
+                },
+            )
             try:
-                err_body = exc.read().decode("utf-8", errors="replace")
-            except Exception:
-                pass
-            if exc.code == 429:
-                raise TTSRateLimitedError(
-                    f"ElevenLabs HTTP 429 rate limit: {err_body or exc.reason}"
+                if self._transport is not None:
+                    return self._transport(req, self._timeout_s)
+                with urllib.request.urlopen(req, timeout=self._timeout_s) as resp:
+                    return resp.read()
+            except urllib.error.HTTPError as exc:
+                err_body = self._read_truncated_error_body(exc)
+                if exc.code in self._RETRYABLE_HTTP_CODES and attempt < self._max_retries:
+                    self._sleep(self._retry_delay(exc.headers, attempt))
+                    continue
+                if exc.code == 429:
+                    raise TTSRateLimitedError(
+                        f"ElevenLabs HTTP 429 rate limit: {err_body or exc.reason}"
+                    ) from exc
+                raise TTSAPIError(
+                    f"ElevenLabs HTTP {exc.code}: {err_body or exc.reason}"
                 ) from exc
-            raise TTSAPIError(
-                f"ElevenLabs HTTP {exc.code}: {err_body or exc.reason}"
-            ) from exc
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
-            raise TTSAPIError(f"Błąd połączenia z ElevenLabs: {exc}") from exc
+            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                if attempt < self._max_retries:
+                    self._sleep(self._retry_delay(None, attempt))
+                    continue
+                raise TTSAPIError(f"Błąd połączenia z ElevenLabs: {exc}") from exc
+        raise TTSAPIError("Przekroczono limit ponowień żądania ElevenLabs.")
 
     def synthesize(self, request: TTSRequest) -> TTSResult:
         filtered_settings, warnings = sanitize_voice_settings(request.voice_settings)
@@ -228,7 +292,8 @@ class ElevenLabsTTSClient:
         if request.next_text is not None:
             payload["next_text"] = request.next_text
 
-        url = f"{self._base_url}/v1/text-to-speech/{request.voice_id}?output_format=mp3_44100_128"
+        encoded_voice_id = urllib.parse.quote(request.voice_id, safe="")
+        url = f"{self._base_url}/v1/text-to-speech/{encoded_voice_id}?output_format=mp3_44100_128"
         audio_bytes = self._post(url, json.dumps(payload, ensure_ascii=False).encode("utf-8"))
         _decode_mp3_bytes_to_raw_wav(audio_bytes, request.output_wav)
 
@@ -389,6 +454,44 @@ def synthesize_candidate(
     if not voice_id:
         raise TTSConfigError(f"Brak voice_id dla głosu '{canonical_voice}' w {config.voice_profiles_path}")
 
+    with file_lock(config.pipeline_state_path):
+        return _synthesize_candidate_locked(
+            config=config,
+            canonical_voice=canonical_voice,
+            voice_id=voice_id,
+            profile=profile,
+            stem=stem,
+            text_tts=text_tts,
+            model_id=model_id,
+            voice_settings=voice_settings,
+            seed=seed,
+            previous_text=previous_text,
+            next_text=next_text,
+            escalation_step=escalation_step,
+            applied_lexicon_rule_ids=applied_lexicon_rule_ids,
+            synonym_substitution=synonym_substitution,
+            client=client,
+        )
+
+
+def _synthesize_candidate_locked(
+    *,
+    config: PipelineConfig,
+    canonical_voice: str,
+    voice_id: str,
+    profile: Mapping[str, Any],
+    stem: str,
+    text_tts: str,
+    model_id: str | None,
+    voice_settings: Mapping[str, Any] | None,
+    seed: int | None,
+    previous_text: str | None,
+    next_text: str | None,
+    escalation_step: str,
+    applied_lexicon_rule_ids: list[str] | None,
+    synonym_substitution: Mapping[str, Any] | None,
+    client: TTSClient | None,
+) -> dict[str, Any]:
     pipeline_state = load_pipeline_state(config.pipeline_state_path)
     lines = pipeline_state.setdefault("lines", {})
     key = canonical_key(canonical_voice, stem)
@@ -422,9 +525,17 @@ def synthesize_candidate(
 
     # Wyznaczenie kolejnego numeru kandydata cand_01, cand_02, ...
     existing_cands = line.get("candidates") or []
-    cand_num = len(existing_cands) + 1
+    existing_nums: list[int] = []
+    for cand in existing_cands:
+        m = re.match(r"^cand_(\d+)$", str(cand.get("id") or ""))
+        if m:
+            existing_nums.append(int(m.group(1)))
+    cand_num = max(existing_nums, default=0) + 1
+    cand_dir = config.candidates_dir / canonical_voice / stem
+    while (cand_dir / f"cand_{cand_num:02d}.wav").exists():
+        cand_num += 1
     cand_id = f"cand_{cand_num:02d}"
-    cand_wav_path = config.candidates_dir / canonical_voice / stem / f"{cand_id}.wav"
+    cand_wav_path = cand_dir / f"{cand_id}.wav"
 
     profile_settings = dict(profile.get("voice_settings") or {})
     resolved_model_id = model_id or str(profile_settings.pop("model_id", "eleven_v4_turbo"))
@@ -468,7 +579,7 @@ def synthesize_candidate(
         subs.append(synonym_substitution)
     line["updated_at"] = now
 
-    save_pipeline_state(pipeline_state, config.pipeline_state_path)
+    save_pipeline_state(pipeline_state, config.pipeline_state_path, lock=False)
 
     return {
         "candidate_id": cand_id,

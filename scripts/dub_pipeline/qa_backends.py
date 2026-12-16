@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import ctypes
+import hashlib
+import math
 import sys
 from pathlib import Path
 from typing import Any, Protocol
@@ -91,16 +93,7 @@ class SileroVADBackend:
         ]
 
 
-def _preload_nvidia_libs() -> None:
-    venv_lib = Path(sys.prefix) / "lib"
-    for lib_dir in venv_lib.glob("python*/site-packages/nvidia/*/lib"):
-        for so_name in ("libcublas.so.12", "libcublasLt.so.12", "libcudnn.so.9"):
-            candidate = lib_dir / so_name
-            if candidate.exists():
-                try:
-                    ctypes.CDLL(str(candidate), mode=ctypes.RTLD_GLOBAL)
-                except OSError:
-                    pass
+from scripts.dub_pipeline.runtime import preload_nvidia_libs as _preload_nvidia_libs
 
 
 class FasterWhisperBackend:
@@ -170,6 +163,7 @@ class AudonnxSERBackend:
 
     DEFAULT_CACHE_DIR = Path.home() / ".cache" / "audonnx" / "w2v2-L-robust-12"
     ZENODO_URL = "https://zenodo.org/record/6221127/files/w2v2-L-robust-12.6bc4a7fd-1.1.0.zip"
+    ZENODO_SHA256 = "01813761eff4a74f9b809ca966224d26b3bd6064878bf4f6ade4918177b5e777"
 
     def __init__(self, model_dir: Path | None = None) -> None:
         env_dir = game_paths.read_env_var("THIEF_SER_MODEL_DIR")
@@ -191,8 +185,18 @@ class AudonnxSERBackend:
             import audeer
 
             self.model_dir.mkdir(parents=True, exist_ok=True)
-            zip_path = audeer.download_url(self.ZENODO_URL, str(self.model_dir), verbose=False)
-            audeer.extract_archive(zip_path, str(self.model_dir), verbose=False)
+            zip_path = Path(audeer.download_url(self.ZENODO_URL, str(self.model_dir), verbose=False))
+            hasher = hashlib.sha256()
+            with zip_path.open("rb") as fh:
+                for chunk in iter(lambda: fh.read(1024 * 1024), b""):
+                    hasher.update(chunk)
+            actual_sha256 = hasher.hexdigest().lower()
+            if actual_sha256 != self.ZENODO_SHA256.lower():
+                zip_path.unlink(missing_ok=True)
+                raise ValueError(
+                    f"Zenodo archive SHA-256 mismatch: expected {self.ZENODO_SHA256}, got {actual_sha256}"
+                )
+            audeer.extract_archive(str(zip_path), str(self.model_dir), verbose=False)
 
         model = audonnx.load(str(self.model_dir))
         available = ort.get_available_providers()
@@ -210,6 +214,8 @@ class AudonnxSERBackend:
     ) -> float:
         if len(audio_16k) == 0:
             return 0.0
+        if not np.all(np.isfinite(audio_16k)):
+            raise ValueError("audio_16k must contain only finite values (no NaN/Inf)")
         model = self._ensure_model()
         # Model wymaga min. kilkuset próbek
         sig = audio_16k.astype(np.float32, copy=False)
@@ -218,4 +224,7 @@ class AudonnxSERBackend:
         out = model(sig, sample_rate)
         logits = out["logits"]
         # Kolumny audEERING msp-dim: arousal (0), dominance (1), valence (2)
-        return float(np.asarray(logits).reshape(-1)[0])
+        arousal = float(np.asarray(logits).reshape(-1)[0])
+        if not math.isfinite(arousal):
+            raise ValueError(f"SER backend returned non-finite arousal: {arousal!r}")
+        return arousal

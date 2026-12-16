@@ -13,7 +13,7 @@ import sys
 import textwrap
 import time
 import zipfile
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 _REPO_ROOT = str(Path(__file__).resolve().parent.parent)
 if _REPO_ROOT not in sys.path:
@@ -21,11 +21,23 @@ if _REPO_ROOT not in sys.path:
 
 try:
     from scripts import batch_queue
+    from scripts.dub_pipeline.atomic_io import (
+        atomic_write_bytes,
+        atomic_write_json,
+        atomic_write_text,
+        file_lock,
+    )
     from scripts.dub_pipeline.config import PipelineConfig
     from scripts.dub_pipeline.state import key_from_wav_path, load_pipeline_state, save_pipeline_state
     from scripts.game_paths import resolve_game_dir
 except ImportError:
     import batch_queue
+    from dub_pipeline.atomic_io import (
+        atomic_write_bytes,
+        atomic_write_json,
+        atomic_write_text,
+        file_lock,
+    )
     from dub_pipeline.config import PipelineConfig
     from dub_pipeline.state import key_from_wav_path, load_pipeline_state, save_pipeline_state
     from game_paths import resolve_game_dir
@@ -214,17 +226,7 @@ def load_stt_texts(stt_dir: Path) -> dict[str, str]:
 
 
 def load_state(state_path: Path) -> dict:
-    if not state_path.exists():
-        return {"flagged": [], "reviewed": [], "last_file": None}
-    try:
-        data = json.loads(state_path.read_text(encoding="utf-8"))
-        return {
-            "flagged": list(data.get("flagged", [])),
-            "reviewed": list(data.get("reviewed", [])),
-            "last_file": data.get("last_file"),
-        }
-    except (OSError, json.JSONDecodeError):
-        return {"flagged": [], "reviewed": [], "last_file": None}
+    return batch_queue.load_review_state(state_path)
 
 
 def save_state(
@@ -234,24 +236,7 @@ def save_state(
     reviewed: set[str],
     last_file: str | None,
 ) -> None:
-    state_path.parent.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "flagged": sorted(flagged),
-        "reviewed": sorted(reviewed),
-        "last_file": last_file,
-        "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
-    }
-    tmp_state = state_path.with_suffix(".tmp")
-    tmp_state.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
-    os.replace(tmp_state, state_path)
-
-    export_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_export = export_path.with_suffix(".tmp")
-    content = "\n".join(sorted(flagged)) + ("\n" if flagged else "")
-    tmp_export.write_text(content, encoding="utf-8")
-    os.replace(tmp_export, export_path)
+    batch_queue.save_review_state(state_path, export_path, flagged, reviewed, last_file)
 
 
 class EnglishWavResolver:
@@ -266,18 +251,8 @@ class EnglishWavResolver:
 
     @staticmethod
     def _extract_voice_and_name(path: str) -> tuple[str, str]:
-        p = Path(path)
-        parts = p.parts
-        lower_parts = [part.lower() for part in parts]
-        if "snd" in lower_parts:
-            snd_idx = lower_parts.index("snd")
-            if snd_idx + 1 < len(parts):
-                return parts[snd_idx + 1], p.name
-        if len(parts) >= 3 and lower_parts[-2] == "polish":
-            return parts[-3], p.name
-        if len(parts) >= 2:
-            return parts[-2], p.name
-        return "", p.name
+        name = PurePosixPath(path.replace("\\", "/")).name
+        return batch_queue.extract_voice(path), name
 
     def _find_in_dir(self, directory: Path, filename: str) -> Path | None:
         direct = directory / filename
@@ -365,10 +340,9 @@ class EnglishWavResolver:
         kpf_path, inner_path, exact_voice, exact_filename = entry
         dest_path = self.src_dir / exact_voice / exact_filename
         try:
-            dest_path.parent.mkdir(parents=True, exist_ok=True)
             with zipfile.ZipFile(kpf_path, "r") as zf:
-                with zf.open(inner_path) as src, dest_path.open("wb") as dst:
-                    shutil.copyfileobj(src, dst)
+                data = zf.read(inner_path)
+            atomic_write_bytes(dest_path, data)
             self._dir_cache.pop(dest_path.parent, None)
             return dest_path.as_posix()
         except (OSError, KeyError, zipfile.BadZipFile):
@@ -412,6 +386,9 @@ class WavReviewTUI:
         state = load_state(state_path)
         self.flagged: set[str] = set(state["flagged"])
         self.reviewed: set[str] = set(state["reviewed"])
+        self._disk_flagged: set[str] = set(state["flagged"])
+        self._disk_reviewed: set[str] = set(state["reviewed"])
+        self._state_mtime: int | None = self._get_state_mtime()
 
         self.batch_queue: dict | None = self._safe_load_batch_queue()
         self._batch_mtime: int | None = self._get_batch_mtime()
@@ -427,6 +404,44 @@ class WavReviewTUI:
         self.lang = "pl"
         self.status_msg = "Gotowy"
         self.quit_btn_rect: tuple[int, int, int] | None = None  # (y, x1, x2)
+
+    def _get_state_mtime(self) -> int | None:
+        """Zwraca mtime_ns pliku review_state.json lub None, jeśli nie istnieje."""
+        try:
+            return self.state_path.stat().st_mtime_ns
+        except OSError:
+            return None
+
+    def _merge_review_state_from_disk(self, disk_state: dict) -> None:
+        """Scala zewnętrzne zmiany w review_state.json z lokalnymi zmianami w TUI (3-way merge)."""
+        disk_flagged = set(disk_state.get("flagged", []))
+        disk_reviewed = set(disk_state.get("reviewed", []))
+
+        added_flagged = self.flagged - self._disk_flagged
+        removed_flagged = self._disk_flagged - self.flagged
+        added_reviewed = self.reviewed - self._disk_reviewed
+        removed_reviewed = self._disk_reviewed - self.reviewed
+
+        self.flagged = (disk_flagged | added_flagged) - removed_flagged - added_reviewed
+        self.reviewed = (disk_reviewed | added_reviewed) - removed_reviewed - added_flagged
+        self._disk_flagged = disk_flagged
+        self._disk_reviewed = disk_reviewed
+
+    def _save_state_on_exit(self, last_file: str | None) -> None:
+        """Pod blokadą flock scala zewnętrzne zmiany z dysku i zapisuje stan przy wyjściu."""
+        with file_lock(self.state_path):
+            if self.state_path.exists():
+                disk_state = load_state(self.state_path)
+                self._merge_review_state_from_disk(disk_state)
+            payload = {
+                "flagged": sorted(self.flagged),
+                "reviewed": sorted(self.reviewed),
+                "last_file": last_file,
+                "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+            }
+            content = "\n".join(sorted(self.flagged)) + ("\n" if self.flagged else "")
+            atomic_write_json(self.state_path, payload, lock=False)
+            atomic_write_text(self.export_path, content)
 
     def _get_batch_mtime(self) -> int | None:
         """Zwraca mtime_ns pliku batch_queue.json lub None, jeśli nie istnieje."""
@@ -577,16 +592,9 @@ class WavReviewTUI:
             if idx != -1:
                 pl = self.texts_pl.get(low[idx:], "")
 
-        p = Path(low)
-        en = ""
-        parts = p.parts
-        if "snd" in parts:
-            snd_idx = parts.index("snd")
-            if snd_idx + 1 < len(parts):
-                voice = parts[snd_idx + 1]
-                en = self.texts_en.get(f"{voice}/{p.name}", "")
-        elif len(parts) >= 2:
-            en = self.texts_en.get(f"{parts[-2]}/{p.name}", "")
+        voice = batch_queue.extract_voice(low)
+        filename = PurePosixPath(low.replace("\\", "/")).name
+        en = self.texts_en.get(f"{voice}/{filename}", "") if voice else ""
         return pl, en
 
     @staticmethod
@@ -619,12 +627,22 @@ class WavReviewTUI:
     def _start_play_raw(self, idx: int, play_path: str, status_prefix: str) -> None:
         self._stop_mpv()
         self.cursor = idx
+        if not Path(play_path).is_file():
+            self.playing_idx = None
+            self.status_msg = f"Brak pliku audio: {play_path}"
+            return
+        try:
+            self.proc = subprocess.Popen(
+                ["mpv", "--no-video", "--really-quiet", play_path],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        except (FileNotFoundError, OSError) as exc:
+            self.proc = None
+            self.playing_idx = None
+            self.status_msg = f"Błąd odtwarzania ({exc}): {play_path}"
+            return
         self.playing_idx = idx
-        self.proc = subprocess.Popen(
-            ["mpv", "--no-video", "--really-quiet", play_path],
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
         self.status_msg = f"{status_prefix}: {play_path}"
 
     def _start_play(self, idx: int) -> None:
@@ -767,10 +785,16 @@ class WavReviewTUI:
         if status == "fixed":
             self.flagged.discard(path)
             self.reviewed.add(path)
+            self._disk_flagged.discard(path)
+            self._disk_reviewed.add(path)
+            self._state_mtime = self._get_state_mtime()
             self.status_msg = f"Oznaczono jako fixed: {path}"
         elif status == "rework":
             self.reviewed.discard(path)
             self.flagged.add(path)
+            self._disk_reviewed.discard(path)
+            self._disk_flagged.add(path)
+            self._state_mtime = self._get_state_mtime()
             self.status_msg = f"Oznaczono jako rework: {path}"
         else:
             self.status_msg = f"Status {status}: {path}"
@@ -806,7 +830,22 @@ class WavReviewTUI:
         return True
 
     def check_batch_reload(self) -> bool:
-        """Sprawdza mtime batch_queue.json i pipeline_state.json, przeładowując w tle."""
+        """Sprawdza mtime review_state.json, batch_queue.json i pipeline_state.json."""
+        state_mtime = self._get_state_mtime()
+        state_changed = False
+        if state_mtime != self._state_mtime:
+            if state_mtime is None:
+                self._state_mtime = None
+            else:
+                try:
+                    disk_state = load_state(self.state_path)
+                except (OSError, ValueError):
+                    self.status_msg = "Błąd odczytu review_state.json"
+                else:
+                    self._merge_review_state_from_disk(disk_state)
+                    self._state_mtime = state_mtime
+                    state_changed = True
+
         pipeline_mtime = self._get_pipeline_mtime()
         pipeline_changed = pipeline_mtime != self._pipeline_mtime
         if pipeline_changed:
@@ -815,7 +854,7 @@ class WavReviewTUI:
 
         current_mtime = self._get_batch_mtime()
         if current_mtime == self._batch_mtime:
-            return pipeline_changed
+            return state_changed or pipeline_changed
 
         prev_statuses = {
             path: item.get("status") for path, item in self._batch_items_by_path().items()
@@ -885,15 +924,18 @@ class WavReviewTUI:
         try:
             while True:
                 self._step_playback()
-                height, width = self.stdscr.getmaxyx()
-                status_y = max(0, height - 3)
-                prompt = f"Notatka (Enter zapisz, Esc anuluj): {buf}"
-                self.stdscr.move(status_y, 0)
-                self.stdscr.clrtoeol()
-                self.stdscr.addnstr(status_y, 0, prompt, max(1, width - 1))
-                cursor_x = min(max(0, width - 2), len(prompt))
-                self.stdscr.move(status_y, cursor_x)
-                self.stdscr.refresh()
+                try:
+                    height, width = self.stdscr.getmaxyx()
+                    status_y = max(0, height - 3)
+                    prompt = f"Notatka (Enter zapisz, Esc anuluj): {buf}"
+                    self.stdscr.move(status_y, 0)
+                    self.stdscr.clrtoeol()
+                    self.stdscr.addnstr(status_y, 0, prompt, max(1, width - 1))
+                    cursor_x = min(max(0, width - 2), len(prompt))
+                    self.stdscr.move(status_y, cursor_x)
+                    self.stdscr.refresh()
+                except curses.error:
+                    pass
                 try:
                     ch = self.stdscr.get_wch()
                 except curses.error:
@@ -1045,154 +1087,177 @@ class WavReviewTUI:
             return curses.color_pair(1)
         return curses.A_NORMAL
 
-    def _draw(self) -> None:
-        self.stdscr.erase()
-        height, width = self.stdscr.getmaxyx()
-        if height < 10 or width < 40:
-            self.stdscr.addnstr(0, 0, "Powiększ okno terminala.", width - 1)
-            self.stdscr.refresh()
+    def _safe_addnstr(self, y: int, x: int, text: str, n: int, attr: int | None = None) -> None:
+        if n <= 0:
             return
+        try:
+            if attr is None:
+                self.stdscr.addnstr(y, x, text, n)
+            else:
+                self.stdscr.addnstr(y, x, text, n, attr)
+        except curses.error:
+            pass
 
-        total = len(self.files)
-        lang_label = self.lang.upper()
-        header = self._format_header(lang_label)
-        self.stdscr.attron(curses.A_REVERSE)
-        self.stdscr.addnstr(0, 0, header.ljust(width - 1), width - 1)
-        self.stdscr.attroff(curses.A_REVERSE)
+    def _draw(self) -> None:
+        try:
+            self.stdscr.erase()
+            height, width = self.stdscr.getmaxyx()
+            if height < 10 or width < 40:
+                self._safe_addnstr(0, 0, "Powiększ okno terminala.", width - 1)
+                self.stdscr.refresh()
+                return
 
-        active_note = self._active_note()
-        if total > 0:
-            cur_path = self.files[self.cursor]
-            text_pl, text_en = self._get_texts(cur_path)
-            cand_k, cand_n, cand_text_tts, _ = self._candidate_info(cur_path)
-            badge = self._ai_badge_for_path(cur_path)
-            active_text = (cand_text_tts or text_pl) if self.lang == "pl" else text_en
-            info_line = f"Aktywny: {cur_path}"
-            if cand_n > 0:
-                cand_suffix = f" {badge}" if badge else ""
-                info_line += f" | Kandydat: {cand_k}/{cand_n}{cand_suffix}"
-            elif badge:
-                info_line += f" | {badge}"
-            self.stdscr.addnstr(1, 0, info_line, width - 1, curses.A_BOLD)
-            wrapped = textwrap.wrap(
-                f"{lang_label}: {active_text}" if active_text else f"{lang_label}: -",
-                width=max(10, width - 1),
-            )
-            line2 = wrapped[0] if wrapped else f"{lang_label}: -"
-            line3 = wrapped[1] if len(wrapped) > 1 else ""
-            if len(wrapped) > 2 and len(line3) >= 1:
-                line3 = line3[: max(0, width - 2)] + "…"
-            self.stdscr.addnstr(2, 0, line2, width - 1)
-            self.stdscr.addnstr(3, 0, line3, width - 1)
-            if active_note:
-                note_attr = curses.color_pair(1) if curses.has_colors() else curses.A_BOLD
-                self.stdscr.addnstr(4, 0, active_note, width - 1, note_attr)
-        else:
-            empty_msg = "Brak plików w aktywnej paczce." if self.batch_mode else "Brak plików WAV."
-            self.stdscr.addnstr(1, 0, empty_msg, width - 1, curses.A_BOLD)
+            total = len(self.files)
+            lang_label = self.lang.upper()
+            header = self._format_header(lang_label)
+            self.stdscr.attron(curses.A_REVERSE)
+            self._safe_addnstr(0, 0, header.ljust(width - 1), width - 1)
+            self.stdscr.attroff(curses.A_REVERSE)
 
-        list_top = self._list_top()
-        footer_height = 3
-        list_height = max(1, height - list_top - footer_height)
+            active_note = self._active_note()
+            if total > 0:
+                cur_path = self.files[self.cursor]
+                text_pl, text_en = self._get_texts(cur_path)
+                cand_k, cand_n, cand_text_tts, _ = self._candidate_info(cur_path)
+                badge = self._ai_badge_for_path(cur_path)
+                active_text = (cand_text_tts or text_pl) if self.lang == "pl" else text_en
+                info_line = f"Aktywny: {cur_path}"
+                if cand_n > 0:
+                    cand_suffix = f" {badge}" if badge else ""
+                    info_line += f" | Kandydat: {cand_k}/{cand_n}{cand_suffix}"
+                elif badge:
+                    info_line += f" | {badge}"
+                self._safe_addnstr(1, 0, info_line, width - 1, curses.A_BOLD)
+                wrapped = textwrap.wrap(
+                    f"{lang_label}: {active_text}" if active_text else f"{lang_label}: -",
+                    width=max(10, width - 1),
+                )
+                line2 = wrapped[0] if wrapped else f"{lang_label}: -"
+                line3 = wrapped[1] if len(wrapped) > 1 else ""
+                if len(wrapped) > 2 and len(line3) >= 1:
+                    line3 = line3[: max(0, width - 2)] + "…"
+                self._safe_addnstr(2, 0, line2, width - 1)
+                self._safe_addnstr(3, 0, line3, width - 1)
+                if active_note:
+                    note_attr = curses.color_pair(1) if curses.has_colors() else curses.A_BOLD
+                    self._safe_addnstr(4, 0, active_note, width - 1, note_attr)
+            else:
+                empty_msg = "Brak plików w aktywnej paczce." if self.batch_mode else "Brak plików WAV."
+                self._safe_addnstr(1, 0, empty_msg, width - 1, curses.A_BOLD)
 
-        if self.cursor < self.scroll_offset:
-            self.scroll_offset = self.cursor
-        elif self.cursor >= self.scroll_offset + list_height:
-            self.scroll_offset = self.cursor - list_height + 1
+            list_top = self._list_top()
+            footer_height = 3
+            list_height = max(1, height - list_top - footer_height)
 
-        label_width = min(30, max((len(self._short_label(p)) for p in self.files), default=20))
-        prefix_width = (6 if self.batch_mode else 10) + label_width + 3
-        rem_width = max(10, width - 1 - prefix_width)
-        items_map = self._batch_items_by_path() if self.batch_mode else {}
+            if self.cursor < self.scroll_offset:
+                self.scroll_offset = self.cursor
+            elif self.cursor >= self.scroll_offset + list_height:
+                self.scroll_offset = self.cursor - list_height + 1
 
-        for row in range(list_height):
-            idx = self.scroll_offset + row
-            if idx >= total:
-                break
-            path = self.files[idx]
-            is_cur = idx == self.cursor
-            is_playing = idx == self.playing_idx and self.proc is not None
-            play_mark = "▶" if is_playing else ("•" if is_cur else " ")
-            label = self._short_label(path)
-            if len(label) > label_width:
-                label = "…" + label[-(label_width - 1):]
-            row_pl, row_en = self._get_texts(path)
-            row_text = row_pl if self.lang == "pl" else row_en
-            text_part = (
-                (row_text[: rem_width - 1] + "…")
-                if row_text and len(row_text) > rem_width
-                else row_text
-            )
+            label_width = min(30, max((len(self._short_label(p)) for p in self.files), default=20))
+            prefix_width = (6 if self.batch_mode else 10) + label_width + 3
+            rem_width = max(10, width - 1 - prefix_width)
+            items_map = self._batch_items_by_path() if self.batch_mode else {}
 
-            badge = self._ai_badge_for_path(path)
-            badge_part = f"{badge} " if badge else ""
+            for row in range(list_height):
+                idx = self.scroll_offset + row
+                if idx >= total:
+                    break
+                path = self.files[idx]
+                is_cur = idx == self.cursor
+                is_playing = idx == self.playing_idx and self.proc is not None
+                play_mark = "▶" if is_playing else ("•" if is_cur else " ")
+                label = self._short_label(path)
+                if len(label) > label_width:
+                    label = "…" + label[-(label_width - 1):]
+                row_pl, row_en = self._get_texts(path)
+                row_text = row_pl if self.lang == "pl" else row_en
+                text_part = (
+                    (row_text[: rem_width - 1] + "…")
+                    if row_text and len(row_text) > rem_width
+                    else row_text
+                )
 
-            if self.batch_mode:
-                status = items_map.get(path, {}).get("status", "in_batch")
-                icon = BATCH_STATUS_ICONS.get(status, "?")
-                if text_part:
-                    line = f" {play_mark} {icon} {badge_part}{label:<{label_width}} | {text_part}"
+                badge = self._ai_badge_for_path(path)
+                badge_part = f"{badge} " if badge else ""
+
+                if self.batch_mode:
+                    status = items_map.get(path, {}).get("status", "in_batch")
+                    icon = BATCH_STATUS_ICONS.get(status, "?")
+                    if text_part:
+                        line = f" {play_mark} {icon} {badge_part}{label:<{label_width}} | {text_part}"
+                    else:
+                        line = f" {play_mark} {icon} {badge_part}{label}"
+                    attr = (
+                        (curses.A_REVERSE | curses.A_BOLD)
+                        if is_cur
+                        else self._batch_row_attr(status)
+                    )
                 else:
-                    line = f" {play_mark} {icon} {badge_part}{label}"
-                attr = (
-                    (curses.A_REVERSE | curses.A_BOLD)
-                    if is_cur
-                    else self._batch_row_attr(status)
+                    tick = "[x]" if path in self.flagged else "[ ]"
+                    rev = "✓" if path in self.reviewed else " "
+                    if text_part:
+                        line = f" {play_mark} {tick} {rev}  {badge_part}{label:<{label_width}} | {text_part}"
+                    else:
+                        line = f" {play_mark} {tick} {rev}  {badge_part}{label}"
+                    attr = curses.A_NORMAL
+                    if is_cur:
+                        attr = curses.A_REVERSE | curses.A_BOLD
+                    elif path in self.flagged and curses.has_colors():
+                        attr = curses.color_pair(1)
+                    elif path in self.reviewed and curses.has_colors():
+                        attr = curses.color_pair(2)
+
+                self._safe_addnstr(list_top + row, 0, line.ljust(width - 1), width - 1, attr)
+
+            status_y = height - 3
+            self._safe_addnstr(status_y, 0, f"Status: {self.status_msg}", width - 1)
+
+            help_y = height - 2
+            if self.batch_mode:
+                help_text = (
+                    "Spacja: Fixed | X: Rework | N: Notatka | C: Kandydat | B: Wszystkie | "
+                    "Tab: PL/EN | ↑/↓: Nawiguj | P: Stop/Graj | Q: Zapisz"
                 )
             else:
-                tick = "[x]" if path in self.flagged else "[ ]"
-                rev = "✓" if path in self.reviewed else " "
-                if text_part:
-                    line = f" {play_mark} {tick} {rev}  {badge_part}{label:<{label_width}} | {text_part}"
-                else:
-                    line = f" {play_mark} {tick} {rev}  {badge_part}{label}"
-                attr = curses.A_NORMAL
-                if is_cur:
-                    attr = curses.A_REVERSE | curses.A_BOLD
-                elif path in self.flagged and curses.has_colors():
-                    attr = curses.color_pair(1)
-                elif path in self.reviewed and curses.has_colors():
-                    attr = curses.color_pair(2)
+                help_text = (
+                    "Spacja: OK | X: Do poprawy | C: Kandydat | B: Paczka | Tab: PL/EN | "
+                    "↑/↓: Nawiguj | P: Stop/Graj | R: Powtórz | Q: Zapisz"
+                )
+            self._safe_addnstr(help_y, 0, help_text, width - 1)
 
-            self.stdscr.addnstr(list_top + row, 0, line.ljust(width - 1), width - 1, attr)
+            btn_y = height - 1
+            btn_label = "[ Zakończ i zapisz (Q) ]"
+            btn_x = max(0, width - len(btn_label) - 2)
+            self.stdscr.attron(curses.A_REVERSE | curses.A_BOLD)
+            self._safe_addnstr(btn_y, btn_x, btn_label, width - 1)
+            self.stdscr.attroff(curses.A_REVERSE | curses.A_BOLD)
+            self.quit_btn_rect = (btn_y, btn_x, btn_x + len(btn_label) - 1)
 
-        status_y = height - 3
-        self.stdscr.addnstr(status_y, 0, f"Status: {self.status_msg}", width - 1)
-
-        help_y = height - 2
-        if self.batch_mode:
-            help_text = (
-                "Spacja: Fixed | X: Rework | N: Notatka | C: Kandydat | B: Wszystkie | "
-                "Tab: PL/EN | ↑/↓: Nawiguj | P: Stop/Graj | Q: Zapisz"
-            )
-        else:
-            help_text = (
-                "Spacja: OK | X: Do poprawy | C: Kandydat | B: Paczka | Tab: PL/EN | "
-                "↑/↓: Nawiguj | P: Stop/Graj | R: Powtórz | Q: Zapisz"
-            )
-        self.stdscr.addnstr(help_y, 0, help_text, width - 1)
-
-        btn_y = height - 1
-        btn_label = "[ Zakończ i zapisz (Q) ]"
-        btn_x = max(0, width - len(btn_label) - 2)
-        self.stdscr.attron(curses.A_REVERSE | curses.A_BOLD)
-        self.stdscr.addnstr(btn_y, btn_x, btn_label, width - 1)
-        self.stdscr.attroff(curses.A_REVERSE | curses.A_BOLD)
-        self.quit_btn_rect = (btn_y, btn_x, btn_x + len(btn_label) - 1)
-
-        self.stdscr.refresh()
+            self.stdscr.refresh()
+        except curses.error:
+            pass
 
     def run(self) -> None:
-        curses.curs_set(0)
+        try:
+            curses.curs_set(0)
+        except curses.error:
+            pass
         self.stdscr.timeout(100)
-        curses.mousemask(curses.ALL_MOUSE_EVENTS | curses.REPORT_MOUSE_POSITION)
-        if curses.has_colors():
-            curses.start_color()
-            curses.use_default_colors()
-            curses.init_pair(1, curses.COLOR_YELLOW, -1)
-            curses.init_pair(2, curses.COLOR_GREEN, -1)
-            curses.init_pair(3, curses.COLOR_CYAN, -1)
-            curses.init_pair(4, curses.COLOR_RED, -1)
+        try:
+            curses.mousemask(curses.ALL_MOUSE_EVENTS | curses.REPORT_MOUSE_POSITION)
+        except curses.error:
+            pass
+        try:
+            if curses.has_colors():
+                curses.start_color()
+                curses.use_default_colors()
+                curses.init_pair(1, curses.COLOR_YELLOW, -1)
+                curses.init_pair(2, curses.COLOR_GREEN, -1)
+                curses.init_pair(3, curses.COLOR_CYAN, -1)
+                curses.init_pair(4, curses.COLOR_RED, -1)
+        except curses.error:
+            pass
 
         if self.files:
             self._start_play(self.cursor)
@@ -1201,24 +1266,24 @@ class WavReviewTUI:
                 self.check_batch_reload()
                 self._step_playback()
                 self._draw()
-                key = self.stdscr.getch()
+                try:
+                    key = self.stdscr.getch()
+                except curses.error:
+                    continue
                 if key != -1:
                     if not self._handle_key(key):
                         break
         finally:
             self._stop_mpv()
             last_file = self.files[self.cursor] if self.files and 0 <= self.cursor < len(self.files) else None
-            save_state(
-                self.state_path,
-                self.export_path,
-                self.flagged,
-                self.reviewed,
-                last_file,
-            )
+            self._save_state_on_exit(last_file)
 
 
 def main() -> int:
     args = parse_args()
+    if shutil.which("mpv") is None:
+        print("Błąd: nie znaleziono odtwarzacza 'mpv' w PATH.", file=sys.stderr)
+        return 1
     files = collect_wav_files(args.paths, args.voice)
     if args.batch and not args.batch_queue.exists():
         print(f"Brak pliku kolejki paczki: {args.batch_queue}", file=sys.stderr)

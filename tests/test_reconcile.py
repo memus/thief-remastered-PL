@@ -8,6 +8,7 @@ import tempfile
 import unittest
 import wave
 from pathlib import Path
+from unittest import mock
 
 import numpy as np
 
@@ -402,6 +403,129 @@ class ReconcileAndBatchTestCase(unittest.TestCase):
             [(p_ready, "ready_to_listen"), (p_inb, "in_batch"), (p_unr, "in_batch")],
         )
         self.assertEqual(q_after["items"][0]["ai_status"], "qa_passed")
+
+    def test_is_human_accepted_unlocks_immediately_when_reflagged_in_review_state(self) -> None:
+        p = "local/snd/Hammer3/Polish/HM3LOCK1.WAV"
+        key = "hammer3/hm3lock1"
+        cached_line = {"status": "human_accepted"}
+        self._write_review_state(flagged=[p], reviewed=[])
+
+        self.assertFalse(state_mod.is_human_accepted(self.cfg, key, line=cached_line))
+
+    def test_is_human_accepted_unlocks_immediately_when_marked_rework_in_batch_queue(self) -> None:
+        p = "local/snd/Hammer3/Polish/HM3LOCK2.WAV"
+        key = "hammer3/hm3lock2"
+        cached_line = {"status": "human_accepted"}
+        self._write_review_state(flagged=[], reviewed=[p])
+        self.cfg.batch_queue_path.write_text(
+            json.dumps(
+                {
+                    "batch_id": "b1",
+                    "voice": "Hammer3",
+                    "updated_at": "2026-12-15T18:00:00+0100",
+                    "items": [{"path": p, "status": "rework", "note": "Popraw"}],
+                }
+            ),
+            encoding="utf-8",
+        )
+
+        self.assertFalse(state_mod.is_human_accepted(self.cfg, key, line=cached_line))
+
+    def test_reconcile_dry_run_does_not_mutate_in_memory_records_for_new_accepted_line(self) -> None:
+        p = "local/snd/Hammer3/Polish/HM3NEWACC.WAV"
+        self._write_review_state(flagged=[], reviewed=[p])
+        ps = {"schema_version": 1, "updated_at": "2026-12-15T00:00:00+0000", "lines": {}}
+        state_mod.save_pipeline_state(ps, self.cfg.pipeline_state_path)
+        ps_snapshot = json.loads(json.dumps(ps))
+
+        with mock.patch("scripts.dub_pipeline.state.load_pipeline_state", return_value=ps):
+            summary = state_mod.reconcile(self.cfg, voice="Hammer3", dry_run=True)
+
+        self.assertEqual(summary["newly_accepted"], ["hammer3/hm3newacc"])
+        self.assertEqual(ps, ps_snapshot)
+
+    def test_next_batch_preserves_overflow_rework_items(self) -> None:
+        p1 = "local/snd/Hammer3/Polish/HM3R1.WAV"
+        p2 = "local/snd/Hammer3/Polish/HM3R2.WAV"
+        p3 = "local/snd/Hammer3/Polish/HM3R3.WAV"
+        for p in (p1, p2, p3):
+            _write_wav(self.root / p)
+
+        self.cfg.batch_queue_path.write_text(
+            json.dumps(
+                {
+                    "batch_id": "b1",
+                    "voice": "Hammer3",
+                    "updated_at": "2026-12-15T18:00:00+0100",
+                    "items": [
+                        {"path": p1, "status": "rework", "note": "n1"},
+                        {"path": p2, "status": "rework", "note": "n2"},
+                        {"path": p3, "status": "rework", "note": "n3"},
+                    ],
+                }
+            ),
+            encoding="utf-8",
+        )
+
+        res = state_mod.next_batch(self.cfg, voice="Hammer3", limit=1, run_reconcile=False)
+        self.assertEqual([i["stem"] for i in res["items"]], ["HM3R1"])
+
+        q_after = batch_queue.load_batch_queue(self.cfg.batch_queue_path)
+        self.assertEqual(
+            [(it["path"], it["status"]) for it in q_after["items"]],
+            [(p1, "in_batch"), (p2, "rework"), (p3, "rework")],
+        )
+
+    def test_next_batch_preserves_active_items_from_other_voices(self) -> None:
+        p_garrett = "local/snd/Garrett/Polish/GAR1.WAV"
+        p_hammer = "local/snd/Hammer3/Polish/HM3A.WAV"
+        _write_wav(self.root / p_garrett)
+        _write_wav(self.root / p_hammer)
+
+        self.cfg.batch_queue_path.write_text(
+            json.dumps(
+                {
+                    "batch_id": "b1",
+                    "voice": "Garrett",
+                    "updated_at": "2026-12-15T18:00:00+0100",
+                    "items": [
+                        {"path": p_garrett, "status": "ready_to_listen", "ai_status": "qa_passed"},
+                    ],
+                }
+            ),
+            encoding="utf-8",
+        )
+
+        res = state_mod.next_batch(self.cfg, voice="Hammer3", limit=2, run_reconcile=False)
+        self.assertEqual([i["stem"] for i in res["items"]], ["HM3A"])
+
+        q_after = batch_queue.load_batch_queue(self.cfg.batch_queue_path)
+        self.assertEqual(
+            [(it["path"], it["status"]) for it in q_after["items"]],
+            [(p_garrett, "ready_to_listen"), (p_hammer, "in_batch")],
+        )
+
+    def test_next_batch_handles_probe_wav_failure_per_item(self) -> None:
+        p1 = "local/snd/Hammer3/Polish/HM3P1.WAV"
+        p2 = "local/snd/Hammer3/Polish/HM3P2.WAV"
+        _write_wav(self.root / p1)
+        _write_wav(self.root / p2)
+        en1 = self.root / "dub_work/src/Hammer3/HM3P1.WAV"
+        en2 = self.root / "dub_work/src/Hammer3/HM3P2.WAV"
+        _write_wav(en1, duration_s=1.0)
+        _write_wav(en2, duration_s=1.5)
+
+        def fake_probe(path: Path) -> tuple[float, str, int, int]:
+            if path.stem == "HM3P1":
+                raise RuntimeError("corrupt wav")
+            return (1.5, "pcm_s16le", 22050, 1)
+
+        with mock.patch("scripts.apply_atempo.probe_wav", side_effect=fake_probe):
+            res = state_mod.next_batch(self.cfg, voice="Hammer3", limit=2, run_reconcile=False)
+
+        by_stem = {item["stem"]: item for item in res["items"]}
+        self.assertIsNone(by_stem["HM3P1"]["en_duration_s"])
+        self.assertEqual(by_stem["HM3P2"]["en_duration_s"], 1.5)
 
 
 if __name__ == "__main__":

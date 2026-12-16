@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import difflib
+import functools
 import json
 import os
 import re
@@ -18,6 +19,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Iterable
 
+from scripts.dub_pipeline.atomic_io import atomic_write_json
 from scripts.dub_pipeline.config import PipelineConfig
 
 SCHEMA_VERSION = 1
@@ -121,31 +123,42 @@ class LexiconEntry:
         )
 
 
+_LEXICON_FILE_CACHE: dict[Path, tuple[tuple[int, int], tuple[LexiconEntry, ...]]] = {}
+
+
 def load_lexicon(path: Path | None = None) -> list[LexiconEntry]:
-    """Wczytuje wpisy z `tts_lexicon.json`. Zwraca pustą listę jeśli plik nie istnieje."""
-    target_path = path if path is not None else PipelineConfig.from_env().tts_lexicon_path
+    """Wczytuje wpisy z `tts_lexicon.json` (z cache'owaniem po mtime/rozmiarze). Zwraca pustą listę jeśli plik nie istnieje."""
+    target_path = (path if path is not None else PipelineConfig.from_env().tts_lexicon_path).resolve()
     if not target_path.is_file():
+        _LEXICON_FILE_CACHE.pop(target_path, None)
         return []
+    st = target_path.stat()
+    sig = (st.st_mtime_ns, st.st_size)
+    cached = _LEXICON_FILE_CACHE.get(target_path)
+    if cached is not None and cached[0] == sig:
+        return list(cached[1])
     raw = json.loads(target_path.read_text(encoding="utf-8"))
     entries_raw = raw.get("entries", [])
-    return [LexiconEntry.from_dict(item) for item in entries_raw if isinstance(item, dict)]
+    entries = tuple(LexiconEntry.from_dict(item) for item in entries_raw if isinstance(item, dict))
+    _LEXICON_FILE_CACHE[target_path] = (sig, entries)
+    return list(entries)
 
 
-def save_lexicon(entries: Iterable[LexiconEntry], path: Path | None = None) -> Path:
-    """Atomowo zapisuje `tts_lexicon.json` (.tmp + os.replace)."""
+def save_lexicon(
+    entries: Iterable[LexiconEntry],
+    path: Path | None = None,
+    *,
+    lock: bool = True,
+) -> Path:
+    """Atomowo zapisuje `tts_lexicon.json` (NamedTemporaryFile + os.replace + flock)."""
     target_path = path if path is not None else PipelineConfig.from_env().tts_lexicon_path
-    target_path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "schema_version": SCHEMA_VERSION,
         "updated_at": _now_iso(),
         "entries": [entry.to_dict() for entry in entries],
     }
-    tmp_path = target_path.with_suffix(target_path.suffix + ".tmp")
-    tmp_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    os.replace(tmp_path, target_path)
+    atomic_write_json(target_path, payload, lock=lock)
+    _LEXICON_FILE_CACHE.pop(target_path.resolve(), None)
     return target_path
 
 
@@ -159,6 +172,28 @@ def _preserve_case(matched: str, replacement: str) -> str:
     if matched.islower():
         return replacement.lower()
     return replacement
+
+
+@functools.lru_cache(maxsize=256)
+def _compile_respelling_matcher(
+    rule_specs: tuple[tuple[str, str, str], ...],
+) -> tuple[re.Pattern[str] | None, dict[str, tuple[str, str]]]:
+    by_canonical_lower: dict[str, tuple[str, str]] = {}
+    alternatives: list[str] = []
+    for entry_id, canonical, target in rule_specs:
+        if not canonical:
+            continue
+        canon_lower = canonical.lower()
+        if canon_lower not in by_canonical_lower:
+            by_canonical_lower[canon_lower] = (entry_id, target)
+            alternatives.append(re.escape(canonical))
+    if not alternatives:
+        return None, {}
+    pattern = re.compile(
+        rf"(?<!\w)(?:{'|'.join(alternatives)})(?!\w)",
+        re.IGNORECASE | re.UNICODE,
+    )
+    return pattern, by_canonical_lower
 
 
 def apply_respelling(
@@ -181,64 +216,52 @@ def apply_respelling(
 
     # Najdłuższe frazy jako pierwsze, aby uniknąć częściowych nadpisań.
     applicable.sort(key=lambda e: len(e.canonical), reverse=True)
+    rule_specs = tuple((e.id, e.canonical, e.target) for e in applicable)
+    pattern, by_canonical_lower = _compile_respelling_matcher(rule_specs)
+    if pattern is None:
+        return text_tts, []
 
     segments = re.split(r"(\[[^\]]+\])", text_tts)
     applied_ids: list[str] = []
 
-    for entry in applicable:
-        pattern = re.compile(rf"\b{re.escape(entry.canonical)}\b", re.IGNORECASE | re.UNICODE)
-        entry_applied = False
-        for idx, seg in enumerate(segments):
-            if not seg or (seg.startswith("[") and seg.endswith("]")):
-                continue
-            new_seg, count = pattern.subn(
-                lambda m, repl=entry.target: _preserve_case(m.group(0), repl),
-                seg,
-            )
-            if count > 0:
-                segments[idx] = new_seg
-                entry_applied = True
-        if entry_applied and entry.id not in applied_ids:
-            applied_ids.append(entry.id)
+    def _replace(match: re.Match[str]) -> str:
+        matched = match.group(0)
+        entry_id, target = by_canonical_lower[matched.lower()]
+        if entry_id not in applied_ids:
+            applied_ids.append(entry_id)
+        return _preserve_case(matched, target)
+
+    for idx, seg in enumerate(segments):
+        if not seg or (seg.startswith("[") and seg.endswith("]")):
+            continue
+        segments[idx] = pattern.sub(_replace, seg)
 
     return "".join(segments), applied_ids
 
 
-def _compile_stt_normalizers(
-    entries: Iterable[LexiconEntry],
-    voice: str | None = None,
-    include_entry_ids: set[str] | None = None,
-) -> list[tuple[re.Pattern[str], Any]]:
-    rules: list[tuple[int, re.Pattern[str], Any]] = []
-    for entry in entries:
-        is_allowed = entry.status == "approved" or (
-            include_entry_ids is not None and entry.id in include_entry_ids
-        )
-        if not is_allowed or not entry.matches_voice(voice):
+@functools.lru_cache(maxsize=256)
+def _compile_stt_normalizer(
+    rule_specs: tuple[tuple[str, str, str], ...],
+) -> tuple[re.Pattern[str] | None, dict[str, str], tuple[tuple[str, str], ...]]:
+    exact_map: dict[str, str] = {}
+    prefix_list: list[tuple[str, str]] = []
+    alternatives: list[str] = []
+    seen_targets: set[tuple[str, str]] = set()
+    for target_lower, canonical_lower, match_mode in rule_specs:
+        key = (target_lower, match_mode)
+        if key in seen_targets:
             continue
-
-        target_lower = entry.target.lower().strip()
-        canonical_lower = entry.canonical.lower().strip()
-        if not target_lower or not canonical_lower or target_lower == canonical_lower:
-            continue
-
-        if entry.match_mode == "prefix":
-            pattern = re.compile(rf"\b{re.escape(target_lower)}\w*\b", re.UNICODE)
-
-            def _prefix_repl(
-                match: re.Match[str],
-                src: str = target_lower,
-                dst: str = canonical_lower,
-            ) -> str:
-                return match.group(0).replace(src, dst, 1)
-
-            rules.append((len(target_lower), pattern, _prefix_repl))
+        seen_targets.add(key)
+        if match_mode == "prefix":
+            alternatives.append(rf"{re.escape(target_lower)}\w*")
+            prefix_list.append((target_lower, canonical_lower))
         else:
-            pattern = re.compile(rf"\b{re.escape(target_lower)}\b", re.UNICODE)
-            rules.append((len(target_lower), pattern, canonical_lower))
-
-    rules.sort(key=lambda item: item[0], reverse=True)
-    return [(pat, repl) for _, pat, repl in rules]
+            alternatives.append(re.escape(target_lower))
+            exact_map.setdefault(target_lower, canonical_lower)
+    if not alternatives:
+        return None, {}, ()
+    pattern = re.compile(rf"(?<!\w)(?:{'|'.join(alternatives)})(?!\w)", re.UNICODE)
+    return pattern, exact_map, tuple(prefix_list)
 
 
 def normalize_text(
@@ -260,12 +283,33 @@ def normalize_text(
     cleaned = WHITESPACE_RE.sub(" ", cleaned).strip()
 
     loaded_entries = list(entries) if entries is not None else load_lexicon(lexicon_path)
-    for pattern, repl in _compile_stt_normalizers(
-        loaded_entries,
-        voice=voice,
-        include_entry_ids=include_entry_ids,
-    ):
-        cleaned = pattern.sub(repl, cleaned)
+    raw_rules: list[tuple[str, str, str]] = []
+    for entry in loaded_entries:
+        is_allowed = entry.status == "approved" or (
+            include_entry_ids is not None and entry.id in include_entry_ids
+        )
+        if not is_allowed or not entry.matches_voice(voice):
+            continue
+        target_lower = entry.target.lower().strip()
+        canonical_lower = entry.canonical.lower().strip()
+        if not target_lower or not canonical_lower or target_lower == canonical_lower:
+            continue
+        raw_rules.append((target_lower, canonical_lower, entry.match_mode))
+
+    if raw_rules:
+        raw_rules.sort(key=lambda item: len(item[0]), reverse=True)
+        pattern, exact_map, prefix_rules = _compile_stt_normalizer(tuple(raw_rules))
+        if pattern is not None:
+            def _replace(match: re.Match[str]) -> str:
+                matched = match.group(0)
+                if matched in exact_map:
+                    return exact_map[matched]
+                for src, dst in prefix_rules:
+                    if matched.startswith(src):
+                        return matched.replace(src, dst, 1)
+                return matched
+
+            cleaned = pattern.sub(_replace, cleaned)
 
     return WHITESPACE_RE.sub(" ", cleaned).strip()
 
@@ -345,6 +389,8 @@ def classify_issue(metrics: dict[str, Any], ref_norm: str, hyp_norm: str) -> tup
     elif wer >= 0.30 and cer >= 0.18:
         flags.append("moderate_mismatch")
     elif (wer >= 0.12 and cer >= 0.05) or cer >= 0.08:
+        flags.append("minor_mismatch")
+    elif wer >= 0.30:
         flags.append("minor_mismatch")
 
     ref_tokens = ref_norm.split()
