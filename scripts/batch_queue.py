@@ -39,16 +39,6 @@ def _now_iso() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%S%z")
 
 
-def _atomic_write_text(path: Path, content: str) -> None:
-    """Zapisuje tekst atomowo przez NamedTemporaryFile + os.replace pod blokadą flock."""
-    atomic_write_text(path, content)
-
-
-def _atomic_write_json(path: Path, payload: dict) -> None:
-    """Serializuje słownik do JSON i zapisuje go atomowo pod blokadą flock."""
-    atomic_write_json(path, payload)
-
-
 def extract_voice(path: str) -> str:
     """Wyciąga nazwę głosu ze ścieżki pliku WAV (np. local/snd/Hammer3/Polish/X.WAV)."""
     parts = PurePosixPath(path.replace("\\", "/")).parts
@@ -138,7 +128,7 @@ def init_batch(
         "updated_at": now,
         "items": [{"path": path, "status": "in_batch"} for path in selected],
     }
-    _atomic_write_json(queue_path, batch)
+    atomic_write_json(queue_path, batch)
     return batch
 
 

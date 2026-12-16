@@ -23,6 +23,7 @@ from typing import Any, Callable, Mapping, Protocol
 
 import numpy as np
 
+from scripts.dub_pipeline.atomic_io import file_lock
 from scripts.dub_pipeline.config import PipelineConfig
 from scripts.dub_pipeline.lexicon import apply_respelling, load_lexicon
 from scripts.dub_pipeline.state import (
@@ -453,6 +454,44 @@ def synthesize_candidate(
     if not voice_id:
         raise TTSConfigError(f"Brak voice_id dla głosu '{canonical_voice}' w {config.voice_profiles_path}")
 
+    with file_lock(config.pipeline_state_path):
+        return _synthesize_candidate_locked(
+            config=config,
+            canonical_voice=canonical_voice,
+            voice_id=voice_id,
+            profile=profile,
+            stem=stem,
+            text_tts=text_tts,
+            model_id=model_id,
+            voice_settings=voice_settings,
+            seed=seed,
+            previous_text=previous_text,
+            next_text=next_text,
+            escalation_step=escalation_step,
+            applied_lexicon_rule_ids=applied_lexicon_rule_ids,
+            synonym_substitution=synonym_substitution,
+            client=client,
+        )
+
+
+def _synthesize_candidate_locked(
+    *,
+    config: PipelineConfig,
+    canonical_voice: str,
+    voice_id: str,
+    profile: Mapping[str, Any],
+    stem: str,
+    text_tts: str,
+    model_id: str | None,
+    voice_settings: Mapping[str, Any] | None,
+    seed: int | None,
+    previous_text: str | None,
+    next_text: str | None,
+    escalation_step: str,
+    applied_lexicon_rule_ids: list[str] | None,
+    synonym_substitution: Mapping[str, Any] | None,
+    client: TTSClient | None,
+) -> dict[str, Any]:
     pipeline_state = load_pipeline_state(config.pipeline_state_path)
     lines = pipeline_state.setdefault("lines", {})
     key = canonical_key(canonical_voice, stem)
@@ -540,7 +579,7 @@ def synthesize_candidate(
         subs.append(synonym_substitution)
     line["updated_at"] = now
 
-    save_pipeline_state(pipeline_state, config.pipeline_state_path)
+    save_pipeline_state(pipeline_state, config.pipeline_state_path, lock=False)
 
     return {
         "candidate_id": cand_id,

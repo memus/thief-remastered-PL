@@ -763,32 +763,48 @@ def test_resolve_repo_rel_rejects_traversal_and_outside_paths(
 def test_ensure_qa_venv_called_in_main_not_import_and_errors_if_missing(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    import importlib
+    import subprocess
+    import sys
     from scripts import dub_mcp_server
     from scripts.dub_pipeline import runtime
 
+    # Fresh subprocess verifies importing dub_mcp_server does NOT call ensure_qa_venv
+    repo_root = Path(__file__).resolve().parent.parent
+    probe_code = (
+        "from scripts.dub_pipeline import runtime\n"
+        "called = []\n"
+        "runtime.ensure_qa_venv = lambda *a, **kw: called.append((a, kw))\n"
+        "from scripts import dub_mcp_server\n"
+        "assert called == [], f'ensure_qa_venv called on import: {called}'\n"
+    )
+    proc = subprocess.run(
+        [sys.executable, "-c", probe_code],
+        cwd=str(repo_root),
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+
+    # Calling main() must invoke ensure_qa_venv
     calls: list[tuple[tuple[str, ...], dict[str, Any]]] = []
 
     def fake_ensure(required_modules: Any, **kwargs: Any) -> None:
         calls.append((tuple(required_modules), kwargs))
 
-    monkeypatch.setattr(runtime, "ensure_qa_venv", fake_ensure)
-    importlib.reload(dub_mcp_server)
-    assert calls == []
-
-    # Calling main() must invoke ensure_qa_venv
     class _DummyServer:
         def run(self, transport: str = "stdio") -> None:
             return None
 
-    monkeypatch.setattr(dub_mcp_server, "create_mcp_server", lambda config=None: _DummyServer())
-    rc = dub_mcp_server.main(["--repo-dir", str(tmp_path)])
+    with monkeypatch.context() as mp:
+        mp.setattr(runtime, "ensure_qa_venv", fake_ensure)
+        mp.setattr(dub_mcp_server, "create_mcp_server", lambda config=None: _DummyServer())
+        rc = dub_mcp_server.main(["--repo-dir", str(tmp_path)])
     assert rc == 0
     assert len(calls) == 1
     assert "mcp" in calls[0][0]
 
     # Real ensure_qa_venv raises clear RuntimeError when .venv-qa is missing
-    importlib.reload(runtime)
     monkeypatch.delenv(runtime.REEXEC_ENV_VAR, raising=False)
     monkeypatch.setattr(runtime, "_has_module", lambda name: False)
     with pytest.raises(RuntimeError, match=r"\.venv-qa"):
@@ -985,6 +1001,85 @@ def test_all_mcp_tools_return_structured_errors_on_corrupt_json_and_failures(
     ev_sub_err = _call_tool(server2, "dub_evaluate_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"})
     assert ev_sub_err["ok"] is False
     assert set(ev_sub_err["error"].keys()) == {"code", "message", "details", "retryable"}
+
+
+def test_pipeline_state_read_modify_write_holds_file_lock(
+    tmp_path: Path, golden_wavs: dict[str, Path], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import fcntl
+    from scripts.dub_pipeline import state as state_mod, tts_client as tts_mod
+
+    cfg = _setup_repo(tmp_path, golden_wavs)
+    lock_file_path = cfg.pipeline_state_path.with_name(f"{cfg.pipeline_state_path.name}.lock")
+    observed_locks: list[tuple[str, bool]] = []
+
+    def _is_locked(path: Path) -> bool:
+        if not path.exists():
+            return False
+        with path.open("a+", encoding="utf-8") as fh:
+            try:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                return True
+            else:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+                return False
+
+    orig_load = state_mod.load_pipeline_state
+
+    def spy_load(path: Path | None = None) -> dict[str, Any]:
+        observed_locks.append(("load", _is_locked(lock_file_path)))
+        return orig_load(path)
+
+    monkeypatch.setattr(state_mod, "load_pipeline_state", spy_load)
+    monkeypatch.setattr(tts_mod, "load_pipeline_state", spy_load)
+
+    fake_tts = FakeTTSClient(default_wav=golden_wavs["clean_speech"])
+    fake_whisper = _FakeWhisperBackend(responses=["stój garecie"])
+    server = create_mcp_server(
+        config=cfg,
+        tts_client_override=fake_tts,
+        vad_backend=_FakeVADBackend(),
+        whisper_backend=fake_whisper,
+        ser_backend=_FakeSERBackend(),
+    )
+
+    observed_locks.clear()
+    state_mod.reconcile(cfg, voice="Hammer3", dry_run=False)
+    assert observed_locks and all(locked for _, locked in observed_locks), (
+        f"reconcile must hold file_lock across read-modify-write: {observed_locks}"
+    )
+
+    observed_locks.clear()
+    state_mod.next_batch(cfg, voice="Hammer3", limit=1, run_reconcile=False)
+    assert observed_locks and all(locked for _, locked in observed_locks), (
+        f"next_batch must hold file_lock across read-modify-write: {observed_locks}"
+    )
+
+    observed_locks.clear()
+    syn = _call_tool(
+        server,
+        "dub_synthesize_candidate",
+        {"voice": "Hammer3", "stem": "HM3FLG_1", "text_tts": "Stój, Garecie!"},
+    )
+    assert syn["ok"] is True
+    assert observed_locks and all(locked for _, locked in observed_locks), (
+        f"synthesize_candidate must hold file_lock across read-modify-write: {observed_locks}"
+    )
+
+    observed_locks.clear()
+    ev = _call_tool(server, "dub_evaluate_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"})
+    assert ev["ok"] is True
+    assert observed_locks and all(locked for _, locked in observed_locks), (
+        f"dub_evaluate_candidate must hold file_lock across read-modify-write: {observed_locks}"
+    )
+
+    observed_locks.clear()
+    dep = _call_tool(server, "dub_deploy_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"})
+    assert dep["ok"] is True
+    assert observed_locks and all(locked for _, locked in observed_locks), (
+        f"dub_deploy_candidate must hold file_lock across read-modify-write: {observed_locks}"
+    )
 
 
 

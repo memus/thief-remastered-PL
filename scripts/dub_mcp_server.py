@@ -124,7 +124,7 @@ def _to_repo_rel_str(path: Path, repo_dir: Path) -> str:
 
 
 def _resolve_repo_rel(path_str: str, repo_dir: Path) -> Path:
-    return state._resolve_repo_rel(path_str, repo_dir)
+    return state.resolve_repo_rel(path_str, repo_dir)
 
 
 def _voice_exists(config: PipelineConfig, voice: str) -> bool:
@@ -380,64 +380,65 @@ def create_mcp_server(
             voice = state.validate_safe_name(voice, "voice")
             stem = state.validate_safe_name(stem, "stem")
 
-            canonical_voice = state._resolve_canonical_voice(cfg, voice)
+            canonical_voice = state.resolve_canonical_voice(cfg, voice)
             key = state.canonical_key(canonical_voice, stem)
-            pipeline_state = state.load_pipeline_state(cfg.pipeline_state_path)
-            line = pipeline_state.get("lines", {}).get(key)
-            if line is None:
-                return _err("LINE_NOT_FOUND", f"Nie znaleziono linii '{key}' w pipeline_state.json.")
-            if state.is_human_accepted(cfg, key, line):
-                return _err(
-                    "HUMAN_ACCEPTED_LOCKED",
-                    f"Linia {key} ma status human_accepted i jest zablokowana przed ewaluacją.",
+            with file_lock(cfg.pipeline_state_path):
+                pipeline_state = state.load_pipeline_state(cfg.pipeline_state_path)
+                line = pipeline_state.get("lines", {}).get(key)
+                if line is None:
+                    return _err("LINE_NOT_FOUND", f"Nie znaleziono linii '{key}' w pipeline_state.json.")
+                if state.is_human_accepted(cfg, key, line):
+                    return _err(
+                        "HUMAN_ACCEPTED_LOCKED",
+                        f"Linia {key} ma status human_accepted i jest zablokowana przed ewaluacją.",
+                    )
+
+                candidates = line.get("candidates") or []
+                target_id = candidate_id or line.get("active_candidate") or (candidates[-1]["id"] if candidates else None)
+                cand = next((c for c in candidates if c.get("id") == target_id), None)
+                if cand is None or not cand.get("wav_path"):
+                    return _err("LINE_NOT_FOUND", f"Nie znaleziono kandydata '{target_id}' dla linii '{key}'.")
+
+                wav_path = state.resolve_repo_rel(str(cand["wav_path"]), cfg.repo_dir)
+                if not wav_path.is_file():
+                    return _err("LINE_NOT_FOUND", f"Brak pliku WAV kandydata: {wav_path}")
+
+                line_voice = str(line.get("voice") or canonical_voice)
+                line_stem = str(line.get("stem") or stem)
+                overrides = state._load_overrides_for_voice(cfg.overrides_dir, line_voice)
+                ov = overrides.get(line_stem.upper(), {})
+                expected_text = str(cand.get("text_tts") or ov.get("loc_pl") or ov.get("text_tts") or "")
+                en_wav_path = find_en_wav(cfg, line_voice, line_stem)
+                include_ids = {str(rid) for rid in (cand.get("lexicon_rule_ids") or [])}
+
+                qa_res = qa_engine.evaluate_candidate(
+                    candidate_id=str(cand["id"]),
+                    wav_path=wav_path,
+                    expected_text=expected_text,
+                    voice=line_voice,
+                    stem=line_stem,
+                    config=cfg,
+                    en_wav_path=en_wav_path,
+                    confirm_words_with_prompt=confirm_words_with_prompt,
+                    include_entry_ids=include_ids or None,
+                    vad_backend=vad_backend,
+                    whisper_backend=whisper_backend,
+                    ser_backend=ser_backend,
                 )
 
-            candidates = line.get("candidates") or []
-            target_id = candidate_id or line.get("active_candidate") or (candidates[-1]["id"] if candidates else None)
-            cand = next((c for c in candidates if c.get("id") == target_id), None)
-            if cand is None or not cand.get("wav_path"):
-                return _err("LINE_NOT_FOUND", f"Nie znaleziono kandydata '{target_id}' dla linii '{key}'.")
+                cand["qa"] = qa_res.to_candidate_qa_dict()
+                ranking = _ranking_for_line(line)
+                if ranking:
+                    line["active_candidate"] = ranking[0]
+                if line.get("status") != "human_accepted":
+                    if qa_res.passed:
+                        line["status"] = "qa_passed"
+                    elif int(line.get("attempts_used_in_turn") or 0) >= int(line.get("attempt_budget") or 3):
+                        line["status"] = "manual_review"
+                line["updated_at"] = _now_iso()
+                state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path, lock=False)
 
-            wav_path = _resolve_repo_rel(str(cand["wav_path"]), cfg.repo_dir)
-            if not wav_path.is_file():
-                return _err("LINE_NOT_FOUND", f"Brak pliku WAV kandydata: {wav_path}")
-
-            line_voice = str(line.get("voice") or canonical_voice)
-            line_stem = str(line.get("stem") or stem)
-            overrides = state._load_overrides_for_voice(cfg.overrides_dir, line_voice)
-            ov = overrides.get(line_stem.upper(), {})
-            expected_text = str(cand.get("text_tts") or ov.get("loc_pl") or ov.get("text_tts") or "")
-            en_wav_path = find_en_wav(cfg, line_voice, line_stem)
-            include_ids = {str(rid) for rid in (cand.get("lexicon_rule_ids") or [])}
-
-            qa_res = qa_engine.evaluate_candidate(
-                candidate_id=str(cand["id"]),
-                wav_path=wav_path,
-                expected_text=expected_text,
-                voice=line_voice,
-                stem=line_stem,
-                config=cfg,
-                en_wav_path=en_wav_path,
-                confirm_words_with_prompt=confirm_words_with_prompt,
-                include_entry_ids=include_ids or None,
-                vad_backend=vad_backend,
-                whisper_backend=whisper_backend,
-                ser_backend=ser_backend,
-            )
-
-            cand["qa"] = qa_res.to_candidate_qa_dict()
-            ranking = _ranking_for_line(line)
-            if ranking:
-                line["active_candidate"] = ranking[0]
-            if line.get("status") != "human_accepted":
-                if qa_res.passed:
-                    line["status"] = "qa_passed"
-                elif int(line.get("attempts_used_in_turn") or 0) >= int(line.get("attempt_budget") or 3):
-                    line["status"] = "manual_review"
-            line["updated_at"] = _now_iso()
-            state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
-
-            return _ok(qa_res.to_dict(ranking=ranking))
+                return _ok(qa_res.to_dict(ranking=ranking))
         except Exception as exc:
             return _map_tool_exception(exc)
 
@@ -460,62 +461,63 @@ def create_mcp_server(
                     f"Nieprawidłowy final_ai_status '{final_ai_status}'. Dozwolone: {sorted(VALID_FINAL_AI_STATUSES)}",
                 )
 
-            canonical_voice = state._resolve_canonical_voice(cfg, voice)
+            canonical_voice = state.resolve_canonical_voice(cfg, voice)
             key = state.canonical_key(canonical_voice, stem)
-            pipeline_state = state.load_pipeline_state(cfg.pipeline_state_path)
-            line = pipeline_state.get("lines", {}).get(key)
-            if line is None:
-                return _err("LINE_NOT_FOUND", f"Nie znaleziono linii '{key}' w pipeline_state.json.")
-            if state.is_human_accepted(cfg, key, line):
-                return _err(
-                    "HUMAN_ACCEPTED_LOCKED",
-                    f"Linia {key} ma status human_accepted i jest zablokowana przed nadpisaniem.",
+            with file_lock(cfg.pipeline_state_path):
+                pipeline_state = state.load_pipeline_state(cfg.pipeline_state_path)
+                line = pipeline_state.get("lines", {}).get(key)
+                if line is None:
+                    return _err("LINE_NOT_FOUND", f"Nie znaleziono linii '{key}' w pipeline_state.json.")
+                if state.is_human_accepted(cfg, key, line):
+                    return _err(
+                        "HUMAN_ACCEPTED_LOCKED",
+                        f"Linia {key} ma status human_accepted i jest zablokowana przed nadpisaniem.",
+                    )
+
+                candidates = line.get("candidates") or []
+                if not candidates:
+                    return _err("LINE_NOT_FOUND", f"Brak kandydatów dla linii '{key}'.")
+
+                chosen_id = candidate_id
+                if chosen_id is None:
+                    ranking = _ranking_for_line(line)
+                    chosen_id = ranking[0] if ranking else (line.get("active_candidate") or candidates[-1]["id"])
+
+                cand = next((c for c in candidates if c.get("id") == chosen_id), None)
+                if cand is None or not cand.get("wav_path"):
+                    return _err("LINE_NOT_FOUND", f"Nie znaleziono kandydata '{chosen_id}' dla linii '{key}'.")
+
+                line_voice = str(line.get("voice") or canonical_voice)
+                line_stem = str(line.get("stem") or stem)
+                raw_wav = state.resolve_repo_rel(str(cand["wav_path"]), cfg.repo_dir)
+                output_wav = state.resolve_repo_rel(str(line["path"]), cfg.repo_dir)
+
+                kex_res = kex_postprocess.run_kex_postprocess(
+                    raw_wav=raw_wav,
+                    output_wav=output_wav,
+                    voice=line_voice,
+                    stem=line_stem,
+                    config=cfg,
                 )
 
-            candidates = line.get("candidates") or []
-            if not candidates:
-                return _err("LINE_NOT_FOUND", f"Brak kandydatów dla linii '{key}'.")
+                if cand.get("text_tts"):
+                    state._update_override_text_tts(
+                        cfg.overrides_dir,
+                        line_voice,
+                        line_stem,
+                        str(cand["text_tts"]),
+                    )
 
-            chosen_id = candidate_id
-            if chosen_id is None:
-                ranking = _ranking_for_line(line)
-                chosen_id = ranking[0] if ranking else (line.get("active_candidate") or candidates[-1]["id"])
-
-            cand = next((c for c in candidates if c.get("id") == chosen_id), None)
-            if cand is None or not cand.get("wav_path"):
-                return _err("LINE_NOT_FOUND", f"Nie znaleziono kandydata '{chosen_id}' dla linii '{key}'.")
-
-            line_voice = str(line.get("voice") or canonical_voice)
-            line_stem = str(line.get("stem") or stem)
-            raw_wav = _resolve_repo_rel(str(cand["wav_path"]), cfg.repo_dir)
-            output_wav = _resolve_repo_rel(str(line["path"]), cfg.repo_dir)
-
-            kex_res = kex_postprocess.run_kex_postprocess(
-                raw_wav=raw_wav,
-                output_wav=output_wav,
-                voice=line_voice,
-                stem=line_stem,
-                config=cfg,
-            )
-
-            if cand.get("text_tts"):
-                state._update_override_text_tts(
-                    cfg.overrides_dir,
-                    line_voice,
-                    line_stem,
-                    str(cand["text_tts"]),
-                )
-
-            now = _now_iso()
-            line["active_candidate"] = chosen_id
-            line["deployed_candidate"] = chosen_id
-            line["status"] = final_ai_status
-            if final_ai_status == "manual_review" and ai_note:
-                line["escalation_reason"] = ai_note
-            elif final_ai_status == "qa_passed":
-                line["escalation_reason"] = None
-            line["updated_at"] = now
-            state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
+                now = _now_iso()
+                line["active_candidate"] = chosen_id
+                line["deployed_candidate"] = chosen_id
+                line["status"] = final_ai_status
+                if final_ai_status == "manual_review" and ai_note:
+                    line["escalation_reason"] = ai_note
+                elif final_ai_status == "qa_passed":
+                    line["escalation_reason"] = None
+                line["updated_at"] = now
+                state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path, lock=False)
 
             bq_status: str | None = None
             if cfg.batch_queue_path.is_file():
@@ -602,18 +604,19 @@ def create_mcp_server(
                     save_lexicon(entries, cfg.tts_lexicon_path, lock=False)
 
             if voice and stem and candidate_id:
-                canonical_voice = state._resolve_canonical_voice(cfg, voice)
+                canonical_voice = state.resolve_canonical_voice(cfg, voice)
                 key = state.canonical_key(canonical_voice, stem)
-                pipeline_state = state.load_pipeline_state(cfg.pipeline_state_path)
-                line = pipeline_state.get("lines", {}).get(key)
-                if line is not None:
-                    cand = next((c for c in (line.get("candidates") or []) if c.get("id") == candidate_id), None)
-                    if cand is not None:
-                        rule_ids = cand.setdefault("lexicon_rule_ids", [])
-                        if entry_id not in rule_ids:
-                            rule_ids.append(entry_id)
-                            line["updated_at"] = _now_iso()
-                            state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
+                with file_lock(cfg.pipeline_state_path):
+                    pipeline_state = state.load_pipeline_state(cfg.pipeline_state_path)
+                    line = pipeline_state.get("lines", {}).get(key)
+                    if line is not None:
+                        cand = next((c for c in (line.get("candidates") or []) if c.get("id") == candidate_id), None)
+                        if cand is not None:
+                            rule_ids = cand.setdefault("lexicon_rule_ids", [])
+                            if entry_id not in rule_ids:
+                                rule_ids.append(entry_id)
+                                line["updated_at"] = _now_iso()
+                                state.save_pipeline_state(pipeline_state, cfg.pipeline_state_path, lock=False)
 
             return _ok({"entry_id": entry_id, "status": "proposed", "duplicate": duplicate})
         except Exception as exc:
@@ -672,7 +675,7 @@ def create_mcp_server(
             if not _voice_exists(cfg, voice):
                 return _err("VOICE_NOT_FOUND", f"Głos '{voice}' nie istnieje w voice_profiles.json ani na dysku.")
 
-            canonical_voice = state._resolve_canonical_voice(cfg, voice)
+            canonical_voice = state.resolve_canonical_voice(cfg, voice)
             voice_lower = canonical_voice.lower()
 
             review_state = batch_queue.load_review_state(cfg.review_state_path)
@@ -692,7 +695,7 @@ def create_mcp_server(
             }
             disk_keys = {
                 state.key_from_wav_path(p)
-                for p in state._discover_unreviewed_wavs(cfg, canonical_voice)
+                for p in state.discover_unreviewed_wavs(cfg, canonical_voice)
             }
             ps_keys = {
                 k for k in lines if k.split("/", 1)[0] == voice_lower

@@ -72,11 +72,12 @@ def atomic_write_json(
     *,
     indent: int = 2,
     ensure_ascii: bool = False,
+    allow_nan: bool = True,
     trailing_newline: bool = True,
     lock: bool = True,
 ) -> Path:
     """Serializuje obiekt do JSON i zapisuje go atomowo pod blokadą flock."""
-    content = json.dumps(payload, ensure_ascii=ensure_ascii, indent=indent)
+    content = json.dumps(payload, ensure_ascii=ensure_ascii, indent=indent, allow_nan=allow_nan)
     if trailing_newline:
         content += "\n"
     return atomic_write_text(path, content, encoding="utf-8", lock=lock)

@@ -9,6 +9,7 @@ import json
 import os
 import shutil
 import subprocess
+from contextlib import nullcontext
 from pathlib import Path
 from typing import Any, Mapping
 
@@ -95,10 +96,6 @@ def key_from_wav_path(path: str | Path) -> str:
     return canonical_key(voice, stem)
 
 
-def _atomic_write_json(path: Path, payload: dict[str, Any]) -> Path:
-    return atomic_write_json(path, payload)
-
-
 def load_pipeline_state(path: Path | None = None) -> dict[str, Any]:
     """Wczytuje `pipeline_state.json` lub zwraca pustą strukturę v1."""
     target = path if path is not None else PipelineConfig.from_env().pipeline_state_path
@@ -112,15 +109,21 @@ def load_pipeline_state(path: Path | None = None) -> dict[str, Any]:
     return data
 
 
-def save_pipeline_state(state: dict[str, Any], path: Path | None = None) -> Path:
+def save_pipeline_state(
+    state: dict[str, Any],
+    path: Path | None = None,
+    *,
+    lock: bool = True,
+) -> Path:
     """Atomowo zapisuje `pipeline_state.json` (.tmp + os.replace)."""
     target = path if path is not None else PipelineConfig.from_env().pipeline_state_path
     state["schema_version"] = SCHEMA_VERSION
     state["updated_at"] = _now_iso()
-    return _atomic_write_json(target, state)
+    return atomic_write_json(target, state, lock=lock)
 
 
-def _resolve_repo_rel(path_str: str, repo_dir: Path) -> Path:
+def resolve_repo_rel(path_str: str, repo_dir: Path) -> Path:
+    """Rozwiązuje ścieżkę względną względem katalogu repozytorium i odrzuca path traversal."""
     if not path_str or not str(path_str).strip():
         raise ValueError("Ścieżka względna nie może być pusta.")
     base = repo_dir.resolve()
@@ -129,6 +132,9 @@ def _resolve_repo_rel(path_str: str, repo_dir: Path) -> Path:
     if not resolved.is_relative_to(base):
         raise ValueError(f"Ścieżka poza katalogiem repozytorium: {path_str!r}")
     return resolved
+
+
+_resolve_repo_rel = resolve_repo_rel
 
 
 def _to_repo_rel_str(path: Path, repo_dir: Path) -> str:
@@ -235,6 +241,18 @@ def reconcile(
     cfg = config if config is not None else PipelineConfig.from_env()
     voice_filter = voice.strip().lower() if voice else None
 
+    state_guard = nullcontext() if dry_run else file_lock(cfg.pipeline_state_path)
+    queue_guard = nullcontext() if dry_run else file_lock(cfg.batch_queue_path)
+    with state_guard, queue_guard:
+        return _reconcile_locked(cfg, voice_filter=voice_filter, dry_run=dry_run)
+
+
+def _reconcile_locked(
+    cfg: PipelineConfig,
+    *,
+    voice_filter: str | None,
+    dry_run: bool,
+) -> dict[str, Any]:
     review_state = batch_queue.load_review_state(cfg.review_state_path)
     queue = batch_queue.load_batch_queue(cfg.batch_queue_path)
     pipeline_state = load_pipeline_state(cfg.pipeline_state_path)
@@ -324,8 +342,8 @@ def reconcile(
                 if active_id and active_id != deployed_id:
                     cand = next((c for c in candidates if c.get("id") == active_id), None)
                     if cand is not None and cand.get("wav_path"):
-                        raw_wav = _resolve_repo_rel(str(cand["wav_path"]), cfg.repo_dir)
-                        output_wav = _resolve_repo_rel(str(line["path"]), cfg.repo_dir)
+                        raw_wav = resolve_repo_rel(str(cand["wav_path"]), cfg.repo_dir)
+                        output_wav = resolve_repo_rel(str(line["path"]), cfg.repo_dir)
                         if not dry_run:
                             run_kex_postprocess(
                                 raw_wav=raw_wav,
@@ -412,11 +430,11 @@ def reconcile(
         if fixed_removed > 0 and not dry_run:
             queue["items"] = kept_items
             queue["updated_at"] = _now_iso()
-            _atomic_write_json(cfg.batch_queue_path, queue)
+            atomic_write_json(cfg.batch_queue_path, queue, lock=False)
 
     if not dry_run:
         if state_dirty or not cfg.pipeline_state_path.is_file():
-            save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
+            save_pipeline_state(pipeline_state, cfg.pipeline_state_path, lock=False)
         if lexicon_dirty:
             save_lexicon(lexicon_entries, cfg.tts_lexicon_path)
 
@@ -431,7 +449,8 @@ def reconcile(
     }
 
 
-def _resolve_canonical_voice(cfg: PipelineConfig, voice: str) -> str:
+def resolve_canonical_voice(cfg: PipelineConfig, voice: str) -> str:
+    """Zwraca kanoniczną nazwę głosu na podstawie voice_profiles.json lub local/snd/."""
     voice_lower = voice.strip().lower()
     if cfg.voice_profiles_path.is_file():
         profiles = json.loads(cfg.voice_profiles_path.read_text(encoding="utf-8"))
@@ -487,7 +506,8 @@ def _load_stt_en_cache(cfg: PipelineConfig, voice: str) -> dict[str, str]:
     return out
 
 
-def _discover_unreviewed_wavs(cfg: PipelineConfig, voice: str) -> list[str]:
+def discover_unreviewed_wavs(cfg: PipelineConfig, voice: str) -> list[str]:
+    """Zwraca posortowaną listę ścieżek WAV w local/snd/<Voice>/Polish/."""
     results: list[str] = []
     if cfg.local_snd_dir.is_dir():
         voice_dir = next(
@@ -524,12 +544,32 @@ def next_batch(
         raise ValueError(f"Nieprawidłowy tryb {mode!r}. Dozwolone: {sorted(VALID_BATCH_MODES)}")
 
     cfg = config if config is not None else PipelineConfig.from_env()
-    canonical_voice = _resolve_canonical_voice(cfg, voice)
+    canonical_voice = resolve_canonical_voice(cfg, voice)
 
     reconcile_summary = (
         reconcile(cfg, voice=canonical_voice, dry_run=False) if run_reconcile else None
     )
 
+    with file_lock(cfg.pipeline_state_path), file_lock(cfg.batch_queue_path):
+        return _next_batch_locked(
+            cfg,
+            canonical_voice=canonical_voice,
+            limit=limit,
+            mode=mode,
+            attempt_budget=attempt_budget,
+            reconcile_summary=reconcile_summary,
+        )
+
+
+def _next_batch_locked(
+    cfg: PipelineConfig,
+    *,
+    canonical_voice: str,
+    limit: int,
+    mode: str,
+    attempt_budget: int,
+    reconcile_summary: dict[str, Any] | None,
+) -> dict[str, Any]:
     review_state = batch_queue.load_review_state(cfg.review_state_path)
     queue = batch_queue.load_batch_queue(cfg.batch_queue_path)
     pipeline_state = load_pipeline_state(cfg.pipeline_state_path)
@@ -639,7 +679,7 @@ def next_batch(
     }
 
     if mode in {"priority", "unreviewed_only"} and len(preserved_ready) + len(selected) < limit:
-        for p in _discover_unreviewed_wavs(cfg, canonical_voice):
+        for p in discover_unreviewed_wavs(cfg, canonical_voice):
             k = key_from_wav_path(p)
             if (
                 k in seen_keys
@@ -735,8 +775,8 @@ def next_batch(
         and not is_locked(key_from_wav_path(str(item["path"])))
     ]
 
-    save_pipeline_state(pipeline_state, cfg.pipeline_state_path)
-    _atomic_write_json(
+    save_pipeline_state(pipeline_state, cfg.pipeline_state_path, lock=False)
+    atomic_write_json(
         cfg.batch_queue_path,
         {
             "batch_id": now,
@@ -744,6 +784,7 @@ def next_batch(
             "updated_at": now,
             "items": other_voice_queue_items + preserved_ready + queue_items + overflow_rework,
         },
+        lock=False,
     )
 
     return {

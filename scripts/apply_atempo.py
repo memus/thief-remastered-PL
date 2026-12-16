@@ -175,10 +175,9 @@ def compute_atempo_target_and_factor(
     return target_dur, factor
 
 
-def apply_atempo(wav_path: Path, factor: float) -> None:
-    """Speed up wav_path in-place using ffmpeg atempo, preserving KEX format."""
-    tmp_path = wav_path.with_suffix(".atempo.tmp.wav")
-    af = build_atempo_chain(factor)
+def _run_ffmpeg_inplace(wav_path: Path, tmp_suffix: str, extra_args: list[str]) -> None:
+    """Run ffmpeg on wav_path into a temp file enforcing KEX PCM format, then replace atomically."""
+    tmp_path = wav_path.with_suffix(tmp_suffix)
     try:
         run_media_subprocess(
             [
@@ -189,8 +188,7 @@ def apply_atempo(wav_path: Path, factor: float) -> None:
                 "error",
                 "-i",
                 str(wav_path),
-                "-af",
-                af,
+                *extra_args,
                 "-ar",
                 "22050",
                 "-ac",
@@ -205,37 +203,16 @@ def apply_atempo(wav_path: Path, factor: float) -> None:
     except BaseException:
         tmp_path.unlink(missing_ok=True)
         raise
+
+
+def apply_atempo(wav_path: Path, factor: float) -> None:
+    """Speed up wav_path in-place using ffmpeg atempo, preserving KEX format."""
+    _run_ffmpeg_inplace(wav_path, ".atempo.tmp.wav", ["-af", build_atempo_chain(factor)])
 
 
 def trim_wav_duration(wav_path: Path, target_dur: float) -> None:
     """Trim wav_path in-place to target_dur seconds, preserving KEX PCM format."""
-    tmp_path = wav_path.with_suffix(".trim.tmp.wav")
-    try:
-        run_media_subprocess(
-            [
-                "ffmpeg",
-                "-y",
-                "-hide_banner",
-                "-loglevel",
-                "error",
-                "-i",
-                str(wav_path),
-                "-t",
-                f"{target_dur:.6f}",
-                "-ar",
-                "22050",
-                "-ac",
-                "1",
-                "-c:a",
-                "pcm_s16le",
-                str(tmp_path),
-            ],
-            text=True,
-        )
-        tmp_path.replace(wav_path)
-    except BaseException:
-        tmp_path.unlink(missing_ok=True)
-        raise
+    _run_ffmpeg_inplace(wav_path, ".trim.tmp.wav", ["-t", f"{target_dur:.6f}"])
 
 
 def update_manifest(

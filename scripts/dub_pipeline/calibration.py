@@ -22,6 +22,7 @@ from typing import Any
 import numpy as np
 
 from scripts import batch_queue
+from scripts.dub_pipeline.atomic_io import atomic_write_json
 from scripts.dub_pipeline.config import (
     PipelineConfig,
     find_case_insensitive_dir,
@@ -41,7 +42,7 @@ from scripts.dub_pipeline.qa_engine import (
     decode_wav_audio,
     extract_acoustic_features,
 )
-from scripts.dub_pipeline.state import _atomic_write_json, _now_iso, canonical_key
+from scripts.dub_pipeline.state import _now_iso, canonical_key
 
 SCHEMA_VERSION = 1
 MIN_VOICE_SAMPLES = 15
@@ -423,12 +424,6 @@ def calibrate_from_review_state(
     }
 
     if save:
-        cfg.qa_baselines_path.parent.mkdir(parents=True, exist_ok=True)
-        tmp_path = cfg.qa_baselines_path.with_suffix(cfg.qa_baselines_path.suffix + ".tmp")
-        tmp_path.write_text(
-            json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-            encoding="utf-8",
-        )
-        os.replace(tmp_path, cfg.qa_baselines_path)
+        atomic_write_json(cfg.qa_baselines_path, payload, allow_nan=False)
 
     return payload

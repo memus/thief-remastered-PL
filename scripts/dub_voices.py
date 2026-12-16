@@ -46,13 +46,11 @@ try:
 except ImportError:
     from dub_pipeline.atomic_io import atomic_write_json
     from dub_pipeline.runtime import run_media_subprocess
-import sys
 import time
 import urllib.error
 import urllib.request
 import uuid
 import zipfile
-from pathlib import Path
 from typing import Any
 
 try:
