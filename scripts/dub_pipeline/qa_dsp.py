@@ -4,13 +4,65 @@
 from __future__ import annotations
 
 import math
-import subprocess
 import wave
 from pathlib import Path
 
 import numpy as np
 
+from scripts.dub_pipeline.runtime import run_media_subprocess
+
 SAMPLE_RATE_16K = 16000
+
+
+def resample_to_16k(
+    audio: np.ndarray, sr: int, target_sr: int = SAMPLE_RATE_16K
+) -> np.ndarray:
+    """Resampluje sygnał mono do target_sr (domyślnie 16 kHz) filtrem polifazowym sinc+Kaiser."""
+    if sr <= 0:
+        raise ValueError(f"Invalid sample rate: {sr} (expected > 0)")
+    if target_sr <= 0:
+        raise ValueError(f"Invalid target sample rate: {target_sr} (expected > 0)")
+    if len(audio) == 0 or sr == target_sr:
+        return audio.astype(np.float32, copy=False)
+
+    g = math.gcd(sr, target_sr)
+    up = target_sr // g
+    down = sr // g
+    cutoff = min(1.0, float(up) / float(down))
+    half_width = 16
+    beta = 6.0
+    i0_beta = float(np.i0(beta))
+
+    n_in = len(audio)
+    n_out = max(1, int(round(n_in * float(up) / float(down))))
+
+    padded = np.pad(audio.astype(np.float64, copy=False), (half_width, half_width))
+    offsets = np.arange(-half_width, half_width + 1, dtype=np.float64)
+    tap_offsets = np.arange(0, 2 * half_width + 1, dtype=np.int64)
+
+    out = np.empty(n_out, dtype=np.float32)
+    chunk_size = 65536
+    step = float(down) / float(up)
+    for start in range(0, n_out, chunk_size):
+        end = min(n_out, start + chunk_size)
+        pos = np.arange(start, end, dtype=np.float64) * step
+        center = np.minimum(np.floor(pos).astype(np.int64), n_in - 1)
+        frac = pos - center
+        dt = offsets[None, :] - frac[:, None]
+        arg = dt * cutoff
+        win_arg = dt / float(half_width)
+        inside = np.abs(win_arg) <= 1.0
+        win = np.where(
+            inside,
+            np.i0(beta * np.sqrt(np.maximum(0.0, 1.0 - win_arg * win_arg))) / i0_beta,
+            0.0,
+        )
+        weights = cutoff * np.sinc(arg) * win
+        weight_sum = weights.sum(axis=1, keepdims=True)
+        weights /= np.where(weight_sum > 0.0, weight_sum, 1.0)
+        idx = center[:, None] + tap_offsets[None, :]
+        out[start:end] = np.einsum("ij,ij->i", padded[idx], weights).astype(np.float32)
+    return out
 
 
 def decode_wav_audio(wav_path: Path) -> tuple[np.ndarray, int, np.ndarray, float]:
@@ -25,6 +77,9 @@ def decode_wav_audio(wav_path: Path) -> tuple[np.ndarray, int, np.ndarray, float
             sampwidth = wf.getsampwidth()
             nframes = wf.getnframes()
             raw = wf.readframes(nframes)
+
+        if sr <= 0:
+            raise ValueError(f"Invalid sample rate {sr} in {wav_path}")
 
         if sampwidth == 2:
             audio = np.frombuffer(raw, dtype="<i2").astype(np.float64) / 32768.0
@@ -45,7 +100,7 @@ def decode_wav_audio(wav_path: Path) -> tuple[np.ndarray, int, np.ndarray, float
             audio = audio.reshape(-1, channels).mean(axis=1)
     except wave.Error:
         sr = 22050
-        res = subprocess.run(
+        res = run_media_subprocess(
             [
                 "ffmpeg",
                 "-v",
@@ -62,21 +117,19 @@ def decode_wav_audio(wav_path: Path) -> tuple[np.ndarray, int, np.ndarray, float
                 str(sr),
                 "pipe:1",
             ],
-            capture_output=True,
-            check=True,
+            text=False,
         )
         audio = np.frombuffer(res.stdout, dtype="<i2").astype(np.float64) / 32768.0
 
-    duration_s = len(audio) / float(sr) if sr > 0 else 0.0
-    if sr == SAMPLE_RATE_16K or len(audio) == 0:
-        audio_16k = audio.astype(np.float32)
-    else:
-        target_len = max(1, int(round(len(audio) * SAMPLE_RATE_16K / float(sr))))
-        x_old = np.arange(len(audio), dtype=np.float64)
-        x_new = np.linspace(0.0, len(audio) - 1.0, target_len, dtype=np.float64)
-        audio_16k = np.interp(x_new, x_old, audio).astype(np.float32)
-
+    duration_s = len(audio) / float(sr)
+    audio_16k = resample_to_16k(audio, sr, SAMPLE_RATE_16K)
     return audio, sr, audio_16k, duration_s
+
+
+def decode_wav_16k(wav_path: Path) -> tuple[np.ndarray, float]:
+    """Dekoduje WAV do mono 16 kHz float32 oraz zwraca `(audio_16k_f32, duration_s)`."""
+    _native_audio, _sr, audio_16k, duration_s = decode_wav_audio(wav_path)
+    return audio_16k, duration_s
 
 
 def highpass_filter(

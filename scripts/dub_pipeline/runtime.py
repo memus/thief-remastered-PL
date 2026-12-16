@@ -3,14 +3,70 @@
 
 from __future__ import annotations
 
+import ctypes
 import importlib.util
 import os
+import subprocess
 import sys
 from pathlib import Path
-from typing import Sequence
+from typing import Any, Sequence
 
 REPO_DIR = Path(__file__).resolve().parents[2]
 REEXEC_ENV_VAR = "THIEF_QA_REEXEC"
+DEFAULT_MEDIA_TIMEOUT_S = 60.0
+
+
+class MediaCommandError(subprocess.CalledProcessError):
+    """Błąd polecenia ffmpeg/ffprobe wzbogacony o diagnostykę stderr."""
+
+    def __str__(self) -> str:
+        base = super().__str__()
+        err = self.stderr
+        if isinstance(err, bytes):
+            err = err.decode("utf-8", errors="replace")
+        err_text = (err or "").strip()
+        if err_text:
+            return f"{base}\nstderr: {err_text}"
+        return base
+
+
+def run_media_subprocess(
+    cmd: Sequence[str],
+    *,
+    timeout_s: float = DEFAULT_MEDIA_TIMEOUT_S,
+    text: bool = True,
+    input_data: bytes | str | None = None,
+) -> subprocess.CompletedProcess[Any]:
+    """Uruchamia ffmpeg/ffprobe z jawnym timeoutem i przechwytywaniem stderr."""
+    try:
+        return subprocess.run(
+            list(cmd),
+            input=input_data,
+            capture_output=True,
+            text=text,
+            timeout=timeout_s,
+            check=True,
+        )
+    except subprocess.CalledProcessError as exc:
+        raise MediaCommandError(
+            exc.returncode,
+            exc.cmd,
+            output=exc.output,
+            stderr=exc.stderr,
+        ) from exc
+
+
+def preload_nvidia_libs() -> None:
+    """Ładuje biblioteki CUDA 12 (cublas/cudnn) z venv z flagą RTLD_GLOBAL, jeśli są obecne."""
+    venv_lib = Path(sys.prefix) / "lib"
+    for lib_dir in venv_lib.glob("python*/site-packages/nvidia/*/lib"):
+        for so_name in ("libcublas.so.12", "libcublasLt.so.12", "libcudnn.so.9"):
+            candidate = lib_dir / so_name
+            if candidate.exists():
+                try:
+                    ctypes.CDLL(str(candidate), mode=ctypes.RTLD_GLOBAL)
+                except OSError:
+                    pass
 
 
 def _has_module(name: str) -> bool:

@@ -903,3 +903,190 @@ def test_audonnx_ser_backend_verifies_zenodo_sha256_before_extraction(
     loaded = backend._ensure_model()
     assert loaded is fake_model
     assert extract_calls == [str(archive_path)]
+
+
+def test_preload_nvidia_libs_shared_across_backends_and_audit_whisper() -> None:
+    from scripts import audit_whisper
+    from scripts.dub_pipeline import qa_backends, runtime
+
+    assert hasattr(runtime, "preload_nvidia_libs")
+    assert qa_backends._preload_nvidia_libs is runtime.preload_nvidia_libs
+    assert audit_whisper.preload_nvidia_libs is runtime.preload_nvidia_libs
+
+
+def test_run_media_subprocess_enforces_timeout_and_captures_stderr(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import subprocess
+    from scripts.dub_pipeline import runtime
+
+    recorded_kwargs: list[dict[str, object]] = []
+
+    def fake_run(cmd, **kwargs):
+        recorded_kwargs.append({"cmd": cmd, **kwargs})
+        if cmd[0] == "fail_cmd":
+            raise subprocess.CalledProcessError(1, cmd, output="", stderr="codec boom")
+        if cmd[0] == "slow_cmd":
+            raise subprocess.TimeoutExpired(cmd, kwargs["timeout"], stderr="hung")
+        return subprocess.CompletedProcess(cmd, 0, stdout="ok", stderr="")
+
+    monkeypatch.setattr(subprocess, "run", fake_run)
+
+    res = runtime.run_media_subprocess(["echo", "hi"], timeout_s=12.5)
+    assert res.stdout == "ok"
+    assert recorded_kwargs[0]["timeout"] == 12.5
+    assert recorded_kwargs[0]["capture_output"] is True
+
+    with pytest.raises(subprocess.CalledProcessError) as exc_info:
+        runtime.run_media_subprocess(["fail_cmd"], timeout_s=5.0)
+    assert "codec boom" in str(exc_info.value)
+
+    with pytest.raises(subprocess.TimeoutExpired):
+        runtime.run_media_subprocess(["slow_cmd"], timeout_s=3.0)
+
+
+def test_decode_wav_audio_anti_aliased_16k_resampling(tmp_path: Path) -> None:
+    import wave
+    from scripts.dub_pipeline import qa_dsp
+
+    sr = 22050
+    duration_s = 0.5
+    t = np.arange(int(sr * duration_s), dtype=np.float64) / sr
+    sig = 0.4 * np.sin(2.0 * np.pi * 1000.0 * t) + 0.4 * np.sin(2.0 * np.pi * 10000.0 * t)
+    pcm = np.clip(np.round(sig * 32767.0), -32768, 32767).astype("<i2")
+
+    wav_path = tmp_path / "tone_mix.wav"
+    with wave.open(str(wav_path), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(pcm.tobytes())
+
+    _nat, nat_sr, audio_16k, dur = qa_dsp.decode_wav_audio(wav_path)
+    assert nat_sr == sr
+    assert abs(dur - duration_s) < 1e-3
+
+    # Verify decode_wav_16k returns the same 16 kHz signal
+    a16_shared, dur_shared = qa_dsp.decode_wav_16k(wav_path)
+    assert abs(dur_shared - dur) < 1e-6
+    assert np.allclose(a16_shared, audio_16k)
+
+    # Check spectrum at 16 kHz: 1 kHz preserved, 10 kHz (aliased to 6 kHz) suppressed > 40 dB
+    spec = np.abs(np.fft.rfft(audio_16k.astype(np.float64)))
+    freqs = np.fft.rfftfreq(len(audio_16k), d=1.0 / 16000.0)
+    amp_1k = float(spec[np.argmin(np.abs(freqs - 1000.0))])
+    amp_6k = float(spec[np.argmin(np.abs(freqs - 6000.0))])
+    assert amp_1k > 0.0
+    attenuation_db = 20.0 * np.log10(max(amp_6k, 1e-12) / amp_1k)
+    assert attenuation_db < -40.0
+
+
+def test_decode_wav_audio_rejects_non_positive_sr(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import wave
+    from scripts.dub_pipeline import qa_dsp
+
+    samples = np.zeros(100, dtype=np.float64)
+    with pytest.raises(ValueError, match="sample rate"):
+        qa_dsp.resample_to_16k(samples, 0)
+    with pytest.raises(ValueError, match="sample rate"):
+        qa_dsp.resample_to_16k(samples, -16000)
+
+    wav_path = tmp_path / "bad_sr.wav"
+    with wave.open(str(wav_path), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(22050)
+        wf.writeframes(b"\x00\x00" * 16)
+
+    orig_open = wave.open
+
+    class _ZeroSrReader:
+        def __init__(self, inner):
+            self._inner = inner
+
+        def __enter__(self):
+            self._inner.__enter__()
+            return self
+
+        def __exit__(self, *args):
+            return self._inner.__exit__(*args)
+
+        def getframerate(self) -> int:
+            return 0
+
+        def __getattr__(self, name: str):
+            return getattr(self._inner, name)
+
+    monkeypatch.setattr(wave, "open", lambda path, mode="rb": _ZeroSrReader(orig_open(path, mode)))
+    with pytest.raises(ValueError, match="sample rate"):
+        qa_dsp.decode_wav_audio(wav_path)
+
+
+def test_audit_whisper_shares_decode_wav_16k() -> None:
+    from scripts import audit_whisper
+    from scripts.dub_pipeline import qa_dsp
+
+    assert audit_whisper.decode_wav_16k is qa_dsp.decode_wav_16k
+
+
+def test_audit_whisper_cache_key_includes_language_and_case_insensitive_overrides(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, golden_wavs: dict[str, Path]
+) -> None:
+    import json
+    import sys
+    import types
+    from scripts import audit_whisper
+
+    snd_dir = tmp_path / "local" / "snd"
+    wav_path = snd_dir / "GUARD1" / "Polish" / "g1_01.wav"
+    wav_path.parent.mkdir(parents=True, exist_ok=True)
+    wav_path.write_bytes(golden_wavs["clean_speech"].read_bytes())
+
+    ov_dir = tmp_path / "dub_work" / "overrides"
+    ov_dir.mkdir(parents=True, exist_ok=True)
+    (ov_dir / "Guard1.json").write_text(
+        json.dumps(
+            {
+                "voice": "Guard1",
+                "items": {"g1_01": {"text_tts": "Witaj w mieście"}},
+            }
+        ),
+        encoding="utf-8",
+    )
+    out_dir = tmp_path / "out"
+
+    transcribe_calls: list[str] = []
+
+    class _FakeModel:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def transcribe(self, audio, *, language="pl", **kwargs):
+            transcribe_calls.append(language)
+            seg = types.SimpleNamespace(text="Witaj w mieście")
+            info = types.SimpleNamespace(language_probability=0.99)
+            return [seg], info
+
+    monkeypatch.setitem(sys.modules, "faster_whisper", types.SimpleNamespace(WhisperModel=_FakeModel))
+    monkeypatch.setattr(audit_whisper, "REPO_DIR", tmp_path)
+    monkeypatch.setattr(audit_whisper, "DEFAULT_SND_DIR", snd_dir)
+    monkeypatch.setattr(audit_whisper, "DEFAULT_OVERRIDES_DIR", ov_dir)
+
+    rc_pl = audit_whisper.main(["--voice", "GUARD1", "--language", "pl", "--out-dir", str(out_dir)])
+    assert rc_pl == 0
+    assert transcribe_calls == ["pl"]
+
+    report_pl = json.loads((out_dir / "report.json").read_text(encoding="utf-8"))
+    assert report_pl["summary"]["missing_override_count"] == 0
+
+    # Running with --language en must NOT hit the pl cache
+    rc_en = audit_whisper.main(["--voice", "GUARD1", "--language", "en", "--out-dir", str(out_dir)])
+    assert rc_en == 0
+    assert transcribe_calls == ["pl", "en"]
+
+    # Re-running --language pl hits cache
+    rc_pl2 = audit_whisper.main(["--voice", "GUARD1", "--language", "pl", "--out-dir", str(out_dir)])
+    assert rc_pl2 == 0
+    assert transcribe_calls == ["pl", "en"]

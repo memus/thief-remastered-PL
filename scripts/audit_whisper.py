@@ -9,23 +9,22 @@ from dub_work/overrides/<Voice>.json, accounting for GLOSSARY.md phonetic rules.
 from __future__ import annotations
 
 import argparse
-import ctypes
 import datetime as dt
 import json
 import sys
 import time
-import wave
 from pathlib import Path
 from typing import Any
 
-import numpy as np
+from scripts.dub_pipeline.atomic_io import atomic_write_json, atomic_write_text
 
 REPO_DIR = Path(__file__).resolve().parent.parent
 if str(REPO_DIR) not in sys.path:
     sys.path.insert(0, str(REPO_DIR))
 
 from scripts.dub_pipeline.config import PipelineConfig  # noqa: E402
-from scripts.dub_pipeline.runtime import ensure_qa_venv  # noqa: E402
+from scripts.dub_pipeline.qa_dsp import decode_wav_16k  # noqa: E402
+from scripts.dub_pipeline.runtime import ensure_qa_venv, preload_nvidia_libs  # noqa: E402
 from scripts.dub_pipeline.lexicon import (  # noqa: E402
     FORBIDDEN_AUDIO_RE,
     classify_issue,
@@ -41,63 +40,17 @@ DEFAULT_OVERRIDES_DIR = _CFG.overrides_dir
 DEFAULT_OUT_DIR = _CFG.dub_work_dir / "whisper_audit"
 
 
-def preload_nvidia_libs() -> None:
-    """Preload pip-installed CUDA 12 cublas/cudnn shared libraries if present."""
-    venv_lib = Path(sys.prefix) / "lib"
-    nvidia_dirs = list(venv_lib.glob("python*/site-packages/nvidia/*/lib"))
-    for lib_dir in nvidia_dirs:
-        for so_name in ("libcublas.so.12", "libcublasLt.so.12", "libcudnn.so.9"):
-            candidate = lib_dir / so_name
-            if candidate.exists():
-                try:
-                    ctypes.CDLL(str(candidate), mode=ctypes.RTLD_GLOBAL)
-                except OSError:
-                    pass
-
-
-def decode_wav_16k(wav_path: Path) -> tuple[np.ndarray, float]:
-    """Decode PCM WAV to 16 kHz mono float32 numpy array and return (audio, duration_s)."""
-    with wave.open(str(wav_path), "rb") as wf:
-        sr = wf.getframerate()
-        channels = wf.getnchannels()
-        sampwidth = wf.getsampwidth()
-        nframes = wf.getnframes()
-        raw = wf.readframes(nframes)
-
-    if sampwidth == 2:
-        audio = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
-    elif sampwidth == 4:
-        audio = np.frombuffer(raw, dtype=np.int32).astype(np.float32) / 2147483648.0
-    elif sampwidth == 1:
-        audio = (np.frombuffer(raw, dtype=np.uint8).astype(np.float32) - 128.0) / 128.0
-    else:
-        raise ValueError(f"Unsupported sample width {sampwidth} in {wav_path}")
-
-    if channels > 1:
-        audio = audio.reshape(-1, channels).mean(axis=1)
-
-    duration_s = len(audio) / float(sr) if sr > 0 else 0.0
-    if sr != 16000 and len(audio) > 0:
-        target_len = max(1, int(round(len(audio) * 16000.0 / sr)))
-        x_old = np.arange(len(audio), dtype=np.float32)
-        x_new = np.linspace(0, len(audio) - 1, target_len, dtype=np.float32)
-        audio = np.interp(x_new, x_old, audio).astype(np.float32)
-
-    return audio, duration_s
-
-
 def load_voice_overrides(overrides_dir: Path) -> dict[str, dict[str, dict[str, Any]]]:
-    """Load all dub_work/overrides/<Voice>.json keyed by (voice, STEM_UPPER)."""
+    """Load all dub_work/overrides/<Voice>.json keyed by (voice_lower, STEM_UPPER)."""
     result: dict[str, dict[str, dict[str, Any]]] = {}
     for path in sorted(overrides_dir.glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
-        voice = data.get("voice") or path.stem
+        voice = str(data.get("voice") or path.stem).strip().lower()
         items = data.get("items", {})
-        by_stem: dict[str, dict[str, Any]] = {}
+        by_stem = result.setdefault(voice, {})
         for stem, entry in items.items():
             if isinstance(entry, dict):
                 by_stem[stem.upper()] = entry
-        result[voice] = by_stem
     return result
 
 
@@ -122,10 +75,12 @@ def collect_wav_files(snd_dir: Path, voice_filter: str | None) -> list[tuple[str
 
 
 def save_json(path: Path, data: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    tmp.replace(path)
+    atomic_write_json(path, data)
+
+
+def make_cache_key(rel_key: str, language: str) -> str:
+    """Build transcript cache key scoped by relative path and Whisper language."""
+    return f"{rel_key}::{language}"
 
 
 def generate_markdown_report(report: dict[str, Any]) -> str:
@@ -222,14 +177,16 @@ def main(argv: list[str] | None = None) -> int:
 
     for idx, (voice, wav_path) in enumerate(wav_pairs, start=1):
         rel_key = wav_path.relative_to(REPO_DIR).as_posix()
+        cache_key = make_cache_key(rel_key, args.language)
         stat = wav_path.stat()
-        cached = cache.get(rel_key)
+        cached = cache.get(cache_key)
         if (
             not args.force
             and isinstance(cached, dict)
             and cached.get("mtime_ns") == stat.st_mtime_ns
             and cached.get("size") == stat.st_size
             and cached.get("model") == args.model
+            and cached.get("language") == args.language
         ):
             continue
 
@@ -242,7 +199,7 @@ def main(argv: list[str] | None = None) -> int:
             condition_on_previous_text=False,
         )
         text = " ".join(seg.text.strip() for seg in segments if seg.text.strip()).strip()
-        cache[rel_key] = {
+        cache[cache_key] = {
             "voice": voice,
             "filename": wav_path.name,
             "stem": wav_path.stem,
@@ -270,8 +227,8 @@ def main(argv: list[str] | None = None) -> int:
 
     for voice, wav_path in wav_pairs:
         rel_key = wav_path.relative_to(REPO_DIR).as_posix()
-        entry_stt = cache[rel_key]
-        voice_ov = overrides.get(voice, {})
+        entry_stt = cache[make_cache_key(rel_key, args.language)]
+        voice_ov = overrides.get(voice.strip().lower(), {})
         ov_item = voice_ov.get(wav_path.stem.upper())
 
         if ov_item is None:
@@ -350,7 +307,7 @@ def main(argv: list[str] | None = None) -> int:
     }
 
     save_json(args.out_dir / "report.json", report)
-    (args.out_dir / "report.md").write_text(generate_markdown_report(report), encoding="utf-8")
+    atomic_write_text(args.out_dir / "report.md", generate_markdown_report(report))
     print(
         f"Audit complete: total={len(report_items)}, ok={ok_count}, minor={minor_count}, "
         f"high={high_count}, avg_wer={avg_wer:.4f}, avg_cer={avg_cer:.4f}"

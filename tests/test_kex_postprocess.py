@@ -205,6 +205,152 @@ class KexPostprocessTestCase(unittest.TestCase):
         self.assertGreater(res.final_duration_s, 1.90)
         self.assertAlmostEqual(res.sync_limit_s, 2.208, delta=0.001)
 
+    def test_must_sync_under_50ms_sync_limit_s_and_en_dur_fallback(self) -> None:
+        self.cfg.dub_work_dir.mkdir(parents=True, exist_ok=True)
+        self.cfg.sync_policy_path.write_text(
+            json.dumps(
+                {
+                    "must_sync": [
+                        {"voice": "THIEF1", "stem": "SHORT_CFG", "sync_limit_s": 0.040},
+                        {"voice": "THIEF1", "stem": "SHORT_EN"},
+                    ]
+                }
+            ),
+            encoding="utf-8",
+        )
+
+        # Case 1: explicit sync_limit_s = 0.040 (< 0.05s)
+        raw1 = self.cfg.candidates_dir / "THIEF1" / "SHORT_CFG" / "cand_01.wav"
+        _write_pcm_wav(raw1, duration_s=0.120, sr=22050, channels=1)
+        out1 = self.cfg.local_snd_dir / "THIEF1" / "Polish" / "SHORT_CFG.WAV"
+        res1 = run_kex_postprocess(
+            raw_wav=raw1, output_wav=out1, voice="THIEF1", stem="SHORT_CFG", config=self.cfg
+        )
+        self.assertTrue(res1.kex_verified)
+        self.assertLessEqual(res1.final_duration_s, 0.040)
+
+        # Case 2: en_dur fallback = 0.040 (< 0.05s)
+        en2 = self.cfg.dub_work_dir / "src" / "THIEF1" / "SHORT_EN.WAV"
+        _write_pcm_wav(en2, duration_s=0.040, sr=22050, channels=1)
+        raw2 = self.cfg.candidates_dir / "THIEF1" / "SHORT_EN" / "cand_01.wav"
+        _write_pcm_wav(raw2, duration_s=0.120, sr=22050, channels=1)
+        out2 = self.cfg.local_snd_dir / "THIEF1" / "Polish" / "SHORT_EN.WAV"
+        res2 = run_kex_postprocess(
+            raw_wav=raw2, output_wav=out2, voice="THIEF1", stem="SHORT_EN", config=self.cfg
+        )
+        self.assertTrue(res2.kex_verified)
+        self.assertLessEqual(res2.final_duration_s, 0.040)
+
+    def test_null_or_missing_sound_profile_keys_raise_kex_verify_error(self) -> None:
+        from scripts.dub_pipeline.kex_postprocess import KexVerifyError, _apply_voice_sound_profile
+
+        wav_path = self.root / "dummy.wav"
+        _write_pcm_wav(wav_path, duration_s=0.2, sr=22050, channels=1)
+        for bad_profile in (
+            {},
+            {"fx_chain": None},
+            {"fx_chain": {}},
+            {"fx_chain": {"reverb": None}},
+        ):
+            with self.assertRaises(KexVerifyError):
+                _apply_voice_sound_profile(wav_path, bad_profile)
+
+    def test_apply_sound_profile_validates_schema_and_bounds(self) -> None:
+        import copy
+        from scripts import apply_sound_profile
+
+        valid = apply_sound_profile.BUILTIN_PRESETS["cave_v2"]
+        reverb_cfg = apply_sound_profile.validate_sound_profile(valid)
+        self.assertEqual(reverb_cfg["type"], "convolution_dungeon_discrete")
+
+        for bad in (
+            {},
+            {"fx_chain": None},
+            {"fx_chain": {"reverb": None}},
+        ):
+            with self.assertRaises(ValueError):
+                apply_sound_profile.validate_sound_profile(bad)
+
+        for field, bad_val in (
+            ("ir_length_s", 0.0),
+            ("ir_length_s", -1.0),
+            ("rt60_s", 0.0),
+            ("tail_s", -0.1),
+            ("late_density", 1.5),
+            ("early_reflections_ms", "bad"),
+        ):
+            broken = copy.deepcopy(valid)
+            broken["fx_chain"]["reverb"][field] = bad_val
+            with self.assertRaises(ValueError):
+                apply_sound_profile.validate_sound_profile(broken)
+
+    def test_apply_sound_profile_idempotent_manifest_tracking(self) -> None:
+        from unittest import mock
+        from scripts import apply_sound_profile
+
+        wav_path = self.root / "local" / "snd" / "GUARD2" / "Polish" / "G2_01.WAV"
+        _write_pcm_wav(wav_path, duration_s=0.500, sr=22050, channels=1)
+
+        manifest_path = self.root / "dub_work" / "manifest.json"
+        manifest_path.parent.mkdir(parents=True, exist_ok=True)
+        manifest_path.write_text(
+            json.dumps(
+                {
+                    "items": {
+                        "thief.kpf:guard2/g2_01.wav": {
+                            "duration_s": 0.5,
+                            "postprocess": {"duration_s": 0.5},
+                        }
+                    }
+                }
+            ),
+            encoding="utf-8",
+        )
+
+        with mock.patch.object(apply_sound_profile, "REPO_DIR", self.root):
+            rc1 = apply_sound_profile.main(
+                ["--voice", "GUARD2", "--preset", "cave_v2", "--manifest", str(manifest_path)]
+            )
+            self.assertEqual(rc1, 0)
+            after1_bytes = wav_path.read_bytes()
+            dur1, _, _, _ = apply_atempo.probe_wav(wav_path)
+            self.assertAlmostEqual(dur1, 0.900, delta=0.02)
+
+            m1 = json.loads(manifest_path.read_text(encoding="utf-8"))
+            entry1 = m1["items"]["thief.kpf:guard2/g2_01.wav"]
+            self.assertAlmostEqual(entry1["duration_s"], dur1, delta=0.002)
+            self.assertAlmostEqual(entry1["postprocess"]["duration_s"], dur1, delta=0.002)
+            self.assertEqual(entry1["sound_profile"]["preset_name"], "cave_v2")
+            self.assertEqual(
+                entry1["sound_profile"]["preset_hash"],
+                apply_sound_profile.compute_sound_profile_hash(
+                    apply_sound_profile.BUILTIN_PRESETS["cave_v2"]
+                ),
+            )
+
+            # Second run without --force must NOT double-apply reverb
+            rc2 = apply_sound_profile.main(
+                ["--voice", "GUARD2", "--preset", "cave_v2", "--manifest", str(manifest_path)]
+            )
+            self.assertEqual(rc2, 0)
+            self.assertEqual(wav_path.read_bytes(), after1_bytes)
+
+            # Third run WITH --force re-applies reverb
+            rc3 = apply_sound_profile.main(
+                [
+                    "--voice",
+                    "GUARD2",
+                    "--preset",
+                    "cave_v2",
+                    "--manifest",
+                    str(manifest_path),
+                    "--force",
+                ]
+            )
+            self.assertEqual(rc3, 0)
+            dur3, _, _, _ = apply_atempo.probe_wav(wav_path)
+            self.assertAlmostEqual(dur3, 1.300, delta=0.02)
+
 
 if __name__ == "__main__":
     unittest.main()

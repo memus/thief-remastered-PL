@@ -185,3 +185,65 @@ def test_must_sync_without_sync_limit_falls_back_to_en_duration(
     assert stats_run.must_sync_over == 0
     dur_after, _, _, _ = apply_atempo.probe_wav(pl_wav)
     assert dur_after <= 1.500
+
+
+def test_compute_atempo_target_and_factor_under_50ms() -> None:
+    target_dur, factor = apply_atempo.compute_atempo_target_and_factor(0.100, 0.040)
+    assert 0.0 < target_dur < 0.040
+    assert factor > 2.5
+
+
+def test_update_manifest_matches_thief_and_thief_ttm_kpf(tmp_path: Path) -> None:
+    manifest_path = tmp_path / "manifest.json"
+    manifest_path.write_text(
+        json.dumps(
+            {
+                "items": {
+                    "thief.kpf:guard1/g1_01.wav": {
+                        "duration_s": 2.0,
+                        "postprocess": {"duration_s": 2.0},
+                    },
+                    "thief-ttm.kpf:guard1/g1_02.wav": {
+                        "duration_s": 2.5,
+                        "postprocess": {"duration_s": 2.5},
+                    },
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    updated = apply_atempo.update_manifest(
+        manifest_path,
+        "Guard1",
+        {"g1_01.wav": (1.5, 1.3333), "g1_02.wav": (1.8, 1.3889)},
+    )
+    assert updated == 2
+    data = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert data["items"]["thief.kpf:guard1/g1_01.wav"]["duration_s"] == 1.5
+    assert data["items"]["thief-ttm.kpf:guard1/g1_02.wav"]["duration_s"] == 1.8
+    assert data["items"]["thief-ttm.kpf:guard1/g1_02.wav"]["atempo_factor"] == 1.3889
+    assert data["items"]["thief-ttm.kpf:guard1/g1_02.wav"]["postprocess"]["duration_s"] == 1.8
+
+
+def test_process_voice_handles_malformed_ffprobe_stream_per_file(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(apply_atempo, "REPO_DIR", tmp_path)
+    pl_dir = tmp_path / "local" / "snd" / "Guard1" / "Polish"
+    bad_wav = pl_dir / "AA_BAD.WAV"
+    good_wav = pl_dir / "BB_GOOD.WAV"
+    _write_kex_wav(good_wav, 0.5)
+    bad_wav.parent.mkdir(parents=True, exist_ok=True)
+    bad_wav.write_bytes(b"not-a-valid-wav")
+
+    stats = apply_atempo.process_voice(
+        voice="Guard1",
+        must_sync_set=set(),
+        wanted_stems=None,
+        dry_run=True,
+        verify_only=False,
+    )
+    assert stats is not None
+    assert stats.total == 2
+    assert stats.bad_format == 1
+    assert stats.ok == 1
