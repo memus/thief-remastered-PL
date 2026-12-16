@@ -2463,13 +2463,13 @@
       "stt_en": "In truth, I have never heard such carrying on as this thief's pawn cutty.",
       "stt_en_annotated": "In truth, I have never heard such carrying on as this thief's pawn cutty.",
       "loc_en": "In truth I have never heard such carrying on as this thief's pawn, Cutty.",
-      "loc_pl": "Zaprawdę, nigdy nie słyszałem takiego lamentu, jaki wyprawia ten pachołek złodzieja, Cutty.",
+      "loc_pl": "Zaprawdę, nigdy nie słyszałem takiego lamentu, jaki wyprawia ten złodziej, Cutty.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zaprawdę, nigdy nie słyszałem takiego lamentu, jaki wyprawia ten pachołek złodzieja, Cutty."
+      "text_tts": "Zaprawdę, nigdy nie słyszałem takiego lamentu, jaki wyprawia ten złodziej, Kati."
     },
     "HM1C0603": {
       "filename": "HM1C0603.WAV",

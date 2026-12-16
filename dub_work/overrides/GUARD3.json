@@ -3163,7 +3163,7 @@
       "stt_en": "That's stupid. People to worry about, they're on the inside.",
       "stt_en_annotated": "That's stupid. [pause 0.62s] People to worry about, they're on the inside.",
       "loc_en": "That's stupid! People to worry about-- they're on the inside!",
-      "loc_pl": "To głupie! Ludzie, o których trzeba się martwić — oni są w środku!",
+      "loc_pl": "To głupie! Przecież ci, na których trzeba uważać, są w środku!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3180,7 +3180,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To głupie! Ludzie, o których trzeba się martwić — oni są w środku!"
+      "text_tts": "To głupie! Przecież ci, na których trzeba uważać, są w środku!"
     },
     "SG3C1906": {
       "filename": "Sg3c1906.wav",
