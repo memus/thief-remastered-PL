@@ -703,3 +703,289 @@ def test_reflagged_human_accepted_line_unlocks_for_mcp_synthesis_without_reconci
         {"voice": "Hammer3", "stem": "HM3REV_1", "text_tts": "Stój!"},
     )
     assert unlocked_res["ok"] is True
+
+
+def test_resolve_repo_rel_rejects_traversal_and_outside_paths(
+    tmp_path: Path, golden_wavs: dict[str, Path]
+) -> None:
+    from scripts.dub_mcp_server import _resolve_repo_rel
+    from scripts.dub_pipeline import state as state_mod
+
+    repo_dir = tmp_path / "repo"
+    repo_dir.mkdir()
+    outside = tmp_path / "outside.wav"
+    outside.write_bytes(b"RIFF")
+
+    for fn in (_resolve_repo_rel, state_mod._resolve_repo_rel):
+        inside = fn("local/snd/Hammer3/Polish/HM3OK_1.WAV", repo_dir)
+        assert inside == (repo_dir / "local/snd/Hammer3/Polish/HM3OK_1.WAV").resolve()
+
+        with pytest.raises(ValueError):
+            fn("../outside.wav", repo_dir)
+        with pytest.raises(ValueError):
+            fn(str(outside), repo_dir)
+
+    # Also verify dub_evaluate_candidate and dub_deploy_candidate reject poisoned wav_path in state
+    cfg = _setup_repo(tmp_path / "app", golden_wavs)
+    ps = {
+        "schema_version": 1,
+        "lines": {
+            "hammer3/hm3flg_1": {
+                "path": str(outside),
+                "voice": "Hammer3",
+                "stem": "HM3FLG_1",
+                "status": "pending",
+                "attempt_budget": 3,
+                "attempts_used_in_turn": 0,
+                "active_candidate": "cand_01",
+                "candidates": [
+                    {
+                        "id": "cand_01",
+                        "wav_path": "../outside.wav",
+                        "text_tts": "Test",
+                    }
+                ],
+            }
+        },
+    }
+    cfg.pipeline_state_path.write_text(json.dumps(ps), encoding="utf-8")
+    server = create_mcp_server(config=cfg, tts_client_override=FakeTTSClient())
+
+    ev_res = _call_tool(server, "dub_evaluate_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"})
+    assert ev_res["ok"] is False
+    assert ev_res["error"]["code"] == "INVALID_ARGUMENT"
+
+    dep_res = _call_tool(server, "dub_deploy_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"})
+    assert dep_res["ok"] is False
+    assert dep_res["error"]["code"] == "INVALID_ARGUMENT"
+
+
+def test_ensure_qa_venv_called_in_main_not_import_and_errors_if_missing(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import importlib
+    from scripts import dub_mcp_server
+    from scripts.dub_pipeline import runtime
+
+    calls: list[tuple[tuple[str, ...], dict[str, Any]]] = []
+
+    def fake_ensure(required_modules: Any, **kwargs: Any) -> None:
+        calls.append((tuple(required_modules), kwargs))
+
+    monkeypatch.setattr(runtime, "ensure_qa_venv", fake_ensure)
+    importlib.reload(dub_mcp_server)
+    assert calls == []
+
+    # Calling main() must invoke ensure_qa_venv
+    class _DummyServer:
+        def run(self, transport: str = "stdio") -> None:
+            return None
+
+    monkeypatch.setattr(dub_mcp_server, "create_mcp_server", lambda config=None: _DummyServer())
+    rc = dub_mcp_server.main(["--repo-dir", str(tmp_path)])
+    assert rc == 0
+    assert len(calls) == 1
+    assert "mcp" in calls[0][0]
+
+    # Real ensure_qa_venv raises clear RuntimeError when .venv-qa is missing
+    importlib.reload(runtime)
+    monkeypatch.delenv(runtime.REEXEC_ENV_VAR, raising=False)
+    monkeypatch.setattr(runtime, "_has_module", lambda name: False)
+    with pytest.raises(RuntimeError, match=r"\.venv-qa"):
+        runtime.ensure_qa_venv(("mcp",), repo_dir=tmp_path)
+
+
+def test_deploy_does_not_write_unmatched_batch_queue_and_evaluate_respects_human_accepted(
+    tmp_path: Path, golden_wavs: dict[str, Path]
+) -> None:
+    cfg = _setup_repo(tmp_path, golden_wavs)
+    fake_tts = FakeTTSClient(default_wav=golden_wavs["clean_speech"])
+    fake_whisper = _FakeWhisperBackend(responses=["stój garecie"])
+    server = create_mcp_server(
+        config=cfg,
+        tts_client_override=fake_tts,
+        vad_backend=_FakeVADBackend(),
+        whisper_backend=fake_whisper,
+        ser_backend=_FakeSERBackend(),
+    )
+
+    # Synthesize HM3FLG_1 first
+    s1 = _call_tool(
+        server,
+        "dub_synthesize_candidate",
+        {"voice": "Hammer3", "stem": "HM3FLG_1", "text_tts": "Stój, Garecie!"},
+    )
+    assert s1["ok"] is True
+
+    # Write batch_queue.json containing only HM3NEW_1 (NOT HM3FLG_1)
+    bq_payload = {
+        "batch_id": "b1",
+        "voice": "Hammer3",
+        "updated_at": "2026-01-01T00:00:00+00:00",
+        "items": [{"path": "local/snd/Hammer3/Polish/HM3NEW_1.WAV", "status": "in_batch"}],
+    }
+    bq_raw = json.dumps(bq_payload, ensure_ascii=False, indent=2) + "\n"
+    cfg.batch_queue_path.write_text(bq_raw, encoding="utf-8")
+
+    dep = _call_tool(
+        server,
+        "dub_deploy_candidate",
+        {"voice": "Hammer3", "stem": "HM3FLG_1", "final_ai_status": "qa_passed"},
+    )
+    assert dep["ok"] is True
+    assert dep["data"]["batch_queue_status"] is None
+    assert cfg.batch_queue_path.read_text(encoding="utf-8") == bq_raw
+
+    # Now mark HM3FLG_1 as externally accepted in review_state.json -> evaluate must block!
+    cfg.review_state_path.write_text(
+        json.dumps(
+            {
+                "flagged": [],
+                "reviewed": [
+                    "local/snd/Hammer3/Polish/HM3OK_1.WAV",
+                    "local/snd/Hammer3/Polish/HM3FLG_1.WAV",
+                ],
+                "last_file": None,
+            }
+        ),
+        encoding="utf-8",
+    )
+    ps_before = cfg.pipeline_state_path.read_text(encoding="utf-8")
+    ev = _call_tool(
+        server,
+        "dub_evaluate_candidate",
+        {"voice": "Hammer3", "stem": "HM3FLG_1", "candidate_id": "cand_01"},
+    )
+    assert ev["ok"] is False
+    assert ev["error"]["code"] == "HUMAN_ACCEPTED_LOCKED"
+    assert len(fake_whisper.calls) == 0
+    assert cfg.pipeline_state_path.read_text(encoding="utf-8") == ps_before
+
+
+def test_all_mcp_tools_validate_safe_name(tmp_path: Path, golden_wavs: dict[str, Path]) -> None:
+    cfg = _setup_repo(tmp_path, golden_wavs)
+    server = create_mcp_server(config=cfg, tts_client_override=FakeTTSClient())
+
+    for bad in ("../evil", "a/b", "a\\b", ".."):
+        assert _call_tool(server, "dub_reconcile", {"voice": bad})["error"]["code"] == "INVALID_ARGUMENT"
+        assert _call_tool(server, "dub_next_batch", {"voice": bad})["error"]["code"] == "INVALID_ARGUMENT"
+        assert _call_tool(server, "dub_voice_status", {"voice": bad})["error"]["code"] == "INVALID_ARGUMENT"
+        assert (
+            _call_tool(
+                server,
+                "dub_lexicon_propose",
+                {"canonical": "a", "target": "b", "voice": bad},
+            )["error"]["code"]
+            == "INVALID_ARGUMENT"
+        )
+        assert (
+            _call_tool(
+                server,
+                "dub_lexicon_propose",
+                {"canonical": "a", "target": "b", "voice": "Hammer3", "stem": bad},
+            )["error"]["code"]
+            == "INVALID_ARGUMENT"
+        )
+        assert (
+            _call_tool(
+                server,
+                "dub_glossary_propose",
+                {"term_en": "a", "proposed_pl": "b", "context_voice": bad},
+            )["error"]["code"]
+            == "INVALID_ARGUMENT"
+        )
+        assert (
+            _call_tool(
+                server,
+                "dub_glossary_propose",
+                {"term_en": "a", "proposed_pl": "b", "context_stem": bad},
+            )["error"]["code"]
+            == "INVALID_ARGUMENT"
+        )
+
+
+def test_dub_glossary_propose_sanitizes_markdown_and_newlines(
+    tmp_path: Path, golden_wavs: dict[str, Path]
+) -> None:
+    cfg = _setup_repo(tmp_path, golden_wavs)
+    server = create_mcp_server(config=cfg, tts_client_override=FakeTTSClient())
+
+    res = _call_tool(
+        server,
+        "dub_glossary_propose",
+        {
+            "term_en": "Keepers\n## H2 Injection",
+            "proposed_pl": "Opiekunowie\r\n`rm -rf` [x](y)",
+            "context_voice": "Hammer3",
+            "context_stem": "HM3FLG_1",
+            "rationale": "Powód 1\n- Wstrzyknięty punkt",
+        },
+    )
+    assert res["ok"] is True
+    content = cfg.glossary_proposals_path.read_text(encoding="utf-8")
+    assert "\n## H2 Injection" not in content
+    assert "\n- Wstrzyknięty punkt" not in content
+    assert "`rm -rf`" not in content
+
+
+def test_all_mcp_tools_return_structured_errors_on_corrupt_json_and_failures(
+    tmp_path: Path, golden_wavs: dict[str, Path], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import subprocess
+
+    cfg = _setup_repo(tmp_path, golden_wavs)
+    server = create_mcp_server(config=cfg, tts_client_override=FakeTTSClient())
+
+    # Corrupt JSON files so loaders fail with JSONDecodeError
+    cfg.pipeline_state_path.write_text("{corrupt json", encoding="utf-8")
+    cfg.voice_profiles_path.write_text("{corrupt json", encoding="utf-8")
+    cfg.tts_lexicon_path.write_text("{corrupt json", encoding="utf-8")
+
+    calls = [
+        ("dub_reconcile", {"voice": "Hammer3"}),
+        ("dub_next_batch", {"voice": "Hammer3"}),
+        ("dub_synthesize_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1", "text_tts": "Test"}),
+        ("dub_evaluate_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"}),
+        ("dub_deploy_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"}),
+        ("dub_lexicon_propose", {"canonical": "a", "target": "b"}),
+        ("dub_voice_status", {"voice": "Hammer3"}),
+    ]
+    for tool_name, args in calls:
+        res = _call_tool(server, tool_name, args)
+        assert res["ok"] is False, f"{tool_name} should return structured error"
+        assert set(res["error"].keys()) == {"code", "message", "details", "retryable"}
+
+    # Simulate OSError on dub_glossary_propose
+    def _fail_write(*args: Any, **kwargs: Any) -> Any:
+        raise OSError("disk full")
+
+    from scripts import dub_mcp_server
+
+    monkeypatch.setattr(dub_mcp_server, "atomic_write_text", _fail_write)
+    g_err = _call_tool(server, "dub_glossary_propose", {"term_en": "a", "proposed_pl": "b"})
+    assert g_err["ok"] is False
+    assert set(g_err["error"].keys()) == {"code", "message", "details", "retryable"}
+
+    # Simulate SubprocessError during evaluate
+    cfg2 = _setup_repo(tmp_path / "sub", golden_wavs)
+    server2 = create_mcp_server(
+        config=cfg2,
+        tts_client_override=FakeTTSClient(default_wav=golden_wavs["clean_speech"]),
+    )
+    _call_tool(
+        server2,
+        "dub_synthesize_candidate",
+        {"voice": "Hammer3", "stem": "HM3FLG_1", "text_tts": "Test"},
+    )
+    monkeypatch.setattr(
+        dub_mcp_server.qa_engine,
+        "evaluate_candidate",
+        lambda **kwargs: (_ for _ in ()).throw(subprocess.TimeoutExpired("ffmpeg", 10)),
+    )
+    ev_sub_err = _call_tool(server2, "dub_evaluate_candidate", {"voice": "Hammer3", "stem": "HM3FLG_1"})
+    assert ev_sub_err["ok"] is False
+    assert set(ev_sub_err["error"].keys()) == {"code", "message", "details", "retryable"}
+
+
+
+
