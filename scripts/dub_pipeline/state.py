@@ -121,8 +121,14 @@ def save_pipeline_state(state: dict[str, Any], path: Path | None = None) -> Path
 
 
 def _resolve_repo_rel(path_str: str, repo_dir: Path) -> Path:
+    if not path_str or not str(path_str).strip():
+        raise ValueError("Ścieżka względna nie może być pusta.")
+    base = repo_dir.resolve()
     p = Path(path_str)
-    return p if p.is_absolute() else (repo_dir / p)
+    resolved = p.resolve() if p.is_absolute() else (base / p).resolve()
+    if not resolved.is_relative_to(base):
+        raise ValueError(f"Ścieżka poza katalogiem repozytorium: {path_str!r}")
+    return resolved
 
 
 def _to_repo_rel_str(path: Path, repo_dir: Path) -> str:

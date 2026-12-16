@@ -111,3 +111,10 @@ def ensure_qa_venv(
         os.environ[REEXEC_ENV_VAR] = "1"
         target_argv = list(argv) if argv is not None else list(sys.argv)
         os.execv(str(venv_python), [str(venv_python), *target_argv])
+        return
+
+    missing = [mod for mod in required_modules if not _has_module(mod)]
+    raise RuntimeError(
+        f"Brak wymaganych modułów ({', '.join(missing)}) oraz środowiska .venv-qa w "
+        f"{repo_dir / '.venv-qa'}. Utwórz i skonfiguruj .venv-qa przed uruchomieniem."
+    )

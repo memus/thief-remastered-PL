@@ -167,31 +167,33 @@ class TTSClientTestCase(unittest.TestCase):
             raise urllib.error.HTTPError(req.full_url, 429, "Too Many Requests", {}, io.BytesIO(b"rate limit"))
 
         client_429 = tts_client.ElevenLabsTTSClient(api_key="k", transport=rate_limit_transport)
-        with self.assertRaises(tts_client.TTSRateLimitedError):
-            client_429.synthesize(
-                tts_client.TTSRequest(
-                    voice="Hammer2",
-                    voice_id="v_h2",
-                    stem="HM2_01",
-                    text_tts="Test",
-                    output_wav=out_wav,
+        with patch("time.sleep"):
+            with self.assertRaises(tts_client.TTSRateLimitedError):
+                client_429.synthesize(
+                    tts_client.TTSRequest(
+                        voice="Hammer2",
+                        voice_id="v_h2",
+                        stem="HM2_01",
+                        text_tts="Test",
+                        output_wav=out_wav,
+                    )
                 )
-            )
 
         def server_err_transport(req, timeout):
             raise urllib.error.HTTPError(req.full_url, 502, "Bad Gateway", {}, io.BytesIO(b"bad gw"))
 
         client_502 = tts_client.ElevenLabsTTSClient(api_key="k", transport=server_err_transport)
-        with self.assertRaises(tts_client.TTSAPIError):
-            client_502.synthesize(
-                tts_client.TTSRequest(
-                    voice="Hammer2",
-                    voice_id="v_h2",
-                    stem="HM2_01",
-                    text_tts="Test",
-                    output_wav=out_wav,
+        with patch("time.sleep"):
+            with self.assertRaises(tts_client.TTSAPIError):
+                client_502.synthesize(
+                    tts_client.TTSRequest(
+                        voice="Hammer2",
+                        voice_id="v_h2",
+                        stem="HM2_01",
+                        text_tts="Test",
+                        output_wav=out_wav,
+                    )
                 )
-            )
 
     def test_synthesize_candidate_numbering_respelling_and_mock_factory(self) -> None:
         clean_env = {k: v for k, v in os.environ.items() if k != "ELEVENLABS_API_KEY"}
@@ -388,6 +390,153 @@ class TTSClientTestCase(unittest.TestCase):
                         text_tts="Test",
                         client=fake,
                     )
+
+    def test_sanitize_voice_settings_validates_numeric_ranges(self) -> None:
+        for bad in (
+            {"stability": -0.1},
+            {"stability": 1.1},
+            {"similarity_boost": float("nan")},
+            {"clone_strength": True},
+            {"stability": "0.5"},
+        ):
+            with self.subTest(bad=bad):
+                with self.assertRaises(ValueError):
+                    tts_client.sanitize_voice_settings(bad)
+
+    def test_elevenlabs_client_retries_429_5xx_with_retry_after_url_encodes_and_truncates_errors(
+        self,
+    ) -> None:
+        mp3_bytes = _make_valid_mp3_bytes()
+        sleep_calls: list[float] = []
+        urls: list[str] = []
+        attempts = 0
+
+        def flaky_transport(req, timeout):
+            nonlocal attempts
+            attempts += 1
+            urls.append(req.full_url)
+            if attempts == 1:
+                raise urllib.error.HTTPError(
+                    req.full_url,
+                    429,
+                    "Too Many Requests",
+                    {"Retry-After": "3"},
+                    io.BytesIO(b"rate limited"),
+                )
+            if attempts == 2:
+                raise urllib.error.HTTPError(
+                    req.full_url,
+                    503,
+                    "Service Unavailable",
+                    {},
+                    io.BytesIO(b"upstream down"),
+                )
+            return mp3_bytes
+
+        client = tts_client.ElevenLabsTTSClient(
+            api_key="k",
+            transport=flaky_transport,
+            max_retries=3,
+            backoff_base_s=1.0,
+            backoff_max_s=10.0,
+            sleep_fn=sleep_calls.append,
+        )
+        out_wav = self.root / "retry_ok.wav"
+        res = client.synthesize(
+            tts_client.TTSRequest(
+                voice="Hammer2",
+                voice_id="voice/id?evil=1",
+                stem="HM2_01",
+                text_tts="Test",
+                output_wav=out_wav,
+            )
+        )
+        self.assertTrue(res.wav_path.is_file())
+        self.assertEqual(attempts, 3)
+        self.assertEqual(sleep_calls, [3.0, 2.0])
+        self.assertIn("voice%2Fid%3Fevil%3D1", urls[0])
+
+        # Long error body must be truncated and 400 must not retry
+        bad_attempts = 0
+
+        def bad_400_transport(req, timeout):
+            nonlocal bad_attempts
+            bad_attempts += 1
+            raise urllib.error.HTTPError(
+                req.full_url,
+                400,
+                "Bad Request",
+                {},
+                io.BytesIO(b"X" * 2000),
+            )
+
+        client_400 = tts_client.ElevenLabsTTSClient(
+            api_key="k",
+            transport=bad_400_transport,
+            max_retries=3,
+            sleep_fn=sleep_calls.append,
+        )
+        with self.assertRaises(tts_client.TTSAPIError) as ctx:
+            client_400.synthesize(
+                tts_client.TTSRequest(
+                    voice="Hammer2",
+                    voice_id="v_h2",
+                    stem="HM2_01",
+                    text_tts="Test",
+                    output_wav=out_wav,
+                )
+            )
+        self.assertEqual(bad_attempts, 1)
+        self.assertLess(len(str(ctx.exception)), 600)
+
+    def test_decode_mp3_bytes_enforces_subprocess_timeout(self) -> None:
+        out_wav = self.root / "timeout.wav"
+        with patch.object(
+            tts_client.subprocess,
+            "run",
+            side_effect=subprocess.TimeoutExpired("ffmpeg", 15.0),
+        ) as mock_run:
+            with self.assertRaises(subprocess.TimeoutExpired):
+                tts_client._decode_mp3_bytes_to_raw_wav(b"mp3", out_wav, timeout_s=15.0)
+            self.assertEqual(mock_run.call_args.kwargs.get("timeout"), 15.0)
+            self.assertFalse(out_wav.with_suffix(".raw.tmp.wav").exists())
+
+    def test_synthesize_candidate_allocates_max_plus_one_and_skips_existing_files(self) -> None:
+        state_mod.save_pipeline_state(
+            {
+                "schema_version": 1,
+                "lines": {
+                    "hammer2/hm2_gap": {
+                        "path": "local/snd/Hammer2/Polish/HM2_GAP.WAV",
+                        "voice": "Hammer2",
+                        "stem": "HM2_GAP",
+                        "status": "pending",
+                        "attempt_budget": 5,
+                        "attempts_used_in_turn": 0,
+                        "candidates": [
+                            {"id": "cand_03", "wav_path": "dub_work/candidates/Hammer2/HM2_GAP/cand_03.wav"}
+                        ],
+                    }
+                },
+            },
+            path=self.cfg.pipeline_state_path,
+        )
+        # Pre-create cand_04.wav on disk to force skipping to cand_05
+        orphan = self.cfg.candidates_dir / "Hammer2" / "HM2_GAP" / "cand_04.wav"
+        orphan.parent.mkdir(parents=True, exist_ok=True)
+        orphan.write_bytes(b"RIFF")
+
+        fake = tts_client.FakeTTSClient()
+        res = tts_client.synthesize_candidate(
+            self.cfg,
+            voice="Hammer2",
+            stem="HM2_GAP",
+            text_tts="Test gap",
+            client=fake,
+        )
+        self.assertEqual(res["candidate_id"], "cand_05")
+        self.assertTrue((self.root / res["wav_path"]).is_file())
+
 
 
 if __name__ == "__main__":
