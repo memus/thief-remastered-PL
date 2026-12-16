@@ -36,7 +36,7 @@ End-to-end procedure for synthesizing, regenerating, and verifying Polish WAV fi
    ```bash
    python3 ./scripts/apply_atempo.py --voice <Voice>
    ```
-   Then verify format (`pcm_s16le`, `22050 Hz`, `mono`) and `must-sync` durations (`duration_pl <= duration_en` per `dub_work/sync_policy.json`; `free-duration` lines stay at natural tempo):
+   Then verify format (`pcm_s16le`, `22050 Hz`, `mono`) and `must-sync` durations (`duration_pl <= sync_limit_s`, where `sync_limit_s = max(EN, DE, FR)` cached in `dub_work/sync_policy.json` with fallback to `duration_en`; `free-duration` lines stay at natural tempo):
    ```bash
    python3 ./scripts/apply_atempo.py --voice <Voice> --verify
    ```

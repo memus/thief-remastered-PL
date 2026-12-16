@@ -59,8 +59,8 @@ def probe_wav(path: Path) -> tuple[float, str, int, int]:
     )
 
 
-def load_must_sync_set(config_path: Path) -> set[tuple[str, str]]:
-    """Load (voice_lower, stem_upper) pairs from sync_policy.json."""
+def _load_must_sync_entries(config_path: Path) -> list[dict[str, object]]:
+    """Load and validate raw must_sync entries from sync_policy.json."""
     if not config_path.is_file():
         raise FileNotFoundError(f"Sync policy config not found: {config_path}")
     data = json.loads(config_path.read_text(encoding="utf-8"))
@@ -68,14 +68,63 @@ def load_must_sync_set(config_path: Path) -> set[tuple[str, str]]:
         raise ValueError(
             f"Invalid sync policy config {config_path}: expected JSON object with 'must_sync' list"
         )
-    result: set[tuple[str, str]] = set()
+    entries: list[dict[str, object]] = []
     for entry in data["must_sync"]:
         if not isinstance(entry, dict) or not entry.get("voice") or not entry.get("stem"):
             raise ValueError(
                 f"Invalid must_sync entry in {config_path}: expected object with 'voice' and 'stem'"
             )
-        result.add((str(entry["voice"]).strip().lower(), str(entry["stem"]).strip().upper()))
-    return result
+        entries.append(entry)
+    return entries
+
+
+def resolve_effective_sync_limit(
+    configured_limit: float | None, en_dur: float | None
+) -> float | None:
+    """Return configured sync_limit_s when positive, otherwise fall back to en_dur."""
+    if configured_limit is not None and configured_limit > 0.0:
+        return configured_limit
+    return en_dur
+
+
+def _load_must_sync_limits_and_langs(
+    config_path: Path,
+) -> tuple[dict[tuple[str, str], float | None], dict[tuple[str, str], str]]:
+    """Parse sync_policy.json once into (limits, limit_langs) maps."""
+    limits: dict[tuple[str, str], float | None] = {}
+    langs: dict[tuple[str, str], str] = {}
+    for entry in _load_must_sync_entries(config_path):
+        key = (str(entry["voice"]).strip().lower(), str(entry["stem"]).strip().upper())
+        raw_limit = entry.get("sync_limit_s")
+        if (
+            isinstance(raw_limit, (int, float))
+            and not isinstance(raw_limit, bool)
+            and float(raw_limit) > 0.0
+        ):
+            limits[key] = float(raw_limit)
+        else:
+            limits[key] = None
+        raw_lang = entry.get("sync_limit_lang")
+        if isinstance(raw_lang, str) and raw_lang.strip():
+            langs[key] = raw_lang.strip().upper()
+    return limits, langs
+
+
+def load_must_sync_limits(config_path: Path) -> dict[tuple[str, str], float | None]:
+    """Load (voice_lower, stem_upper) -> sync_limit_s (or None) from sync_policy.json."""
+    limits, _ = _load_must_sync_limits_and_langs(config_path)
+    return limits
+
+
+def load_must_sync_limit_langs(config_path: Path) -> dict[tuple[str, str], str]:
+    """Load (voice_lower, stem_upper) -> sync_limit_lang (EN/DE/FR) when present."""
+    _, langs = _load_must_sync_limits_and_langs(config_path)
+    return langs
+
+
+def load_must_sync_set(config_path: Path) -> set[tuple[str, str]]:
+    """Load (voice_lower, stem_upper) pairs from sync_policy.json."""
+    return set(load_must_sync_limits(config_path).keys())
 
 
 def build_atempo_chain(factor: float) -> str:
@@ -163,6 +212,8 @@ def process_voice(
     wanted_stems: set[str] | None,
     dry_run: bool,
     verify_only: bool,
+    must_sync_limits: dict[tuple[str, str], float | None] | None = None,
+    must_sync_langs: dict[tuple[str, str], str] | None = None,
 ) -> VoiceStats | None:
     """Process or verify all Polish WAV files for a single voice."""
     pl_dir = REPO_DIR / "local" / "snd" / voice / "Polish"
@@ -189,10 +240,12 @@ def process_voice(
     voice_lower = voice.lower()
 
     for pl_path in pl_files:
-        is_must_sync = (
-            must_sync_set is None
-            or (voice_lower, pl_path.stem.upper()) in must_sync_set
-        )
+        key = (voice_lower, pl_path.stem.upper())
+        if must_sync_limits is not None:
+            is_must_sync = key in must_sync_limits
+        else:
+            is_must_sync = must_sync_set is None or key in must_sync_set
+
         if is_must_sync:
             stats.must_sync += 1
         else:
@@ -207,41 +260,57 @@ def process_voice(
                 print(f"BADFMT {voice}/{pl_path.name}: {codec} {sr} {ch}", file=sys.stderr)
 
         en_path = en_by_lower.get(pl_path.name.lower())
-        if not en_path:
-            report_initial_bad_format()
-            if is_must_sync:
-                stats.missing_en += 1
-                print(
-                    f"WARN {voice}/{pl_path.name}: missing EN reference in {en_dir}",
-                    file=sys.stderr,
-                )
-            else:
-                stats.ok += 1
-            continue
-
-        en_dur, _, _, _ = probe_wav(en_path)
-        if pl_dur <= en_dur:
-            report_initial_bad_format()
-            stats.ok += 1
-            continue
+        en_dur: float | None = probe_wav(en_path)[0] if en_path else None
 
         if not is_must_sync:
             report_initial_bad_format()
-            stats.free_over += 1
+            if en_dur is not None and pl_dur > en_dur:
+                stats.free_over += 1
+            stats.ok += 1
+            continue
+
+        configured_limit = (
+            must_sync_limits.get(key) if must_sync_limits is not None else None
+        )
+        limit_dur = resolve_effective_sync_limit(configured_limit, en_dur)
+        limit_lang = (
+            (must_sync_langs or {}).get(key) or "EN"
+            if (configured_limit is not None and configured_limit > 0.0)
+            else "EN"
+        )
+
+        if limit_dur is None:
+            report_initial_bad_format()
+            stats.missing_en += 1
+            print(
+                f"WARN {voice}/{pl_path.name}: missing EN reference in {en_dir}",
+                file=sys.stderr,
+            )
+            continue
+
+        if pl_dur <= limit_dur:
+            report_initial_bad_format()
             stats.ok += 1
             continue
 
         target_dur = (
-            min(en_dur - 0.03, en_dur * 0.985) if en_dur > 0.2 else en_dur * 0.96
+            min(limit_dur - 0.03, limit_dur * 0.985)
+            if limit_dur > 0.2
+            else limit_dur * 0.96
         )
         factor = pl_dur / max(target_dur, 0.05)
         stats.max_factor = max(stats.max_factor, factor)
+
+        if en_dur is not None:
+            limit_desc = f"EN={en_dur:.3f}s LIMIT={limit_dur:.3f}s ({limit_lang})"
+        else:
+            limit_desc = f"LIMIT={limit_dur:.3f}s ({limit_lang})"
 
         if verify_only:
             report_initial_bad_format()
             stats.must_sync_over += 1
             print(
-                f"OVER {voice}/{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s "
+                f"OVER {voice}/{pl_path.name}: {limit_desc} PL={pl_dur:.3f}s "
                 f"(must-sync exceeded)",
                 file=sys.stderr,
             )
@@ -250,7 +319,7 @@ def process_voice(
         if dry_run:
             report_initial_bad_format()
             print(
-                f"{voice}/{pl_path.name}: EN={en_dur:.3f}s PL={pl_dur:.3f}s "
+                f"{voice}/{pl_path.name}: {limit_desc} PL={pl_dur:.3f}s "
                 f"factor={factor:.3f}"
             )
             stats.fixed += 1
@@ -258,17 +327,17 @@ def process_voice(
 
         apply_atempo(pl_path, factor)
         new_dur, codec, sr, ch = probe_wav(pl_path)
-        if new_dur > en_dur:
+        if new_dur > limit_dur:
             # Second pass if ffmpeg frame rounding left it slightly over
             factor2 = new_dur / max(target_dur, 0.05)
             apply_atempo(pl_path, factor2)
             new_dur, codec, sr, ch = probe_wav(pl_path)
             factor *= factor2
 
-        if new_dur > en_dur:
+        if new_dur > limit_dur:
             stats.must_sync_over += 1
             print(
-                f"WARN {voice}/{pl_path.name}: EN={en_dur:.3f}s NEW={new_dur:.3f}s",
+                f"WARN {voice}/{pl_path.name}: {limit_desc} NEW={new_dur:.3f}s",
                 file=sys.stderr,
             )
         if not is_valid_kex_format(codec, sr, ch):
@@ -344,9 +413,14 @@ def main() -> int:
     args = parser.parse_args()
 
     must_sync_set: set[tuple[str, str]] | None = None
+    must_sync_limits: dict[tuple[str, str], float | None] | None = None
+    must_sync_langs: dict[tuple[str, str], str] | None = None
     if not args.all:
         try:
-            must_sync_set = load_must_sync_set(args.sync_config)
+            must_sync_limits, must_sync_langs = _load_must_sync_limits_and_langs(
+                args.sync_config
+            )
+            must_sync_set = set(must_sync_limits.keys())
         except (FileNotFoundError, json.JSONDecodeError, KeyError, ValueError) as exc:
             print(f"Failed to load sync config: {exc}", file=sys.stderr)
             return 1
@@ -369,6 +443,8 @@ def main() -> int:
             wanted_stems=wanted_stems,
             dry_run=args.dry_run,
             verify_only=args.verify,
+            must_sync_limits=must_sync_limits,
+            must_sync_langs=must_sync_langs,
         )
         if (
             stats is None

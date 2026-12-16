@@ -1,6 +1,6 @@
 {
   "policy": "selective-must-sync",
-  "description": "Lista kwestii dubbingowych wymagających zachowania duration_pl <= duration_en (konwersacje wieloosobowe, sekwencje skryptowane na timerze Wait <ms> oraz sprzężone kwestie treningowe). Pozostałe kwestie mają status free-duration.",
+  "description": "Lista kwestii dubbingowych wymagających zachowania duration_pl <= sync_limit_s, gdzie sync_limit_s = max(EN, DE, FR) z thief.kpf (konwersacje wieloosobowe, sekwencje skryptowane na timerze Wait <ms> oraz sprzężone kwestie treningowe). Pozostałe kwestie mają status free-duration.",
   "source_tickets": [
     "#5",
     "#6",
@@ -13,1165 +13,2135 @@
       "voice": "ConTrick",
       "stem": "CONPOM1",
       "manifest_key": "thief.kpf:ConTrick/CONPOM1.WAV",
-      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze).",
+      "duration_en_s": 17.528,
+      "duration_de_s": 20.204,
+      "duration_fr_s": 21.764,
+      "sync_limit_s": 21.764,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "ConTrick",
       "stem": "CONPOM2",
       "manifest_key": "thief.kpf:ConTrick/CONPOM2.WAV",
-      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze).",
+      "duration_en_s": 19.05,
+      "duration_de_s": 22.036,
+      "duration_fr_s": 22.232,
+      "sync_limit_s": 22.232,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "ConTrick",
       "stem": "CONPOM3",
       "manifest_key": "thief.kpf:ConTrick/CONPOM3.WAV",
-      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze).",
+      "duration_en_s": 17.57,
+      "duration_de_s": 21.273,
+      "duration_fr_s": 20.341,
+      "sync_limit_s": 21.273,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "ConTrick",
       "stem": "CONPOM4",
       "manifest_key": "thief.kpf:ConTrick/CONPOM4.WAV",
-      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze).",
+      "duration_en_s": 17.627,
+      "duration_de_s": 23.091,
+      "duration_fr_s": 21.177,
+      "sync_limit_s": 23.091,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "ConTrick",
       "stem": "CONPOM5",
       "manifest_key": "thief.kpf:ConTrick/CONPOM5.WAV",
-      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze)."
+      "reason": "6-częściowy rytuał Szachraja w Paszczy Chaosu (strofy CONPOM1–CONPOM6 odtwarzane sekwencyjnie na timerze).",
+      "duration_en_s": 16.328,
+      "duration_de_s": 22.291,
+      "duration_fr_s": 20.356,
+      "sync_limit_s": 22.291,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Cutty",
       "stem": "CUTC0102",
       "manifest_key": "thief.kpf:Cutty/CUTC0102.WAV",
-      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait).",
+      "duration_en_s": 4.133,
+      "duration_de_s": 5.718,
+      "duration_fr_s": 4.857,
+      "sync_limit_s": 5.718,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Cutty",
       "stem": "CUTC0104",
       "manifest_key": "thief.kpf:Cutty/CUTC0104.WAV",
-      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait).",
+      "duration_en_s": 12.098,
+      "duration_de_s": 14.377,
+      "duration_fr_s": 11.775,
+      "sync_limit_s": 14.377,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Cutty",
       "stem": "CUTC0106",
       "manifest_key": "thief.kpf:Cutty/CUTC0106.WAV",
-      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait)."
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait).",
+      "duration_en_s": 5.48,
+      "duration_de_s": 6.387,
+      "duration_fr_s": 4.417,
+      "sync_limit_s": 6.387,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Garrett",
       "stem": "GARC0101",
       "manifest_key": "thief.kpf:Garrett/GARC0101.WAV",
-      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 4.222,
+      "duration_de_s": 4.847,
+      "duration_fr_s": 6.014,
+      "sync_limit_s": 6.014,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "Garrett",
       "stem": "GARC0103",
       "manifest_key": "thief.kpf:Garrett/GARC0103.WAV",
-      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja Garrett–Cutty w więzieniu Cragscleft (naprzemienne kwestie TrapConverse/Wait) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 5.134,
+      "duration_de_s": 5.617,
+      "duration_fr_s": 6.965,
+      "sync_limit_s": 6.965,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg106201",
       "manifest_key": "thief.kpf:GUARD1/sg106201.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.821,
+      "duration_de_s": 2.795,
+      "duration_fr_s": 1.821,
+      "sync_limit_s": 2.795,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg106203",
       "manifest_key": "thief.kpf:GUARD1/sg106203.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.429,
+      "duration_de_s": 4.005,
+      "duration_fr_s": 3.429,
+      "sync_limit_s": 4.005,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "SG106400",
       "manifest_key": "thief.kpf:GUARD1/SG106400.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 6.175,
+      "duration_de_s": 8.427,
+      "duration_fr_s": 6.175,
+      "sync_limit_s": 8.427,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "SG106402",
       "manifest_key": "thief.kpf:GUARD1/SG106402.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.3,
+      "duration_de_s": 4.738,
+      "duration_fr_s": 4.3,
+      "sync_limit_s": 4.738,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "SG107102",
       "manifest_key": "thief.kpf:GUARD1/SG107102.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 7.707,
+      "duration_de_s": 7.622,
+      "duration_fr_s": 7.707,
+      "sync_limit_s": 7.707,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD1",
       "stem": "sg107106",
       "manifest_key": "thief.kpf:GUARD1/sg107106.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 2.631,
+      "duration_de_s": 3.083,
+      "duration_fr_s": 2.631,
+      "sync_limit_s": 3.083,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "SG110101",
       "manifest_key": "thief.kpf:GUARD1/SG110101.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 5.518,
+      "duration_de_s": 8.675,
+      "duration_fr_s": 5.518,
+      "sync_limit_s": 8.675,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg110500",
       "manifest_key": "thief.kpf:GUARD1/sg110500.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 3.168,
+      "duration_de_s": 3.847,
+      "duration_fr_s": 3.168,
+      "sync_limit_s": 3.847,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg110502",
       "manifest_key": "thief.kpf:GUARD1/sg110502.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 9.056,
+      "duration_de_s": 9.722,
+      "duration_fr_s": 9.056,
+      "sync_limit_s": 9.722,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg112300",
       "manifest_key": "thief.kpf:GUARD1/sg112300.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 5.143,
+      "duration_de_s": 5.932,
+      "duration_fr_s": 5.143,
+      "sync_limit_s": 5.932,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg112302",
       "manifest_key": "thief.kpf:GUARD1/sg112302.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 5.13,
+      "duration_de_s": 5.693,
+      "duration_fr_s": 5.13,
+      "sync_limit_s": 5.693,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "SG112304",
       "manifest_key": "thief.kpf:GUARD1/SG112304.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 7.94,
+      "duration_de_s": 8.783,
+      "duration_fr_s": 7.94,
+      "sync_limit_s": 8.783,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0603",
       "manifest_key": "thief.kpf:GUARD1/sg1c0603.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.18,
+      "duration_de_s": 2.951,
+      "duration_fr_s": 2.937,
+      "sync_limit_s": 2.951,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0609",
       "manifest_key": "thief.kpf:GUARD1/sg1c0609.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.682,
+      "duration_de_s": 1.448,
+      "duration_fr_s": 0.98,
+      "sync_limit_s": 1.448,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0611",
       "manifest_key": "thief.kpf:GUARD1/sg1c0611.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.946,
+      "duration_de_s": 1.646,
+      "duration_fr_s": 1.807,
+      "sync_limit_s": 1.807,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0613",
       "manifest_key": "thief.kpf:GUARD1/sg1c0613.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.926,
+      "duration_de_s": 1.18,
+      "duration_fr_s": 0.977,
+      "sync_limit_s": 1.18,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0703",
       "manifest_key": "thief.kpf:GUARD1/sg1c0703.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.451,
+      "duration_de_s": 4.958,
+      "duration_fr_s": 3.343,
+      "sync_limit_s": 4.958,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0705",
       "manifest_key": "thief.kpf:GUARD1/sg1c0705.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.875,
+      "duration_de_s": 2.206,
+      "duration_fr_s": 1.755,
+      "sync_limit_s": 2.206,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0801",
       "manifest_key": "thief.kpf:GUARD1/sg1c0801.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.648,
+      "duration_de_s": 3.223,
+      "duration_fr_s": 2.026,
+      "sync_limit_s": 3.223,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0803",
       "manifest_key": "thief.kpf:GUARD1/sg1c0803.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.584,
+      "duration_de_s": 2.613,
+      "duration_fr_s": 2.772,
+      "sync_limit_s": 2.772,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0805",
       "manifest_key": "thief.kpf:GUARD1/sg1c0805.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.086,
+      "duration_de_s": 2.992,
+      "duration_fr_s": 2.66,
+      "sync_limit_s": 3.086,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c0901",
       "manifest_key": "thief.kpf:GUARD1/sg1c0901.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.69,
+      "duration_de_s": 3.07,
+      "duration_fr_s": 3.086,
+      "sync_limit_s": 3.086,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1001",
       "manifest_key": "thief.kpf:GUARD1/sg1c1001.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.618,
+      "duration_de_s": 2.835,
+      "duration_fr_s": 2.971,
+      "sync_limit_s": 2.971,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1003",
       "manifest_key": "thief.kpf:GUARD1/sg1c1003.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.766,
+      "duration_de_s": 3.909,
+      "duration_fr_s": 3.814,
+      "sync_limit_s": 3.909,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1203",
       "manifest_key": "thief.kpf:GUARD1/sg1c1203.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 7.544,
+      "duration_de_s": 7.937,
+      "duration_fr_s": 6.984,
+      "sync_limit_s": 7.937,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1401",
       "manifest_key": "thief.kpf:GUARD1/sg1c1401.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.428,
+      "duration_de_s": 5.039,
+      "duration_fr_s": 5.104,
+      "sync_limit_s": 5.104,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1403",
       "manifest_key": "thief.kpf:GUARD1/sg1c1403.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.696,
+      "duration_de_s": 1.38,
+      "duration_fr_s": 0.9,
+      "sync_limit_s": 1.38,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1502",
       "manifest_key": "thief.kpf:GUARD1/sg1c1502.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.374,
+      "duration_de_s": 5.981,
+      "duration_fr_s": 3.519,
+      "sync_limit_s": 5.981,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1801",
       "manifest_key": "thief.kpf:GUARD1/sg1c1801.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.205,
+      "duration_de_s": 5.051,
+      "duration_fr_s": 4.98,
+      "sync_limit_s": 5.205,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1803",
       "manifest_key": "thief.kpf:GUARD1/sg1c1803.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 7.166,
+      "duration_de_s": 6.839,
+      "duration_fr_s": 5.966,
+      "sync_limit_s": 7.166,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1901",
       "manifest_key": "thief.kpf:GUARD1/sg1c1901.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.964,
+      "duration_de_s": 4.192,
+      "duration_fr_s": 5.456,
+      "sync_limit_s": 5.456,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1903",
       "manifest_key": "thief.kpf:GUARD1/sg1c1903.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.097,
+      "duration_de_s": 5.019,
+      "duration_fr_s": 6.662,
+      "sync_limit_s": 6.662,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c1905",
       "manifest_key": "thief.kpf:GUARD1/sg1c1905.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.879,
+      "duration_de_s": 3.721,
+      "duration_fr_s": 3.912,
+      "sync_limit_s": 3.912,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c2101",
       "manifest_key": "thief.kpf:GUARD1/sg1c2101.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.807,
+      "duration_de_s": 2.133,
+      "duration_fr_s": 2.829,
+      "sync_limit_s": 3.807,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c2202",
       "manifest_key": "thief.kpf:GUARD1/sg1c2202.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.586,
+      "duration_de_s": 3.273,
+      "duration_fr_s": 3.219,
+      "sync_limit_s": 3.273,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c2301",
       "manifest_key": "thief.kpf:GUARD1/sg1c2301.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.561,
+      "duration_de_s": 2.088,
+      "duration_fr_s": 2.194,
+      "sync_limit_s": 2.194,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c2402",
       "manifest_key": "thief.kpf:GUARD1/sg1c2402.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.492,
+      "duration_de_s": 1.642,
+      "duration_fr_s": 2.299,
+      "sync_limit_s": 2.299,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c2601",
       "manifest_key": "thief.kpf:GUARD1/sg1c2601.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 6.608,
+      "duration_de_s": 6.816,
+      "duration_fr_s": 6.105,
+      "sync_limit_s": 6.816,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c3101",
       "manifest_key": "thief.kpf:GUARD1/sg1c3101.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 0.897,
+      "duration_de_s": 1.337,
+      "duration_fr_s": 1.261,
+      "sync_limit_s": 1.337,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD1",
       "stem": "sg1c3701",
       "manifest_key": "thief.kpf:GUARD1/sg1c3701.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.979,
+      "duration_de_s": 2.304,
+      "duration_fr_s": 2.609,
+      "sync_limit_s": 2.609,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD2",
       "stem": "SG2C0104",
       "manifest_key": "thief.kpf:GUARD2/SG2C0104.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.608,
+      "duration_de_s": 4.407,
+      "duration_fr_s": 4.263,
+      "sync_limit_s": 5.608,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD2",
       "stem": "SG2C0106",
       "manifest_key": "thief.kpf:GUARD2/SG2C0106.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 19.897,
+      "duration_de_s": 14.527,
+      "duration_fr_s": 17.098,
+      "sync_limit_s": 19.897,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c0702",
       "manifest_key": "thief.kpf:GUARD2/Sg2c0702.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.019,
+      "duration_de_s": 1.798,
+      "duration_fr_s": 2.296,
+      "sync_limit_s": 2.296,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c0704",
       "manifest_key": "thief.kpf:GUARD2/Sg2c0704.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.49,
+      "duration_de_s": 2.658,
+      "duration_fr_s": 2.375,
+      "sync_limit_s": 2.658,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c0706",
       "manifest_key": "thief.kpf:GUARD2/Sg2c0706.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.957,
+      "duration_de_s": 2.782,
+      "duration_fr_s": 3.142,
+      "sync_limit_s": 3.142,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c0802",
       "manifest_key": "thief.kpf:GUARD2/Sg2c0802.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.831,
+      "duration_de_s": 4.254,
+      "duration_fr_s": 4.333,
+      "sync_limit_s": 4.333,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c0804",
       "manifest_key": "thief.kpf:GUARD2/Sg2c0804.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.941,
+      "duration_de_s": 1.962,
+      "duration_fr_s": 1.962,
+      "sync_limit_s": 1.962,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c0806",
       "manifest_key": "thief.kpf:GUARD2/Sg2c0806.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.15,
+      "duration_de_s": 2.808,
+      "duration_fr_s": 2.753,
+      "sync_limit_s": 2.808,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c1101",
       "manifest_key": "thief.kpf:GUARD2/Sg2c1101.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.349,
+      "duration_de_s": 2.791,
+      "duration_fr_s": 3.044,
+      "sync_limit_s": 3.349,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c1303",
       "manifest_key": "thief.kpf:GUARD2/Sg2c1303.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.905,
+      "duration_de_s": 5.328,
+      "duration_fr_s": 5.236,
+      "sync_limit_s": 5.328,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c1601",
       "manifest_key": "thief.kpf:GUARD2/Sg2c1601.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.803,
+      "duration_de_s": 2.417,
+      "duration_fr_s": 1.886,
+      "sync_limit_s": 2.417,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c1702",
       "manifest_key": "thief.kpf:GUARD2/Sg2c1702.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.647,
+      "duration_de_s": 4.556,
+      "duration_fr_s": 4.441,
+      "sync_limit_s": 4.647,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c1804",
       "manifest_key": "thief.kpf:GUARD2/Sg2c1804.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.599,
+      "duration_de_s": 1.993,
+      "duration_fr_s": 1.157,
+      "sync_limit_s": 1.993,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c2003",
       "manifest_key": "thief.kpf:GUARD2/Sg2c2003.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 9.064,
+      "duration_de_s": 7.278,
+      "duration_fr_s": 7.343,
+      "sync_limit_s": 9.064,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c2201",
       "manifest_key": "thief.kpf:GUARD2/Sg2c2201.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.48,
+      "duration_de_s": 1.629,
+      "duration_fr_s": 2.08,
+      "sync_limit_s": 2.08,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c3301",
       "manifest_key": "thief.kpf:GUARD2/Sg2c3301.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.865,
+      "duration_de_s": 1.272,
+      "duration_fr_s": 1.384,
+      "sync_limit_s": 1.384,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD2",
       "stem": "Sg2c3401",
       "manifest_key": "thief.kpf:GUARD2/Sg2c3401.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.756,
+      "duration_de_s": 1.821,
+      "duration_fr_s": 1.833,
+      "sync_limit_s": 1.833,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD3",
       "stem": "SG306200",
       "manifest_key": "thief.kpf:GUARD3/SG306200.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 9.528,
+      "duration_de_s": 6.7,
+      "duration_fr_s": 9.528,
+      "sync_limit_s": 9.528,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "sg312301",
       "manifest_key": "thief.kpf:GUARD3/sg312301.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 6.587,
+      "duration_de_s": 5.122,
+      "duration_fr_s": 6.587,
+      "sync_limit_s": 6.587,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "SG3C0105",
       "manifest_key": "thief.kpf:GUARD3/SG3C0105.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 7.652,
+      "duration_de_s": 7.351,
+      "duration_fr_s": 7.314,
+      "sync_limit_s": 7.652,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "SG3C0109",
       "manifest_key": "thief.kpf:GUARD3/SG3C0109.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 8.392,
+      "duration_de_s": 6.93,
+      "duration_fr_s": 7.126,
+      "sync_limit_s": 8.392,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c0602",
       "manifest_key": "thief.kpf:GUARD3/Sg3c0602.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.084,
+      "duration_de_s": 3.784,
+      "duration_fr_s": 3.808,
+      "sync_limit_s": 4.084,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c0614",
       "manifest_key": "thief.kpf:GUARD3/Sg3c0614.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.985,
+      "duration_de_s": 1.878,
+      "duration_fr_s": 3.032,
+      "sync_limit_s": 3.032,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c1402",
       "manifest_key": "thief.kpf:GUARD3/Sg3c1402.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.743,
+      "duration_de_s": 2.59,
+      "duration_fr_s": 3.045,
+      "sync_limit_s": 3.045,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c1404",
       "manifest_key": "thief.kpf:GUARD3/Sg3c1404.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 9.241,
+      "duration_de_s": 6.394,
+      "duration_fr_s": 7.207,
+      "sync_limit_s": 9.241,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c1602",
       "manifest_key": "thief.kpf:GUARD3/Sg3c1602.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 6.359,
+      "duration_de_s": 5.481,
+      "duration_fr_s": 5.285,
+      "sync_limit_s": 6.359,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c1902",
       "manifest_key": "thief.kpf:GUARD3/Sg3c1902.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.658,
+      "duration_de_s": 2.532,
+      "duration_fr_s": 3.264,
+      "sync_limit_s": 3.264,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c1904",
       "manifest_key": "thief.kpf:GUARD3/Sg3c1904.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.954,
+      "duration_de_s": 3.771,
+      "duration_fr_s": 4.479,
+      "sync_limit_s": 4.954,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c2302",
       "manifest_key": "thief.kpf:GUARD3/Sg3c2302.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.116,
+      "duration_de_s": 1.883,
+      "duration_fr_s": 2.247,
+      "sync_limit_s": 2.247,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c2401",
       "manifest_key": "thief.kpf:GUARD3/Sg3c2401.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.518,
+      "duration_de_s": 2.637,
+      "duration_fr_s": 3.238,
+      "sync_limit_s": 3.518,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c3601",
       "manifest_key": "thief.kpf:GUARD3/Sg3c3601.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.859,
+      "duration_de_s": 1.243,
+      "duration_fr_s": 1.229,
+      "sync_limit_s": 1.243,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "GUARD3",
       "stem": "Sg3c3801",
       "manifest_key": "thief.kpf:GUARD3/Sg3c3801.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.669,
+      "duration_de_s": 1.464,
+      "duration_fr_s": 2.045,
+      "sync_limit_s": 2.045,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1C0311",
       "manifest_key": "thief.kpf:Hammer1/HM1C0311.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.972,
+      "duration_de_s": null,
+      "duration_fr_s": 5.972,
+      "sync_limit_s": 5.972,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1C0314",
       "manifest_key": "thief.kpf:Hammer1/HM1C0314.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 18.628,
+      "duration_de_s": null,
+      "duration_fr_s": 18.628,
+      "sync_limit_s": 18.628,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1C0315",
       "manifest_key": "thief.kpf:Hammer1/HM1C0315.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.091,
+      "duration_de_s": null,
+      "duration_fr_s": 2.091,
+      "sync_limit_s": 2.091,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1C0321",
       "manifest_key": "thief.kpf:Hammer1/HM1C0321.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.454,
+      "duration_de_s": null,
+      "duration_fr_s": 2.454,
+      "sync_limit_s": 2.454,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1C0352",
       "manifest_key": "thief.kpf:Hammer1/HM1C0352.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 17.107,
+      "duration_de_s": null,
+      "duration_fr_s": 17.107,
+      "sync_limit_s": 17.107,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1C0601",
       "manifest_key": "thief.kpf:Hammer1/HM1C0601.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.776,
+      "duration_de_s": 3.979,
+      "duration_fr_s": 4.5,
+      "sync_limit_s": 5.776,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "hm1c0703",
       "manifest_key": "thief.kpf:Hammer1/hm1c0703.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 6.178,
+      "duration_de_s": 6.581,
+      "duration_fr_s": 6.497,
+      "sync_limit_s": 6.581,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer1",
       "stem": "hm1c1403",
       "manifest_key": "thief.kpf:Hammer1/hm1c1403.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 9.587,
+      "duration_de_s": 7.179,
+      "duration_fr_s": 7.563,
+      "sync_limit_s": 9.587,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "hm1c1601",
       "manifest_key": "thief.kpf:Hammer1/hm1c1601.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.879,
+      "duration_de_s": 5.089,
+      "duration_fr_s": 4.357,
+      "sync_limit_s": 5.089,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer1",
       "stem": "Hm1c1701",
       "manifest_key": "thief.kpf:Hammer1/Hm1c1701.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.121,
+      "duration_de_s": 1.531,
+      "duration_fr_s": 2.526,
+      "sync_limit_s": 2.526,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "Hammer1",
       "stem": "Hm1c1801",
       "manifest_key": "thief.kpf:Hammer1/Hm1c1801.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.204,
+      "duration_de_s": 1.339,
+      "duration_fr_s": 1.29,
+      "sync_limit_s": 1.339,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer1",
       "stem": "Hm1c2501",
       "manifest_key": "thief.kpf:Hammer1/Hm1c2501.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.833,
+      "duration_de_s": 1.691,
+      "duration_fr_s": 1.939,
+      "sync_limit_s": 1.939,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1M1306",
       "manifest_key": "thief.kpf:Hammer1/HM1M1306.WAV",
-      "reason": "Część 5-elementowego sekwencyjnego monologu odprawy Młotowca w misji Strange Bedfellows (HM1M1305–HM1M1309)."
+      "reason": "Część 5-elementowego sekwencyjnego monologu odprawy Młotowca w misji Strange Bedfellows (HM1M1305–HM1M1309).",
+      "duration_en_s": 7.094,
+      "duration_de_s": 6.243,
+      "duration_fr_s": 5.531,
+      "sync_limit_s": 7.094,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer1",
       "stem": "HM1M1307",
       "manifest_key": "thief.kpf:Hammer1/HM1M1307.WAV",
-      "reason": "Część 5-elementowego sekwencyjnego monologu odprawy Młotowca w misji Strange Bedfellows (HM1M1305–HM1M1309)."
+      "reason": "Część 5-elementowego sekwencyjnego monologu odprawy Młotowca w misji Strange Bedfellows (HM1M1305–HM1M1309).",
+      "duration_en_s": 7.361,
+      "duration_de_s": 6.747,
+      "duration_fr_s": 5.553,
+      "sync_limit_s": 7.361,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c0702",
       "manifest_key": "thief.kpf:Hammer2/hm2c0702.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.866,
+      "duration_de_s": 2.579,
+      "duration_fr_s": 2.722,
+      "sync_limit_s": 2.722,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c0704",
       "manifest_key": "thief.kpf:Hammer2/hm2c0704.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.761,
+      "duration_de_s": 2.414,
+      "duration_fr_s": 1.724,
+      "sync_limit_s": 2.414,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c0901",
       "manifest_key": "thief.kpf:Hammer2/hm2c0901.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 4.88,
+      "duration_de_s": 5.144,
+      "duration_fr_s": 3.606,
+      "sync_limit_s": 5.144,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c0903",
       "manifest_key": "thief.kpf:Hammer2/hm2c0903.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 5.064,
+      "duration_de_s": 5.403,
+      "duration_fr_s": 4.675,
+      "sync_limit_s": 5.403,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c1101",
       "manifest_key": "thief.kpf:Hammer2/hm2c1101.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.691,
+      "duration_de_s": 3.438,
+      "duration_fr_s": 2.984,
+      "sync_limit_s": 3.438,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c1103",
       "manifest_key": "thief.kpf:Hammer2/hm2c1103.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.886,
+      "duration_de_s": 6.662,
+      "duration_fr_s": 4.942,
+      "sync_limit_s": 6.662,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c1202",
       "manifest_key": "thief.kpf:Hammer2/hm2c1202.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.379,
+      "duration_de_s": 5.099,
+      "duration_fr_s": 3.187,
+      "sync_limit_s": 5.099,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c1302",
       "manifest_key": "thief.kpf:Hammer2/hm2c1302.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.404,
+      "duration_de_s": 3.462,
+      "duration_fr_s": 3.223,
+      "sync_limit_s": 3.462,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c1501",
       "manifest_key": "thief.kpf:Hammer2/hm2c1501.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.48,
+      "duration_de_s": 7.345,
+      "duration_fr_s": 4.979,
+      "sync_limit_s": 7.345,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer2",
       "stem": "hm2c1503",
       "manifest_key": "thief.kpf:Hammer2/hm2c1503.wav",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.262,
+      "duration_de_s": 4.111,
+      "duration_fr_s": 3.864,
+      "sync_limit_s": 4.111,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C0802",
       "manifest_key": "thief.kpf:Hammer3/HM3C0802.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.837,
+      "duration_de_s": 2.149,
+      "duration_fr_s": 2.142,
+      "sync_limit_s": 2.149,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C1001",
       "manifest_key": "thief.kpf:Hammer3/HM3C1001.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.926,
+      "duration_de_s": 7.353,
+      "duration_fr_s": 4.966,
+      "sync_limit_s": 7.353,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C1003",
       "manifest_key": "thief.kpf:Hammer3/HM3C1003.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 6.097,
+      "duration_de_s": 5.896,
+      "duration_fr_s": 5.761,
+      "sync_limit_s": 6.097,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C1102",
       "manifest_key": "thief.kpf:Hammer3/HM3C1102.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.911,
+      "duration_de_s": 4.323,
+      "duration_fr_s": 4.503,
+      "sync_limit_s": 4.503,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C1201",
       "manifest_key": "thief.kpf:Hammer3/HM3C1201.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 9.383,
+      "duration_de_s": 7.168,
+      "duration_fr_s": 6.807,
+      "sync_limit_s": 9.383,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C1502",
       "manifest_key": "thief.kpf:Hammer3/HM3C1502.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 6.321,
+      "duration_de_s": 9.211,
+      "duration_fr_s": 7.004,
+      "sync_limit_s": 9.211,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hammer3",
       "stem": "HM3C2301",
       "manifest_key": "thief.kpf:Hammer3/HM3C2301.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.416,
+      "duration_de_s": 1.546,
+      "duration_fr_s": 1.419,
+      "sync_limit_s": 1.546,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hermit",
       "stem": "HMT12201",
       "manifest_key": "thief.kpf:Hermit/HMT12201.WAV",
-      "reason": "Część 5-elementowego ciągłego monologu Raoula Pustelnika w Song of the Caverns (HMT12201–HMT12205)."
+      "reason": "Część 5-elementowego ciągłego monologu Raoula Pustelnika w Song of the Caverns (HMT12201–HMT12205).",
+      "duration_en_s": 23.102,
+      "duration_de_s": 28.377,
+      "duration_fr_s": 23.102,
+      "sync_limit_s": 28.377,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Hermit",
       "stem": "HMT12202",
       "manifest_key": "thief.kpf:Hermit/HMT12202.WAV",
-      "reason": "Część 5-elementowego ciągłego monologu Raoula Pustelnika w Song of the Caverns (HMT12201–HMT12205)."
+      "reason": "Część 5-elementowego ciągłego monologu Raoula Pustelnika w Song of the Caverns (HMT12201–HMT12205).",
+      "duration_en_s": 24.82,
+      "duration_de_s": 37.106,
+      "duration_fr_s": 24.82,
+      "sync_limit_s": 37.106,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "mage1",
       "stem": "mg110402",
       "manifest_key": "thief.kpf:mage1/mg110402.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 10.238,
+      "duration_de_s": 13.006,
+      "duration_fr_s": 10.238,
+      "sync_limit_s": 13.006,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "mage1",
       "stem": "mg110404",
       "manifest_key": "thief.kpf:mage1/mg110404.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 7.047,
+      "duration_de_s": 7.042,
+      "duration_fr_s": 7.047,
+      "sync_limit_s": 7.047,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "mage1",
       "stem": "mg110602",
       "manifest_key": "thief.kpf:mage1/mg110602.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 6.665,
+      "duration_de_s": 9.443,
+      "duration_fr_s": 6.665,
+      "sync_limit_s": 9.443,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "mage1",
       "stem": "mg110606",
       "manifest_key": "thief.kpf:mage1/mg110606.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 3.918,
+      "duration_de_s": 4.317,
+      "duration_fr_s": 3.918,
+      "sync_limit_s": 4.317,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Opera2",
       "stem": "op212501",
       "manifest_key": "thief.kpf:Opera2/op212501.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.317,
+      "duration_de_s": 4.73,
+      "duration_fr_s": 4.317,
+      "sync_limit_s": 4.73,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "Opera2",
       "stem": "op212503",
       "manifest_key": "thief.kpf:Opera2/op212503.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 11.899,
+      "duration_de_s": 10.87,
+      "duration_fr_s": 11.899,
+      "sync_limit_s": 11.899,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Opera2",
       "stem": "op212601",
       "manifest_key": "thief.kpf:Opera2/op212601.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 11.608,
+      "duration_de_s": 11.526,
+      "duration_fr_s": 11.608,
+      "sync_limit_s": 11.608,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Opera2",
       "stem": "op212603",
       "manifest_key": "thief.kpf:Opera2/op212603.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 13.326,
+      "duration_de_s": 12.654,
+      "duration_fr_s": 13.326,
+      "sync_limit_s": 13.326,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv1",
       "stem": "sv106302",
       "manifest_key": "thief.kpf:sv1/sv106302.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.244,
+      "duration_de_s": 2.546,
+      "duration_fr_s": 3.244,
+      "sync_limit_s": 3.244,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv1",
       "stem": "sv106304",
       "manifest_key": "thief.kpf:sv1/sv106304.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 2.473,
+      "duration_de_s": 2.658,
+      "duration_fr_s": 2.473,
+      "sync_limit_s": 2.658,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0101",
       "manifest_key": "thief.kpf:sv1/SV1C0101.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.059,
+      "duration_de_s": 2.095,
+      "duration_fr_s": 1.548,
+      "sync_limit_s": 2.095,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0103",
       "manifest_key": "thief.kpf:sv1/SV1C0103.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.133,
+      "duration_de_s": 4.659,
+      "duration_fr_s": 3.042,
+      "sync_limit_s": 4.659,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0202",
       "manifest_key": "thief.kpf:sv1/SV1C0202.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.462,
+      "duration_de_s": 3.931,
+      "duration_fr_s": 3.197,
+      "sync_limit_s": 3.931,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0301",
       "manifest_key": "thief.kpf:sv1/SV1C0301.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 9.906,
+      "duration_de_s": 11.896,
+      "duration_fr_s": 9.15,
+      "sync_limit_s": 11.896,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0402",
       "manifest_key": "thief.kpf:sv1/SV1C0402.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.769,
+      "duration_de_s": 5.952,
+      "duration_fr_s": 5.537,
+      "sync_limit_s": 5.952,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0602",
       "manifest_key": "thief.kpf:sv1/SV1C0602.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.153,
+      "duration_de_s": 2.914,
+      "duration_fr_s": 2.462,
+      "sync_limit_s": 2.914,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0701",
       "manifest_key": "thief.kpf:sv1/SV1C0701.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.065,
+      "duration_de_s": 2.986,
+      "duration_fr_s": 2.997,
+      "sync_limit_s": 3.065,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0804",
       "manifest_key": "thief.kpf:sv1/SV1C0804.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.457,
+      "duration_de_s": 2.694,
+      "duration_fr_s": 2.018,
+      "sync_limit_s": 2.694,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0901",
       "manifest_key": "thief.kpf:sv1/SV1C0901.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.417,
+      "duration_de_s": 4.355,
+      "duration_fr_s": 2.666,
+      "sync_limit_s": 4.355,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C0903",
       "manifest_key": "thief.kpf:sv1/SV1C0903.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 7.709,
+      "duration_de_s": 9.292,
+      "duration_fr_s": 6.466,
+      "sync_limit_s": 9.292,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C1004",
       "manifest_key": "thief.kpf:sv1/SV1C1004.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.853,
+      "duration_de_s": 4.574,
+      "duration_fr_s": 4.799,
+      "sync_limit_s": 4.853,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv1",
       "stem": "SV1C1101",
       "manifest_key": "thief.kpf:sv1/SV1C1101.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.12,
+      "duration_de_s": 1.318,
+      "duration_fr_s": 1.279,
+      "sync_limit_s": 1.318,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C1201",
       "manifest_key": "thief.kpf:sv1/SV1C1201.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.074,
+      "duration_de_s": 1.558,
+      "duration_fr_s": 1.458,
+      "sync_limit_s": 1.558,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C1301",
       "manifest_key": "thief.kpf:sv1/SV1C1301.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.288,
+      "duration_de_s": 1.992,
+      "duration_fr_s": 1.728,
+      "sync_limit_s": 1.992,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C1401",
       "manifest_key": "thief.kpf:sv1/SV1C1401.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 0.96,
+      "duration_de_s": 1.766,
+      "duration_fr_s": 1.519,
+      "sync_limit_s": 1.766,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv1",
       "stem": "SV1C1901",
       "manifest_key": "thief.kpf:sv1/SV1C1901.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 6.025,
+      "duration_de_s": 7.397,
+      "duration_fr_s": 6.025,
+      "sync_limit_s": 7.397,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "sv206301",
       "manifest_key": "thief.kpf:sv2/sv206301.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.475,
+      "duration_de_s": 7.828,
+      "duration_fr_s": 8.475,
+      "sync_limit_s": 8.475,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv2",
       "stem": "sv206303",
       "manifest_key": "thief.kpf:sv2/sv206303.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.169,
+      "duration_de_s": 3.78,
+      "duration_fr_s": 3.169,
+      "sync_limit_s": 3.78,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "sv206305",
       "manifest_key": "thief.kpf:sv2/sv206305.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 2.014,
+      "duration_de_s": 1.38,
+      "duration_fr_s": 2.014,
+      "sync_limit_s": 2.014,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0102",
       "manifest_key": "thief.kpf:sv2/SV2C0102.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 5.397,
+      "duration_de_s": 6.371,
+      "duration_fr_s": 5.724,
+      "sync_limit_s": 6.371,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0201",
       "manifest_key": "thief.kpf:sv2/SV2C0201.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.998,
+      "duration_de_s": 2.986,
+      "duration_fr_s": 2.603,
+      "sync_limit_s": 2.998,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0203",
       "manifest_key": "thief.kpf:sv2/SV2C0203.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.69,
+      "duration_de_s": 3.671,
+      "duration_fr_s": 2.938,
+      "sync_limit_s": 3.671,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0302",
       "manifest_key": "thief.kpf:sv2/SV2C0302.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.297,
+      "duration_de_s": 1.946,
+      "duration_fr_s": 1.297,
+      "sync_limit_s": 1.946,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0401",
       "manifest_key": "thief.kpf:sv2/SV2C0401.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.571,
+      "duration_de_s": 4.338,
+      "duration_fr_s": 5.163,
+      "sync_limit_s": 5.163,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0502",
       "manifest_key": "thief.kpf:sv2/SV2C0502.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.393,
+      "duration_de_s": 6.175,
+      "duration_fr_s": 4.506,
+      "sync_limit_s": 6.175,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0601",
       "manifest_key": "thief.kpf:sv2/SV2C0601.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.604,
+      "duration_de_s": 3.778,
+      "duration_fr_s": 3.615,
+      "sync_limit_s": 3.778,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0605",
       "manifest_key": "thief.kpf:sv2/SV2C0605.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 3.188,
+      "duration_de_s": 4.158,
+      "duration_fr_s": 3.616,
+      "sync_limit_s": 4.158,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0702",
       "manifest_key": "thief.kpf:sv2/SV2C0702.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.08,
+      "duration_de_s": 3.02,
+      "duration_fr_s": 2.14,
+      "sync_limit_s": 3.02,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0704",
       "manifest_key": "thief.kpf:sv2/SV2C0704.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.795,
+      "duration_de_s": 2.335,
+      "duration_fr_s": 2.069,
+      "sync_limit_s": 2.335,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0803",
       "manifest_key": "thief.kpf:sv2/SV2C0803.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 8.908,
+      "duration_de_s": 8.057,
+      "duration_fr_s": 9.622,
+      "sync_limit_s": 9.622,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "sv2",
       "stem": "SV2C0902",
       "manifest_key": "thief.kpf:sv2/SV2C0902.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.252,
+      "duration_de_s": 1.577,
+      "duration_fr_s": 1.392,
+      "sync_limit_s": 1.577,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1001",
       "manifest_key": "thief.kpf:sv2/SV2C1001.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 3.685,
+      "duration_de_s": 4.448,
+      "duration_fr_s": 4.838,
+      "sync_limit_s": 4.838,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1003",
       "manifest_key": "thief.kpf:sv2/SV2C1003.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 4.536,
+      "duration_de_s": 6.091,
+      "duration_fr_s": 5.37,
+      "sync_limit_s": 6.091,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1005",
       "manifest_key": "thief.kpf:sv2/SV2C1005.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 1.579,
+      "duration_de_s": 3.18,
+      "duration_fr_s": 1.873,
+      "sync_limit_s": 3.18,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1501",
       "manifest_key": "thief.kpf:sv2/SV2C1501.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 0.769,
+      "duration_de_s": 1.249,
+      "duration_fr_s": 1.315,
+      "sync_limit_s": 1.315,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1701",
       "manifest_key": "thief.kpf:sv2/SV2C1701.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 2.909,
+      "duration_de_s": 3.519,
+      "duration_fr_s": 3.502,
+      "sync_limit_s": 3.519,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1801",
       "manifest_key": "thief.kpf:sv2/SV2C1801.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.919,
+      "duration_de_s": 2.752,
+      "duration_fr_s": 3.679,
+      "sync_limit_s": 3.679,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "sv2",
       "stem": "SV2C1902",
       "manifest_key": "thief.kpf:sv2/SV2C1902.WAV",
-      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>)."
+      "reason": "Skryptowana wieloosobowa konwersacja NPC (*C<id><nr>, TrapConverse z ustalonym Wait <ms>).",
+      "duration_en_s": 4.931,
+      "duration_de_s": 5.403,
+      "duration_fr_s": 6.014,
+      "sync_limit_s": 6.014,
+      "sync_limit_lang": "FR"
     },
     {
       "voice": "THIEF1",
       "stem": "Th106100",
       "manifest_key": "thief.kpf:THIEF1/Th106100.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.732,
+      "duration_de_s": 2.208,
+      "duration_fr_s": 1.732,
+      "sync_limit_s": 2.208,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106102",
       "manifest_key": "thief.kpf:THIEF1/TH106102.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 12.067,
+      "duration_de_s": 13.283,
+      "duration_fr_s": 12.067,
+      "sync_limit_s": 13.283,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106600",
       "manifest_key": "thief.kpf:THIEF1/TH106600.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.75,
+      "duration_de_s": 3.668,
+      "duration_fr_s": 2.75,
+      "sync_limit_s": 3.668,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106700",
       "manifest_key": "thief.kpf:THIEF1/TH106700.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.853,
+      "duration_de_s": 5.698,
+      "duration_fr_s": 4.853,
+      "sync_limit_s": 5.698,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106702",
       "manifest_key": "thief.kpf:THIEF1/TH106702.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.578,
+      "duration_de_s": 4.712,
+      "duration_fr_s": 3.578,
+      "sync_limit_s": 4.712,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106800",
       "manifest_key": "thief.kpf:THIEF1/TH106800.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.997,
+      "duration_de_s": 4.596,
+      "duration_fr_s": 1.997,
+      "sync_limit_s": 4.596,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106802",
       "manifest_key": "thief.kpf:THIEF1/TH106802.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.609,
+      "duration_de_s": 3.019,
+      "duration_fr_s": 4.609,
+      "sync_limit_s": 4.609,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106804",
       "manifest_key": "thief.kpf:THIEF1/TH106804.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.806,
+      "duration_de_s": 2.711,
+      "duration_fr_s": 1.806,
+      "sync_limit_s": 2.711,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106806",
       "manifest_key": "thief.kpf:THIEF1/TH106806.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.218,
+      "duration_de_s": 1.789,
+      "duration_fr_s": 1.218,
+      "sync_limit_s": 1.789,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106808",
       "manifest_key": "thief.kpf:THIEF1/TH106808.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 0.573,
+      "duration_de_s": 1.029,
+      "duration_fr_s": 0.573,
+      "sync_limit_s": 1.029,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106810",
       "manifest_key": "thief.kpf:THIEF1/TH106810.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 3.285,
+      "duration_de_s": 4.471,
+      "duration_fr_s": 3.285,
+      "sync_limit_s": 4.471,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106900",
       "manifest_key": "thief.kpf:THIEF1/TH106900.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.966,
+      "duration_de_s": 3.016,
+      "duration_fr_s": 1.966,
+      "sync_limit_s": 3.016,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106904",
       "manifest_key": "thief.kpf:THIEF1/TH106904.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 6.485,
+      "duration_de_s": 6.221,
+      "duration_fr_s": 6.485,
+      "sync_limit_s": 6.485,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106905",
       "manifest_key": "thief.kpf:THIEF1/TH106905.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.596,
+      "duration_de_s": 9.285,
+      "duration_fr_s": 8.596,
+      "sync_limit_s": 9.285,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH106907",
       "manifest_key": "thief.kpf:THIEF1/TH106907.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 9.481,
+      "duration_de_s": 10.504,
+      "duration_fr_s": 9.481,
+      "sync_limit_s": 10.504,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH107101",
       "manifest_key": "thief.kpf:THIEF1/TH107101.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.99,
+      "duration_de_s": 2.152,
+      "duration_fr_s": 1.99,
+      "sync_limit_s": 2.152,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "THIEF1",
       "stem": "TH107103",
       "manifest_key": "thief.kpf:THIEF1/TH107103.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 3.992,
+      "duration_de_s": 4.258,
+      "duration_fr_s": 3.992,
+      "sync_limit_s": 4.258,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206101",
       "manifest_key": "thief.kpf:thief2/TH206101.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 6.798,
+      "duration_de_s": 6.268,
+      "duration_fr_s": 6.798,
+      "sync_limit_s": 6.798,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "thief2",
       "stem": "TH206601",
       "manifest_key": "thief.kpf:thief2/TH206601.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.892,
+      "duration_de_s": 9.89,
+      "duration_fr_s": 8.892,
+      "sync_limit_s": 9.89,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206701",
       "manifest_key": "thief.kpf:thief2/TH206701.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.703,
+      "duration_de_s": 2.082,
+      "duration_fr_s": 1.703,
+      "sync_limit_s": 2.082,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206703",
       "manifest_key": "thief.kpf:thief2/TH206703.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 1.252,
+      "duration_de_s": 1.701,
+      "duration_fr_s": 1.252,
+      "sync_limit_s": 1.701,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206801",
       "manifest_key": "thief.kpf:thief2/TH206801.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Natywny speed w ElevenLabs]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Natywny speed w ElevenLabs].",
+      "duration_en_s": 1.208,
+      "duration_de_s": 2.372,
+      "duration_fr_s": 1.208,
+      "sync_limit_s": 2.372,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206803",
       "manifest_key": "thief.kpf:thief2/TH206803.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.243,
+      "duration_de_s": 1.381,
+      "duration_fr_s": 1.243,
+      "sync_limit_s": 1.381,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206805",
       "manifest_key": "thief.kpf:thief2/TH206805.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.359,
+      "duration_de_s": 1.712,
+      "duration_fr_s": 1.359,
+      "sync_limit_s": 1.712,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206807",
       "manifest_key": "thief.kpf:thief2/TH206807.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.589,
+      "duration_de_s": 10.899,
+      "duration_fr_s": 8.589,
+      "sync_limit_s": 10.899,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206809",
       "manifest_key": "thief.kpf:thief2/TH206809.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.256,
+      "duration_de_s": 5.445,
+      "duration_fr_s": 4.256,
+      "sync_limit_s": 5.445,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "th206811",
       "manifest_key": "thief.kpf:thief2/th206811.wav",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.174,
+      "duration_de_s": 1.452,
+      "duration_fr_s": 1.174,
+      "sync_limit_s": 1.452,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206901",
       "manifest_key": "thief.kpf:thief2/TH206901.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed]."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse) [Skrócony tekst TTS + speed].",
+      "duration_en_s": 2.14,
+      "duration_de_s": 4.274,
+      "duration_fr_s": 2.14,
+      "sync_limit_s": 4.274,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH206903",
       "manifest_key": "thief.kpf:thief2/TH206903.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 0.901,
+      "duration_de_s": 1.271,
+      "duration_fr_s": 0.901,
+      "sync_limit_s": 1.271,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH207105",
       "manifest_key": "thief.kpf:thief2/TH207105.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 1.151,
+      "duration_de_s": 2.119,
+      "duration_fr_s": 1.151,
+      "sync_limit_s": 2.119,
+      "sync_limit_lang": "DE"
     },
     {
       "voice": "thief2",
       "stem": "TH207107",
       "manifest_key": "thief.kpf:thief2/TH207107.WAV",
-      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse)."
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.361,
+      "duration_de_s": 10.564,
+      "duration_fr_s": 8.361,
+      "sync_limit_s": 10.564,
+      "sync_limit_lang": "DE"
     }
   ]
 }

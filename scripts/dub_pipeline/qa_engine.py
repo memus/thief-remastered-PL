@@ -406,10 +406,10 @@ def compute_arousal_z_delta(
     return abs(z_pl - z_en)
 
 
-def _load_must_sync_safe(sync_policy_path: Path) -> set[tuple[str, str]]:
+def _load_must_sync_limits_safe(sync_policy_path: Path) -> dict[tuple[str, str], float | None]:
     if not sync_policy_path.is_file():
-        return set()
-    return apply_atempo.load_must_sync_set(sync_policy_path)
+        return {}
+    return apply_atempo.load_must_sync_limits(sync_policy_path)
 
 
 def evaluate_candidate(
@@ -504,8 +504,9 @@ def evaluate_candidate(
                 suspect_words = prompt_suspect
 
     # Czas / must-sync / sound_profile tail
-    must_sync_set = _load_must_sync_safe(cfg.sync_policy_path)
-    is_must_sync = (voice.strip().lower(), stem.strip().upper()) in must_sync_set
+    must_sync_limits = _load_must_sync_limits_safe(cfg.sync_policy_path)
+    sync_key = (voice.strip().lower(), stem.strip().upper())
+    is_must_sync = sync_key in must_sync_limits
     sync_mode = "must_sync" if is_must_sync else "free_duration"
 
     en_audio_16k: np.ndarray | None = None
@@ -521,8 +522,13 @@ def evaluate_candidate(
     if duration_en_s is not None and duration_en_s > 0.0:
         duration_ratio = predicted_dur_s / duration_en_s
 
-    if is_must_sync and duration_en_s is not None and duration_en_s > 0.0:
-        predicted_atempo = max(1.0, predicted_dur_s / duration_en_s)
+    configured_limit = must_sync_limits.get(sync_key) if is_must_sync else None
+    effective_limit_s = apply_atempo.resolve_effective_sync_limit(
+        configured_limit, duration_en_s
+    )
+
+    if is_must_sync and effective_limit_s is not None and effective_limit_s > 0.0:
+        predicted_atempo = max(1.0, predicted_dur_s / effective_limit_s)
         atempo_exceeds_limit = predicted_atempo > ATEMPO_MAX_AUTO
     else:
         predicted_atempo = 1.0

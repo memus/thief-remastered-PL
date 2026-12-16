@@ -251,6 +251,94 @@ def test_golden_overlong_must_sync_fails_atempo_threshold(
     assert res.recommended_action == "retry_a_params"
 
 
+def test_must_sync_qa_uses_sync_limit_s_over_en_duration(
+    tmp_path: Path, golden_wavs: dict[str, Path]
+) -> None:
+    cfg = _setup_repo(tmp_path)
+    cfg.sync_policy_path.write_text(
+        json.dumps(
+            {
+                "must_sync": [
+                    {
+                        "voice": "THIEF1",
+                        "stem": "TH106100",
+                        "duration_en_s": 1.732,
+                        "duration_de_s": 2.208,
+                        "duration_fr_s": 1.732,
+                        "sync_limit_s": 2.208,
+                        "sync_limit_lang": "DE",
+                    },
+                    {
+                        "voice": "Hammer3",
+                        "stem": "HM3DE",
+                        "duration_en_s": 1.732,
+                        "duration_de_s": 2.208,
+                        "sync_limit_s": 2.208,
+                        "sync_limit_lang": "DE",
+                    },
+                ]
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
+    # 1. PL (clean_speech ~1.8s) między EN (1.732s) a DE (2.208s) -> predicted_atempo == 1.0, passed
+    res_between = evaluate_candidate(
+        candidate_id="cand_01",
+        wav_path=golden_wavs["clean_speech"],
+        expected_text="Stój tam i nie ruszaj się z miejsca!",
+        voice="THIEF1",
+        stem="TH106100",
+        config=cfg,
+        duration_en_s=1.732,
+        vad_backend=FakeVADBackend(),
+        whisper_backend=FakeWhisperBackend("stój tam i nie ruszaj się z miejsca"),
+        ser_backend=FakeSERBackend(),
+    )
+    assert res_between.layer2.sync_mode == "must_sync"
+    assert res_between.layer2.predicted_atempo == 1.0
+    assert res_between.layer2.atempo_exceeds_limit is False
+    assert res_between.passed is True
+
+    # 2. PL = 2.6s > DE limit (2.208s): 2.6 / 2.208 = 1.178 <= 1.30 -> passed (wobec EN 1.732s byłoby 1.50 > 1.30)
+    res_over_within_auto = evaluate_candidate(
+        candidate_id="cand_02",
+        wav_path=golden_wavs["overlong_must_sync"],
+        expected_text="Budowniczy czuwa nad każdym naszym krokiem w tej krypcie.",
+        voice="THIEF1",
+        stem="TH106100",
+        config=cfg,
+        duration_en_s=1.732,
+        vad_backend=FakeVADBackend(),
+        whisper_backend=FakeWhisperBackend("budowniczy czuwa nad każdym naszym krokiem w tej krypcie"),
+        ser_backend=FakeSERBackend(),
+    )
+    assert res_over_within_auto.layer2.sync_mode == "must_sync"
+    assert res_over_within_auto.layer2.predicted_atempo == pytest.approx(2.6 / 2.208, abs=0.02)
+    assert res_over_within_auto.layer2.atempo_exceeds_limit is False
+    assert res_over_within_auto.passed is True
+
+    # 3. PL = 2.6s + cave_v2 tail 0.40s = 3.0s > 1.30 * 2.208 -> fails atempo_exceeds_limit
+    res_over_exceeds = evaluate_candidate(
+        candidate_id="cand_03",
+        wav_path=golden_wavs["overlong_must_sync"],
+        expected_text="Budowniczy czuwa nad każdym naszym krokiem w tej krypcie.",
+        voice="Hammer3",
+        stem="HM3DE",
+        config=cfg,
+        duration_en_s=1.732,
+        vad_backend=FakeVADBackend(),
+        whisper_backend=FakeWhisperBackend("budowniczy czuwa nad każdym naszym krokiem w tej krypcie"),
+        ser_backend=FakeSERBackend(),
+    )
+    assert res_over_exceeds.layer2.predicted_atempo == pytest.approx(3.0 / 2.208, abs=0.02)
+    assert res_over_exceeds.layer2.atempo_exceeds_limit is True
+    assert res_over_exceeds.passed is False
+    assert "atempo_exceeds_limit" in res_over_exceeds.warnings
+
+
 def test_whisper_second_pass_initial_prompt_confirms_or_resolves(
     tmp_path: Path, golden_wavs: dict[str, Path]
 ) -> None:

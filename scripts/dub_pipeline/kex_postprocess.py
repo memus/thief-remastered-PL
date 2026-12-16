@@ -4,7 +4,7 @@
 Kolejność:
 1. Konwersja surowego WAV kandydata do `pcm_s16le`, `22050 Hz`, `mono` (ffmpeg).
 2. Aplikacja `sound_profile` z `voice_profiles.json` (jeśli skonfigurowany dla głosu).
-3. Dla kwestii `must-sync` (z `sync_policy.json`): przyspieszenie `atempo` tak, aby `dur_pl <= dur_en`.
+3. Dla kwestii `must-sync` (z `sync_policy.json`): przyspieszenie `atempo` tak, aby `dur_pl <= sync_limit_s` (max EN/DE/FR, fallback `dur_en`).
 4. Weryfikacja końcowa `probe_wav` + `is_valid_kex_format` oraz czasu `must-sync`.
 """
 
@@ -42,6 +42,7 @@ class KexPostprocessResult:
     final_duration_s: float
     en_duration_s: float | None
     sync_mode: str
+    sync_limit_s: float | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -51,6 +52,7 @@ class KexPostprocessResult:
             "applied_atempo": round(self.applied_atempo, 4),
             "final_duration_s": round(self.final_duration_s, 3),
             "en_duration_s": round(self.en_duration_s, 3) if self.en_duration_s is not None else None,
+            "sync_limit_s": round(self.sync_limit_s, 3) if self.sync_limit_s is not None else None,
             "sync_mode": self.sync_mode,
         }
 
@@ -104,11 +106,16 @@ def _apply_voice_sound_profile(wav_path: Path, profile: dict[str, Any]) -> str:
     return str(profile.get("preset_name") or "convolution_dungeon_discrete")
 
 
-def _is_must_sync(sync_policy_path: Path, voice: str, stem: str) -> bool:
+def _lookup_must_sync_limit(
+    sync_policy_path: Path, voice: str, stem: str
+) -> tuple[bool, float | None]:
     if not sync_policy_path.is_file():
-        return False
-    must_sync_set = apply_atempo.load_must_sync_set(sync_policy_path)
-    return (voice.strip().lower(), stem.strip().upper()) in must_sync_set
+        return False, None
+    limits = apply_atempo.load_must_sync_limits(sync_policy_path)
+    key = (voice.strip().lower(), stem.strip().upper())
+    if key not in limits:
+        return False, None
+    return True, limits[key]
 
 
 def run_kex_postprocess(
@@ -132,7 +139,7 @@ def run_kex_postprocess(
         applied_profile = _apply_voice_sound_profile(output_wav, profile)
 
     # 3. Selective must-sync atempo
-    must_sync = _is_must_sync(cfg.sync_policy_path, voice, stem)
+    must_sync, configured_limit = _lookup_must_sync_limit(cfg.sync_policy_path, voice, stem)
     sync_mode = "must_sync" if must_sync else "free_duration"
     resolved_en_wav = en_wav if en_wav is not None else find_en_wav(cfg, voice, stem)
 
@@ -140,19 +147,27 @@ def run_kex_postprocess(
     if resolved_en_wav is not None and resolved_en_wav.is_file():
         en_dur, _, _, _ = apply_atempo.probe_wav(resolved_en_wav)
 
+    effective_limit: float | None = (
+        apply_atempo.resolve_effective_sync_limit(configured_limit, en_dur)
+        if must_sync
+        else None
+    )
+
     pl_dur, codec, sr, ch = apply_atempo.probe_wav(output_wav)
     applied_atempo_factor = 1.0
 
-    if must_sync and en_dur is not None and en_dur > 0.0 and pl_dur > en_dur:
+    if must_sync and effective_limit is not None and effective_limit > 0.0 and pl_dur > effective_limit:
         target_dur = (
-            min(en_dur - 0.03, en_dur * 0.985) if en_dur > 0.2 else en_dur * 0.96
+            min(effective_limit - 0.03, effective_limit * 0.985)
+            if effective_limit > 0.2
+            else effective_limit * 0.96
         )
         factor = pl_dur / max(target_dur, 0.05)
         apply_atempo.apply_atempo(output_wav, factor)
         applied_atempo_factor = factor
 
         pl_dur, codec, sr, ch = apply_atempo.probe_wav(output_wav)
-        if pl_dur > en_dur:
+        if pl_dur > effective_limit:
             factor2 = pl_dur / max(target_dur, 0.05)
             apply_atempo.apply_atempo(output_wav, factor2)
             applied_atempo_factor *= factor2
@@ -163,10 +178,10 @@ def run_kex_postprocess(
         raise KexVerifyError(
             f"Nieprawidłowy format KEX dla {output_wav}: {codec} {sr}Hz ch={ch}"
         )
-    if must_sync and en_dur is not None and pl_dur > en_dur:
+    if must_sync and effective_limit is not None and pl_dur > effective_limit:
         raise KexVerifyError(
             f"Przekroczony czas must-sync po atempo dla {output_wav}: "
-            f"PL={pl_dur:.3f}s > EN={en_dur:.3f}s"
+            f"PL={pl_dur:.3f}s > LIMIT={effective_limit:.3f}s"
         )
 
     return KexPostprocessResult(
@@ -177,6 +192,7 @@ def run_kex_postprocess(
         final_duration_s=pl_dur,
         en_duration_s=en_dur,
         sync_mode=sync_mode,
+        sync_limit_s=effective_limit,
     )
 
 

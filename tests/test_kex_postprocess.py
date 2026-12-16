@@ -114,6 +114,96 @@ class KexPostprocessTestCase(unittest.TestCase):
 
         _, codec, sr, ch = apply_atempo.probe_wav(out_wav)
         self.assertTrue(apply_atempo.is_valid_kex_format(codec, sr, ch))
+        self.assertIsNotNone(res.sync_limit_s)
+        self.assertAlmostEqual(res.sync_limit_s, 1.5, delta=0.05)
+
+    def test_must_sync_uses_sync_limit_s_skips_atempo_between_en_and_limit(self) -> None:
+        self.cfg.dub_work_dir.mkdir(parents=True, exist_ok=True)
+        self.cfg.sync_policy_path.write_text(
+            json.dumps(
+                {
+                    "must_sync": [
+                        {
+                            "voice": "THIEF1",
+                            "stem": "TH106100",
+                            "duration_en_s": 1.732,
+                            "duration_de_s": 2.208,
+                            "sync_limit_s": 2.208,
+                            "sync_limit_lang": "DE",
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+        en_wav = self.cfg.dub_work_dir / "src" / "THIEF1" / "TH106100.WAV"
+        _write_pcm_wav(en_wav, duration_s=1.732, sr=22050, channels=1)
+
+        raw_wav = self.cfg.candidates_dir / "THIEF1" / "TH106100" / "cand_01.wav"
+        _write_pcm_wav(raw_wav, duration_s=2.000, sr=22050, channels=1)
+
+        out_wav = self.cfg.local_snd_dir / "THIEF1" / "Polish" / "TH106100.WAV"
+        res = run_kex_postprocess(
+            raw_wav=raw_wav,
+            output_wav=out_wav,
+            voice="THIEF1",
+            stem="TH106100",
+            config=self.cfg,
+        )
+
+        self.assertTrue(res.kex_verified)
+        self.assertEqual(res.sync_mode, "must_sync")
+        self.assertEqual(res.applied_atempo, 1.0)
+        self.assertAlmostEqual(res.final_duration_s, 2.000, delta=0.02)
+        self.assertAlmostEqual(res.sync_limit_s, 2.208, delta=0.001)
+        self.assertEqual(res.to_dict()["sync_limit_s"], 2.208)
+
+    def test_must_sync_speeds_up_to_sync_limit_s_when_over_limit(self) -> None:
+        self.cfg.dub_work_dir.mkdir(parents=True, exist_ok=True)
+        self.cfg.sync_policy_path.write_text(
+            json.dumps(
+                {
+                    "must_sync": [
+                        {
+                            "voice": "THIEF1",
+                            "stem": "TH106100",
+                            "duration_en_s": 1.732,
+                            "duration_de_s": 2.208,
+                            "sync_limit_s": 2.208,
+                            "sync_limit_lang": "DE",
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+        en_wav = self.cfg.dub_work_dir / "src" / "THIEF1" / "TH106100.WAV"
+        _write_pcm_wav(en_wav, duration_s=1.732, sr=22050, channels=1)
+
+        raw_wav = self.cfg.candidates_dir / "THIEF1" / "TH106100" / "cand_01.wav"
+        _write_pcm_wav(raw_wav, duration_s=2.600, sr=22050, channels=1)
+
+        out_wav = self.cfg.local_snd_dir / "THIEF1" / "Polish" / "TH106100.WAV"
+        res = run_kex_postprocess(
+            raw_wav=raw_wav,
+            output_wav=out_wav,
+            voice="THIEF1",
+            stem="TH106100",
+            config=self.cfg,
+        )
+
+        self.assertTrue(res.kex_verified)
+        self.assertEqual(res.sync_mode, "must_sync")
+        self.assertGreater(res.applied_atempo, 1.0)
+        self.assertLessEqual(res.final_duration_s, 2.208)
+        self.assertGreater(res.final_duration_s, 1.90)
+        self.assertAlmostEqual(res.sync_limit_s, 2.208, delta=0.001)
 
 
 if __name__ == "__main__":

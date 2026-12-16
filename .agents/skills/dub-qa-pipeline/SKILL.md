@@ -43,7 +43,7 @@ For each line in `items`:
    4. **Free 2nd Whisper pass before `(b)`**: If `recommended_action == "confirm_local_error"` (1–2 suspect words), call `dub_evaluate_candidate(..., confirm_words_with_prompt=suspect_words)` (0 ElevenLabs credits).
       - If `passed` becomes `true`, stop loop (`qa_passed`).
    5. **Select escalation rung by error type**:
-      - **`(a)` Global error** (Layer 1 hard fail: clipping/empty/tail_clipped, hallucination, wrong register/prosody, or `predicted_atempo > 1.30`):
+      - **`(a)` Global error** (Layer 1 hard fail: clipping/empty/tail_clipped, hallucination, wrong register/prosody, or `predicted_atempo > 1.30`, where `must-sync` `predicted_atempo` is computed against `sync_limit_s = max(EN, DE, FR)` from `dub_work/sync_policy.json`, fallback `duration_en_s`):
         Call `dub_synthesize_candidate(..., escalation_step="a_params", ...)` adjusting `stability`, `similarity_boost`, `seed`, punctuation, Audio Tags, or shortening phrasing for `must_sync`.
       - **`(b)` Confirmed local 1–2 word error**:
         Apply phonetic respelling *only* in `text_tts` + call `dub_lexicon_propose(canonical=..., target=..., kind="respelling", scope=..., voice=..., stem=..., candidate_id=...)`, then `dub_synthesize_candidate(..., escalation_step="b_phonetic", applied_lexicon_rule_ids=[entry_id], ...)`.
