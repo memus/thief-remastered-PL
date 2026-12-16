@@ -81,6 +81,20 @@ class BatchQueueTestCase(unittest.TestCase):
                 "Hammer3", limit=0, queue_path=self.queue_path, state_path=self.state_path
             )
 
+    def test_extract_voice_handles_backslashes_and_nested_snd_parent_dir(self) -> None:
+        self.assertEqual(
+            batch_queue.extract_voice(r"local\snd\Hammer3\Polish\HM3AMB01.WAV"),
+            "Hammer3",
+        )
+        self.assertEqual(
+            batch_queue.extract_voice("/tmp/snd/workspace/local/snd/Hammer3/Polish/HM3AMB01.WAV"),
+            "Hammer3",
+        )
+        self.assertEqual(
+            batch_queue.extract_voice("snd/Garrett/English/GAR01.WAV"),
+            "Garrett",
+        )
+
     def test_ready_to_listen_and_rework_do_not_modify_review_state(self) -> None:
         batch_queue.init_batch(
             voice="Hammer3",

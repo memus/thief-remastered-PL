@@ -8,7 +8,7 @@ import json
 import os
 import sys
 import time
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 _REPO_ROOT = str(Path(__file__).resolve().parent.parent)
 if _REPO_ROOT not in sys.path:
@@ -51,13 +51,12 @@ def _atomic_write_json(path: Path, payload: dict) -> None:
 
 def extract_voice(path: str) -> str:
     """Wyciąga nazwę głosu ze ścieżki pliku WAV (np. local/snd/Hammer3/Polish/X.WAV)."""
-    parts = Path(path).parts
+    parts = PurePosixPath(path.replace("\\", "/")).parts
     lower_parts = [part.lower() for part in parts]
-    if "snd" in lower_parts:
-        snd_idx = lower_parts.index("snd")
-        if snd_idx + 1 < len(parts):
-            return parts[snd_idx + 1]
-    if len(parts) >= 3 and lower_parts[-2] == "polish":
+    for idx in range(len(lower_parts) - 2, -1, -1):
+        if lower_parts[idx] == "snd":
+            return parts[idx + 1]
+    if len(parts) >= 3 and lower_parts[-2] in ("polish", "english", "german", "french"):
         return parts[-3]
     if len(parts) >= 2:
         return parts[-2]
@@ -68,7 +67,10 @@ def load_review_state(state_path: Path = DEFAULT_REVIEW_STATE) -> dict:
     """Wczytuje rejestr review_state.json bez jego modyfikacji."""
     if not state_path.exists():
         return {"flagged": [], "reviewed": [], "last_file": None}
-    data = json.loads(state_path.read_text(encoding="utf-8"))
+    try:
+        data = json.loads(state_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Uszkodzony plik review_state.json ({state_path}): {exc}") from exc
     if not isinstance(data, dict):
         raise ValueError(f"Nieprawidłowy format review_state.json (oczekiwano obiektu): {state_path}")
     return {

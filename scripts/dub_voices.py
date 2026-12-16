@@ -296,9 +296,9 @@ def detect_volume(path: Path) -> tuple[float, float]:
     res = subprocess.run(cmd, capture_output=True, text=True, check=True)
     mean_m = re.search(r"mean_volume:\s*([-+]?\d+(?:\.\d+)?)\s*dB", res.stderr)
     max_m = re.search(r"max_volume:\s*([-+]?\d+(?:\.\d+)?)\s*dB", res.stderr)
-    mean_db = float(mean_m.group(1)) if mean_m else -20.0
-    max_db = float(max_m.group(1)) if max_m else -1.0
-    return mean_db, max_db
+    if mean_m is None or max_m is None:
+        raise ValueError(f"Failed to parse ffmpeg volumedetect output for {path}")
+    return float(mean_m.group(1)), float(max_m.group(1))
 
 
 def postprocess_audio(
@@ -306,7 +306,8 @@ def postprocess_audio(
 ) -> dict[str, Any]:
     """Trim silence, normalize volume to target_mean_db, encode pcm_s16le 22050Hz mono."""
     out_wav.parent.mkdir(parents=True, exist_ok=True)
-    tmp_trimmed = out_wav.with_suffix(".trimmed.wav")
+    tmp_trimmed = out_wav.with_name(f".{out_wav.name}.trimmed.wav")
+    tmp_out = out_wav.with_name(f".{out_wav.name}.tmp.wav")
 
     trim_filter = (
         "silenceremove=start_periods=1:start_silence=0.04:start_threshold=-50dB,"
@@ -314,56 +315,60 @@ def postprocess_audio(
         "silenceremove=start_periods=1:start_silence=0.08:start_threshold=-50dB,"
         "areverse"
     )
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-i",
-            str(raw_path),
-            "-af",
-            trim_filter,
-            "-ar",
-            "22050",
-            "-ac",
-            "1",
-            "-c:a",
-            "pcm_s16le",
-            str(tmp_trimmed),
-        ],
-        check=True,
-    )
+    try:
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-i",
+                str(raw_path),
+                "-af",
+                trim_filter,
+                "-ar",
+                "22050",
+                "-ac",
+                "1",
+                "-c:a",
+                "pcm_s16le",
+                str(tmp_trimmed),
+            ],
+            check=True,
+        )
 
-    cur_mean_db, cur_max_db = detect_volume(tmp_trimmed)
-    gain_db = max(-12.0, min(12.0, target_mean_db - cur_mean_db))
-    if cur_max_db + gain_db > -1.0:
-        gain_db = max(-12.0, -1.0 - cur_max_db)
+        cur_mean_db, cur_max_db = detect_volume(tmp_trimmed)
+        gain_db = max(-12.0, min(12.0, target_mean_db - cur_mean_db))
+        if cur_max_db + gain_db > -1.0:
+            gain_db = max(-12.0, -1.0 - cur_max_db)
 
-    af_chain = f"volume={gain_db:.2f}dB,alimiter=limit=0.95"
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-hide_banner",
-            "-loglevel",
-            "error",
-            "-i",
-            str(tmp_trimmed),
-            "-af",
-            af_chain,
-            "-ar",
-            "22050",
-            "-ac",
-            "1",
-            "-c:a",
-            "pcm_s16le",
-            str(out_wav),
-        ],
-        check=True,
-    )
-    tmp_trimmed.unlink(missing_ok=True)
+        af_chain = f"volume={gain_db:.2f}dB,alimiter=limit=0.95"
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-i",
+                str(tmp_trimmed),
+                "-af",
+                af_chain,
+                "-ar",
+                "22050",
+                "-ac",
+                "1",
+                "-c:a",
+                "pcm_s16le",
+                str(tmp_out),
+            ],
+            check=True,
+        )
+        os.replace(tmp_out, out_wav)
+    finally:
+        tmp_trimmed.unlink(missing_ok=True)
+        tmp_out.unlink(missing_ok=True)
 
     final_mean_db, final_max_db = detect_volume(out_wav)
     info = probe_audio(out_wav)
@@ -419,18 +424,42 @@ def elevenlabs_clone_voice(
         fields=[("name", voice_name), ("description", description)],
         files=[("files", sample) for sample in sample_paths],
     )
-    req = urllib.request.Request(
-        "https://api.elevenlabs.io/v1/voices/add",
+    raw = urlopen_with_retry(
+        url="https://api.elevenlabs.io/v1/voices/add",
         data=payload,
-        method="POST",
         headers={
             "xi-api-key": api_key,
             "Content-Type": f"multipart/form-data; boundary={boundary}",
         },
+        method="POST",
+        timeout=120,
     )
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        res_data = json.loads(resp.read().decode("utf-8"))
+    res_data = json.loads(raw.decode("utf-8"))
     return res_data["voice_id"]
+
+
+def _parse_retry_after(headers: Any) -> float | None:
+    if not headers:
+        return None
+    raw = headers.get("Retry-After")
+    if raw is None:
+        return None
+    raw_str = str(raw).strip()
+    if not raw_str:
+        return None
+    try:
+        return max(0.0, float(raw_str))
+    except ValueError:
+        pass
+    try:
+        from email.utils import parsedate_to_datetime
+
+        dt = parsedate_to_datetime(raw_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return max(0.0, (dt - datetime.now(timezone.utc)).total_seconds())
+    except (TypeError, ValueError, OverflowError):
+        return None
 
 
 def urlopen_with_retry(
@@ -441,7 +470,7 @@ def urlopen_with_retry(
     timeout: int = 120,
     max_retries: int = 4,
 ) -> bytes:
-    """Execute urllib request with exponential backoff on 429/5xx/network errors."""
+    """Execute urllib request with exponential backoff on 408/429/5xx/network errors."""
     delays = (2.0, 5.0, 10.0, 20.0)
     for attempt in range(max_retries + 1):
         req = urllib.request.Request(url, data=data, method=method, headers=dict(headers))
@@ -449,8 +478,13 @@ def urlopen_with_retry(
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
         except urllib.error.HTTPError as exc:
-            if exc.code in (429, 500, 502, 503, 504) and attempt < max_retries:
-                delay = delays[min(attempt, len(delays) - 1)]
+            if exc.code in (408, 429, 500, 502, 503, 504) and attempt < max_retries:
+                retry_after = _parse_retry_after(exc.headers)
+                delay = (
+                    retry_after
+                    if retry_after is not None
+                    else delays[min(attempt, len(delays) - 1)]
+                )
                 print(
                     f"  [RETRY] HTTP {exc.code}, sleeping {delay:.1f}s (attempt {attempt + 1}/{max_retries})...",
                     file=sys.stderr,
@@ -886,18 +920,29 @@ def load_overrides(path: Path) -> tuple[dict[str, str], set[str], dict[str, floa
             if isinstance(entry, dict):
                 if entry.get("skip"):
                     skipped.add(key)
-                elif entry.get("text_tts"):
-                    text_map[key] = str(entry["text_tts"])
+                elif "text_tts" in entry and entry["text_tts"] is not None:
+                    tts_val = str(entry["text_tts"])
+                    if tts_val.strip() == "":
+                        skipped.add(key)
+                    else:
+                        text_map[key] = tts_val
                 if entry.get("speed") is not None:
                     speed_map[key] = validate_speed(
                         float(entry["speed"]), f"{path.name}:{key}"
                     )
             elif isinstance(entry, str):
-                text_map[key] = entry
+                if entry.strip() == "":
+                    skipped.add(key)
+                else:
+                    text_map[key] = entry
     else:
         for stem, val in raw.items():
             if isinstance(val, str):
-                text_map[stem.upper()] = val
+                key = stem.upper()
+                if val.strip() == "":
+                    skipped.add(key)
+                else:
+                    text_map[key] = val
 
     return text_map, skipped, speed_map
 
@@ -914,6 +959,41 @@ def _first_not_none(*values: Any) -> Any:
     return None
 
 
+def _find_voice_profile_key(profiles: dict[str, Any], voice_name: str) -> str | None:
+    if voice_name in profiles:
+        return voice_name
+    target = voice_name.lower()
+    for key in profiles:
+        if key.lower() == target:
+            return key
+    return None
+
+
+def _get_voice_profile(profiles: dict[str, Any], voice_name: str) -> dict[str, Any]:
+    key = _find_voice_profile_key(profiles, voice_name)
+    if key is None:
+        return {}
+    profile = profiles.get(key)
+    return profile if isinstance(profile, dict) else {}
+
+
+def _merge_cloned_profile(
+    profiles: dict[str, Any],
+    voice_name: str,
+    voice_id: str,
+    cloned_from: list[str],
+    updated_at: str,
+) -> None:
+    """Merge cloned voice fields into an existing profile entry without wiping settings."""
+    key = _find_voice_profile_key(profiles, voice_name) or voice_name
+    existing = profiles.get(key)
+    entry = dict(existing) if isinstance(existing, dict) else {}
+    entry["voice_id"] = voice_id
+    entry["cloned_from"] = cloned_from
+    entry["updated_at"] = updated_at
+    profiles[key] = entry
+
+
 def resolve_voice_settings(
     profiles: dict[str, Any],
     voice_name: str,
@@ -922,9 +1002,7 @@ def resolve_voice_settings(
     cli_similarity_boost: float | None = None,
 ) -> tuple[str, float, float]:
     """Resolve (model_id, stability, similarity_boost): CLI > voice_profiles.json > defaults."""
-    profile = profiles.get(voice_name)
-    if not isinstance(profile, dict):
-        profile = {}
+    profile = _get_voice_profile(profiles, voice_name)
     top_settings = profile.get("voice_settings")
     if not isinstance(top_settings, dict):
         top_settings = {}
@@ -1016,15 +1094,24 @@ def save_json(path: Path, data: Any) -> None:
     atomic_write_json(path, data)
 
 
-def find_raw_audio(raw_dir: Path, stem: str) -> Path | None:
-    """Find a raw audio file (mp3/wav) matching stem case-insensitively."""
+def build_raw_audio_index(raw_dir: Path) -> dict[str, Path]:
+    """Index raw_dir once (O(N)), mapping uppercase stem -> first matching mp3/wav path."""
     if not raw_dir.exists():
-        return None
-    stem_upper = stem.upper()
+        return {}
+    index: dict[str, Path] = {}
     for p in sorted(raw_dir.iterdir()):
-        if p.is_file() and p.stem.upper() == stem_upper and p.suffix.lower() in (".mp3", ".wav"):
-            return p
-    return None
+        if p.is_file() and p.suffix.lower() in (".mp3", ".wav"):
+            index.setdefault(p.stem.upper(), p)
+    return index
+
+
+def find_raw_audio(
+    raw_dir: Path, stem: str, index: dict[str, Path] | None = None
+) -> Path | None:
+    """Find a raw audio file (mp3/wav) matching stem case-insensitively."""
+    if index is not None:
+        return index.get(stem.upper())
+    return build_raw_audio_index(raw_dir).get(stem.upper())
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -1189,7 +1276,7 @@ def main(argv: list[str] | None = None) -> int:
     api_key = load_api_key(repo_dir)
 
     if args.clone_only:
-        voice_id = args.voice_id or profiles.get(exact_voice_dir, {}).get("voice_id")
+        voice_id = args.voice_id or _get_voice_profile(profiles, exact_voice_dir).get("voice_id")
         if voice_id:
             print(f"Voice '{exact_voice_dir}' already has voice_id={voice_id} in {profiles_path}")
             return 0
@@ -1215,11 +1302,13 @@ def main(argv: list[str] | None = None) -> int:
             chosen,
             f"Cloned voice for Thief Remastered PL ({exact_voice_dir})",
         )
-        profiles[exact_voice_dir] = {
-            "voice_id": voice_id,
-            "cloned_from": [c.name for c in chosen],
-            "updated_at": now_iso(),
-        }
+        _merge_cloned_profile(
+            profiles,
+            exact_voice_dir,
+            voice_id,
+            [c.name for c in chosen],
+            now_iso(),
+        )
         save_json(profiles_path, profiles)
         print(f"Cloned voice_id={voice_id} saved to {profiles_path}")
         return 0
@@ -1280,8 +1369,8 @@ def main(argv: list[str] | None = None) -> int:
             try:
                 mean_db, _ = detect_volume(rf)
                 sample_vols.append(mean_db)
-            except subprocess.CalledProcessError:
-                pass
+            except (subprocess.CalledProcessError, ValueError) as exc:
+                print(f"  [WARN] Skipping volume sample {rf.name}: {exc}", file=sys.stderr)
         if sample_vols:
             target_mean_db = round(statistics.median(sample_vols), 2)
 
@@ -1290,6 +1379,7 @@ def main(argv: list[str] | None = None) -> int:
     total_chars = 0
     skipped_nv = 0
     skipped_untr = 0
+    skipped_missing = 0
     already_done = 0
 
     for archive_path, vdir, fname in entries:
@@ -1325,7 +1415,15 @@ def main(argv: list[str] | None = None) -> int:
                 }
             continue
 
-        assert pl_text is not None
+        if pl_text is None:
+            skipped_missing += 1
+            if not args.dry_run:
+                manifest["items"][item_key] = {
+                    "status": "skipped_missing_pl",
+                    "source_path": archive_path,
+                    "updated_at": now_iso(),
+                }
+            continue
         if (
             not args.allow_untranslated
             and stem not in overrides
@@ -1379,6 +1477,7 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"Voice={exact_voice_dir} | Total={len(entries)} | AlreadyDone={already_done} | "
         f"NonVerbalSkip={skipped_nv} | UntranslatedSkip={skipped_untr} | "
+        f"MissingPLSkip={skipped_missing} | "
         f"ToProcess={len(planned)} | EstChars={total_chars} | TargetMeanDB={target_mean_db} | "
         f"Model={model_id} | Stability={stability} | SimilarityBoost={similarity_boost}"
     )
@@ -1408,7 +1507,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     # Resolve voice_id if we will call ElevenLabs API
-    voice_id = args.voice_id or profiles.get(exact_voice_dir, {}).get("voice_id")
+    voice_id = args.voice_id or _get_voice_profile(profiles, exact_voice_dir).get("voice_id")
 
     if not args.postprocess_only and planned:
         if not api_key:
@@ -1445,18 +1544,21 @@ def main(argv: list[str] | None = None) -> int:
                 chosen,
                 f"Cloned voice for Thief Remastered PL ({exact_voice_dir})",
             )
-            profiles[exact_voice_dir] = {
-                "voice_id": voice_id,
-                "cloned_from": [c.name for c in chosen],
-                "updated_at": now_iso(),
-            }
+            _merge_cloned_profile(
+                profiles,
+                exact_voice_dir,
+                voice_id,
+                [c.name for c in chosen],
+                now_iso(),
+            )
             save_json(profiles_path, profiles)
             print(f"Cloned voice_id={voice_id} saved to {profiles_path}")
 
     # Process planned items
+    raw_index = build_raw_audio_index(raw_dir)
     processed_count = 0
     for item in planned:
-        raw_path = find_raw_audio(raw_dir, item["stem"])
+        raw_path = find_raw_audio(raw_dir, item["stem"], index=raw_index)
         should_synthesize = not args.postprocess_only and (raw_path is None or args.force)
         if should_synthesize:
             assert api_key and voice_id
@@ -1473,6 +1575,7 @@ def main(argv: list[str] | None = None) -> int:
                     speed=item.get("speed"),
                 )
                 raw_path = raw_mp3
+                raw_index[item["stem"].upper()] = raw_mp3
                 manifest["total_chars_used"] = (
                     manifest.get("total_chars_used", 0) + item["chars"]
                 )
