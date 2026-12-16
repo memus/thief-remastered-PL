@@ -564,5 +564,23 @@ class TestDetectVolumeAndRawIndex(unittest.TestCase):
             self.assertIsNone(dub_voices.find_raw_audio(raw_dir, "MISSING", index=index))
 
 
+class TestMediaSubprocessTimeouts(unittest.TestCase):
+    def test_dub_voices_ffmpeg_ffprobe_calls_enforce_timeout_and_stderr(self) -> None:
+        import subprocess
+        from unittest import mock
+
+        recorded: list[dict] = []
+
+        def fake_run(cmd, **kwargs):
+            recorded.append({"cmd": cmd, **kwargs})
+            raise subprocess.CalledProcessError(1, cmd, output="", stderr="ffprobe boom")
+
+        with mock.patch.object(subprocess, "run", side_effect=fake_run):
+            with self.assertRaises(subprocess.CalledProcessError) as ctx:
+                dub_voices.probe_audio(Path("/tmp/nonexistent.wav"))
+            self.assertIsNotNone(recorded[0].get("timeout"))
+            self.assertIn("ffprobe boom", str(ctx.exception))
+
+
 if __name__ == "__main__":
     unittest.main()

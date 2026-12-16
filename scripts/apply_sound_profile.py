@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import argparse
+import datetime as dt
+import hashlib
 import json
 import math
 import sys
@@ -14,7 +16,16 @@ from typing import Any
 import numpy as np
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+if str(REPO_DIR) not in sys.path:
+    sys.path.insert(0, str(REPO_DIR))
+
+try:
+    from scripts.dub_pipeline.atomic_io import locked_read_modify_write_json
+except ImportError:
+    from dub_pipeline.atomic_io import locked_read_modify_write_json
+
 DEFAULT_PROFILES_PATH = REPO_DIR / "dub_work" / "voice_profiles.json"
+DEFAULT_MANIFEST_PATH = REPO_DIR / "dub_work" / "manifest.json"
 EXPECTED_SAMPLE_RATE = 22050
 MAX_PEAK_DB = -0.5
 
@@ -77,6 +88,139 @@ BUILTIN_PRESETS: dict[str, dict[str, Any]] = {
         },
     },
 }
+
+
+def _require_number(cfg: dict[str, Any], key: str) -> float:
+    val = cfg.get(key)
+    if isinstance(val, bool) or not isinstance(val, (int, float)) or not math.isfinite(float(val)):
+        raise ValueError(f"sound_profile.fx_chain.reverb.{key} must be a finite number, got {val!r}")
+    return float(val)
+
+
+def validate_sound_profile(profile: dict[str, Any]) -> dict[str, Any]:
+    """Validate sound_profile schema and numeric bounds, returning reverb_cfg."""
+    if not isinstance(profile, dict):
+        raise ValueError("sound_profile must be a JSON object")
+    fx_chain = profile.get("fx_chain")
+    if not isinstance(fx_chain, dict):
+        raise ValueError("sound_profile.fx_chain must be a JSON object")
+    reverb_cfg = fx_chain.get("reverb")
+    if not isinstance(reverb_cfg, dict):
+        raise ValueError("sound_profile.fx_chain.reverb must be a JSON object")
+    if reverb_cfg.get("type") != "convolution_dungeon_discrete":
+        raise ValueError(
+            f"Unsupported reverb type: {reverb_cfg.get('type')!r}"
+        )
+
+    ir_length_s = _require_number(reverb_cfg, "ir_length_s")
+    if not (0.0 < ir_length_s <= 30.0):
+        raise ValueError(f"ir_length_s out of bounds (0, 30]: {ir_length_s}")
+    rt60_s = _require_number(reverb_cfg, "rt60_s")
+    if not (0.0 < rt60_s <= 30.0):
+        raise ValueError(f"rt60_s out of bounds (0, 30]: {rt60_s}")
+    tail_s = _require_number(reverb_cfg, "tail_s")
+    if not (0.0 <= tail_s <= 30.0):
+        raise ValueError(f"tail_s out of bounds [0, 30]: {tail_s}")
+    late_start_s = _require_number(reverb_cfg, "late_start_s")
+    if late_start_s < 0.0:
+        raise ValueError(f"late_start_s must be >= 0: {late_start_s}")
+    late_density = _require_number(reverb_cfg, "late_density")
+    if not (0.0 <= late_density <= 1.0):
+        raise ValueError(f"late_density out of bounds [0, 1]: {late_density}")
+    for non_neg_key in ("late_gain", "hp_hz", "hf_damp_hz", "dry_gain", "wet_gain"):
+        if _require_number(reverb_cfg, non_neg_key) < 0.0:
+            raise ValueError(f"{non_neg_key} must be >= 0")
+
+    ir_seed = reverb_cfg.get("ir_seed")
+    if isinstance(ir_seed, bool) or not isinstance(ir_seed, int):
+        raise ValueError(f"ir_seed must be an integer, got {ir_seed!r}")
+
+    early = reverb_cfg.get("early_reflections_ms")
+    if not isinstance(early, list):
+        raise ValueError("early_reflections_ms must be a list of [delay_ms, amp] pairs")
+    for idx, item in enumerate(early):
+        if (
+            not isinstance(item, (list, tuple))
+            or len(item) != 2
+            or isinstance(item[0], bool)
+            or isinstance(item[1], bool)
+            or not isinstance(item[0], (int, float))
+            or not isinstance(item[1], (int, float))
+            or float(item[0]) < 0.0
+        ):
+            raise ValueError(f"Invalid early_reflections_ms[{idx}]: {item!r}")
+
+    return reverb_cfg
+
+
+def compute_sound_profile_hash(profile: dict[str, Any]) -> str:
+    """Compute a deterministic SHA-256 hex digest for a sound_profile dictionary."""
+    canonical = json.dumps(profile, sort_keys=True, ensure_ascii=True, separators=(",", ":"))
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:16]
+
+
+def _manifest_keys_for_wav(voice_name: str, fname_lower: str) -> tuple[str, str]:
+    v_lower = voice_name.strip().lower()
+    return (f"thief.kpf:{v_lower}/{fname_lower}", f"thief-ttm.kpf:{v_lower}/{fname_lower}")
+
+
+def _is_already_applied_in_manifest(
+    manifest_items: dict[str, Any],
+    voice_name: str,
+    fname_lower: str,
+    profile_hash: str,
+) -> bool:
+    prefixes = (f"thief.kpf:{voice_name.strip().lower()}/", f"thief-ttm.kpf:{voice_name.strip().lower()}/")
+    for k, entry in manifest_items.items():
+        if not isinstance(entry, dict):
+            continue
+        kl = k.lower()
+        if any(kl == f"{p}{fname_lower}" for p in prefixes):
+            sp = entry.get("sound_profile")
+            if isinstance(sp, dict) and sp.get("preset_hash") == profile_hash:
+                return True
+    return False
+
+
+def _update_manifest_sound_profile(
+    manifest_path: Path,
+    voice_name: str,
+    updates: dict[str, tuple[float, str | None, str | None]],
+) -> int:
+    """Atomically update duration_s and sound_profile metadata in manifest.json."""
+    if not manifest_path.is_file() or not updates:
+        return 0
+    count = 0
+    prefixes = (f"thief.kpf:{voice_name.strip().lower()}/", f"thief-ttm.kpf:{voice_name.strip().lower()}/")
+    now_iso = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+
+    def _modify(manifest: dict[str, Any]) -> dict[str, Any]:
+        nonlocal count
+        count = 0
+        items = manifest.get("items", {})
+        lower_lookup = {k.lower(): k for k in items if k.lower().startswith(prefixes)}
+        for fname_lower, (new_dur, preset_name, preset_hash) in updates.items():
+            for prefix in prefixes:
+                key = lower_lookup.get(f"{prefix}{fname_lower}")
+                if not key:
+                    continue
+                entry = items[key]
+                entry["duration_s"] = round(new_dur, 3)
+                if isinstance(entry.get("postprocess"), dict):
+                    entry["postprocess"]["duration_s"] = round(new_dur, 3)
+                if preset_hash is None:
+                    entry.pop("sound_profile", None)
+                else:
+                    entry["sound_profile"] = {
+                        "preset_name": preset_name,
+                        "preset_hash": preset_hash,
+                        "applied_at": now_iso,
+                    }
+                count += 1
+        return manifest
+
+    locked_read_modify_write_json(manifest_path, _modify)
+    return count
 
 
 def load_voice_sound_profile(profiles_path: Path, voice: str) -> tuple[str, dict[str, Any]]:
@@ -215,7 +359,7 @@ def collect_wav_files(voice_dir: Path, files_arg: str | None) -> list[Path]:
     return [p for p in wavs if p.stem.upper() in wanted]
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Apply sound_profile FX from voice_profiles.json to Polish WAV files."
     )
@@ -244,22 +388,39 @@ def main() -> int:
         default=DEFAULT_PROFILES_PATH,
         help=f"Path to voice_profiles.json (default: {DEFAULT_PROFILES_PATH})",
     )
+    parser.add_argument(
+        "--manifest",
+        type=Path,
+        default=None,
+        help=f"Path to manifest.json (default: <REPO_DIR>/dub_work/manifest.json)",
+    )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Re-apply sound_profile even if manifest already records the same preset_hash",
+    )
     parser.add_argument("--dry-run", action="store_true", help="Report files without modifying")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     if args.preset:
         voice_name = args.voice.strip()
         profile = BUILTIN_PRESETS[args.preset]
     else:
         voice_name, profile = load_voice_sound_profile(args.profiles, args.voice)
-    fx_chain = profile.get("fx_chain", {})
-    reverb_cfg = fx_chain.get("reverb", {})
-    if reverb_cfg.get("type") != "convolution_dungeon_discrete":
-        print(
-            f"Unsupported reverb type for {voice_name}: {reverb_cfg.get('type')}",
-            file=sys.stderr,
-        )
+
+    try:
+        reverb_cfg = validate_sound_profile(profile)
+    except ValueError as exc:
+        print(f"Invalid sound_profile for {voice_name}: {exc}", file=sys.stderr)
         return 1
+
+    profile_hash = compute_sound_profile_hash(profile)
+    preset_name = str(profile.get("preset_name") or reverb_cfg.get("type"))
+    manifest_path = args.manifest if args.manifest is not None else (REPO_DIR / "dub_work" / "manifest.json")
+
+    manifest_items: dict[str, Any] = {}
+    if manifest_path.is_file():
+        manifest_items = json.loads(manifest_path.read_text(encoding="utf-8")).get("items", {})
 
     voice_dir = REPO_DIR / "local" / "snd" / voice_name / "Polish"
     wavs = collect_wav_files(voice_dir, args.files)
@@ -277,21 +438,48 @@ def main() -> int:
         for name in args.undo_preset
     ]
     print(
-        f"voice={voice_name} preset={profile.get('preset_name')} "
-        f"undo={args.undo_preset} files={len(wavs)} dry_run={args.dry_run}"
+        f"voice={voice_name} preset={preset_name} hash={profile_hash} "
+        f"undo={args.undo_preset} files={len(wavs)} force={args.force} dry_run={args.dry_run}"
     )
 
+    manifest_updates: dict[str, tuple[float, str | None, str | None]] = {}
+    skipped = 0
+    processed_count = 0
+
     for wav_path in wavs:
+        fname_lower = wav_path.name.lower()
+        if (
+            not args.force
+            and not args.only_undo
+            and not args.undo_preset
+            and _is_already_applied_in_manifest(manifest_items, voice_name, fname_lower, profile_hash)
+        ):
+            skipped += 1
+            continue
+
         samples, sr = read_wav_mono_f64(wav_path)
         if args.dry_run:
+            processed_count += 1
             continue
         cur = samples
         for _, u_cfg, u_ir in undo_steps:
             cur = undo_convolution_reverb(cur, u_ir, u_cfg, sr)
         processed = cur if args.only_undo else apply_convolution_reverb(cur, ir, reverb_cfg, sr)
         write_wav_mono_s16(wav_path, processed, sr)
+        new_dur = len(processed) / float(sr)
+        if args.only_undo:
+            manifest_updates[fname_lower] = (new_dur, None, None)
+        else:
+            manifest_updates[fname_lower] = (new_dur, preset_name, profile_hash)
+        processed_count += 1
 
-    print(f"Done: {'checked' if args.dry_run else 'processed'} {len(wavs)} WAV files for {voice_name}.")
+    if not args.dry_run and manifest_updates:
+        _update_manifest_sound_profile(manifest_path, voice_name, manifest_updates)
+
+    print(
+        f"Done: {'checked' if args.dry_run else 'processed'} {processed_count} WAV files "
+        f"(skipped={skipped}) for {voice_name}."
+    )
     return 0
 
 
