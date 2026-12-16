@@ -18,6 +18,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Iterable
 
+from scripts.dub_pipeline.atomic_io import atomic_write_json
 from scripts.dub_pipeline.config import PipelineConfig
 
 SCHEMA_VERSION = 1
@@ -131,22 +132,20 @@ def load_lexicon(path: Path | None = None) -> list[LexiconEntry]:
     return [LexiconEntry.from_dict(item) for item in entries_raw if isinstance(item, dict)]
 
 
-def save_lexicon(entries: Iterable[LexiconEntry], path: Path | None = None) -> Path:
-    """Atomowo zapisuje `tts_lexicon.json` (.tmp + os.replace)."""
+def save_lexicon(
+    entries: Iterable[LexiconEntry],
+    path: Path | None = None,
+    *,
+    lock: bool = True,
+) -> Path:
+    """Atomowo zapisuje `tts_lexicon.json` (NamedTemporaryFile + os.replace + flock)."""
     target_path = path if path is not None else PipelineConfig.from_env().tts_lexicon_path
-    target_path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "schema_version": SCHEMA_VERSION,
         "updated_at": _now_iso(),
         "entries": [entry.to_dict() for entry in entries],
     }
-    tmp_path = target_path.with_suffix(target_path.suffix + ".tmp")
-    tmp_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    os.replace(tmp_path, target_path)
-    return target_path
+    return atomic_write_json(target_path, payload, lock=lock)
 
 
 def _preserve_case(matched: str, replacement: str) -> str:

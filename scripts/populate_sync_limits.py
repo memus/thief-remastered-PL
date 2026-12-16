@@ -19,6 +19,7 @@ if str(REPO_DIR) not in sys.path:
     sys.path.insert(0, str(REPO_DIR))
 
 from scripts import game_paths
+from scripts.dub_pipeline.atomic_io import atomic_write_json
 
 DEFAULT_SYNC_CONFIG = REPO_DIR / "dub_work" / "sync_policy.json"
 
@@ -126,10 +127,7 @@ def populate_sync_limits(
             entry["sync_limit_lang"] = best_lang
 
     if write:
-        sync_policy_path.write_text(
-            json.dumps(data, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        atomic_write_json(sync_policy_path, data)
     return data
 
 

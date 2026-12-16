@@ -548,6 +548,63 @@ class ReviewWavsBatchTestCase(unittest.TestCase):
         saved_review = json.loads(self.state_path.read_text(encoding="utf-8"))
         self.assertEqual(set(saved_review.keys()), {"flagged", "reviewed", "last_file", "updated_at"})
 
+    def test_load_state_fails_fast_on_malformed_json(self) -> None:
+        self.state_path.write_text("{broken json", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            review_wavs.load_state(self.state_path)
+
+    def test_check_batch_reload_tracks_review_state_mtime_and_merges(self) -> None:
+        tui, _ = self._make_tui(batch_mode=False)
+        # Lokalnie odznaczamy batch_paths[1] z flagged
+        idx_p1 = tui.files.index(self.batch_paths[1])
+        tui._toggle_flag(idx_p1)
+        self.assertEqual(tui.flagged, {self.batch_paths[0], self.batch_paths[2]})
+
+        # Zewnętrzny proces przenosi batch_paths[0] z flagged do reviewed
+        new_mtime = self.state_path.stat().st_mtime_ns + 1_000_000_000
+        self.state_path.write_text(
+            json.dumps(
+                {
+                    "flagged": [self.batch_paths[1], self.batch_paths[2]],
+                    "reviewed": [self.batch_paths[0], self.all_paths[3].as_posix()],
+                    "last_file": None,
+                }
+            ),
+            encoding="utf-8",
+        )
+        os.utime(self.state_path, ns=(new_mtime, new_mtime))
+
+        self.assertTrue(tui.check_batch_reload())
+        self.assertEqual(tui.flagged, {self.batch_paths[2]})
+        self.assertEqual(tui.reviewed, {self.batch_paths[0], self.all_paths[3].as_posix()})
+
+    def test_run_merges_external_review_state_before_saving_on_exit(self) -> None:
+        tui, win = self._make_tui(batch_mode=False)
+        idx_p1 = tui.files.index(self.batch_paths[1])
+        tui._toggle_flag(idx_p1)
+
+        # Zewnętrzny proces aktualizuje review_state.json tuż przed wyjściem z TUI
+        new_mtime = self.state_path.stat().st_mtime_ns + 1_000_000_000
+        self.state_path.write_text(
+            json.dumps(
+                {
+                    "flagged": [self.batch_paths[1], self.batch_paths[2]],
+                    "reviewed": [self.batch_paths[0], self.all_paths[3].as_posix()],
+                    "last_file": None,
+                }
+            ),
+            encoding="utf-8",
+        )
+        os.utime(self.state_path, ns=(new_mtime, new_mtime))
+
+        win.getch = lambda: ord("q")
+        with patch("curses.curs_set"), patch("curses.mousemask"), patch("curses.has_colors", return_value=False):
+            tui.run()
+
+        saved = json.loads(self.state_path.read_text(encoding="utf-8"))
+        self.assertEqual(saved["flagged"], [self.batch_paths[2]])
+        self.assertEqual(saved["reviewed"], sorted([self.batch_paths[0], self.all_paths[3].as_posix()]))
+
 
 if __name__ == "__main__":
     unittest.main()
