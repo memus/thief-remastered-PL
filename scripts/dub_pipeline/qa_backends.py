@@ -93,16 +93,7 @@ class SileroVADBackend:
         ]
 
 
-def _preload_nvidia_libs() -> None:
-    venv_lib = Path(sys.prefix) / "lib"
-    for lib_dir in venv_lib.glob("python*/site-packages/nvidia/*/lib"):
-        for so_name in ("libcublas.so.12", "libcublasLt.so.12", "libcudnn.so.9"):
-            candidate = lib_dir / so_name
-            if candidate.exists():
-                try:
-                    ctypes.CDLL(str(candidate), mode=ctypes.RTLD_GLOBAL)
-                except OSError:
-                    pass
+from scripts.dub_pipeline.runtime import preload_nvidia_libs as _preload_nvidia_libs
 
 
 class FasterWhisperBackend:

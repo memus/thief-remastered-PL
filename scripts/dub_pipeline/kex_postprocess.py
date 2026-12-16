@@ -13,7 +13,6 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import subprocess
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -25,6 +24,7 @@ from scripts.dub_pipeline.config import (
     find_en_wav,
     lookup_sound_profile,
 )
+from scripts.dub_pipeline.runtime import run_media_subprocess
 
 
 class KexVerifyError(RuntimeError):
@@ -65,7 +65,7 @@ def convert_to_kex_pcm(src_wav: Path, dst_wav: Path) -> None:
     dst_wav.parent.mkdir(parents=True, exist_ok=True)
     tmp_wav = dst_wav.with_suffix(".kex.tmp.wav")
     try:
-        subprocess.run(
+        run_media_subprocess(
             [
                 "ffmpeg",
                 "-y",
@@ -82,7 +82,7 @@ def convert_to_kex_pcm(src_wav: Path, dst_wav: Path) -> None:
                 "pcm_s16le",
                 str(tmp_wav),
             ],
-            check=True,
+            text=True,
         )
         os.replace(tmp_wav, dst_wav)
     except BaseException:
@@ -91,12 +91,10 @@ def convert_to_kex_pcm(src_wav: Path, dst_wav: Path) -> None:
 
 
 def _apply_voice_sound_profile(wav_path: Path, profile: dict[str, Any]) -> str:
-    fx_chain = profile.get("fx_chain", {})
-    reverb_cfg = fx_chain.get("reverb", {})
-    if reverb_cfg.get("type") != "convolution_dungeon_discrete":
-        raise KexVerifyError(
-            f"Nieobsługiwany typ sound_profile: {reverb_cfg.get('type')!r}"
-        )
+    try:
+        reverb_cfg = apply_sound_profile.validate_sound_profile(profile)
+    except ValueError as exc:
+        raise KexVerifyError(f"Nieprawidłowy sound_profile: {exc}") from exc
     ir = apply_sound_profile.build_dungeon_ir(
         reverb_cfg, apply_sound_profile.EXPECTED_SAMPLE_RATE
     )
@@ -157,20 +155,20 @@ def run_kex_postprocess(
     applied_atempo_factor = 1.0
 
     if must_sync and effective_limit is not None and effective_limit > 0.0 and pl_dur > effective_limit:
-        target_dur = (
-            min(effective_limit - 0.03, effective_limit * 0.985)
-            if effective_limit > 0.2
-            else effective_limit * 0.96
+        target_dur, factor = apply_atempo.compute_atempo_target_and_factor(
+            pl_dur, effective_limit
         )
-        factor = pl_dur / max(target_dur, 0.05)
         apply_atempo.apply_atempo(output_wav, factor)
         applied_atempo_factor = factor
 
         pl_dur, codec, sr, ch = apply_atempo.probe_wav(output_wav)
         if pl_dur > effective_limit:
-            factor2 = pl_dur / max(target_dur, 0.05)
+            factor2 = pl_dur / target_dur
             apply_atempo.apply_atempo(output_wav, factor2)
             applied_atempo_factor *= factor2
+            pl_dur, codec, sr, ch = apply_atempo.probe_wav(output_wav)
+        if pl_dur > effective_limit and effective_limit < 0.06:
+            apply_atempo.trim_wav_duration(output_wav, target_dur)
             pl_dur, codec, sr, ch = apply_atempo.probe_wav(output_wav)
 
     # 4. Weryfikacja końcowa KEX

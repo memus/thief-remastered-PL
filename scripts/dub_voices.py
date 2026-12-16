@@ -42,8 +42,10 @@ if _REPO_ROOT not in sys.path:
 
 try:
     from scripts.dub_pipeline.atomic_io import atomic_write_json
+    from scripts.dub_pipeline.runtime import run_media_subprocess
 except ImportError:
     from dub_pipeline.atomic_io import atomic_write_json
+    from dub_pipeline.runtime import run_media_subprocess
 import sys
 import time
 import urllib.error
@@ -266,7 +268,7 @@ def probe_audio(path: Path) -> dict[str, Any]:
         "json",
         str(path),
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True, check=True)
+    res = run_media_subprocess(cmd, text=True)
     data = json.loads(res.stdout)
     stream = (data.get("streams") or [{}])[0]
     fmt = data.get("format") or {}
@@ -293,7 +295,7 @@ def detect_volume(path: Path) -> tuple[float, float]:
         "null",
         "-",
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True, check=True)
+    res = run_media_subprocess(cmd, text=True)
     mean_m = re.search(r"mean_volume:\s*([-+]?\d+(?:\.\d+)?)\s*dB", res.stderr)
     max_m = re.search(r"max_volume:\s*([-+]?\d+(?:\.\d+)?)\s*dB", res.stderr)
     mean_db = float(mean_m.group(1)) if mean_m else -20.0
@@ -314,7 +316,7 @@ def postprocess_audio(
         "silenceremove=start_periods=1:start_silence=0.08:start_threshold=-50dB,"
         "areverse"
     )
-    subprocess.run(
+    run_media_subprocess(
         [
             "ffmpeg",
             "-y",
@@ -333,7 +335,7 @@ def postprocess_audio(
             "pcm_s16le",
             str(tmp_trimmed),
         ],
-        check=True,
+        text=True,
     )
 
     cur_mean_db, cur_max_db = detect_volume(tmp_trimmed)
@@ -342,7 +344,7 @@ def postprocess_audio(
         gain_db = max(-12.0, -1.0 - cur_max_db)
 
     af_chain = f"volume={gain_db:.2f}dB,alimiter=limit=0.95"
-    subprocess.run(
+    run_media_subprocess(
         [
             "ffmpeg",
             "-y",
@@ -361,7 +363,7 @@ def postprocess_audio(
             "pcm_s16le",
             str(out_wav),
         ],
-        check=True,
+        text=True,
     )
     tmp_trimmed.unlink(missing_ok=True)
 
