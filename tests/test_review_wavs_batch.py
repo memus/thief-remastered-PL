@@ -605,6 +605,74 @@ class ReviewWavsBatchTestCase(unittest.TestCase):
         self.assertEqual(saved["flagged"], [self.batch_paths[2]])
         self.assertEqual(saved["reviewed"], sorted([self.batch_paths[0], self.all_paths[3].as_posix()]))
 
+    def test_main_checks_mpv_availability_at_startup(self) -> None:
+        import io
+        from contextlib import redirect_stderr
+
+        err = io.StringIO()
+        with (
+            patch("shutil.which", return_value=None),
+            patch("sys.argv", ["review_wavs.py", "--batch", "--batch-queue", str(self.queue_path)]),
+            redirect_stderr(err),
+        ):
+            rc = review_wavs.main()
+        self.assertEqual(rc, 1)
+        self.assertIn("mpv", err.getvalue().lower())
+
+    def test_start_play_raw_verifies_target_wav_exists_before_spawning_mpv(self) -> None:
+        tui, _win = self._make_tui(batch_mode=False)
+        missing_path = str(self.root / "nonexistent.wav")
+        with patch("subprocess.Popen") as popen_mock:
+            tui._start_play_raw(0, missing_path, "Odtwarzanie [PL]")
+        popen_mock.assert_not_called()
+        self.assertIsNone(tui.playing_idx)
+        self.assertIn("Brak", tui.status_msg)
+
+    def test_curses_errors_during_draw_prompt_and_setup_are_caught(self) -> None:
+        import curses
+
+        tui, win = self._make_tui(batch_mode=True)
+        win.addnstr = MagicMock(side_effect=curses.error("addnstr failed"))
+        win.refresh = MagicMock(side_effect=curses.error("refresh failed"))
+        win.move = MagicMock(side_effect=curses.error("move failed"))
+        win.clrtoeol = MagicMock(side_effect=curses.error("clrtoeol failed"))
+        win.getch = MagicMock(side_effect=[curses.error("resize"), ord("q")])
+        win.wch_queue = ["\x1b"]
+
+        with (
+            patch("curses.curs_set", side_effect=curses.error("curs_set failed")),
+            patch("curses.mousemask", side_effect=curses.error("mousemask failed")),
+            patch("curses.has_colors", return_value=False),
+        ):
+            tui._draw()
+            tui._prompt_note()
+            tui.run()
+
+    def test_english_wav_resolver_extracts_from_kpf_atomically(self) -> None:
+        import zipfile
+
+        game_dir = self.root / "game"
+        game_dir.mkdir()
+        kpf_path = game_dir / "thief.kpf"
+        with zipfile.ZipFile(kpf_path, "w") as zf:
+            zf.writestr("snd/Hammer3/English/HM3AMB01.WAV", b"RIFF_EN_DATA")
+
+        resolver = review_wavs.EnglishWavResolver(
+            src_dir=self.root / "src",
+            ref_dir=self.root / "ref",
+            game_dir=game_dir,
+        )
+        with patch.object(
+            review_wavs,
+            "atomic_write_bytes",
+            wraps=review_wavs.atomic_write_bytes if hasattr(review_wavs, "atomic_write_bytes") else None,
+        ) as atomic_mock:
+            resolved = resolver.resolve("local/snd/Hammer3/Polish/HM3AMB01.WAV")
+
+        self.assertIsNotNone(resolved)
+        self.assertEqual(Path(resolved).read_bytes(), b"RIFF_EN_DATA")
+        self.assertTrue(atomic_mock.called)
+
 
 if __name__ == "__main__":
     unittest.main()

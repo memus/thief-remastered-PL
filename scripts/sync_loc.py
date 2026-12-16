@@ -26,8 +26,10 @@ from collections import OrderedDict
 from pathlib import Path
 
 try:
+    from scripts.dub_pipeline.atomic_io import atomic_write_bytes, atomic_write_text
     from scripts.game_paths import missing_game_dir_message, resolve_game_dir
 except ImportError:
+    from dub_pipeline.atomic_io import atomic_write_bytes, atomic_write_text
     from game_paths import missing_game_dir_message, resolve_game_dir
 
 REPO_DIR = Path(__file__).resolve().parent.parent
@@ -138,15 +140,19 @@ def read_kpf_text(kpf_path: Path, inner_path: str) -> bytes:
 def check_books_sanity(game_dir: Path, repo_dir: Path) -> dict[str, list[str]]:
     """Inspect books/*/TEXTFONT.FON in thiefee.kpf & base.kpf vs local/books/."""
     found_styles: set[str] = set()
+    corrupt_kpfs: list[str] = []
     for kpf_name in ("thiefee.kpf", "base.kpf"):
         kpf_path = game_dir / kpf_name
         if not kpf_path.exists():
             continue
-        with zipfile.ZipFile(kpf_path, "r") as zf:
-            for name in zf.namelist():
-                parts = name.split("/")
-                if len(parts) >= 3 and parts[0] == "books" and parts[-1] == "TEXTFONT.FON":
-                    found_styles.add(parts[1])
+        try:
+            with zipfile.ZipFile(kpf_path, "r") as zf:
+                for name in zf.namelist():
+                    parts = name.split("/")
+                    if len(parts) >= 3 and parts[0] == "books" and parts[-1] == "TEXTFONT.FON":
+                        found_styles.add(parts[1])
+        except (zipfile.BadZipFile, OSError) as exc:
+            corrupt_kpfs.append(f"{kpf_name}: {exc}")
 
     new_styles = sorted(found_styles - KNOWN_BOOK_STYLES)
     missing_local_pl: list[str] = []
@@ -168,11 +174,29 @@ def check_books_sanity(game_dir: Path, repo_dir: Path) -> dict[str, list[str]]:
         "new_styles": new_styles,
         "missing_repo_overrides": missing_local_pl,
         "missing_game_overrides": missing_game_pl,
+        "corrupt_kpfs": corrupt_kpfs,
     }
 
 
+def _check_srt_encoding_and_eol(srt_path: Path) -> list[str]:
+    """Return AGENTS.md encoding/EOL violation reasons for a *_pl.srt file."""
+    raw = srt_path.read_bytes()
+    reasons: list[str] = []
+    if not raw.startswith(b"\xef\xbb\xbf"):
+        reasons.append("missing UTF-8 BOM")
+    try:
+        raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        reasons.append("invalid UTF-8")
+        return reasons
+    without_crlf = raw.replace(b"\r\n", b"")
+    if b"\n" in without_crlf or b"\r" in without_crlf:
+        reasons.append("non-CRLF line endings")
+    return reasons
+
+
 def check_movies_sanity(game_dir: Path, repo_dir: Path) -> dict[str, list[str]]:
-    """Verify every subtitled movie in game_dir/movies has a _pl.srt in game and repo."""
+    """Verify every subtitled movie in game_dir/movies has a _pl.srt in game and repo, and check UTF-8 BOM + CRLF."""
     game_movies = game_dir / "movies"
     repo_movies = repo_dir / "movies"
     subtitled_stems: set[Path] = set()
@@ -196,10 +220,19 @@ def check_movies_sanity(game_dir: Path, repo_dir: Path) -> dict[str, list[str]]:
         if not (repo_movies / pl_rel).exists():
             missing_in_repo.append(pl_rel.as_posix())
 
+    encoding_violations: list[str] = []
+    if repo_movies.exists():
+        for srt in sorted(repo_movies.rglob("*_pl.srt")):
+            reasons = _check_srt_encoding_and_eol(srt)
+            if reasons:
+                rel = srt.relative_to(repo_movies).as_posix()
+                encoding_violations.append(f"{rel} ({', '.join(reasons)})")
+
     return {
         "total_subtitled": [str(len(subtitled_stems))],
         "missing_in_game": missing_in_game,
         "missing_in_repo": missing_in_repo,
+        "encoding_violations": encoding_violations,
     }
 
 
@@ -384,6 +417,11 @@ def render_report(
             f"  - **Brak VFONT PL w grze (`<game>/local/books/`)**: {', '.join(f'`{s}`' for s in books_sanity['missing_game_overrides'])}"
         )
 
+    if books_sanity.get("corrupt_kpfs"):
+        out.append(
+            f"  - **Uszkodzone archiwa KPF**: {', '.join(f'`{c}`' for c in books_sanity['corrupt_kpfs'])}"
+        )
+
     total_movies = movies_sanity["total_subtitled"][0]
     out.append(f"- **Napisy filmowe (`movies/*_pl.srt`)**: sprawdzono {total_movies} filmów z napisami.")
     if movies_sanity["missing_in_game"]:
@@ -394,11 +432,26 @@ def render_report(
         out.append(
             f"  - **Brak `_pl.srt` w repo**: {', '.join(f'`{m}`' for m in movies_sanity['missing_in_repo'])}"
         )
-    if not movies_sanity["missing_in_game"] and not movies_sanity["missing_in_repo"]:
-        out.append("  - Komplet plików `*_pl.srt` obecny w grze i w repo.")
+    if movies_sanity.get("encoding_violations"):
+        out.append(
+            f"  - **Naruszenia UTF-8 BOM + CRLF w `*_pl.srt`**: {', '.join(f'`{v}`' for v in movies_sanity['encoding_violations'])}"
+        )
+    if (
+        not movies_sanity["missing_in_game"]
+        and not movies_sanity["missing_in_repo"]
+        and not movies_sanity.get("encoding_violations")
+    ):
+        out.append("  - Komplet plików `*_pl.srt` obecny w grze i w repo (UTF-8 BOM + CRLF OK).")
     out.append("")
 
     return "\n".join(out)
+
+
+def _encode_preserving_format(text: str, *, has_bom: bool, newline: str) -> bytes:
+    normalized = text.replace("\r\n", "\n")
+    if newline == "\r\n":
+        normalized = normalized.replace("\n", "\r\n")
+    return normalized.encode("utf-8-sig" if has_bom else "utf-8")
 
 
 def read_baseline_sha(path: Path) -> str | None:
@@ -456,10 +509,20 @@ def main(argv: list[str] | None = None) -> int:
             print(f"ERROR: required path not found: {required}", file=sys.stderr)
             return 2
 
-    current_en_bytes = read_kpf_text(base_kpf, "localization/loc_english.txt")
+    try:
+        current_en_bytes = read_kpf_text(base_kpf, "localization/loc_english.txt")
+    except (zipfile.BadZipFile, KeyError, OSError) as exc:
+        print(
+            f"ERROR: failed to read 'localization/loc_english.txt' from {base_kpf}: {exc}",
+            file=sys.stderr,
+        )
+        return 2
     current_en_text = current_en_bytes.decode("utf-8-sig")
     baseline_text = baseline_path.read_text(encoding="utf-8-sig")
-    polish_text = polish_path.read_text(encoding="utf-8-sig")
+    polish_raw_bytes = polish_path.read_bytes()
+    polish_has_bom = polish_raw_bytes.startswith(b"\xef\xbb\xbf")
+    polish_newline = "\r\n" if b"\r\n" in polish_raw_bytes else "\n"
+    polish_text = polish_raw_bytes.decode("utf-8-sig")
 
     baseline_loc = parse_loc_text(baseline_text)
     current_en_loc = parse_loc_text(current_en_text)
@@ -491,17 +554,24 @@ def main(argv: list[str] | None = None) -> int:
         books_sanity=books_sanity,
         movies_sanity=movies_sanity,
     )
-    report_path.write_text(report_md, encoding="utf-8", newline="\n")
+    atomic_write_text(report_path, report_md, encoding="utf-8")
 
     print(
         f"Report written to {report_path} | "
         f"ADDED={len(added)} CHANGED_EN={len(changed_en)} REMOVED={len(removed)}"
     )
+    for violation in movies_sanity.get("encoding_violations", []):
+        print(f"WARN [SRT encoding/EOL]: {violation}", file=sys.stderr)
 
     if args.apply:
         if added:
             updated = apply_added_keys(polish_loc, current_en_loc, added)
-            polish_path.write_text(updated, encoding="utf-8", newline="\n")
+            atomic_write_bytes(
+                polish_path,
+                _encode_preserving_format(
+                    updated, has_bom=polish_has_bom, newline=polish_newline
+                ),
+            )
             polish_loc = parse_loc_text(updated)
             print(f"Applied {len(added)} ADDED key(s) to {polish_path}")
         else:
@@ -510,15 +580,21 @@ def main(argv: list[str] | None = None) -> int:
     if args.prune:
         if removed:
             updated = prune_removed_keys(polish_loc, set(removed))
-            polish_path.write_text(updated, encoding="utf-8", newline="\n")
+            atomic_write_bytes(
+                polish_path,
+                _encode_preserving_format(
+                    updated, has_bom=polish_has_bom, newline=polish_newline
+                ),
+            )
             print(f"Pruned {len(removed)} REMOVED key(s) from {polish_path}")
         else:
             print("No REMOVED keys to prune.")
 
     if args.update_baseline:
-        baseline_path.parent.mkdir(parents=True, exist_ok=True)
-        baseline_path.write_bytes(current_en_bytes)
-        checksum_path.write_text(f"{base_kpf_sha}  base.kpf\n", encoding="utf-8", newline="\n")
+        atomic_write_bytes(baseline_path, current_en_bytes)
+        atomic_write_text(
+            checksum_path, f"{base_kpf_sha}  base.kpf\n", encoding="utf-8"
+        )
         print(f"Updated baseline {baseline_path} and checksum {checksum_path}")
 
     return 0
