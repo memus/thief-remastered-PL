@@ -1618,13 +1618,13 @@
       "stt_en": "Go sound the alarm. I'll hold them off.",
       "stt_en_annotated": "Go sound the alarm. I'll hold them off.",
       "loc_en": "Go sound the alarm! I'll hold him off!",
-      "loc_pl": "Leć po alarm! Ja go zatrzymam!",
+      "loc_pl": "Leć podnieść alarm! Ja go zatrzymam!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Leć wszcząć alarm! Ja ich powstrzymam!"
+      "text_tts": "[krzyczy] Leć podnieść alarm! Ja go zatrzymam!"
     },
     "TH1ALMW2": {
       "filename": "TH1ALMW2.WAV",
@@ -1724,13 +1724,13 @@
       "stt_en": "Dodge this.",
       "stt_en_annotated": "Dodge this.",
       "loc_en": "Dodge this!",
-      "loc_pl": "Spróbuj to ominąć!",
+      "loc_pl": "Spróbuj tego uniknąć!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Sprubuj to ominąć!"
+      "text_tts": "[krzyczy] Spróbuj tego uniknąć!"
     },
     "TH1ATB_2": {
       "filename": "TH1ATB_2.WAV",

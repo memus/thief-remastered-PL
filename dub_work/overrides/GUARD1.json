@@ -158,7 +158,7 @@
       "stt_en": "We're here to keep a watch on the commons and to deal with mundane threats. The mages can protect themselves.",
       "stt_en_annotated": "We're here to keep a watch on the commons and to deal with mundane threats. [pause 0.52s] The mages can protect themselves.",
       "loc_en": "We're here to keep a watch on the commons and to deal with mundane threats. The mages can protect themselves.",
-      "loc_pl": "Pilnujemy kwater i zwykłych zagrożeń. Magowie sami się obronią.",
+      "loc_pl": "Mamy mieć oko na pospólstwo i radzić sobie ze zwykłymi zagrożeniami. Magowie sami się obronią.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -175,7 +175,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Pilnujemy kwater i zwykłych zagrożeń. Magowie sami się obronią.",
+      "text_tts": "Mamy mieć oko na pospólstwo i radzić sobie ze zwykłymi zagrożeniami. Magowie sami się obronią.",
       "speed": 1.1
     },
     "SG110103": {
@@ -1985,13 +1985,13 @@
       "stt_en": "Sound the alarm!",
       "stt_en_annotated": "Sound the alarm!",
       "loc_en": "Sound the alarm!",
-      "loc_pl": "Wszcząć alarm!",
+      "loc_pl": "Podnieść alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Wszcząć alarm!"
+      "text_tts": "[krzyczy] Podnieść alarm!"
     },
     "SG1ALMA3": {
       "filename": "sg1alma3.wav",
@@ -2027,13 +2027,13 @@
       "stt_en": "Sound the alarm.",
       "stt_en_annotated": "Sound the alarm.",
       "loc_en": "Sound the alarm!",
-      "loc_pl": "Wszcząć alarm!",
+      "loc_pl": "Podnieść alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Wszcząć alarm!"
+      "text_tts": "[krzyczy] Podnieść alarm!"
     },
     "SG1AMB_1": {
       "filename": "sg1amb_1.wav",
@@ -3430,7 +3430,7 @@
       "stt_en": "Well, we're fine, but I've been thinking we should watch the outsides more.",
       "stt_en_annotated": "Well, we're fine, [pause 0.64s] but I've been thinking we should watch the outsides more.",
       "loc_en": "Well we're fine... but I've been thinking we should watch the outsides more.",
-      "loc_pl": "No my dajemy radę... ale myślę, że powinniśmy bardziej pilnować zewnątrz.",
+      "loc_pl": "No my dajemy radę... ale myślę, że powinniśmy bardziej pilnować terenu na zewnątrz.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3447,7 +3447,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "No my dajemy radę... ale myślę, że powinniśmy bardziej pilnować zewnątrz."
+      "text_tts": "[spokojnie] My dajemy radę... ale myślę, że powinniśmy bardziej pilnować terenu na zewnątrz."
     },
     "SG1C1905": {
       "filename": "sg1c1905.wav",
@@ -4563,13 +4563,13 @@
       "stt_en": "It's him. He's getting away. Raise the alarm.",
       "stt_en_annotated": "It's him. He's getting away. Raise the alarm.",
       "loc_en": "It's him! He's getting away. Raise the alarm!",
-      "loc_pl": "To on! Ucieka! Wszcząć alarm!",
+      "loc_pl": "To on! Ucieka! Podnieść alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "On ucieka! Wszcząć alarm!"
+      "text_tts": "[po polsku, z przejęciem] To on! Ucieka! Podnieść alarm!"
     },
     "SG1M0507": {
       "filename": "sg1m0507.wav",
@@ -5233,13 +5233,13 @@
       "stt_en": "What's with this?",
       "stt_en_annotated": "What's with this?",
       "loc_en": "What's with this?",
-      "loc_pl": "Co z tym jest?",
+      "loc_pl": "Co tu się porobiło?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[ze złością] Co z tym jest?"
+      "text_tts": "[ze złością] Co tu się porobiło?"
     },
     "SG1SEC_3": {
       "filename": "sg1sec_3.wav",
@@ -5504,7 +5504,7 @@
       "stt_en": "We've got an intruder. Quick, he's right over here.",
       "stt_en_annotated": "We've got an intruder. [pause 0.48s] Quick, he's right over here.",
       "loc_en": "We've got an intruder! Quick, he's right over here!",
-      "loc_pl": "Mamy intruza! Szybko, jest tuż tutaj!",
+      "loc_pl": "Mamy intruza! Szybko, jest właśnie tutaj!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -5521,7 +5521,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Mamy intruza! Szybko, jest tuż tutaj!"
+      "text_tts": "[krzyczy] Mamy intruza! Szybko, jest właśnie tutaj!"
     },
     "SG1TELR5": {
       "filename": "sg1telr5.wav",
@@ -5554,13 +5554,13 @@
       "stt_en": "Garrett's on the grounds. After him.",
       "stt_en_annotated": "Garrett's on the grounds. After him.",
       "loc_en": "Garrett's on the grounds. After him!",
-      "loc_pl": "Garrett jest na terenie. Za nim!",
+      "loc_pl": "Garrett jest na terenie posiadłości. Za nim!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Garrett jest na terenie. Za nim!"
+      "text_tts": "[krzyczy] Garet jest na terenie posiadłości. Za nim!"
     },
     "SG1TELR7": {
       "filename": "sg1telr7.wav",

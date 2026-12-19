@@ -100,7 +100,22 @@ def _apply_voice_sound_profile(wav_path: Path, profile: dict[str, Any]) -> str:
     )
     samples, sr = apply_sound_profile.read_wav_mono_f64(wav_path)
     processed = apply_sound_profile.apply_convolution_reverb(samples, ir, reverb_cfg, sr)
-    apply_sound_profile.write_wav_mono_s16(wav_path, processed, sr)
+    fx_chain = profile.get("fx_chain") or {}
+    if fx_chain.get("pre_echo"):
+        processed = apply_sound_profile.apply_c_C_c_echo(
+            dry_base=samples,
+            reverb_base=processed,
+            sr=sr,
+            pre_echo_cfg=fx_chain["pre_echo"],
+            post_echo_cfg=fx_chain.get("post_echo"),
+        )
+        apply_sound_profile.write_wav_mono_s16(wav_path, processed, sr)
+    else:
+        apply_sound_profile.write_wav_mono_s16(wav_path, processed, sr)
+        echo_filter = fx_chain.get("echo_filter")
+        if echo_filter:
+            echo_pad_s = float(fx_chain.get("echo_pad_s") or 0.0)
+            apply_sound_profile.apply_echo_filter(wav_path, str(echo_filter), echo_pad_s)
     return str(profile.get("preset_name") or "convolution_dungeon_discrete")
 
 

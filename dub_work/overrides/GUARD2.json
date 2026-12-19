@@ -1697,13 +1697,13 @@
       "stt_en": "For the alarm.",
       "stt_en_annotated": "For the alarm.",
       "loc_en": "For the alarm!",
-      "loc_pl": "Wszcząć alarm!",
+      "loc_pl": "Podnieść alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Wszcząć a-larm!"
+      "text_tts": "[krzyczy] Podnieść alarm!"
     },
     "SG2ALMW1": {
       "filename": "SG2ALMW1.WAV",
@@ -3134,7 +3134,7 @@
       "stt_en": "Another under-market warden? That's slick.",
       "stt_en_annotated": "Another under-market warden? [pause 0.58s] That's slick.",
       "loc_en": "Another undermarket warden? That's slick!",
-      "loc_pl": "Kolejny strażnik z podziemnego rynku? Nieźle!",
+      "loc_pl": "Kolejny namiestnik podziemnego rynku? Nieźle!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3151,7 +3151,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kolejny strażnik z podziemnego rynku? Nieźle!"
+      "text_tts": "Kolejny namiestnik podziemnego rynku? Nieźle!"
     },
     "SG2C1802": {
       "filename": "Sg2c1802.wav",
@@ -3309,13 +3309,13 @@
       "stt_en": "Not me.",
       "stt_en_annotated": "Not me.",
       "loc_en": "Not me!",
-      "loc_pl": "Ja na pewno nie!",
+      "loc_pl": "Nie sądzę!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ja na pewno nie!"
+      "text_tts": "Nie sądzę!"
     },
     "SG2C2501": {
       "filename": "Sg2c2501.wav",

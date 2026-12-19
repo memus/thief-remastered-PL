@@ -629,7 +629,75 @@
       "mg2a0ch1.wav",
       "MG2A3B_1.WAV"
     ],
-    "updated_at": "2026-12-04T19:01:13+00:00"
+    "updated_at": "2026-12-04T19:01:13+00:00",
+    "sound_profile": {
+      "preset_name": "mage_cCc_tight_shorter",
+      "description": "Magowie (mage1, mage2): cave_v2 + zwarte c→C→c (reverse pre-echo 250 ms + echo po słowie 220/440 ms).",
+      "fx_chain": {
+        "engine": "numpy convolution IR + cCc pre/post echo",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "pre_echo": {
+          "len_s": 0.25,
+          "gain": 0.36,
+          "hp_hz": 200.0,
+          "lp_hz": 2300.0,
+          "seed": 404
+        },
+        "post_echo": {
+          "taps_ms_gain": [
+            [
+              220.0,
+              0.28
+            ],
+            [
+              440.0,
+              0.12
+            ]
+          ],
+          "pad_s": 0.85,
+          "hp_hz": 180.0,
+          "lp_hz": 2800.0
+        },
+        "loudness_target": "peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "Opera2": {
     "voice_id": "r0Z8yMvpk95LGsw9WYws",
@@ -719,7 +787,75 @@
       "mg110404.wav",
       "MG1A3B_1.WAV"
     ],
-    "updated_at": "2026-12-04T19:08:41+00:00"
+    "updated_at": "2026-12-04T19:08:41+00:00",
+    "sound_profile": {
+      "preset_name": "mage_cCc_tight_shorter",
+      "description": "Magowie (mage1, mage2): cave_v2 + zwarte c→C→c (reverse pre-echo 250 ms + echo po słowie 220/440 ms).",
+      "fx_chain": {
+        "engine": "numpy convolution IR + cCc pre/post echo",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "pre_echo": {
+          "len_s": 0.25,
+          "gain": 0.36,
+          "hp_hz": 200.0,
+          "lp_hz": 2300.0,
+          "seed": 404
+        },
+        "post_echo": {
+          "taps_ms_gain": [
+            [
+              220.0,
+              0.28
+            ],
+            [
+              440.0,
+              0.12
+            ]
+          ],
+          "pad_s": 0.85,
+          "hp_hz": 180.0,
+          "lp_hz": 2800.0
+        },
+        "loudness_target": "peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "sv2": {
     "voice_id": "Ub7ipXOxLoLTtg8uNaOl",

@@ -2786,7 +2786,7 @@
       "stt_en": "Time was, all these halls would be close-packed with novices striving to learn our teachings.",
       "stt_en_annotated": "Time was, [pause 0.84s] all these halls would be close-packed with novices [pause 0.48s] striving to learn our teachings.",
       "loc_en": "Time was... all these halls would be close-packed with novices, striving to learn our teachings.",
-      "loc_pl": "Były czasy... gdy wszystkie te sale tłocznie wypełniali nowicjusze, pragnący poznać nasze nauki.",
+      "loc_pl": "Były czasy... gdy wszystkie te sale tłumnie wypełniali nowicjusze, pragnący poznać nasze nauki.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -2811,7 +2811,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Były czasy... gdy wszystkie te sale tłocznie wypełniali nowicjusze, pragnący poznać nasze nauki."
+      "text_tts": "Były czasy... gdy wszystkie te sale tłumnie wypełniali nowicjusze, pragnący poznać nasze nauki."
     },
     "HM1C1403": {
       "filename": "hm1c1403.wav",
@@ -4435,7 +4435,7 @@
       "stt_en": "Thief! Loot her!",
       "stt_en_annotated": "Thief! [pause 1.12s] Loot her!",
       "loc_en": "Thief! Looter!",
-      "loc_pl": "Złodziej! Rabusiu!",
+      "loc_pl": "Złodziej! Rabuś!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4452,7 +4452,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Złodziej! Rabusiu!"
+      "text_tts": "[krzyczy] Złodziej! Rabuś!"
     },
     "HM1MUTT1": {
       "filename": "HM1MUTT1.WAV",

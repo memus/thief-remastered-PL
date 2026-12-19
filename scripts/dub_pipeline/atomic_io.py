@@ -6,6 +6,7 @@ from __future__ import annotations
 import fcntl
 import json
 import os
+import stat
 import tempfile
 from contextlib import contextmanager, nullcontext
 from pathlib import Path
@@ -47,6 +48,9 @@ def atomic_write_bytes(path: Path, data: bytes, *, lock: bool = True) -> Path:
                 tmp_path = Path(tmp_file.name)
                 tmp_file.write(data)
                 tmp_file.flush()
+                os.fsync(tmp_file.fileno())
+            if path.exists():
+                os.chmod(tmp_path, stat.S_IMODE(path.stat().st_mode))
             os.replace(tmp_path, path)
             tmp_path = None
         finally:

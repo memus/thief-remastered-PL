@@ -1,5 +1,5 @@
 {
-  "total_chars_used": 330655,
+  "total_chars_used": 332915,
   "items": {
     "thief.kpf:Cutty/CUTC0108.WAV": {
       "status": "skipped_override",
@@ -89,19 +89,19 @@
       "source_path": "snd/Cutty/English/CUTC0107.WAV",
       "target_rel_path": "snd/Cutty/Polish/CUTC0107.WAV",
       "voice_id": "R4tQDJzlF2CvLjXtPg9q",
-      "model_id": "eleven_v4",
-      "text_pl": "[weakly] [breathy] Jak już tam wejdziesz... [cough] ukryte przejście... [exhausted] Gdyby wilgoć nie zgniła mi płuc... [cough]",
-      "text_tts": "[weakly] [breathy] Jak już tam wejdziesz... [cough] ukryte przejście... [exhausted] Gdyby wilgoć nie zgniła mi płuc... [cough]",
-      "chars_used": 126,
-      "ref_mean_volume_db": -19.45,
-      "gain_db": 1.2,
-      "out_mean_volume_db": -20.7,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "[słabym głosem] [z zadyszką] Jak już tam wejdziesz... [kaszle] ukryte przejście... [wyczerpanym głosem] Gdyby wilgoć nie zżarła mi płuc... [kaszle]",
+      "text_tts": "[słabym głosem] [z zadyszką] Jak już tam wejdziesz... [kaszle] ukryte przejście... [wyczerpanym głosem] Gdyby wilgoć nie zżarła mi płuc... [kaszle]",
+      "chars_used": 147,
+      "ref_mean_volume_db": -19.5,
+      "gain_db": 0.6,
+      "out_mean_volume_db": -20.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 7.727,
+      "duration_s": 7.884,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:37:09+00:00"
+      "updated_at": "2026-12-19T15:36:17+00:00"
     },
     "thief.kpf:Cutty/CUTM0301.WAV": {
       "status": "done",
@@ -2625,20 +2625,19 @@
       "source_path": "snd/KEEPER1/English/KE1M0133.WAV",
       "target_rel_path": "snd/KEEPER1/Polish/KE1M0133.WAV",
       "voice_id": "SY8NgGkh3dpztOOEqSX4",
-      "model_id": "eleven_v3",
-      "text_pl": "Najpierw wspnij się na linę, wykonując na nią „Skok”.",
-      "text_tts": "Najpierw wspnij się na linę, wykonując na nią „Skok”.",
-      "chars_used": 53,
-      "ref_mean_volume_db": -15.7,
-      "gain_db": -1.9,
-      "out_mean_volume_db": -15.3,
-      "out_max_volume_db": -2.1,
-      "duration_s": 2.189,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "[spokojnie] Najpierw wspnij się na linę, wskakując na nią.",
+      "text_tts": "[spokojnie] Najpierw wspnij się na linę, wskakując na nią.",
+      "chars_used": 58,
+      "ref_mean_volume_db": -15.2,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -16.0,
+      "out_max_volume_db": -0.5,
+      "duration_s": 3.065,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T14:58:07+00:00",
-      "atempo_factor": 1.3249
+      "updated_at": "2026-12-19T15:53:00+00:00"
     },
     "thief.kpf:KEEPER1/KE1M0134.WAV": {
       "status": "done",
@@ -4452,18 +4451,18 @@
       "target_rel_path": "snd/Garrett/Polish/gar10102.wav",
       "voice_id": "nDcvwRS8zmYoq8HiMRz1",
       "model_id": "eleven_v4",
-      "text_pl": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nie ukryje.",
-      "text_tts": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nie ukryje.",
-      "chars_used": 95,
-      "ref_mean_volume_db": -14.7,
-      "gain_db": 1.2,
-      "out_mean_volume_db": -16.2,
-      "out_max_volume_db": -0.5,
-      "duration_s": 6.834,
+      "text_pl": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nic nie ukryje.",
+      "text_tts": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nic nie ukryje.",
+      "chars_used": 99,
+      "ref_mean_volume_db": -15.75,
+      "gain_db": 0.7,
+      "out_mean_volume_db": -16.6,
+      "out_max_volume_db": -0.6,
+      "duration_s": 6.897,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-07T18:49:46+00:00"
+      "updated_at": "2026-12-19T15:36:23+00:00"
     },
     "thief.kpf:Garrett/gar10103.wav": {
       "status": "done",
@@ -5384,18 +5383,18 @@
       "target_rel_path": "snd/Garrett/Polish/GARM0305.WAV",
       "voice_id": "nDcvwRS8zmYoq8HiMRz1",
       "model_id": "eleven_v4",
-      "text_pl": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo będę miał więcej towarzystwa, niż zdołam obsłużyć.",
-      "text_tts": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo będę miał więcej towarzystwa, niż zdołam obsłużyć.",
-      "chars_used": 100,
-      "ref_mean_volume_db": -14.7,
-      "gain_db": 1.5,
-      "out_mean_volume_db": -15.3,
-      "out_max_volume_db": -0.6,
-      "duration_s": 6.157,
+      "text_pl": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo zwali się tu więcej towarzystwa, niż dam radę ogarnąć.",
+      "text_tts": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo zwali się tu więcej towarzystwa, niż dam radę ogarnąć.",
+      "chars_used": 104,
+      "ref_mean_volume_db": -15.75,
+      "gain_db": 0.9,
+      "out_mean_volume_db": -16.0,
+      "out_max_volume_db": -0.5,
+      "duration_s": 6.383,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-07T18:50:59+00:00"
+      "updated_at": "2026-12-19T15:36:25+00:00"
     },
     "thief.kpf:Garrett/GARM0306.WAV": {
       "status": "done",
@@ -6696,18 +6695,18 @@
       "target_rel_path": "snd/Garrett/Polish/GARM1003.WAV",
       "voice_id": "nDcvwRS8zmYoq8HiMRz1",
       "model_id": "eleven_v4",
-      "text_pl": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Wielki Budowniczy to sprawi.",
-      "text_tts": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Wielki Budowniczy to sprawi.",
+      "text_pl": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Mistrz Budowniczy to sprawi.",
+      "text_tts": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Mistrz Budowniczy to sprawi.",
       "chars_used": 315,
-      "ref_mean_volume_db": -14.7,
-      "gain_db": 1.1,
-      "out_mean_volume_db": -16.1,
-      "out_max_volume_db": -0.6,
-      "duration_s": 23.374,
+      "ref_mean_volume_db": -15.75,
+      "gain_db": 0.8,
+      "out_mean_volume_db": -16.5,
+      "out_max_volume_db": -0.5,
+      "duration_s": 22.387,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-07T18:52:56+00:00"
+      "updated_at": "2026-12-19T15:36:32+00:00"
     },
     "thief.kpf:Garrett/GARm1101.wav": {
       "status": "done",
@@ -6853,18 +6852,18 @@
       "target_rel_path": "snd/Garrett/Polish/GARM1110.WAV",
       "voice_id": "nDcvwRS8zmYoq8HiMRz1",
       "model_id": "eleven_v4",
-      "text_pl": "O Wielki Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.",
-      "text_tts": "O Wielki Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.",
-      "chars_used": 357,
-      "ref_mean_volume_db": -14.7,
-      "gain_db": 1.2,
-      "out_mean_volume_db": -16.5,
+      "text_pl": "O Mistrzu Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.",
+      "text_tts": "O Mistrzu Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.",
+      "chars_used": 358,
+      "ref_mean_volume_db": -15.75,
+      "gain_db": 0.9,
+      "out_mean_volume_db": -17.7,
       "out_max_volume_db": -0.6,
-      "duration_s": 25.221,
+      "duration_s": 26.041,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-07T18:53:12+00:00"
+      "updated_at": "2026-12-19T15:36:38+00:00"
     },
     "thief.kpf:Garrett/garm1202.wav": {
       "status": "done",
@@ -7671,18 +7670,24 @@
       "target_rel_path": "snd/GUARD1/Polish/SG110101.WAV",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Pilnujemy kwater i zwykłych zagrożeń. Magowie sami się obronią.",
-      "text_tts": "Pilnujemy kwater i zwykłych zagrożeń. Magowie sami się obronią.",
-      "chars_used": 63,
-      "ref_mean_volume_db": -15.8,
+      "text_pl": "Mamy mieć oko na pospólstwo i radzić sobie ze zwykłymi zagrożeniami. Magowie sami się obronią.",
+      "text_tts": "Mamy mieć oko na pospólstwo i radzić sobie ze zwykłymi zagrożeniami. Magowie sami się obronią.",
+      "chars_used": 94,
+      "ref_mean_volume_db": -15.1,
       "gain_db": -0.7,
-      "out_mean_volume_db": -17.2,
+      "out_mean_volume_db": -17.0,
       "out_max_volume_db": -0.6,
-      "duration_s": 4.481,
+      "duration_s": 6.87,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T16:59:49+00:00"
+      "updated_at": "2026-12-19T15:36:44+00:00",
+      "speed": 1.1,
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:36:50+00:00"
+      }
     },
     "thief.kpf:GUARD1/SG110103.WAV": {
       "status": "done",
@@ -8897,18 +8902,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1alma2.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Wszcząć alarm!",
-      "text_tts": "Wszcząć alarm!",
-      "chars_used": 14,
-      "ref_mean_volume_db": -15.8,
-      "gain_db": -0.7,
-      "out_mean_volume_db": -15.6,
+      "text_pl": "[krzyczy] Podnieść alarm!",
+      "text_tts": "[krzyczy] Podnieść alarm!",
+      "chars_used": 25,
+      "ref_mean_volume_db": -15.1,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -15.7,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.448,
+      "duration_s": 1.93,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T16:59:53+00:00"
+      "updated_at": "2026-12-19T15:36:45+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:36:50+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1alma3.wav": {
       "status": "done",
@@ -8954,18 +8964,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1almw2.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Wszcząć alarm!",
-      "text_tts": "Wszcząć alarm!",
-      "chars_used": 14,
-      "ref_mean_volume_db": -15.8,
-      "gain_db": -0.4,
-      "out_mean_volume_db": -15.3,
-      "out_max_volume_db": -1.2,
-      "duration_s": 1.353,
+      "text_pl": "[krzyczy] Podnieść alarm!",
+      "text_tts": "[krzyczy] Podnieść alarm!",
+      "chars_used": 25,
+      "ref_mean_volume_db": -15.1,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -15.5,
+      "out_max_volume_db": -0.5,
+      "duration_s": 1.896,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T16:59:54+00:00"
+      "updated_at": "2026-12-19T15:36:46+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:36:50+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1amb_1.wav": {
       "status": "done",
@@ -10258,18 +10273,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1c1903.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "No my dajemy radę... ale myślę, że powinniśmy bardziej pilnować zewnątrz.",
-      "text_tts": "No my dajemy radę... ale myślę, że powinniśmy bardziej pilnować zewnątrz.",
-      "chars_used": 73,
-      "ref_mean_volume_db": -15.8,
-      "gain_db": -0.9,
-      "out_mean_volume_db": -16.9,
-      "out_max_volume_db": -0.6,
-      "duration_s": 5.585,
+      "text_pl": "[spokojnie] My dajemy radę... ale myślę, że powinniśmy bardziej pilnować terenu na zewnątrz.",
+      "text_tts": "[spokojnie] My dajemy radę... ale myślę, że powinniśmy bardziej pilnować terenu na zewnątrz.",
+      "chars_used": 92,
+      "ref_mean_volume_db": -15.0,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -16.6,
+      "out_max_volume_db": -0.5,
+      "duration_s": 5.815,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-16T17:26:53+00:00"
+      "updated_at": "2026-12-19T15:52:20+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:53:09+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1c1905.wav": {
       "status": "done",
@@ -11193,18 +11213,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1m0506.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "To on! Ucieka! Wszcząć alarm!",
-      "text_tts": "To on! Ucieka! Wszcząć alarm!",
-      "chars_used": 29,
-      "ref_mean_volume_db": -15.8,
-      "gain_db": -0.5,
-      "out_mean_volume_db": -15.4,
-      "out_max_volume_db": -0.9,
-      "duration_s": 2.269,
+      "text_pl": "To on! Ucieka! Podnieść alarm!",
+      "text_tts": "To on! Ucieka! Podnieść alarm!",
+      "chars_used": 30,
+      "ref_mean_volume_db": -15.0,
+      "gain_db": -0.7,
+      "out_mean_volume_db": -15.7,
+      "out_max_volume_db": -0.5,
+      "duration_s": 3.317,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T17:00:06+00:00"
+      "updated_at": "2026-12-19T15:52:21+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:53:09+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1m0507.wav": {
       "status": "done",
@@ -11858,18 +11883,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1sec_2.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Co z tym jest?",
-      "text_tts": "Co z tym jest?",
-      "chars_used": 14,
-      "ref_mean_volume_db": -15.9,
-      "gain_db": -0.4,
-      "out_mean_volume_db": -19.9,
+      "text_pl": "[ze złością] Co tu się porobiło?",
+      "text_tts": "[ze złością] Co tu się porobiło?",
+      "chars_used": 32,
+      "ref_mean_volume_db": -15.0,
+      "gain_db": 0.2,
+      "out_mean_volume_db": -16.5,
       "out_max_volume_db": -0.5,
-      "duration_s": 0.956,
+      "duration_s": 2.23,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T17:07:39+00:00"
+      "updated_at": "2026-12-19T15:52:22+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:53:09+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1sec_3.wav": {
       "status": "done",
@@ -12181,18 +12211,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1telr4.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Mamy intruza! Szybko, jest tuż tutaj!",
-      "text_tts": "Mamy intruza! Szybko, jest tuż tutaj!",
-      "chars_used": 37,
-      "ref_mean_volume_db": -15.9,
-      "gain_db": -0.7,
-      "out_mean_volume_db": -16.5,
-      "out_max_volume_db": -0.5,
-      "duration_s": 3.215,
+      "text_pl": "[krzyczy] Mamy intruza! Szybko, jest właśnie tutaj!",
+      "text_tts": "[krzyczy] Mamy intruza! Szybko, jest właśnie tutaj!",
+      "chars_used": 51,
+      "ref_mean_volume_db": -15.0,
+      "gain_db": -0.8,
+      "out_mean_volume_db": -16.0,
+      "out_max_volume_db": -0.6,
+      "duration_s": 3.601,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T17:07:48+00:00"
+      "updated_at": "2026-12-19T15:52:23+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:53:09+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1telr5.wav": {
       "status": "done",
@@ -12219,18 +12254,23 @@
       "target_rel_path": "snd/GUARD1/Polish/sg1telr6.wav",
       "voice_id": "05k0zXdPxeihe8Wictfp",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Garrett jest na terenie. Za nim!",
-      "text_tts": "Garet jest na terenie. Za nim!",
-      "chars_used": 30,
-      "ref_mean_volume_db": -15.9,
-      "gain_db": -0.8,
-      "out_mean_volume_db": -16.6,
+      "text_pl": "[krzyczy] Garet jest na terenie posiadłości. Za nim!",
+      "text_tts": "[krzyczy] Garet jest na terenie posiadłości. Za nim!",
+      "chars_used": 52,
+      "ref_mean_volume_db": -15.0,
+      "gain_db": -0.7,
+      "out_mean_volume_db": -15.2,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.195,
+      "duration_s": 3.354,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-10T17:07:50+00:00"
+      "updated_at": "2026-12-19T15:52:24+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e96120b558662121",
+        "applied_at": "2026-12-19T15:53:09+00:00"
+      }
     },
     "thief.kpf:GUARD1/sg1telr7.wav": {
       "status": "done",
@@ -13698,18 +13738,23 @@
       "target_rel_path": "snd/GUARD2/Polish/SG2ALMA3.WAV",
       "voice_id": "fJNRegJH6bdfHmDu0pCF",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Wszcząć alarm!",
-      "text_tts": "Wszcząć alarm!",
-      "chars_used": 14,
-      "ref_mean_volume_db": -13.0,
-      "gain_db": -0.7,
-      "out_mean_volume_db": -16.3,
-      "out_max_volume_db": -0.6,
-      "duration_s": 1.422,
+      "text_pl": "[krzyczy] Podnieść alarm!",
+      "text_tts": "[krzyczy] Podnieść alarm!",
+      "chars_used": 25,
+      "ref_mean_volume_db": -14.5,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -14.8,
+      "out_max_volume_db": -0.5,
+      "duration_s": 2.092,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-09T19:15:57+00:00"
+      "updated_at": "2026-12-19T15:52:29+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "131b567b69df8c92",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD2/SG2ALMW1.WAV": {
       "status": "done",
@@ -14861,19 +14906,24 @@
       "source_path": "snd/GUARD2/English/Sg2c1704.wav",
       "target_rel_path": "snd/GUARD2/Polish/Sg2c1704.wav",
       "voice_id": "fJNRegJH6bdfHmDu0pCF",
-      "model_id": "eleven_v4",
-      "text_pl": "Kolejny strażnik z podziemnego rynku? Nieźle!",
-      "text_tts": "Kolejny strażnik z podziemnego rynku? Nieźle!",
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "Kolejny namiestnik podziemnego rynku? Nieźle!",
+      "text_tts": "Kolejny namiestnik podziemnego rynku? Nieźle!",
       "chars_used": 45,
-      "ref_mean_volume_db": -19.5,
-      "gain_db": -2.9,
-      "out_mean_volume_db": -19.1,
-      "out_max_volume_db": -4.2,
-      "duration_s": 3.488,
+      "ref_mean_volume_db": -14.5,
+      "gain_db": -0.1,
+      "out_mean_volume_db": -17.4,
+      "out_max_volume_db": -0.5,
+      "duration_s": 3.844,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:46:58+00:00"
+      "updated_at": "2026-12-19T15:52:30+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "131b567b69df8c92",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD2/Sg2c1802.wav": {
       "status": "done",
@@ -14998,18 +15048,23 @@
       "target_rel_path": "snd/GUARD2/Polish/Sg2c2203.wav",
       "voice_id": "fJNRegJH6bdfHmDu0pCF",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Ja na pewno nie!",
-      "text_tts": "Ja na pewno nie!",
-      "chars_used": 16,
-      "ref_mean_volume_db": -16.8,
-      "gain_db": -0.8,
-      "out_mean_volume_db": -17.1,
+      "text_pl": "Nie sądzę!",
+      "text_tts": "Nie sądzę!",
+      "chars_used": 10,
+      "ref_mean_volume_db": -14.5,
+      "gain_db": 1.4,
+      "out_mean_volume_db": -17.0,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.579,
+      "duration_s": 1.559,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-07T17:26:33+00:00"
+      "updated_at": "2026-12-19T15:52:31+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "131b567b69df8c92",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD2/Sg2c2501.wav": {
       "status": "done",
@@ -17042,19 +17097,24 @@
       "source_path": "snd/GUARD3/English/SG306202.WAV",
       "target_rel_path": "snd/GUARD3/Polish/SG306202.WAV",
       "voice_id": "9jpN9llWwH2b9DV6VrCA",
-      "model_id": "eleven_v4",
-      "text_pl": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje uszczknąć coś ze szczytu.",
-      "text_tts": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje uszczknąć coś ze szczytu.",
-      "chars_used": 100,
-      "ref_mean_volume_db": -16.65,
-      "gain_db": 0.0,
-      "out_mean_volume_db": -17.2,
-      "out_max_volume_db": -0.6,
-      "duration_s": 6.98,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje coś podbierać na boku.",
+      "text_tts": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje coś podbierać na boku.",
+      "chars_used": 97,
+      "ref_mean_volume_db": -16.4,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -18.4,
+      "out_max_volume_db": -0.5,
+      "duration_s": 6.865,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:50:02+00:00"
+      "updated_at": "2026-12-19T15:52:36+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "dc403c5a1f4217a4",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD3/SG306204.WAV": {
       "status": "done",
@@ -18134,18 +18194,23 @@
       "target_rel_path": "snd/GUARD3/Polish/SG3ALMA1.WAV",
       "voice_id": "9jpN9llWwH2b9DV6VrCA",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "[shouts] Wszczynam na ciebie alarm!",
-      "text_tts": "[shouts] Wszczynam na ciebie alarm!",
-      "chars_used": 35,
-      "ref_mean_volume_db": -12.5,
-      "gain_db": -0.8,
-      "out_mean_volume_db": -15.4,
-      "out_max_volume_db": -0.6,
-      "duration_s": 2.1,
+      "text_pl": "[krzyczy] Zaraz podniosę alarm!",
+      "text_tts": "[krzyczy] Zaraz podniosę alarm!",
+      "chars_used": 31,
+      "ref_mean_volume_db": -16.4,
+      "gain_db": -3.1,
+      "out_mean_volume_db": -16.0,
+      "out_max_volume_db": -2.9,
+      "duration_s": 2.423,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-09T19:09:44+00:00"
+      "updated_at": "2026-12-19T15:52:36+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "dc403c5a1f4217a4",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD3/SG3ALMA2.WAV": {
       "status": "done",
@@ -19462,19 +19527,24 @@
       "source_path": "snd/GUARD3/English/Sg3c2502.wav",
       "target_rel_path": "snd/GUARD3/Polish/Sg3c2502.wav",
       "voice_id": "9jpN9llWwH2b9DV6VrCA",
-      "model_id": "eleven_v4",
-      "text_pl": "Ach, nie ja. Widzę, że trochę przysypiasz.",
-      "text_tts": "Ach, nie ja. Widzę, że trochę przysypiasz.",
-      "chars_used": 42,
-      "ref_mean_volume_db": -16.65,
-      "gain_db": -0.5,
-      "out_mean_volume_db": -18.5,
-      "out_max_volume_db": -0.6,
-      "duration_s": 3.902,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "Niee, skąd. Widzę, że trochę przysypiasz.",
+      "text_tts": "Niee, skąd. Widzę, że trochę przysypiasz.",
+      "chars_used": 41,
+      "ref_mean_volume_db": -16.4,
+      "gain_db": -0.1,
+      "out_mean_volume_db": -20.4,
+      "out_max_volume_db": -0.5,
+      "duration_s": 4.14,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:53:02+00:00"
+      "updated_at": "2026-12-19T15:52:37+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "dc403c5a1f4217a4",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD3/Sg3c3302.wav": {
       "status": "done",
@@ -20769,20 +20839,24 @@
       "source_path": "snd/GUARD3/English/SG3TELC5.WAV",
       "target_rel_path": "snd/GUARD3/Polish/SG3TELC5.WAV",
       "voice_id": "9jpN9llWwH2b9DV6VrCA",
-      "model_id": "eleven_v4",
-      "text_pl": "[shouts] Hej! Intruz jest tuż tutaj!",
-      "text_tts": "[shouts] Hej! Intruz jest tuż tutaj!",
-      "chars_used": 36,
-      "ref_mean_volume_db": -16.65,
-      "gain_db": -2.25,
-      "out_mean_volume_db": -16.2,
-      "out_max_volume_db": -2.7,
-      "duration_s": 2.32,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "[krzyczy] Hej! Intruz jest tutaj!",
+      "text_tts": "[krzyczy] Hej! Intruz jest tutaj!",
+      "chars_used": 33,
+      "ref_mean_volume_db": -16.4,
+      "gain_db": -1.7,
+      "out_mean_volume_db": -16.0,
+      "out_max_volume_db": -1.6,
+      "duration_s": 2.82,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:54:30+00:00",
-      "atempo_factor": 1.199
+      "updated_at": "2026-12-19T15:52:38+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "dc403c5a1f4217a4",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:GUARD3/SG3TELR1.WAV": {
       "status": "done",
@@ -23457,19 +23531,24 @@
       "source_path": "snd/Hammer1/English/hm1c1401.wav",
       "target_rel_path": "snd/Hammer1/Polish/hm1c1401.wav",
       "voice_id": "Nkr8WZTn4HXMBTtMtwL5",
-      "model_id": "eleven_v4",
-      "text_pl": "Były czasy... gdy wszystkie te sale tłocznie wypełniali nowicjusze, pragnący poznać nasze nauki.",
-      "text_tts": "Były czasy... gdy wszystkie te sale tłocznie wypełniali nowicjusze, pragnący poznać nasze nauki.",
-      "chars_used": 96,
-      "ref_mean_volume_db": -17.65,
-      "gain_db": -1.25,
-      "out_mean_volume_db": -17.2,
-      "out_max_volume_db": -2.7,
-      "duration_s": 7.44,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "Były czasy... gdy wszystkie te sale tłumnie wypełniali nowicjusze, pragnący poznać nasze nauki.",
+      "text_tts": "Były czasy... gdy wszystkie te sale tłumnie wypełniali nowicjusze, pragnący poznać nasze nauki.",
+      "chars_used": 95,
+      "ref_mean_volume_db": -16.1,
+      "gain_db": -0.7,
+      "out_mean_volume_db": -16.3,
+      "out_max_volume_db": -0.5,
+      "duration_s": 7.838,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:03:58+00:00"
+      "updated_at": "2026-12-19T15:52:44+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "009dbccf94114102",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:Hammer1/hm1c1403.wav": {
       "status": "done",
@@ -24635,19 +24714,24 @@
       "source_path": "snd/Hammer1/English/HM1MIS_2.WAV",
       "target_rel_path": "snd/Hammer1/Polish/HM1MIS_2.WAV",
       "voice_id": "Nkr8WZTn4HXMBTtMtwL5",
-      "model_id": "eleven_v4",
-      "text_pl": "[shouts] Złodziej! Rabusiu!",
-      "text_tts": "[shouts] Złodziej! Rabusiu!",
-      "chars_used": 27,
-      "ref_mean_volume_db": -17.65,
-      "gain_db": -3.75,
-      "out_mean_volume_db": -17.2,
-      "out_max_volume_db": -4.7,
-      "duration_s": 2.211,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "[krzyczy] Złodziej! Rabuś!",
+      "text_tts": "[krzyczy] Złodziej! Rabuś!",
+      "chars_used": 26,
+      "ref_mean_volume_db": -16.1,
+      "gain_db": -2.3,
+      "out_mean_volume_db": -15.7,
+      "out_max_volume_db": -2.2,
+      "duration_s": 2.455,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:05:39+00:00"
+      "updated_at": "2026-12-19T15:52:44+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "009dbccf94114102",
+        "applied_at": "2026-12-19T15:53:10+00:00"
+      }
     },
     "thief.kpf:Hammer1/HM1RBOD1.WAV": {
       "status": "done",
@@ -25580,18 +25664,23 @@
       "target_rel_path": "snd/Hammer2/Polish/HM2A1V_1.WAV",
       "voice_id": "pqHfZKP75CvOlQylNhV4",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "Czyżby me oczy ukazały mi prawdę?",
-      "text_tts": "Czyżby me oczy ukazały mi prawdę?",
-      "chars_used": 33,
-      "ref_mean_volume_db": -15.35,
-      "gain_db": 8.45,
-      "out_mean_volume_db": -14.9,
-      "out_max_volume_db": -1.4,
-      "duration_s": 2.389,
+      "text_pl": "Czy me oczy dobrze widzą?",
+      "text_tts": "Czy me oczy dobrze widzą?",
+      "chars_used": 25,
+      "ref_mean_volume_db": -17.9,
+      "gain_db": 5.5,
+      "out_mean_volume_db": -17.4,
+      "out_max_volume_db": -3.2,
+      "duration_s": 2.155,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-07T17:04:30+00:00"
+      "updated_at": "2026-12-19T15:52:54+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e76cf1ecb826d10d",
+        "applied_at": "2026-12-19T15:53:11+00:00"
+      }
     },
     "thief.kpf:Hammer2/HM2A1VW1.WAV": {
       "status": "done",
@@ -27745,20 +27834,24 @@
       "source_path": "snd/Hammer2/English/hm2m1004.wav",
       "target_rel_path": "snd/Hammer2/Polish/hm2m1004.wav",
       "voice_id": "pqHfZKP75CvOlQylNhV4",
-      "model_id": "eleven_v4",
-      "text_pl": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z ołtarza tutaj do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
-      "text_tts": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z ołtarza tutaj do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
-      "chars_used": 175,
-      "ref_mean_volume_db": -16.95,
-      "gain_db": 6.55,
-      "out_mean_volume_db": -16.5,
-      "out_max_volume_db": -0.6,
-      "duration_s": 10.624,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z tutejszego ołtarza do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
+      "text_tts": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z tutejszego ołtarza do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
+      "chars_used": 180,
+      "ref_mean_volume_db": -17.9,
+      "gain_db": 6.2,
+      "out_mean_volume_db": -17.5,
+      "out_max_volume_db": -2.5,
+      "duration_s": 13.693,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T18:00:15+00:00",
-      "atempo_factor": 1.2305
+      "updated_at": "2026-12-19T15:52:55+00:00",
+      "sound_profile": {
+        "preset_name": "cave_v2",
+        "preset_hash": "e76cf1ecb826d10d",
+        "applied_at": "2026-12-19T15:53:11+00:00"
+      }
     },
     "thief.kpf:Hammer2/hm2m1005.wav": {
       "status": "done",
@@ -38608,11 +38701,16 @@
       "gain_db": -0.15,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -0.8,
-      "duration_s": 5.234,
+      "duration_s": 7.039,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:30:46+00:00"
+      "updated_at": "2026-12-04T19:30:46+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg110402.wav": {
       "status": "done",
@@ -38627,12 +38725,17 @@
       "gain_db": -0.85,
       "out_mean_volume_db": -16.0,
       "out_max_volume_db": -1.0,
-      "duration_s": 10.098,
+      "duration_s": 14.406,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-04T19:30:50+00:00",
-      "atempo_factor": 1.2666
+      "atempo_factor": 1.2666,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg110404.wav": {
       "status": "done",
@@ -38647,12 +38750,17 @@
       "gain_db": 0.0,
       "out_mean_volume_db": -15.0,
       "out_max_volume_db": -0.6,
-      "duration_s": 6.925,
+      "duration_s": 8.632,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-08T15:53:39+00:00",
-      "atempo_factor": 1.0478
+      "atempo_factor": 1.0478,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg110406.wav": {
       "status": "done",
@@ -38667,11 +38775,16 @@
       "gain_db": 0.4,
       "out_mean_volume_db": -17.3,
       "out_max_volume_db": -0.5,
-      "duration_s": 3.551,
+      "duration_s": 5.028,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:30:53+00:00"
+      "updated_at": "2026-12-04T19:30:53+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg110600.wav": {
       "status": "done",
@@ -38686,11 +38799,16 @@
       "gain_db": -1.15,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.3,
-      "duration_s": 5.129,
+      "duration_s": 6.804,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:30:55+00:00"
+      "updated_at": "2026-12-04T19:30:55+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:24:34+00:00"
+      }
     },
     "thief.kpf:mage1/mg110602.wav": {
       "status": "done",
@@ -38705,11 +38823,16 @@
       "gain_db": 0.0,
       "out_mean_volume_db": -16.2,
       "out_max_volume_db": -0.6,
-      "duration_s": 6.552,
+      "duration_s": 7.431,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-08T15:53:41+00:00"
+      "updated_at": "2026-12-08T15:53:41+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg110604.wav": {
       "status": "done",
@@ -38724,11 +38847,16 @@
       "gain_db": -0.5,
       "out_mean_volume_db": -16.2,
       "out_max_volume_db": -0.5,
-      "duration_s": 7.004,
+      "duration_s": 9.364,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:00+00:00"
+      "updated_at": "2026-12-04T19:31:00+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:20+00:00"
+      }
     },
     "thief.kpf:mage1/mg110606.wav": {
       "status": "done",
@@ -38743,12 +38871,17 @@
       "gain_db": -1.05,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.6,
-      "duration_s": 3.854,
+      "duration_s": 5.681,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-04T19:31:01+00:00",
-      "atempo_factor": 1.056
+      "atempo_factor": 1.056,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:24:38+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a0ch1.wav": {
       "status": "done",
@@ -38763,11 +38896,16 @@
       "gain_db": -1.25,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.9,
-      "duration_s": 5.116,
+      "duration_s": 7.039,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:03+00:00"
+      "updated_at": "2026-12-04T19:31:03+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A0CH2.WAV": {
       "status": "done",
@@ -38782,11 +38920,16 @@
       "gain_db": -0.45,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.7,
-      "duration_s": 4.346,
+      "duration_s": 5.837,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:05+00:00"
+      "updated_at": "2026-12-04T19:31:05+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A0CH3.WAV": {
       "status": "done",
@@ -38801,12 +38944,17 @@
       "gain_db": -1.25,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.5,
-      "duration_s": 8.482,
+      "duration_s": 10.069,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-04T19:31:07+00:00",
-      "atempo_factor": 1.019
+      "atempo_factor": 1.019,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a1__1.wav": {
       "status": "done",
@@ -38821,11 +38969,16 @@
       "gain_db": 0.2,
       "out_mean_volume_db": -16.6,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.929,
+      "duration_s": 3.904,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:08+00:00"
+      "updated_at": "2026-12-04T19:31:08+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1__2.WAV": {
       "status": "done",
@@ -38840,11 +38993,16 @@
       "gain_db": 2.25,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.1,
-      "duration_s": 1.967,
+      "duration_s": 3.826,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:09+00:00"
+      "updated_at": "2026-12-04T19:31:09+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a1__3.wav": {
       "status": "done",
@@ -38859,11 +39017,16 @@
       "gain_db": -1.25,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -2.0,
-      "duration_s": 2.464,
+      "duration_s": 4.166,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:11+00:00"
+      "updated_at": "2026-12-04T19:31:11+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1_W1.WAV": {
       "status": "done",
@@ -38878,11 +39041,16 @@
       "gain_db": -1.35,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.6,
-      "duration_s": 3.217,
+      "duration_s": 4.557,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:12+00:00"
+      "updated_at": "2026-12-04T19:31:12+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:23+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a1h_1.wav": {
       "status": "done",
@@ -38897,11 +39065,16 @@
       "gain_db": 2.2,
       "out_mean_volume_db": -16.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.771,
+      "duration_s": 4.401,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:13+00:00"
+      "updated_at": "2026-12-04T19:31:13+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a1h_2.wav": {
       "status": "done",
@@ -38916,11 +39089,16 @@
       "gain_db": 3.2,
       "out_mean_volume_db": -17.0,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.46,
+      "duration_s": 4.401,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:14+00:00"
+      "updated_at": "2026-12-04T19:31:14+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1HW1.WAV": {
       "status": "done",
@@ -38935,11 +39113,16 @@
       "gain_db": 0.9,
       "out_mean_volume_db": -16.5,
       "out_max_volume_db": -0.6,
-      "duration_s": 0.87,
+      "duration_s": 2.781,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:26+00:00"
+      "updated_at": "2026-12-04T20:18:26+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1HW2.WAV": {
       "status": "done",
@@ -38954,11 +39137,16 @@
       "gain_db": 0.0,
       "out_mean_volume_db": -14.7,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.618,
+      "duration_s": 3.512,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:26+00:00"
+      "updated_at": "2026-12-04T20:18:26+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:27+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1V_1.WAV": {
       "status": "done",
@@ -38973,11 +39161,16 @@
       "gain_db": 3.2,
       "out_mean_volume_db": -16.1,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.107,
+      "duration_s": 3.199,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:27+00:00"
+      "updated_at": "2026-12-04T20:18:27+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1VW1.WAV": {
       "status": "done",
@@ -38992,11 +39185,16 @@
       "gain_db": 1.5,
       "out_mean_volume_db": -15.8,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.043,
+      "duration_s": 3.591,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:28+00:00"
+      "updated_at": "2026-12-04T20:18:28+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A1VW2.WAV": {
       "status": "done",
@@ -39011,11 +39209,16 @@
       "gain_db": 2.8,
       "out_mean_volume_db": -15.2,
       "out_max_volume_db": -0.5,
-      "duration_s": 0.936,
+      "duration_s": 3.121,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:28+00:00"
+      "updated_at": "2026-12-04T20:18:28+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:54+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A2__1.WAV": {
       "status": "done",
@@ -39030,11 +39233,16 @@
       "gain_db": 0.0,
       "out_mean_volume_db": -15.8,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.279,
+      "duration_s": 3.904,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:29+00:00"
+      "updated_at": "2026-12-04T20:18:29+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A2__2.WAV": {
       "status": "done",
@@ -39049,11 +39257,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -18.1,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.478,
+      "duration_s": 3.121,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:30+00:00"
+      "updated_at": "2026-12-04T20:18:30+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:30+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a2__3.wav": {
       "status": "done",
@@ -39068,11 +39281,16 @@
       "gain_db": 0.4,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.922,
+      "duration_s": 3.669,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:30+00:00"
+      "updated_at": "2026-12-04T20:18:30+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a2h_1.wav": {
       "status": "done",
@@ -39087,11 +39305,16 @@
       "gain_db": -0.7,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.493,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:31+00:00"
+      "updated_at": "2026-12-04T20:18:31+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A2H_2.WAV": {
       "status": "done",
@@ -39106,11 +39329,16 @@
       "gain_db": -0.8,
       "out_mean_volume_db": -16.1,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.579,
+      "duration_s": 4.166,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:32+00:00"
+      "updated_at": "2026-12-04T20:18:32+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:33+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a2se1.wav": {
       "status": "done",
@@ -39125,11 +39353,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -16.6,
       "out_max_volume_db": -0.5,
-      "duration_s": 3.799,
+      "duration_s": 5.263,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:33+00:00"
+      "updated_at": "2026-12-04T20:18:33+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a2se2.wav": {
       "status": "done",
@@ -39144,11 +39377,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -14.9,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.565,
+      "duration_s": 4.322,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:33+00:00"
+      "updated_at": "2026-12-04T20:18:33+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a2v_1.wav": {
       "status": "done",
@@ -39163,11 +39401,16 @@
       "gain_db": -0.8,
       "out_mean_volume_db": -14.9,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.733,
+      "duration_s": 4.061,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:34+00:00"
+      "updated_at": "2026-12-04T20:18:34+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A3B_1.WAV": {
       "status": "done",
@@ -39182,11 +39425,16 @@
       "gain_db": -2.25,
       "out_mean_volume_db": -14.1,
       "out_max_volume_db": -2.1,
-      "duration_s": 5.429,
+      "duration_s": 6.726,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-08T15:53:43+00:00"
+      "updated_at": "2026-12-08T15:53:43+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:37+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a3na1.wav": {
       "status": "done",
@@ -39201,11 +39449,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -14.8,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.825,
+      "duration_s": 4.401,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:36+00:00"
+      "updated_at": "2026-12-04T20:18:36+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a3na2.wav": {
       "status": "done",
@@ -39220,11 +39473,16 @@
       "gain_db": -0.9,
       "out_mean_volume_db": -14.4,
       "out_max_volume_db": -0.9,
-      "duration_s": 1.519,
+      "duration_s": 3.356,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:37+00:00"
+      "updated_at": "2026-12-04T20:18:37+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:41+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A3NA3.WAV": {
       "status": "done",
@@ -39239,11 +39497,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.475,
+      "duration_s": 3.904,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:37+00:00"
+      "updated_at": "2026-12-04T20:18:37+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:44+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a3na4.wav": {
       "status": "done",
@@ -39258,11 +39521,16 @@
       "gain_db": -0.7,
       "out_mean_volume_db": -14.8,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.075,
+      "duration_s": 3.748,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:38+00:00"
+      "updated_at": "2026-12-04T20:18:38+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:48+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a3s_1.wav": {
       "status": "done",
@@ -39277,11 +39545,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.216,
+      "duration_s": 2.886,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:39+00:00"
+      "updated_at": "2026-12-04T20:18:39+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:50+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a3s_2.wav": {
       "status": "done",
@@ -39296,30 +39569,40 @@
       "gain_db": -3.85,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -3.9,
-      "duration_s": 1.534,
+      "duration_s": 3.199,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:18+00:00"
+      "updated_at": "2026-12-04T19:31:18+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:18:54+00:00"
+      }
     },
     "thief.kpf:mage1/mg1a3s_3.wav": {
       "status": "done",
       "source_path": "snd/mage1/English/mg1a3s_3.wav",
       "target_rel_path": "snd/mage1/Polish/mg1a3s_3.wav",
       "voice_id": "ZMUYH0oXjjJDlNOKNvrt",
-      "model_id": "eleven_v4",
-      "text_pl": "[shouts] Nie należysz tutaj!",
-      "text_tts": "[shouts] Nie należysz tutaj!",
-      "chars_used": 28,
-      "ref_mean_volume_db": -16.35,
-      "gain_db": -3.05,
-      "out_mean_volume_db": -15.9,
-      "out_max_volume_db": -3.5,
-      "duration_s": 1.616,
+      "model_id": "eleven_v4_turbo",
+      "text_pl": "[shouts] To nie miejsce dla ciebie!",
+      "text_tts": "[shouts] To nie miejsce dla ciebie!",
+      "chars_used": 35,
+      "ref_mean_volume_db": -15.55,
+      "gain_db": -1.75,
+      "out_mean_volume_db": -15.1,
+      "out_max_volume_db": -1.5,
+      "duration_s": 3.16,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:19+00:00"
+      "updated_at": "2026-12-19T15:53:04+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T15:53:11+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A3SE1.WAV": {
       "status": "done",
@@ -39334,11 +39617,16 @@
       "gain_db": -0.75,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.6,
-      "duration_s": 3.372,
+      "duration_s": 4.871,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:21+00:00"
+      "updated_at": "2026-12-04T19:31:21+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:19:01+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A3SE2.WAV": {
       "status": "done",
@@ -39353,11 +39641,16 @@
       "gain_db": -1.85,
       "out_mean_volume_db": -14.1,
       "out_max_volume_db": -1.8,
-      "duration_s": 2.517,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-08T15:53:45+00:00"
+      "updated_at": "2026-12-08T15:53:45+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:19:05+00:00"
+      }
     },
     "thief.kpf:mage1/MG1A3SE3.WAV": {
       "status": "done",
@@ -39372,11 +39665,16 @@
       "gain_db": -2.15,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -2.6,
-      "duration_s": 2.21,
+      "duration_s": 3.904,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:23+00:00"
+      "updated_at": "2026-12-04T19:31:23+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:19:08+00:00"
+      }
     },
     "thief.kpf:mage1/MG1ALMA1.WAV": {
       "status": "done",
@@ -39391,11 +39689,16 @@
       "gain_db": -1.95,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -2.7,
-      "duration_s": 2.524,
+      "duration_s": 4.322,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:24+00:00"
+      "updated_at": "2026-12-04T19:31:24+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1ALMW1.WAV": {
       "status": "done",
@@ -39410,11 +39713,16 @@
       "gain_db": 0.05,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.5,
-      "duration_s": 2.391,
+      "duration_s": 4.061,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:26+00:00"
+      "updated_at": "2026-12-04T19:31:26+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:16:35+00:00"
+      }
     },
     "thief.kpf:mage1/MG1AMB_1.WAV": {
       "status": "done",
@@ -39429,12 +39737,17 @@
       "gain_db": -2.45,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -2.5,
-      "duration_s": 3.84,
+      "duration_s": 4.949,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-04T19:31:27+00:00",
-      "atempo_factor": 1.035
+      "atempo_factor": 1.035,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:08+00:00"
+      }
     },
     "thief.kpf:mage1/mg1amb_2.wav": {
       "status": "done",
@@ -39449,12 +39762,17 @@
       "gain_db": -1.65,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -2.0,
-      "duration_s": 3.026,
+      "duration_s": 5.446,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-04T19:31:29+00:00",
-      "atempo_factor": 1.1352
+      "atempo_factor": 1.1352,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:12+00:00"
+      }
     },
     "thief.kpf:mage1/MG1AMBW1.WAV": {
       "status": "done",
@@ -39469,12 +39787,17 @@
       "gain_db": -0.75,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -1.0,
-      "duration_s": 3.903,
+      "duration_s": 5.184,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
       "updated_at": "2026-12-04T19:31:30+00:00",
-      "atempo_factor": 1.1262
+      "atempo_factor": 1.1262,
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:34:48+00:00"
+      }
     },
     "thief.kpf:mage1/mg1atb_1.wav": {
       "status": "done",
@@ -39489,11 +39812,16 @@
       "gain_db": -2.75,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -3.0,
-      "duration_s": 2.263,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:31+00:00"
+      "updated_at": "2026-12-04T19:31:31+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:19:52+00:00"
+      }
     },
     "thief.kpf:mage1/MG1ATB_2.WAV": {
       "status": "done",
@@ -39508,11 +39836,16 @@
       "gain_db": -2.75,
       "out_mean_volume_db": -15.9,
       "out_max_volume_db": -3.7,
-      "duration_s": 2.845,
+      "duration_s": 4.557,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T19:31:33+00:00"
+      "updated_at": "2026-12-04T19:31:33+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:19:56+00:00"
+      }
     },
     "thief.kpf:mage1/MG1ATB_3.WAV": {
       "status": "done",
@@ -39527,11 +39860,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.231,
+      "duration_s": 4.061,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:39+00:00"
+      "updated_at": "2026-12-04T20:18:39+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:19:59+00:00"
+      }
     },
     "thief.kpf:mage1/mg1bak_1.wav": {
       "status": "done",
@@ -39546,11 +39884,16 @@
       "gain_db": -0.4,
       "out_mean_volume_db": -17.7,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.829,
+      "duration_s": 4.479,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:40+00:00"
+      "updated_at": "2026-12-04T20:18:40+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:02+00:00"
+      }
     },
     "thief.kpf:mage1/mg1bak_2.wav": {
       "status": "done",
@@ -39565,11 +39908,16 @@
       "gain_db": 0.5,
       "out_mean_volume_db": -16.5,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.894,
+      "duration_s": 3.669,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:41+00:00"
+      "updated_at": "2026-12-04T20:18:41+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:05+00:00"
+      }
     },
     "thief.kpf:mage1/MG1BAK_3.WAV": {
       "status": "done",
@@ -39584,11 +39932,16 @@
       "gain_db": 0.7,
       "out_mean_volume_db": -17.7,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.151,
+      "duration_s": 3.904,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:42+00:00"
+      "updated_at": "2026-12-04T20:18:42+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:09+00:00"
+      }
     },
     "thief.kpf:mage1/MG1BAK_4.WAV": {
       "status": "done",
@@ -39603,11 +39956,16 @@
       "gain_db": 0.2,
       "out_mean_volume_db": -15.3,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.897,
+      "duration_s": 3.591,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:42+00:00"
+      "updated_at": "2026-12-04T20:18:42+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:12+00:00"
+      }
     },
     "thief.kpf:mage1/mg1bak_5.wav": {
       "status": "done",
@@ -39622,11 +39980,16 @@
       "gain_db": 5.6,
       "out_mean_volume_db": -16.1,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.906,
+      "duration_s": 3.512,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:43+00:00"
+      "updated_at": "2026-12-04T20:18:43+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:14+00:00"
+      }
     },
     "thief.kpf:mage1/mg1bak_6.wav": {
       "status": "done",
@@ -39641,11 +40004,16 @@
       "gain_db": 0.8,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.8,
-      "duration_s": 1.697,
+      "duration_s": 3.591,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:44+00:00"
+      "updated_at": "2026-12-04T20:18:44+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:18+00:00"
+      }
     },
     "thief.kpf:mage1/MG1BOD_1.WAV": {
       "status": "done",
@@ -39660,11 +40028,16 @@
       "gain_db": -0.5,
       "out_mean_volume_db": -14.4,
       "out_max_volume_db": -0.5,
-      "duration_s": 3.618,
+      "duration_s": 5.446,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:44+00:00"
+      "updated_at": "2026-12-04T20:18:44+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:21+00:00"
+      }
     },
     "thief.kpf:mage1/mg1chga1.wav": {
       "status": "done",
@@ -39679,11 +40052,16 @@
       "gain_db": -0.1,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.7,
-      "duration_s": 2.317,
+      "duration_s": 3.826,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:45+00:00"
+      "updated_at": "2026-12-04T20:18:45+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:24+00:00"
+      }
     },
     "thief.kpf:mage1/MG1CHGA2.WAV": {
       "status": "done",
@@ -39698,11 +40076,16 @@
       "gain_db": -1.0,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.9,
-      "duration_s": 2.547,
+      "duration_s": 4.322,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:46+00:00"
+      "updated_at": "2026-12-04T20:18:46+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:27+00:00"
+      }
     },
     "thief.kpf:mage1/MG1CHGW1.WAV": {
       "status": "done",
@@ -39717,11 +40100,16 @@
       "gain_db": -1.5,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -1.4,
-      "duration_s": 2.492,
+      "duration_s": 4.061,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:47+00:00"
+      "updated_at": "2026-12-04T20:18:47+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:30+00:00"
+      }
     },
     "thief.kpf:mage1/mg1chgw2.wav": {
       "status": "done",
@@ -39729,18 +40117,23 @@
       "target_rel_path": "snd/mage1/Polish/mg1chgw2.wav",
       "voice_id": "ZMUYH0oXjjJDlNOKNvrt",
       "model_id": "eleven_v4_turbo",
-      "text_pl": "[shouts] Wyślemy cię na następną ścieżkę, fałszywy!",
-      "text_tts": "[shouts] Wyślemy cię na następną ścieżkę, fałszywy!",
-      "chars_used": 51,
-      "ref_mean_volume_db": -14.9,
-      "gain_db": -0.5,
-      "out_mean_volume_db": -15.7,
-      "out_max_volume_db": -0.5,
-      "duration_s": 2.878,
+      "text_pl": "[shouts] Wyślemy cię na następną ścieżkę, fałszywcu!",
+      "text_tts": "[shouts] Wyślemy cię na następną ścieżkę, fałszywcu!",
+      "chars_used": 52,
+      "ref_mean_volume_db": -15.55,
+      "gain_db": -0.6,
+      "out_mean_volume_db": -16.9,
+      "out_max_volume_db": -0.6,
+      "duration_s": 4.308,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:47+00:00"
+      "updated_at": "2026-12-19T15:53:05+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T15:53:11+00:00"
+      }
     },
     "thief.kpf:mage1/MG1DIEC2.WAV": {
       "status": "done",
@@ -39755,11 +40148,16 @@
       "gain_db": -1.1,
       "out_mean_volume_db": -14.4,
       "out_max_volume_db": -1.4,
-      "duration_s": 1.297,
+      "duration_s": 2.886,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:48+00:00"
+      "updated_at": "2026-12-04T20:18:48+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:24+00:00"
+      }
     },
     "thief.kpf:mage1/mg1hit_1.wav": {
       "status": "done",
@@ -39774,11 +40172,16 @@
       "gain_db": -0.2,
       "out_mean_volume_db": -16.6,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.833,
+      "duration_s": 4.401,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:49+00:00"
+      "updated_at": "2026-12-04T20:18:49+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:39+00:00"
+      }
     },
     "thief.kpf:mage1/mg1hit_2.wav": {
       "status": "done",
@@ -39793,11 +40196,16 @@
       "gain_db": -0.7,
       "out_mean_volume_db": -16.7,
       "out_max_volume_db": -0.6,
-      "duration_s": 3.935,
+      "duration_s": 4.949,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:50+00:00"
+      "updated_at": "2026-12-04T20:18:50+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:47+00:00"
+      }
     },
     "thief.kpf:mage1/MG1HITW1.WAV": {
       "status": "done",
@@ -39812,11 +40220,16 @@
       "gain_db": -1.7,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -1.5,
-      "duration_s": 2.105,
+      "duration_s": 3.591,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:50+00:00"
+      "updated_at": "2026-12-04T20:18:50+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:50+00:00"
+      }
     },
     "thief.kpf:mage1/MG1HLOW1.WAV": {
       "status": "done",
@@ -39831,11 +40244,16 @@
       "gain_db": -0.8,
       "out_mean_volume_db": -16.7,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.815,
+      "duration_s": 3.669,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:51+00:00"
+      "updated_at": "2026-12-04T20:18:51+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:34:51+00:00"
+      }
     },
     "thief.kpf:mage1/MG1HND_1.WAV": {
       "status": "done",
@@ -39850,11 +40268,16 @@
       "gain_db": -0.8,
       "out_mean_volume_db": -14.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.913,
+      "duration_s": 4.636,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:52+00:00"
+      "updated_at": "2026-12-04T20:18:52+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:56+00:00"
+      }
     },
     "thief.kpf:mage1/mg1lar_1.wav": {
       "status": "done",
@@ -39869,11 +40292,16 @@
       "gain_db": 0.2,
       "out_mean_volume_db": -16.0,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.003,
+      "duration_s": 3.748,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:52+00:00"
+      "updated_at": "2026-12-04T20:18:52+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:20:59+00:00"
+      }
     },
     "thief.kpf:mage1/MG1LAR_2.WAV": {
       "status": "done",
@@ -39888,11 +40316,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.7,
-      "duration_s": 1.889,
+      "duration_s": 3.434,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:53+00:00"
+      "updated_at": "2026-12-04T20:18:53+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:02+00:00"
+      }
     },
     "thief.kpf:mage1/mg1los_1.wav": {
       "status": "done",
@@ -39907,11 +40340,16 @@
       "gain_db": -0.2,
       "out_mean_volume_db": -16.8,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.48,
+      "duration_s": 3.121,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:54+00:00"
+      "updated_at": "2026-12-04T20:18:54+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:05+00:00"
+      }
     },
     "thief.kpf:mage1/MG1LOS_2.WAV": {
       "status": "done",
@@ -39926,11 +40364,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -16.0,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.337,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:55+00:00"
+      "updated_at": "2026-12-04T20:18:55+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:08+00:00"
+      }
     },
     "thief.kpf:mage1/mg1m1601.wav": {
       "status": "done",
@@ -39945,11 +40388,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -15.6,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.859,
+      "duration_s": 3.434,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:55+00:00"
+      "updated_at": "2026-12-04T20:18:55+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:11+00:00"
+      }
     },
     "thief.kpf:mage1/mg1m1602.wav": {
       "status": "done",
@@ -39964,11 +40412,16 @@
       "gain_db": -1.5,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -1.4,
-      "duration_s": 2.457,
+      "duration_s": 4.061,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:56+00:00"
+      "updated_at": "2026-12-04T20:18:56+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:13+00:00"
+      }
     },
     "thief.kpf:mage1/mg1m1606.wav": {
       "status": "done",
@@ -39983,11 +40436,16 @@
       "gain_db": 0.0,
       "out_mean_volume_db": -15.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.063,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:57+00:00"
+      "updated_at": "2026-12-04T20:18:57+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:30+00:00"
+      }
     },
     "thief.kpf:mage1/mg1mis_1.wav": {
       "status": "done",
@@ -40002,11 +40460,16 @@
       "gain_db": -0.7,
       "out_mean_volume_db": -15.2,
       "out_max_volume_db": -0.6,
-      "duration_s": 3.138,
+      "duration_s": 4.871,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:57+00:00"
+      "updated_at": "2026-12-04T20:18:57+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:20+00:00"
+      }
     },
     "thief.kpf:mage1/mg1mis_2.wav": {
       "status": "done",
@@ -40021,11 +40484,16 @@
       "gain_db": -0.4,
       "out_mean_volume_db": -14.8,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.381,
+      "duration_s": 3.512,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:58+00:00"
+      "updated_at": "2026-12-04T20:18:58+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:33+00:00"
+      }
     },
     "thief.kpf:mage1/MG1RBOD1.WAV": {
       "status": "done",
@@ -40040,11 +40508,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -15.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.526,
+      "duration_s": 4.322,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:59+00:00"
+      "updated_at": "2026-12-04T20:18:59+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:26+00:00"
+      }
     },
     "thief.kpf:mage1/MG1RBOD2.WAV": {
       "status": "done",
@@ -40059,11 +40532,16 @@
       "gain_db": -0.5,
       "out_mean_volume_db": -14.6,
       "out_max_volume_db": -0.5,
-      "duration_s": 1.759,
+      "duration_s": 3.356,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:18:59+00:00"
+      "updated_at": "2026-12-04T20:18:59+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:29+00:00"
+      }
     },
     "thief.kpf:mage1/MG1RINT1.WAV": {
       "status": "done",
@@ -40078,11 +40556,16 @@
       "gain_db": -0.9,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.8,
-      "duration_s": 1.433,
+      "duration_s": 3.277,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:00+00:00"
+      "updated_at": "2026-12-04T20:19:00+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:32+00:00"
+      }
     },
     "thief.kpf:mage1/mg1rint2.wav": {
       "status": "done",
@@ -40097,11 +40580,16 @@
       "gain_db": -0.8,
       "out_mean_volume_db": -17.6,
       "out_max_volume_db": -0.6,
-      "duration_s": 3.26,
+      "duration_s": 4.714,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:01+00:00"
+      "updated_at": "2026-12-04T20:19:01+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:35+00:00"
+      }
     },
     "thief.kpf:mage1/mg1rmis1.wav": {
       "status": "done",
@@ -40116,11 +40604,16 @@
       "gain_db": 1.1,
       "out_mean_volume_db": -16.9,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.486,
+      "duration_s": 3.277,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:01+00:00"
+      "updated_at": "2026-12-04T20:19:01+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:31:02+00:00"
+      }
     },
     "thief.kpf:mage1/MG1RMIS2.WAV": {
       "status": "done",
@@ -40135,11 +40628,16 @@
       "gain_db": -1.0,
       "out_mean_volume_db": -14.4,
       "out_max_volume_db": -0.9,
-      "duration_s": 1.865,
+      "duration_s": 3.669,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:02+00:00"
+      "updated_at": "2026-12-04T20:19:02+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:41+00:00"
+      }
     },
     "thief.kpf:mage1/MG1RMIS3.WAV": {
       "status": "done",
@@ -40154,11 +40652,16 @@
       "gain_db": -0.9,
       "out_mean_volume_db": -14.4,
       "out_max_volume_db": -0.8,
-      "duration_s": 2.278,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:03+00:00"
+      "updated_at": "2026-12-04T20:19:03+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:44+00:00"
+      }
     },
     "thief.kpf:mage1/mg1roth1.wav": {
       "status": "done",
@@ -40173,11 +40676,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -17.1,
       "out_max_volume_db": -0.6,
-      "duration_s": 3.372,
+      "duration_s": 4.244,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:04+00:00"
+      "updated_at": "2026-12-04T20:19:04+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:37+00:00"
+      }
     },
     "thief.kpf:mage1/mg1roth2.wav": {
       "status": "done",
@@ -40192,11 +40700,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -15.3,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.457,
+      "duration_s": 4.061,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:04+00:00"
+      "updated_at": "2026-12-04T20:19:04+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:40+00:00"
+      }
     },
     "thief.kpf:mage1/mg1runa1.wav": {
       "status": "done",
@@ -40211,11 +40724,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -15.5,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.759,
+      "duration_s": 4.871,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:05+00:00"
+      "updated_at": "2026-12-04T20:19:05+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:21:57+00:00"
+      }
     },
     "thief.kpf:mage1/MG1RUNA2.WAV": {
       "status": "done",
@@ -40230,11 +40748,16 @@
       "gain_db": -1.75,
       "out_mean_volume_db": -14.1,
       "out_max_volume_db": -2.1,
-      "duration_s": 3.381,
+      "duration_s": 5.524,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-08T15:53:46+00:00"
+      "updated_at": "2026-12-08T15:53:46+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:36:13+00:00"
+      }
     },
     "thief.kpf:mage1/MG1SEC_1.WAV": {
       "status": "done",
@@ -40249,11 +40772,16 @@
       "gain_db": -0.7,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.554,
+      "duration_s": 3.983,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:07+00:00"
+      "updated_at": "2026-12-04T20:19:07+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:33:47+00:00"
+      }
     },
     "thief.kpf:mage1/MG1SEC_2.WAV": {
       "status": "done",
@@ -40268,11 +40796,16 @@
       "gain_db": -1.85,
       "out_mean_volume_db": -14.1,
       "out_max_volume_db": -2.0,
-      "duration_s": 2.019,
+      "duration_s": 3.669,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-08T15:53:47+00:00"
+      "updated_at": "2026-12-08T15:53:47+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:06+00:00"
+      }
     },
     "thief.kpf:mage1/MG1SMA_1.WAV": {
       "status": "done",
@@ -40287,11 +40820,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -15.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.417,
+      "duration_s": 4.166,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:08+00:00"
+      "updated_at": "2026-12-04T20:19:08+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:09+00:00"
+      }
     },
     "thief.kpf:mage1/mg1sma_2.wav": {
       "status": "done",
@@ -40306,11 +40844,16 @@
       "gain_db": -0.1,
       "out_mean_volume_db": -16.0,
       "out_max_volume_db": -0.6,
-      "duration_s": 1.656,
+      "duration_s": 3.356,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:09+00:00"
+      "updated_at": "2026-12-04T20:19:09+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:12+00:00"
+      }
     },
     "thief.kpf:mage1/MG1TELC1.WAV": {
       "status": "done",
@@ -40325,11 +40868,16 @@
       "gain_db": -0.6,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -0.7,
-      "duration_s": 1.917,
+      "duration_s": 3.748,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:10+00:00"
+      "updated_at": "2026-12-04T20:19:10+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:16+00:00"
+      }
     },
     "thief.kpf:mage1/MG1TELC2.WAV": {
       "status": "done",
@@ -40344,11 +40892,16 @@
       "gain_db": -0.7,
       "out_mean_volume_db": -15.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 3.57,
+      "duration_s": 5.184,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:10+00:00"
+      "updated_at": "2026-12-04T20:19:10+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:21+00:00"
+      }
     },
     "thief.kpf:mage1/mg1telc3.wav": {
       "status": "done",
@@ -40363,11 +40916,16 @@
       "gain_db": -0.5,
       "out_mean_volume_db": -15.4,
       "out_max_volume_db": -0.6,
-      "duration_s": 2.032,
+      "duration_s": 3.904,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:11+00:00"
+      "updated_at": "2026-12-04T20:19:11+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:25+00:00"
+      }
     },
     "thief.kpf:mage1/mg1telr1.wav": {
       "status": "done",
@@ -40382,11 +40940,16 @@
       "gain_db": 1.0,
       "out_mean_volume_db": -15.3,
       "out_max_volume_db": -0.5,
-      "duration_s": 2.386,
+      "duration_s": 4.166,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:12+00:00"
+      "updated_at": "2026-12-04T20:19:12+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:28+00:00"
+      }
     },
     "thief.kpf:mage1/MG1TELR2.WAV": {
       "status": "done",
@@ -40401,11 +40964,16 @@
       "gain_db": -1.3,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -1.2,
-      "duration_s": 3.351,
+      "duration_s": 4.871,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:13+00:00"
+      "updated_at": "2026-12-04T20:19:13+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:37:57+00:00"
+      }
     },
     "thief.kpf:mage1/MG1TELR3.WAV": {
       "status": "done",
@@ -40420,11 +40988,16 @@
       "gain_db": -1.8,
       "out_mean_volume_db": -14.5,
       "out_max_volume_db": -1.6,
-      "duration_s": 2.737,
+      "duration_s": 4.244,
       "codec": "pcm_s16le",
       "sample_rate": 22050,
       "channels": 1,
-      "updated_at": "2026-12-04T20:19:13+00:00"
+      "updated_at": "2026-12-04T20:19:13+00:00",
+      "sound_profile": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "preset_hash": "1ddb9630ef6a7dce",
+        "applied_at": "2026-12-19T13:22:36+00:00"
+      }
     },
     "thief.kpf:mage2/MG2A0CO1.WAV": {
       "status": "skipped_override",

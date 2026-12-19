@@ -1076,13 +1076,13 @@
       "stt_en": "We're gonna have fun gutting you, boy.",
       "stt_en_annotated": "We're gonna have fun gutting you, boy.",
       "loc_en": "We're gonna have fun guttin' you, boy!",
-      "loc_pl": "Ale będziemy mieli zabawę z wypruwania ci flaków, chłopcze!",
+      "loc_pl": "Nieźle się zabawimy, wypruwając ci flaki, chłopcze!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[ze złością] Ale się zabawimy, jak ci wyprujemy flaki, chłopcze!"
+      "text_tts": "[ze złością] Nieźle się zabawimy, wypruwając ci flaki, chłopcze!"
     },
     "TH2A2SE2": {
       "filename": "TH2A2SE2.WAV",

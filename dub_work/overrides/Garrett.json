@@ -1104,7 +1104,7 @@
       "stt_en": "Looks like Captain Regalia has been holding out on the mages. Good thing he can't hold out on me.",
       "stt_en_annotated": "Looks like Captain Regalia has been holding out on the mages. [pause 0.72s] Good thing he can't hold out on me.",
       "loc_en": "Looks like Captain Regalio's been holding out on the mages. Good thing he can't hold out on me.",
-      "loc_pl": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami. Dobrze, że przede mną nie ukryje.",
+      "loc_pl": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami. Dobrze, że przede mną nic nie ukryje.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1121,7 +1121,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nie ukryje."
+      "text_tts": "Wygląda na to, że kapitan Regalio coś ukrywał przed magami... Dobrze, że przede mną nic nie ukryje."
     },
     "GAR10103": {
       "filename": "gar10103.wav",
@@ -2614,13 +2614,13 @@
       "stt_en": "Better not let anyone bang that gong, or I'll have more company than I can handle.",
       "stt_en_annotated": "Better not let anyone bang that gong, or I'll have more company than I can handle.",
       "loc_en": "I better not let anyone bang that gong or I'll have more company than I can handle.",
-      "loc_pl": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo będę miał więcej towarzystwa, niż zdołam obsłużyć.",
+      "loc_pl": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo zwali się tu więcej towarzystwa, niż dam radę ogarnąć.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo będę miał więcej towarzystwa, niż zdołam obsłużyć."
+      "text_tts": "Lepiej nie pozwolić nikomu uderzyć w ten gong, bo zwali się tu więcej towarzystwa, niż dam radę ogarnąć."
     },
     "GARM0306": {
       "filename": "GARM0306.WAV",
@@ -3937,7 +3937,7 @@
       "stt_en": "I am a wall builder. Let my walls endure from season to season, year to year, and age to age. Let my walls stand while families toil, armies march, and empires fall. I am a wall builder, and my walls will stand always as a shield against evil. This I pray, that will the master builder grant.",
       "stt_en_annotated": "I am a wall builder. [pause 0.76s] Let my walls endure from season to season, [pause 0.42s] year to year, and age to age. [pause 0.76s] Let my walls stand while families toil, armies march, and empires fall. [pause 1.06s] I am a wall builder, [pause 0.46s] and my walls will stand always as a shield against evil. [pause 0.98s] This I pray, [pause 0.66s] that will the master builder grant.",
       "loc_en": "I am a Wallbuilder. Let my walls endure from season to season, year to year, and age to age. Let my walls stand while families toil, armies march, and empires fall. I am a Wallbuilder and my walls will stand always as a shield against evil. This I pray, that will the Master Builder grant.'",
-      "loc_pl": "„Jam jest Budowniczy Murów. Niech me mury trwają z pory na porę, z roku na rok i z wieku na wiek. Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają. Jam jest Budowniczy Murów i me mury będą zawsze stać jako tarcza przeciw złu. O to proszę, niechaj Wielki Budowniczy to sprawi.”",
+      "loc_pl": "„Jam jest Budowniczy Murów. Niech me mury trwają z pory na porę, z roku na rok i z wieku na wiek. Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają. Jam jest Budowniczy Murów i me mury będą zawsze stać jako tarcza przeciw złu. O to proszę, niechaj Mistrz Budowniczy to sprawi.”",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4002,7 +4002,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Wielki Budowniczy to sprawi."
+      "text_tts": "Jam jest Budowniczy Murów... Niech me mury trwają z pory na porę — z roku na rok i z wieku na wiek... Niech me mury stoją, gdy rodziny pracują, armie maszerują, a imperia upadają... Jam jest Budowniczy Murów — i me mury będą zawsze stać jako tarcza przeciw złu... O to proszę... niechaj Mistrz Budowniczy to sprawi."
     },
     "GARM1101": {
       "filename": "GARm1101.wav",
@@ -4138,7 +4138,7 @@
       "stt_en": "Oh, Master Builder, we ask thee to bless our brother who hath died in thy service. Forgive him the transgressions of his living days and look with favor on his works in thy name. Plumb and plane, fire and forge, purify his spirit and draw from him all which does not meet thy plan. Take him to serve with thee in thy home, where he may rest in peace eternal.",
       "stt_en_annotated": "Oh, Master Builder, [pause 0.76s] we ask thee to bless our brother who hath died in thy service. [pause 0.58s] Forgive him the transgressions of his living days and look with favor on his works in thy name. [pause 0.70s] Plumb and plane, fire and forge, purify his spirit and draw from him all which does not meet thy plan. [pause 0.76s] Take him to serve with thee in thy home, where he may rest in peace eternal.",
       "loc_en": "Oh Master Builder, we ask Thee to bless our Brother who hath died in Thy service. Forgive him the transgressions of his living days and look with favour on his works in Thy Name. Plumb and plane, fire and forge, purify his spirit and draw from him all which does not meet Thy plan. Take him to serve with Thee in the Thy home where he may rest in peace eternal.",
-      "loc_pl": "„O Wielki Budowniczy, prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie. Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje. Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi. Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.”",
+      "loc_pl": "„O Mistrzu Budowniczy, prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie. Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje. Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi. Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju.”",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4179,7 +4179,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "O Wielki Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju."
+      "text_tts": "O Mistrzu Budowniczy... prosimy Cię, pobłogosław naszego Brata, który poległ w Twej służbie... Wybacz mu grzechy dni jego życia i spójrz łaskawie na dzieła jego w Imię Twoje... Pionem i heblem, ogniem i kuźnią oczyść jego ducha i usuń z niego wszystko, co nie odpowiada Twemu planowi... Zabierz go, by służył Ci w Twym domu, gdzie spocznie w wiecznym pokoju."
     },
     "GARM1202": {
       "filename": "garm1202.wav",

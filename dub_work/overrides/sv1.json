@@ -15,13 +15,13 @@
       "stt_en": "Hit me.",
       "stt_en_annotated": "Hit me.",
       "loc_en": "Hit me.",
-      "loc_pl": "Dobierz.",
+      "loc_pl": "Dobieram.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Udeż mnie."
+      "text_tts": "Dobieram."
     },
     "SV106302": {
       "filename": "sv106302.wav",
@@ -60,7 +60,7 @@
       "stt_en": "I said hit me.",
       "stt_en_annotated": "I said [pause 0.54s] hit me.",
       "loc_en": "I said 'Hit me'!",
-      "loc_pl": "Mówiłem: «Dobierz»!",
+      "loc_pl": "Powiedziałem: „Dobieram!”",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -77,7 +77,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Powiedziałem: Uderz mnie!"
+      "text_tts": "Powiedziałem: [stanowczo, ze złością] dobieram!"
     },
     "SV1A0HU1": {
       "filename": "SV1A0HU1.WAV",

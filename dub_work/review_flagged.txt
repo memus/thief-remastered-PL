@@ -1,9 +1,11 @@
 local/snd/MISC_VOS/Polish/Fac001.wav
 local/snd/MISC_VOS/Polish/Gh1gold.wav
 local/snd/MISC_VOS/Polish/Hh1m0401.wav
+local/snd/mage1/Polish/mg1roth2.wav
 local/snd/murus/Polish/MURA0MU3.WAV
 local/snd/murus/Polish/MURFIN.WAV
-local/snd/murus/Polish/MURMART.WAV
+local/snd/murus/Polish/MURREN2.WAV
 local/snd/murus/Polish/MURRIT2.WAV
 local/snd/murus/Polish/MURRIT5.WAV
+local/snd/murus/Polish/MURROS1.WAV
 local/snd/murus/Polish/MURSYM1.WAV

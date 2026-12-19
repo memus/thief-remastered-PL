@@ -8,6 +8,7 @@ import datetime as dt
 import hashlib
 import json
 import math
+import subprocess
 import sys
 import wave
 from pathlib import Path
@@ -85,6 +86,50 @@ BUILTIN_PRESETS: dict[str, dict[str, Any]] = {
                 "wet_gain": 0.13,
                 "tail_s": 0.40,
             },
+        },
+    },
+    "mage_cCc_tight_shorter": {
+        "preset_name": "mage_cCc_tight_shorter",
+        "description": "Magowie (mage1, mage2): cave_v2 + zwarte c→C→c (reverse pre-echo 250 ms + echo po słowie 220/440 ms).",
+        "fx_chain": {
+            "engine": "numpy convolution IR + cCc pre/post echo",
+            "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                    [26.0, 1.0],
+                    [44.0, 0.76],
+                    [68.0, 0.58],
+                    [98.0, 0.42],
+                    [138.0, 0.28],
+                ],
+                "late_start_s": 0.065,
+                "late_density": 0.05,
+                "late_gain": 0.30,
+                "rt60_s": 0.80,
+                "ir_length_s": 1.0,
+                "hf_damp_hz": 1900.0,
+                "hp_hz": 105.0,
+                "ir_seed": 303,
+                "ir_norm": "l2",
+                "dry_gain": 0.96,
+                "wet_gain": 0.13,
+                "tail_s": 0.40,
+            },
+            "pre_echo": {
+                "len_s": 0.25,
+                "gain": 0.36,
+                "hp_hz": 200.0,
+                "lp_hz": 2300.0,
+                "seed": 404,
+            },
+            "post_echo": {
+                "taps_ms_gain": [[220.0, 0.28], [440.0, 0.12]],
+                "pad_s": 0.85,
+                "hp_hz": 180.0,
+                "lp_hz": 2800.0,
+            },
+            "loudness_target": "peak <= -0.5 dB",
+            "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono",
         },
     },
 }
@@ -348,6 +393,121 @@ def undo_convolution_reverb(
     return recovered[:orig_len]
 
 
+def _bandpass_fft(x: np.ndarray, sr: int, hp_hz: float, lp_hz: float) -> np.ndarray:
+    n = len(x)
+    freqs = np.fft.rfftfreq(n, 1.0 / sr)
+    hp = freqs / np.sqrt(freqs**2 + hp_hz**2) if hp_hz > 0 else 1.0
+    lp = 1.0 / np.sqrt(1.0 + (freqs / lp_hz) ** 2) if lp_hz > 0 else 1.0
+    return np.fft.irfft(np.fft.rfft(x) * hp * lp, n=n)
+
+
+def _build_pre_echo_ir(duration_s: float, decay_s: float, sr: int, seed: int = 404) -> np.ndarray:
+    n = max(1, int(round(duration_s * sr)))
+    rng = np.random.default_rng(seed)
+    t = np.arange(n, dtype=np.float64) / sr
+    ir = rng.standard_normal(n) * np.exp(-math.log(1000.0) * t / max(0.05, decay_s))
+    fade_in = min(n, int(round(0.015 * sr)))
+    if fade_in > 0:
+        ir[:fade_in] *= np.linspace(0.0, 1.0, fade_in)
+    norm = float(np.linalg.norm(ir))
+    if norm > 0.0:
+        ir /= norm
+    return ir
+
+
+def apply_c_C_c_echo(
+    dry_base: np.ndarray,
+    reverb_base: np.ndarray,
+    sr: int,
+    pre_echo_cfg: dict[str, Any],
+    post_echo_cfg: dict[str, Any] | None = None,
+) -> np.ndarray:
+    """Apply ghostly c -> C -> c effect: reverse pre-echo swell + cave_v2 main voice + trailing echo."""
+    pre_len_s = float(pre_echo_cfg["len_s"])
+    pre_gain = float(pre_echo_cfg["gain"])
+    pre_hp = float(pre_echo_cfg.get("hp_hz", 200.0))
+    pre_lp = float(pre_echo_cfg.get("lp_hz", 2300.0))
+    pre_seed = int(pre_echo_cfg.get("seed", 404))
+
+    post_cfg = post_echo_cfg or {}
+    post_taps = post_cfg.get("taps_ms_gain", [])
+    post_pad_s = float(post_cfg.get("pad_s", 0.0))
+    post_hp = float(post_cfg.get("hp_hz", 180.0))
+    post_lp = float(post_cfg.get("lp_hz", 2800.0))
+
+    lead = int(round(pre_len_s * sr))
+    tail = int(round(post_pad_s * sr))
+    out_len = lead + max(len(reverb_base), len(dry_base)) + tail
+
+    main = np.zeros(out_len, dtype=np.float64)
+    main[lead : lead + len(reverb_base)] = reverb_base
+
+    dry_shifted = np.zeros(out_len, dtype=np.float64)
+    dry_shifted[lead : lead + len(dry_base)] = dry_base
+
+    pre_src = _bandpass_fft(dry_shifted, sr, hp_hz=pre_hp, lp_hz=pre_lp)
+    pre_ir = _build_pre_echo_ir(pre_len_s, decay_s=max(0.14, pre_len_s * 0.85), sr=sr, seed=pre_seed)
+    rev_src = pre_src[::-1]
+    n_fft = 1 << (len(rev_src) + len(pre_ir) - 2).bit_length()
+    rev_wet = np.fft.irfft(np.fft.rfft(rev_src, n=n_fft) * np.fft.rfft(pre_ir, n=n_fft), n=n_fft)
+    pre_echo = rev_wet[:out_len][::-1]
+
+    dry_rms = float(np.sqrt(np.mean(dry_base**2))) if dry_base.size else 0.0
+    pre_rms = float(np.sqrt(np.mean(pre_echo**2))) if pre_echo.size else 0.0
+    if dry_rms > 0.0 and pre_rms > 0.0:
+        pre_echo *= (dry_rms / pre_rms) * pre_gain
+
+    post_echo = np.zeros(out_len, dtype=np.float64)
+    if post_taps:
+        post_src = _bandpass_fft(dry_shifted, sr, hp_hz=post_hp, lp_hz=post_lp)
+        for delay_ms, gain in post_taps:
+            d = int(round(float(delay_ms) * 0.001 * sr))
+            if 0 < d < out_len:
+                post_echo[d:] += float(gain) * post_src[:-d]
+
+    mixed = main + pre_echo + post_echo
+    max_peak = 10.0 ** (MAX_PEAK_DB / 20.0)
+    peak = float(np.max(np.abs(mixed)))
+    if peak > max_peak:
+        mixed *= max_peak / peak
+    return mixed
+
+
+def apply_echo_filter(wav_path: Path, echo_filter: str, pad_s: float = 0.0) -> None:
+    """Apply an ffmpeg echo/delay filter (e.g. aecho) to a mono 16-bit 22050 Hz WAV atomically."""
+    if pad_s > 0.0:
+        af = f"apad=pad_dur={pad_s:.2f},{echo_filter},alimiter=limit=0.94"
+    else:
+        af = f"{echo_filter},alimiter=limit=0.94"
+    tmp_path = wav_path.with_suffix(".echo.tmp.wav")
+    try:
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-i",
+                str(wav_path),
+                "-af",
+                af,
+                "-ar",
+                str(EXPECTED_SAMPLE_RATE),
+                "-ac",
+                "1",
+                "-c:a",
+                "pcm_s16le",
+                str(tmp_path),
+            ],
+            check=True,
+        )
+        tmp_path.replace(wav_path)
+    except BaseException:
+        tmp_path.unlink(missing_ok=True)
+        raise
+
+
 def collect_wav_files(voice_dir: Path, files_arg: str | None) -> list[Path]:
     """Collect target WAV files in local/snd/<Voice>/Polish, optionally filtered by stems."""
     if not voice_dir.is_dir():
@@ -465,8 +625,27 @@ def main(argv: list[str] | None = None) -> int:
         for _, u_cfg, u_ir in undo_steps:
             cur = undo_convolution_reverb(cur, u_ir, u_cfg, sr)
         processed = cur if args.only_undo else apply_convolution_reverb(cur, ir, reverb_cfg, sr)
-        write_wav_mono_s16(wav_path, processed, sr)
-        new_dur = len(processed) / float(sr)
+        fx_chain = profile.get("fx_chain") or {}
+        if not args.only_undo and fx_chain.get("pre_echo"):
+            processed = apply_c_C_c_echo(
+                dry_base=cur,
+                reverb_base=processed,
+                sr=sr,
+                pre_echo_cfg=fx_chain["pre_echo"],
+                post_echo_cfg=fx_chain.get("post_echo"),
+            )
+            write_wav_mono_s16(wav_path, processed, sr)
+            new_dur = len(processed) / float(sr)
+        else:
+            write_wav_mono_s16(wav_path, processed, sr)
+            echo_filter = fx_chain.get("echo_filter")
+            if not args.only_undo and echo_filter:
+                echo_pad_s = float(fx_chain.get("echo_pad_s") or 0.0)
+                apply_echo_filter(wav_path, str(echo_filter), echo_pad_s)
+                with wave.open(str(wav_path), "rb") as wf:
+                    new_dur = wf.getnframes() / float(wf.getframerate())
+            else:
+                new_dur = len(processed) / float(sr)
         if args.only_undo:
             manifest_updates[fname_lower] = (new_dur, None, None)
         else:

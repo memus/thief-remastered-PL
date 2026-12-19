@@ -1656,13 +1656,13 @@
       "stt_en": "All is well now. 'Twas but the wind on the torches.",
       "stt_en_annotated": "All is well now. 'Twas but the wind on the torches.",
       "loc_en": "All is well now. 'Twas but the wind on the torches.",
-      "loc_pl": "Wszystko już dobrze. To był jeno wiatr na pochodniach.",
+      "loc_pl": "Wszystko już dobrze. To tylko wiatr szarpnął pochodniami.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[z ulgą] Wszystko już dobrze. To tylko wiatr poruszył pochodnie."
+      "text_tts": "[z ulgą] Wszystko już dobrze. To tylko wiatr szarpnął pochodniami."
     },
     "HM3BAK_5": {
       "filename": "HM3BAK_5.WAV",
@@ -1720,7 +1720,7 @@
       "stt_en": "My imagination does run overmuch.",
       "stt_en_annotated": "My imagination [pause 0.46s] does run overmuch.",
       "loc_en": "My imagination does run overmuch.",
-      "loc_pl": "Moja wyobraźnia nazbyt się rozbiegała.",
+      "loc_pl": "Moja wyobraźnia za bardzo mnie ponosi.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -1737,7 +1737,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[wzdycha] Za bardzo poniosła mnie wyobraźnia."
+      "text_tts": "[wzdycha] Moja wyobraźnia za bardzo mnie ponosi."
     },
     "HM3BKD_1": {
       "filename": "HM3BKD_1.WAV",

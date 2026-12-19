@@ -837,7 +837,7 @@
       "stt_en": "[growling] Where's your shadows now, man flesh?",
       "stt_en_annotated": "[event: growling] Where's your shadows now, man flesh?",
       "loc_en": "Hgghh! Where's your shadows now, manflesh!",
-      "loc_pl": "Grr! Gdzie są teraz twoje cienie, człecze mięcho!",
+      "loc_pl": "Grr! Gdzie są teraz twoje cienie, cłecze miącho!",
       "detected_audio_events": [
         "[event: growling]"
       ],
@@ -845,7 +845,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] [warczy] Gdzie są teraz twoje cienie, człecze mięcho!"
+      "text_tts": "[krzyczy] [warczy] Gdzie są teraz twoje cienie, cłecze miącho!"
     },
     "AB1A3S_1": {
       "filename": "ab1a3s_1.wav",

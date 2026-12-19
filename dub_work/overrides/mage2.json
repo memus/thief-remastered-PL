@@ -112,13 +112,13 @@
       "stt_en": "Have they no breath in their lungs to ask me themselves?",
       "stt_en_annotated": "Have they no breath in their lungs to ask me themselves?",
       "loc_en": "Have they no breath in their lungs to ask me themselves?",
-      "loc_pl": "Czy zabrakło im tchu w płucach, by spytać mnie samych?",
+      "loc_pl": "Czy zabrakło im tchu w płucach, by spytać mnie osobiście?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Czy zabrakło im tchu w płucach, by spytać mnie samych?"
+      "text_tts": "Czy zabrakło im tchu w płucach, by spytać mnie osobiście?"
     },
     "MG210605": {
       "filename": "MG210605.WAV",
@@ -865,13 +865,13 @@
       "stt_en": "You do not belong here.",
       "stt_en_annotated": "You do not belong here.",
       "loc_en": "You do not belong here!",
-      "loc_pl": "Nie należysz tutaj!",
+      "loc_pl": "To nie miejsce dla ciebie!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Nie należysz tutaj!"
+      "text_tts": "[krzyczy] To nie miejsce dla ciebie!"
     },
     "MG2A3SE1": {
       "filename": "MG2A3SE1.WAV",
@@ -1234,13 +1234,13 @@
       "stt_en": "The false one must not learn our ways.",
       "stt_en_annotated": "The false one must not learn our ways.",
       "loc_en": "The false one must not learn our ways!",
-      "loc_pl": "Fałszywy nie może poznać naszych dróg!",
+      "loc_pl": "Ten fałszywiec nie może poznać naszych dróg!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Fałszywy nie może poznać naszych dróg!"
+      "text_tts": "[krzyczy] Ten fałszywiec nie może poznać naszych dróg!"
     },
     "MG2DET_1": {
       "filename": "MG2DET_1.WAV",
@@ -1812,13 +1812,13 @@
       "stt_en": "One walks among us who does not belong.",
       "stt_en_annotated": "One walks among us who does not belong.",
       "loc_en": "One walks among us who does not belong.",
-      "loc_pl": "Pośród nas kroczy ktoś, kto tu nie należy.",
+      "loc_pl": "Pośród nas kroczy ktoś, kto nie powinien tu być.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Pośród nas kroczy ktoś, kto tu nie należy."
+      "text_tts": "Pośród nas kroczy ktoś, kto nie powinien tu być."
     },
     "MG2ROTH2": {
       "filename": "MG2ROTH2.WAV",
@@ -1879,13 +1879,13 @@
       "stt_en": "Our sanctum is invaded.",
       "stt_en_annotated": "Our sanctum is invaded.",
       "loc_en": "Our sanctum is invaded!",
-      "loc_pl": "Nasze sanktuarium zostało najechane!",
+      "loc_pl": "Ktoś wtargnął do naszego sanktuarium!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Nasze sanktuarium zostało najechane!"
+      "text_tts": "[krzyczy] Ktoś wtargnął do naszego sanktuarium!"
     },
     "MG2SEC_2": {
       "filename": "MG2SEC_2.WAV",

@@ -82,13 +82,13 @@
       "stt_en": "He who would steal my heart must first defeat my minions.",
       "stt_en_annotated": "He who would steal my heart must first defeat my minions.",
       "loc_en": "He who would steal my heart must first defeat my wounds.",
-      "loc_pl": "Ten, kto chce skraść me serce, musi wpierw pokonać moje kości.",
+      "loc_pl": "Ten, kto chce skraść me serce, musi wpierw pokonać moje sługi.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[złowieszczo, władczo] Ten, kto chce skraść me serce, musi wpierw pokonać moje kości."
+      "text_tts": "[złowieszczo, władczo] Ten, kto chce skraść me serce, musi wpierw pokonać moje sługi."
     },
     "LEFT": {
       "filename": "LEFT.WAV",

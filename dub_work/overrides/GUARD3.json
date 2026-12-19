@@ -40,7 +40,7 @@
       "stt_en": "Who'd break in here? The only action we get is when somebody tries to skim off the top.",
       "stt_en_annotated": "Who'd break in here? [pause 0.78s] The only action we get is when somebody tries to skim off the top.",
       "loc_en": "Who'd break in here? The only action we get is when somebody tries to skim off the top.",
-      "loc_pl": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje uszczknąć coś ze szczytu.",
+      "loc_pl": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje coś podbierać na boku.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -57,7 +57,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje uszczknąć coś ze szczytu."
+      "text_tts": "Kto miałby się tu włamywać? Jedyna akcja, jaką mamy, to kiedy ktoś próbuje coś podbierać na boku."
     },
     "SG306204": {
       "filename": "SG306204.WAV",
@@ -1611,13 +1611,13 @@
       "stt_en": "The alarm for you.",
       "stt_en_annotated": "The alarm for you.",
       "loc_en": "The alarm for you!",
-      "loc_pl": "Wszczynam na ciebie alarm!",
+      "loc_pl": "Zaraz podniosę alarm!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Wszczynam na ciebie alarm!"
+      "text_tts": "[krzyczy] Zaraz podniosę alarm!"
     },
     "SG3ALMA2": {
       "filename": "SG3ALMA2.WAV",
@@ -3310,7 +3310,7 @@
       "stt_en": "Ah, help me. See you napping a little bit.",
       "stt_en_annotated": "Ah, [pause 0.44s] help me. [pause 0.98s] See you napping a little bit.",
       "loc_en": "Ahh, not me. Sees you napping a bit.",
-      "loc_pl": "Ach, nie ja. Widzę, że trochę przysypiasz.",
+      "loc_pl": "Niee, skąd. Widzę, że trochę przysypiasz.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3335,7 +3335,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ach, nie ja. Widzę, że trochę przysypiasz."
+      "text_tts": "Niee, skąd. Widzę, że trochę przysypiasz."
     },
     "SG3C3302": {
       "filename": "Sg3c3302.wav",
@@ -4973,7 +4973,7 @@
       "stt_en": "Hey, the intruder's right here.",
       "stt_en_annotated": "Hey, [pause 0.52s] the intruder's right here.",
       "loc_en": "Hey! The intruder's right here!",
-      "loc_pl": "Hej! Intruz jest tuż tutaj!",
+      "loc_pl": "Hej! Intruz jest tutaj!",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -4990,7 +4990,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Hej! Intruz jest tuż tutaj!"
+      "text_tts": "[krzyczy] Hej! Intruz jest tutaj!"
     },
     "SG3TELR1": {
       "filename": "SG3TELR1.WAV",

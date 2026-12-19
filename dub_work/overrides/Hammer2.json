@@ -651,13 +651,13 @@
       "stt_en": "Do my eyes show me her right?",
       "stt_en_annotated": "Do my eyes show me her right?",
       "loc_en": "Do my eyes show me aright?",
-      "loc_pl": "Czyżby me oczy ukazały mi prawdę?",
+      "loc_pl": "Czy me oczy dobrze widzą?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Czyżby me oczy ukazały mi prawdę?"
+      "text_tts": "Czy me oczy dobrze widzą?"
     },
     "HM2A1VW1": {
       "filename": "HM2A1VW1.WAV",
@@ -3033,7 +3033,7 @@
       "stt_en": "Novice, wilt thou do an errand for me? Your brother carried a silver candlestick from the altar here to the dining room, and I suspect forgot it there. Please make haste and bring it to me.",
       "stt_en_annotated": "Novice, [pause 0.70s] wilt thou do an errand for me? [pause 0.80s] Your brother carried a silver candlestick from the altar here to the dining room, [pause 0.66s] and I suspect forgot it there. [pause 0.60s] Please make haste and bring it to me.",
       "loc_en": "Novice, wilt thou do an errand for me? Your Brother carried a silver candlestick from the altar here to the dining room, and I suspect forgot it there. Please, make haste and bring it to me.",
-      "loc_pl": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z ołtarza tutaj do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
+      "loc_pl": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z tutejszego ołtarza do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -3074,7 +3074,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z ołtarza tutaj do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go."
+      "text_tts": "Nowicjuszu, spełnisz dla mnie posługę? Twój Brat zaniósł srebrny świecznik z tutejszego ołtarza do jadalni i podejrzewam, że tam go zostawił. Proszę, pospiesz się i przynieś mi go."
     },
     "HM2M1005": {
       "filename": "hm2m1005.wav",

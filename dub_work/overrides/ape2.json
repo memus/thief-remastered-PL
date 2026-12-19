@@ -334,13 +334,13 @@
       "stt_en": "Who said that?",
       "stt_en_annotated": "Who said that?",
       "loc_en": "Who said that?",
-      "loc_pl": "Kto to rzekł?",
+      "loc_pl": "Kto to powiedział?",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kto to rzekł?"
+      "text_tts": "Kto to powiedział?"
     },
     "AB2A1HW1": {
       "filename": "ab2a1hw1.wav",

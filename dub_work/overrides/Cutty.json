@@ -136,7 +136,7 @@
       "stt_en": "Once you're up there, [coughing] hidden passage. If damp hadn't rotted my lungs. [coughing]",
       "stt_en_annotated": "Once you're up there, [cough] hidden passage. [pause 0.98s] If damp hadn't rotted my lungs. [cough]",
       "loc_en": "Once you're up there... hidden passage. If damp hadn't rotted my lungs... (Coughing)",
-      "loc_pl": "Jak już tam wejdziesz... ukryte przejście. Gdyby wilgoć nie zgniła mi płuc... (Kaszel)",
+      "loc_pl": "Jak już tam wejdziesz... ukryte przejście. Gdyby wilgoć nie zżarła mi płuc... (Kaszel)",
       "detected_audio_events": [
         "[cough]",
         "[cough]"
@@ -156,7 +156,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[słabym głosem] [z zadyszką] Jak już tam wejdziesz... [kaszle] ukryte przejście... [wyczerpanym głosem] Gdyby wilgoć nie zgniła mi płuc... [kaszle]"
+      "text_tts": "[słabym głosem] [z zadyszką] Jak już tam wejdziesz... [kaszle] ukryte przejście... [wyczerpanym głosem] Gdyby wilgoć nie zżarła mi płuc... [kaszle]"
     },
     "CUTC0108": {
       "filename": "CUTC0108.WAV",

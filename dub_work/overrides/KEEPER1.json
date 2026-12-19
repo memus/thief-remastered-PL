@@ -818,13 +818,13 @@
       "stt_en": "First, climb the rope by jumping onto it.",
       "stt_en_annotated": "First, climb the rope by jumping onto it.",
       "loc_en": "First, climb the rope by 'Jumping' onto it.",
-      "loc_pl": "Najpierw wspnij się na linę, wykonując na nią „Skok”.",
+      "loc_pl": "Najpierw wspnij się na linę, wskakując na nią.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[spokojnie] Najpierw wspnij się na linę, wykonując na nią „Skok”."
+      "text_tts": "[spokojnie] Najpierw wspnij się na linę, wskakując na nią."
     },
     "KE1M0134": {
       "filename": "KE1M0134.WAV",

@@ -660,7 +660,7 @@
       "stt_en": "Please bury Brother Marcello. He died in the cathedral attic.",
       "stt_en_annotated": "Please bury Brother Marcello. [pause 0.68s] He died in the cathedral attic.",
       "loc_en": "Please bury Brother Martello. He died in the Cathedral attic.",
-      "loc_pl": "Pochowaj proszę Brata Martello. Zginął na poddaszu Katedry.",
+      "loc_pl": "Pochowaj proszę Brata Martella. Zginął na poddaszu Katedry.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -677,7 +677,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Pochowaj proszę Brata Martello... Zginął na poddaszu Katedry."
+      "text_tts": "Pochowaj proszę Brata Martella... Zginął na poddaszu Katedry."
     },
     "MURREN": {
       "filename": "MURREN.WAV",
@@ -799,13 +799,13 @@
       "stt_en": "Please go get the body of Brother Renault and place it in his grave.",
       "stt_en_annotated": "Please go get the body of Brother Renault and place it in his grave.",
       "loc_en": "Please go get the body of Brother Renault and place it in his grave.",
-      "loc_pl": "Proszę, idź po ciało Brata Renault i złóż je w jego grobie.",
+      "loc_pl": "Proszę, idź po ciało Brata Renaulta i złóż je w jego grobie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Proszę, idź po ciało Brata Renault i złóż je w jego grobie."
+      "text_tts": "Proszę, idź po ciało Brata Renaulta i złóż je w jego grobie."
     },
     "MURRIT1": {
       "filename": "MURRIT1.WAV",
@@ -913,7 +913,7 @@
       "stt_en": "Since thou clearly camest here to collect things, thou can start by collecting some things for me. All brothers have rosary beads, so thou'lt need some too. Thou can borrow mine. I think I left them in my room. I remember that it was so nice to look out over the fountain in the garden. So be a good lad and bring me my rosary.",
       "stt_en_annotated": "Since thou clearly camest here to [pause 0.74s] collect [pause 0.40s] things, [pause 0.72s] thou can start by collecting some things for me. [pause 0.68s] All brothers have rosary beads, so thou'lt need some too. [pause 0.86s] Thou can borrow mine. [pause 0.78s] I think I left them in my room. [pause 0.96s] I remember that it was so nice to look out over the fountain in the garden. [pause 0.52s] So [pause 0.40s] be a good lad and bring me my rosary.",
       "loc_en": "Since thou clearly camest here to... collect things, thou can start by collecting some things for me. All Brothers have rosary beads so thou't needs some too. Thou canst borrow mine! I think I left them in my room. I remember that it was so nice to look out over the fountain in the garden... So, be a good lad and bring me my rosary.",
-      "loc_pl": "Skoro wyraźnie przybyłeś tu, by... zbierać rzeczy, możesz zacząć od zebrania kilku rzeczy dla mnie. Wszyscy Bracia mają różańce, więc i ty będziesz potrzebować. Możesz pożyczyć mój! Chyba zostawiłem go w swoim pokoju. Pamiętam, jak miło było spoglądać stamtąd na fontannę w ogrodzie... Bądź więc dobrym chłopcem i przynieś mi mój różaniec.",
+      "loc_pl": "Skoro wyraźnie przybyłeś tu, by... zbierać rzeczy, możesz zacząć od zebrania kilku rzeczy dla mnie. Wszyscy Bracia mają różańce, więc i ty będziesz go potrzebować. Możesz pożyczyć mój! Chyba zostawiłem go w swoim pokoju. Pamiętam, jak miło było spoglądać stamtąd na fontannę w ogrodzie... Bądź więc dobrym chłopcem i przynieś mi mój różaniec.",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -994,7 +994,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Skoro wyraźnie przybyłeś tu, by... zbierać — rzeczy... możesz zacząć od zebrania kilku rzeczy dla mnie... Wszyscy Bracia mają różańce, więc i ty będziesz potrzebować... Możesz pożyczyć mój... Chyba zostawiłem go w swoim pokoju... Pamiętam, jak miło było spoglądać stamtąd na fontannę w ogrodzie... Bądź więc — dobrym chłopcem i przynieś mi mój różaniec."
+      "text_tts": "Skoro wyraźnie przybyłeś tu, by... zbierać — rzeczy... możesz zacząć od zebrania kilku rzeczy dla mnie... Wszyscy Bracia mają różańce, więc i ty będziesz go potrzebować... Możesz pożyczyć mój... Chyba zostawiłem go w swoim pokoju... Pamiętam, jak miło było spoglądać stamtąd na fontannę w ogrodzie... Bądź więc — dobrym chłopcem i przynieś mi mój różaniec."
     },
     "MURROS2": {
       "filename": "MURROS2.WAV",
