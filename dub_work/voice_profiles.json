@@ -567,15 +567,58 @@
     "updated_at": "2026-12-04T16:46:49+00:00"
   },
   "Opera1": {
-    "voice_id": "I8W7N23HIKZBYhikCz3C",
+    "previous_voice_id": "I8W7N23HIKZBYhikCz3C",
     "cloned_from": [
-      "OP112504.WAV",
-      "OP112600.WAV",
-      "OP112401.WAV",
-      "OP112403.WAV",
-      "op1a0si5.wav"
+      "OP112401.WAV"
     ],
-    "updated_at": "2026-12-04T19:00:51+00:00"
+    "updated_at": "2026-12-17T17:19:45+00:00",
+    "voice_id": "QEpQBeVfbXmb5xV4RQws",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Opera1: dyskretny pogłos sali / kamiennej przestrzeni (cave_v2).",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "mage2": {
     "voice_id": "nZVBzX7fkm07zVZYMFYi",
@@ -597,7 +640,53 @@
       "op212404.wav",
       "op2roth1.wav"
     ],
-    "updated_at": "2026-12-04T19:01:20+00:00"
+    "updated_at": "2026-12-04T19:01:20+00:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Opera2: dyskretny pogłos sali / kamiennej przestrzeni (cave_v2).",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "Pris1": {
     "voice_id": "QWRdc2U1cpFlsJv3aG4z",
@@ -652,7 +741,53 @@
       "SV1M0501.WAV",
       "SV1C0503.WAV"
     ],
-    "updated_at": "2026-12-04T19:45:30+00:00"
+    "updated_at": "2026-12-04T19:45:30+00:00",
+    "sound_profile": {
+      "preset_name": "cave_v2",
+      "description": "Służący 1 (sv1): dyskretny pogłos sali / kamiennego wyrobiska (cave_v2).",
+      "fx_chain": {
+        "engine": "numpy convolution IR",
+        "reverb": {
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              26.0,
+              1.0
+            ],
+            [
+              44.0,
+              0.76
+            ],
+            [
+              68.0,
+              0.58
+            ],
+            [
+              98.0,
+              0.42
+            ],
+            [
+              138.0,
+              0.28
+            ]
+          ],
+          "late_start_s": 0.065,
+          "late_density": 0.05,
+          "late_gain": 0.3,
+          "rt60_s": 0.8,
+          "ir_length_s": 1.0,
+          "hf_damp_hz": 1900.0,
+          "hp_hz": 105.0,
+          "ir_seed": 303,
+          "ir_norm": "l2",
+          "dry_gain": 0.96,
+          "wet_gain": 0.13,
+          "tail_s": 0.4
+        },
+        "loudness_target": "match_original_rms, peak <= -0.5 dB",
+        "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+      }
+    }
   },
   "thief2": {
     "voice_id": "Z0JpOv3vTStvvnMjvRVp",

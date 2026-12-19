@@ -21,7 +21,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobierz."
+      "text_tts": "Udeż mnie."
     },
     "SV106302": {
       "filename": "sv106302.wav",
@@ -35,7 +35,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Taa, szujo, rozdaj kolejną partię.",
+      "text_tts": "No dobra, szujo, rozdaj kolejną partię.",
       "speed": 1.1
     },
     "SV106304": {
@@ -77,7 +77,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Mówiłem: «Dobierz»!"
+      "text_tts": "Powiedziałem: Uderz mnie!"
     },
     "SV1A0HU1": {
       "filename": "SV1A0HU1.WAV",
@@ -231,7 +231,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Nie o... robotę chodzi, tylko o tę samotność, ja... chciałbym mieć czasem z kim... pogadać, tylko tyle..."
+      "text_tts": "Nie o... robotę chodzi, tylko o tę samotność, ja, chciałbym mieć czasem z kim... pogadać, tylko tyle..."
     },
     "SV1A0MU3": {
       "filename": "Sv1a0mu3.wav",
@@ -684,7 +684,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Kto tam? C-co to było?"
+      "text_tts": "Kto tam? Co to było?"
     },
     "SV1A2__3": {
       "filename": "SV1A2__3.WAV",
@@ -750,7 +750,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[łapie oddech] O-och... Co to było?"
+      "text_tts": "[z przerażeniem] Och! Co to było?"
     },
     "SV1A3B_1": {
       "filename": "SV1A3B_1.WAV",
@@ -800,7 +800,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[w panice] Ach! K-kim jesteś?"
+      "text_tts": "[w panice] Ach! Kim jesteś?"
     },
     "SV1A3S_2": {
       "filename": "SV1A3S_2.WAV",
@@ -828,7 +828,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[w panice] N-nic nie zrobiłem! Zostaw mnie w spokoju!"
+      "text_tts": "[w panice, przerażony] Ja nic nie zrobiłem! Zostaw mnie w spokoju!"
     },
     "SV1A3S_4": {
       "filename": "SV1A3S_4.WAV",
@@ -928,7 +928,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ugh. Nienawidzę szczurów."
+      "text_tts": "Ech. Nienawidzę szczurów."
     },
     "SV1BAK_3": {
       "filename": "SV1BAK_3.WAV",
@@ -986,7 +986,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Halo? Halo...? Nikogo już nie ma."
+      "text_tts": "Haalo? Haalo...? Nikogo już nie ma."
     },
     "SV1BAK_5": {
       "filename": "SV1BAK_5.WAV",
@@ -1011,7 +1011,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Ups. Chyba nic tam nie było."
+      "text_tts": "Uups! Chyba nic tam nie było."
     },
     "SV1BAK_6": {
       "filename": "SV1BAK_6.WAV",
@@ -1091,7 +1091,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "[w panice] Aaa! Trup! Pomocy! Pomocy!"
+      "text_tts": "[w panice] Ach! Trup! Pomocy! Pomocy!"
     },
     "SV1BOD_2": {
       "filename": "SV1BOD_2.WAV",
@@ -1234,7 +1234,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Susza dwanaście lat temu była prawie tak samo zła jak ta."
+      "text_tts": "Posucha dwanaście lat temu była prawie tak samo ciężka jak ta."
     },
     "SV1C0204": {
       "filename": "SV1C0204.WAV",
@@ -1275,7 +1275,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Nie uwierzysz, co się dzisiaj stało. Kupowałem zieleninę, a ochmistrzyni de Perrinów po prostu mnie odepchnęła i kazała sklepikarzowi oddać sobie resztkę rzeżuchy."
+      "text_tts": "Nie uwierzysz, co się dzisiaj stało. Kupowałem zieleninę, a ochmistrzyni de Peron po prostu mnie odepchnęła i kazała sklepikarzowi oddać sobie resztkę rzeżuchy."
     },
     "SV1C0303": {
       "filename": "SV1C0303.WAV",
@@ -1325,7 +1325,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Pan to idiota! Niby skąd mamy wziąć więcej, dopóki nie skończą się braki?"
+      "text_tts": "Jaśnie pan to idiota! Niby skąd mamy wziąć więcej, dopóki nie skończą się braki?"
     },
     "SV1C0501": {
       "filename": "SV1C0501.WAV",
@@ -1408,7 +1408,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Taa. Dalej tak twierdzę."
+      "text_tts": "Tak. Nadal tak twierdzę."
     },
     "SV1C0604": {
       "filename": "SV1C0604.WAV",
@@ -1438,7 +1438,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Och, [śmieje się] akurat Felicia wie, czy Baron mówi poważnie."
+      "text_tts": "[śmieje się] Ach, akurat Felicia wie, czy Baron mówi poważnie."
     },
     "SV1C0701": {
       "filename": "SV1C0701.WAV",
@@ -1557,7 +1557,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To ciężkie, wiem.",
+      "text_tts": "To trudne, wiem.",
       "speed": 1.15
     },
     "SV1C0901": {
@@ -1640,7 +1640,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "No, to też, ale chodzi mi raczej o... duchy albo kogoś, kto się kryje... kto za tobą chodzi."
+      "text_tts": "Nie, to też, ale chodzi mi raczej o... duchy albo kogoś, kto się kryje... kto za tobą chodzi."
     },
     "SV1C1002": {
       "filename": "SV1C1002.WAV",
@@ -1821,7 +1821,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To zobacz, czy zapłaci ci za to więcej."
+      "text_tts": "Ciekawe, czy zapłaci ci za to więcej."
     },
     "SV1C1802": {
       "filename": "SV1C1802.WAV",
@@ -2128,7 +2128,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Cholerna rzecz zgasła. Wygląda na to, że na śniadanie będzie zimna breja."
+      "text_tts": "Holerna rzecz zgasła. Wygląda na to, że na śniadanie będzie zimna breja."
     },
     "SV1M0501": {
       "filename": "SV1M0501.WAV",
@@ -2153,7 +2153,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "«Idź do roboty u Ramireza», mówiła. «Jest bogaty i wpływowy», mówiła. Ostatni raz posłuchałem kobiety!"
+      "text_tts": "[przedrzeźniając] «Idź do roboty u Ramireza», mówiła. [przedrzeźniając] «Jest bogaty i wpływowy», mówiła. [z irytacją] Ostatni raz posłuchałem kobiety!"
     },
     "SV1M0503": {
       "filename": "SV1M0503.WAV",
@@ -2203,7 +2203,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Hej... Gdzie się podziało—?"
+      "text_tts": "Hej... Gdzie się podziało...?"
     },
     "SV1MIS_2": {
       "filename": "SV1MIS_2.WAV",
@@ -2275,7 +2275,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "W budynku jest morderca."
+      "text_tts": "[przestraszony] W budynku jest morderca!"
     },
     "SV1RINT1": {
       "filename": "SV1RINT1.WAV",
@@ -2422,7 +2422,7 @@
       ],
       "needs_review": true,
       "skip": false,
-      "text_tts": "Martwię się. Chyba przed chwilą coś tu było."
+      "text_tts": "[zmartwiony] Martwię się. Chyba przed chwilą coś tu było."
     },
     "SV1ROTH2": {
       "filename": "SV1ROTH2.WAV",

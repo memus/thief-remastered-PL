@@ -171,8 +171,8 @@
         "pauses_detected(count=2,max=0.58s)"
       ],
       "needs_review": false,
-      "skip": false,
-      "text_tts": "Dobrze, ale spróbujmy nieco bardziej gniewnie, tak: „Lecz stój! Kogóż to widzę? Któż śmieeee ścinać drewno w mych włościach?”"
+      "skip": true,
+      "text_tts": "Dobrze, ale spróbujmy nieco bardziej gniewnie, tak: [śpiewa operowo, ze złością] Lecz stój! Kogóż to widzę? Któż śmieeee ścinać drewno w mych włościach?"
     },
     "OP112403": {
       "filename": "OP112403.WAV",
@@ -212,7 +212,7 @@
         "pauses_detected(count=3,max=0.94s)"
       ],
       "needs_review": false,
-      "skip": false,
+      "skip": true,
       "text_tts": "Nie, nie! Z werwą! I podkreśl słowo „śmie”, o tak! „Któż śmieeee ścinać drewno w mych włościach?”"
     },
     "OP112405": {
@@ -238,7 +238,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ha! Może tak zrobię!"
+      "text_tts": "[z przekąsem] Ha! Może tak zrobię!"
     },
     "OP112500": {
       "filename": "OP112500.WAV",
@@ -274,7 +274,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[prycha] Tsz! Czytałaś najnowsze dzieło Cribsa? Ten bełkot to marnotrawstwo mojej sztuki!"
+      "text_tts": "[prycha] Czytałaś najnowsze dzieło Cribsa? Ten bełkot to marnowanie mojej sztuki!"
     },
     "OP112502": {
       "filename": "OP112502.WAV",
@@ -299,7 +299,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "A na domiar złego zmuszają mnie do noszenia kostiumów sprzed lat!"
+      "text_tts": "[z irytacją] A na domiar złego zmuszają mnie do noszenia kostiumów sprzed lat!"
     },
     "OP112504": {
       "filename": "OP112504.WAV",
@@ -328,7 +328,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Raz jeden zgadzam się z tobą, Christine. Pozbycie się niższej klasy z pewnością oczyściłoby tu atmosferę. [śmieje się] Ale skąd weźmiesz jedzenie i dach nad głową, gdy cię wyrzucą? [śmieje się] Ha ha ha ha!"
+      "text_tts": "Ten jeden raz się z tobą zgadzam, Christine. Pozbycie się niższej klasy z pewnością oczyściłoby tu atmosferę. [śmieje się] Ale skąd weźmiesz jedzenie i dach nad głową, gdy cię wyrzucą? [śmieje się]"
     },
     "OP112600": {
       "filename": "OP112600.WAV",
@@ -361,7 +361,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ta najnowsza opera Valerius i Cribsa jest świadectwem wyższości ludzkiego intelektu. Człowiek pokonuje naturę! Ach, mój absolutnie ulubiony temat!"
+      "text_tts": "Ta najnowsza opera Valerius i Cribsa to świadectwo wyższości ludzkiego intelektu. Człowiek pokonuje naturę! Ach, mój absolutnie ulubiony temat!"
     },
     "OP112602": {
       "filename": "OP112602.WAV",
@@ -389,7 +389,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[prycha] Tsz! Po prostu jesteś poirytowana, bo Cribs lubuje się w tragicznych zakończeniach."
+      "text_tts": "[prycha] Po prostu jesteś poirytowana, bo Cribs lubuje się w tragicznych zakończeniach."
     },
     "OP112604": {
       "filename": "OP112604.WAV",
@@ -839,7 +839,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Co jest?"
+      "text_tts": "Jak leci?"
     },
     "OP1A1__4": {
       "filename": "OP1A1__4.WAV",
@@ -881,7 +881,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Hmm... zdało mi się, że coś widziałem."
+      "text_tts": "Hmm... zdawało mi się, że coś widziałem."
     },
     "OP1A2__1": {
       "filename": "OP1A2__1.WAV",
@@ -985,7 +985,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Czy to złodzieja widzę przed sobą? Straże!"
+      "text_tts": "Czy to złodzieja widzę przed sobą? Straże!"
     },
     "OP1A3S_3": {
       "filename": "op1a3s_3.wav",
@@ -1129,7 +1129,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Ech! Te stare budynki robią za dużo hałasu!"
+      "text_tts": "Ech! Te stare budynki strasznie hałasują!"
     },
     "OP1BOD_1": {
       "filename": "OP1BOD_1.WAV",
@@ -1373,7 +1373,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Uch! Pomóżcie mi!"
+      "text_tts": "[krzyczy] Aaaach! Pomocy!"
     },
     "OP1LAR_1": {
       "filename": "OP1LAR_1.WAV",
@@ -1398,7 +1398,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Cóż to wszystko znaczy? Straże!"
+      "text_tts": "Cóż to wszystko znaczy? Straże!"
     },
     "OP1MIS_1": {
       "filename": "OP1MIS_1.WAV",
@@ -1431,7 +1431,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Hej! Ktoś musiał to ukraść! Straże!"
+      "text_tts": "[poirytowany] Hej! Ktoś musiał to ukraść! [krzyczy] Straże!"
     },
     "OP1RBOD1": {
       "filename": "OP1RBOD1.WAV",
@@ -1666,7 +1666,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Zdawało mi się, że widzę nadgorliwego wielbiciela... Albo coś gorszego!"
+      "text_tts": "[poirytowany] Zdawało mi się, że widzę nadgorliwego wielbiciela... Albo coś gorszego!"
     },
     "OP1SEC_1": {
       "filename": "OP1SEC_1.WAV",

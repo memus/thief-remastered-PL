@@ -1,21 +1,15 @@
 {
-  "batch_id": "2026-12-16T17:58:54+01:00",
-  "voice": "thief2",
-  "updated_at": "2026-12-16T17:59:34+0100",
+  "batch_id": "2026-12-17T22:47:36+01:00",
+  "voice": "Opera2",
+  "updated_at": "2026-12-17T22:48:06+01:00",
   "items": [
     {
-      "path": "local/snd/thief2/Polish/TH2BKD_2.WAV",
-      "status": "fixed",
-      "note": "szyderczo dodaj tag"
+      "path": "local/snd/Opera2/Polish/OP212402.WAV",
+      "status": "in_batch"
     },
     {
-      "path": "local/snd/thief2/Polish/TH2HITW2.WAV",
-      "status": "fixed",
-      "ai_status": "qa_passed"
-    },
-    {
-      "path": "local/snd/thief2/Polish/TH2TELR5.WAV",
-      "status": "fixed",
+      "path": "local/snd/Opera2/Polish/op212400.wav",
+      "status": "ready_to_listen",
       "ai_status": "qa_passed"
     }
   ]

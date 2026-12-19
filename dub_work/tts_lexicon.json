@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T17:44:36+01:00",
+  "updated_at": "2026-12-17T22:45:28+01:00",
   "entries": [
     {
       "id": "lex_garrettcie_garecie",
@@ -408,6 +408,51 @@
         "voice": "Hammer3",
         "stem": "HM3HITW2",
         "date": "2026-12-15"
+      },
+      "candidate_ref": "cand_01",
+      "note": ""
+    },
+    {
+      "id": "lex_de_perrinow_de_perinow",
+      "canonical": "de Perrinów",
+      "target": "de Perinów",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "proposed",
+      "source": {
+        "voice": "sv1",
+        "stem": "SV1C0301",
+        "date": "2026-12-17"
+      },
+      "candidate_ref": null,
+      "note": "Wymowa nazwiska de Perrinów w TTS bez 'peron'."
+    },
+    {
+      "id": "lex_felicii_felicji",
+      "canonical": "Felicii",
+      "target": "Felicji",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "rejected",
+      "source": {
+        "voice": "sv2",
+        "stem": "SV2C0605",
+        "date": "2026-12-17"
+      },
+      "candidate_ref": "cand_01",
+      "note": ""
+    },
+    {
+      "id": "lex_shalebridge_szejlbridz",
+      "canonical": "Shalebridge",
+      "target": "Szejlbridż",
+      "kind": "respelling",
+      "scope": "global",
+      "status": "approved",
+      "source": {
+        "voice": "sv2",
+        "stem": "SV2C0203",
+        "date": "2026-12-17"
       },
       "candidate_ref": "cand_01",
       "note": ""

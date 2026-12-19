@@ -40,7 +40,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dalej, chłopcze... Kontynuuj szkolenie... Jeśli chcesz ponownie usłyszeć instrukcje, powiedz mi."
+      "text_tts": "[spokojnie] Dalej, chłopcze. Kontynuuj szkolenie. Jeśli chcesz ponownie usłyszeć instrukcje, powiedz mi."
     },
     "KE1M0102": {
       "filename": "KE1M0102.WAV",
@@ -54,7 +54,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie postępujesz według zasad, młodzieńcze."
+      "text_tts": "[spokojnie] Nie postępujesz według zasad, młodzieńcze."
     },
     "KE1M0103": {
       "filename": "KE1M0103.WAV",
@@ -68,7 +68,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Witaj, młody Garecie."
+      "text_tts": "[spokojnie] Witaj, młody Garecie."
     },
     "KE1M0104": {
       "filename": "KE1M0104.WAV",
@@ -109,7 +109,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "W pobliskich salach nauczę cię umiejętności niezbędnych do przetrwania... Pozostań przy wejściu do każdej sali, dopóki nie wyjaśnię jej przeznaczenia... Gdy będziesz gotów rozpocząć nauki — ruszaj tym korytarzem do pierwszej sali."
+      "text_tts": "[poważnie] W pobliskich salach nauczę cię umiejętności niezbędnych do przetrwania. Pozostań przy wejściu do każdej sali, dopóki nie wyjaśnię jej przeznaczenia. Gdy będziesz gotów rozpocząć nauki, ruszaj tym korytarzem do pierwszej sali."
     },
     "KE1M0105": {
       "filename": "KE1M0105.WAV",
@@ -134,7 +134,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Musisz nauczyć się poruszać niezauważenie... Trzymaj się cienia, unikaj światła. Wskaźnik na ekranie pokaże ci, na ile jesteś widoczny. Spróbuj dotrzeć na szczyt podestu, nie dając się dostrzec."
+      "text_tts": "[poważnie] Musisz nauczyć się poruszać niezauważenie. Trzymaj się cienia, unikaj światła. Wskaźnik na ekranie pokaże ci, na ile jesteś widoczny. Spróbuj dotrzeć na szczyt podestu, nie dając się dostrzec."
     },
     "KE1M0106": {
       "filename": "KE1M0106.WAV",
@@ -167,7 +167,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Spróbuj ponownie... Pamiętaj — unikaj dobrze oświetlonych miejsc, dopóki nie dotrzesz na podest."
+      "text_tts": "[stanowczo] Spróbuj ponownie. Pamiętaj: unikaj dobrze oświetlonych miejsc, dopóki nie dotrzesz na podest."
     },
     "KE1M0107": {
       "filename": "KE1M0107.WAV",
@@ -216,7 +216,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Otwórz te drzwi, aby przejść dalej... Gdy drzwi znajdą się blisko środka ekranu, podświetlą się — co oznacza, że są zaznaczone... Aby poruszyć zaznaczone drzwi lub inne obiekty — użyj ich."
+      "text_tts": "[spokojnie] Otwórz te drzwi, aby przejść dalej. Gdy drzwi znajdą się blisko środka ekranu, podświetlą się, co oznacza, że są zaznaczone. Aby użyć zaznaczonych drzwi lub innych obiektów, naciśnij „Użyj”."
     },
     "KE1M0108": {
       "filename": "KE1M0108.WAV",
@@ -230,7 +230,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobrze."
+      "text_tts": "[spokojnie] Dobrze."
     },
     "KE1M0109": {
       "filename": "KE1M0109.WAV",
@@ -244,7 +244,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Idź tym korytarzem na następną próbę."
+      "text_tts": "[spokojnie] Idź tym korytarzem na następną próbę."
     },
     "KE1M0110": {
       "filename": "KE1M0110.WAV",
@@ -258,7 +258,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Teraz musisz nauczyć się poruszać bezszelestnie."
+      "text_tts": "[poważnie] Teraz musisz nauczyć się poruszać bezszelestnie."
     },
     "KE1M0111": {
       "filename": "KE1M0111.WAV",
@@ -299,7 +299,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Niektóre powierzchnie są głośniejsze od innych, gdy po nich stąpasz, a szybki ruch wywołuje więcej hałasu niż powolny... Wsłuchuj się we własne kroki, by ocenić, jak głośno się poruszasz... Instruktor będzie odwrócony plecami... Musisz dostać się na szczyt podestu, nie dając się usłyszeć."
+      "text_tts": "[spokojnie] Niektóre powierzchnie są głośniejsze od innych, gdy po nich stąpasz, a szybki ruch wywołuje więcej hałasu niż powolny. Wsłuchuj się we własne kroki, by ocenić, jak głośno się poruszasz. Instruktor będzie odwrócony plecami. Musisz dostać się na szczyt podestu, nie dając się usłyszeć."
     },
     "KE1M0112": {
       "filename": "KE1M0112.WAV",
@@ -332,7 +332,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Spróbuj ponownie... Pamiętaj — stąpaj po cichych powierzchniach i poruszaj się powoli."
+      "text_tts": "[stanowczo] Spróbuj ponownie. Pamiętaj: stąpaj po cichych powierzchniach i poruszaj się powoli."
     },
     "KE1M0113": {
       "filename": "KE1M0113.WAV",
@@ -346,7 +346,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Za tymi drzwiami znajduje się korytarz, który zaprowadzi cię do kolejnego zadania."
+      "text_tts": "[spokojnie] Za tymi drzwiami znajduje się korytarz, który zaprowadzi cię do kolejnego zadania."
     },
     "KE1M0114": {
       "filename": "KE1M0114.WAV",
@@ -379,7 +379,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Teraz zabierz swoją broń... Aby podnieść przedmioty, zaznacz je, kierując na nie środek ekranu, aż się podświetlą... a następnie użyj ich."
+      "text_tts": "[spokojnie] Teraz zabierz swoją broń. Aby podnieść przedmioty, zaznacz je, kierując na nie środek ekranu, aż się podświetlą, a następnie naciśnij „Użyj”."
     },
     "KE1M0115": {
       "filename": "KE1M0115.WAV",
@@ -412,7 +412,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wybierz teraz broń... Spróbuj dobyć miecza, a potem łuku... Zawsze możesz je schować, jeśli będziesz potrzebować wolnych rąk."
+      "text_tts": "[spokojnie] Wybierz teraz broń. Spróbuj dobyć miecza, a potem łuku. Zawsze możesz je schować, jeśli będziesz potrzebować wolnych rąk."
     },
     "KE1M0116": {
       "filename": "KE1M0116.WAV",
@@ -426,7 +426,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Teraz wyjdźmy na dziedziniec na ćwiczenia strzeleckie."
+      "text_tts": "[spokojnie] Teraz wyjdźmy na dziedziniec na ćwiczenia strzeleckie."
     },
     "KE1M0117": {
       "filename": "KE1M0117.WAV",
@@ -483,7 +483,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Przygotuj łuk... Nałóż strzałę i napnij cięciwę, przytrzymując przycisk ataku... Upewnij się, że naciągasz cięciwę do końca, inaczej strzał nie będzie miał pełnej mocy... Wyceluj, a gdy będziesz gotów do strzału — zwolnij przycisk... Zobacz, czy trafisz w jeden z tych celów."
+      "text_tts": "[spokojnie] Przygotuj łuk. Nałóż strzałę i napnij cięciwę, przytrzymując przycisk „Atak”. Upewnij się, że naciągasz cięciwę do końca, inaczej strzał nie będzie miał pełnej mocy. Wyceluj, a gdy będziesz gotów, zwolnij przycisk. Zobacz, czy trafisz w jeden z tych celów."
     },
     "KE1M0118": {
       "filename": "KE1M0118.WAV",
@@ -497,7 +497,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobry strzał. Ćwicz dalej, jeśli chcesz."
+      "text_tts": "[spokojnie] Dobry strzał. Ćwicz dalej, jeśli chcesz."
     },
     "KE1M0119": {
       "filename": "KE1M0119.WAV",
@@ -511,7 +511,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Gdy będziesz gotów przejść dalej, podejdź do manekina treningowego i dobądź miecza."
+      "text_tts": "[spokojnie] Gdy będziesz gotów przejść dalej, podejdź do manekina treningowego i dobądź miecza."
     },
     "KE1M0120": {
       "filename": "KE1M0120.WAV",
@@ -560,7 +560,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Uderz w cel przyciskiem ataku... Szybkie naciśnięcie wykona cięcie... Przesuń czubek miecza w lewo od celu, aby ciąć z lewej, lub w prawo, aby ciąć z prawej... Przytrzymaj przycisk ataku, a potem puść, by zadać cios znad głowy... Wypróbuj oba cięcia oraz cios znad głowy na manekinie."
+      "text_tts": "[spokojnie] Uderz w cel przyciskiem „Atak”. Szybkie naciśnięcie wykona cięcie. Przesuń czubek miecza w lewo od celu, aby ciąć z lewej, lub w prawo, aby ciąć z prawej. Przytrzymaj przycisk „Atak” i puść, by zadać cios znad głowy. Wypróbuj oba cięcia oraz cios znad głowy na manekinie."
     },
     "KE1M0121": {
       "filename": "KE1M0121.WAV",
@@ -585,7 +585,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobra robota. Jesteś gotów na żywego przeciwnika... Aby poćwiczyć z partnerem, wejdź na brukowaną arenę sparingową."
+      "text_tts": "[spokojnie] Dobra robota. Jesteś gotów na żywego przeciwnika. Aby poćwiczyć z partnerem, wejdź na brukowaną arenę sparingową."
     },
     "KE1M0122": {
       "filename": "KE1M0122.WAV",
@@ -610,7 +610,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Atakuj go mieczem — nie łukiem."
+      "text_tts": "[spokojnie] Atakuj go mieczem, nie łukiem."
     },
     "KE1M0123": {
       "filename": "KE1M0123.WAV",
@@ -635,7 +635,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Znakomicie... Ćwicz dalej, jeśli chcesz. Gdy skończysz, opuść arenę sparingową."
+      "text_tts": "[spokojnie] Znakomicie. Ćwicz dalej, jeśli chcesz. Gdy skończysz, opuść arenę sparingową."
     },
     "KE1M0124": {
       "filename": "KE1M0124.WAV",
@@ -660,7 +660,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dość sparingu na dziś... Podejdź proszę do stołu."
+      "text_tts": "[spokojnie] Dość sparingu na dziś. Podejdź proszę do stołu."
     },
     "KE1M0125": {
       "filename": "KE1M0125.WAV",
@@ -674,7 +674,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Czy życzysz sobie posilić się przed dalszą drogą, młody Garecie?"
+      "text_tts": "[ciepło] Czy życzysz sobie posilić się przed dalszą drogą, młody Garecie?"
     },
     "KE1M0126": {
       "filename": "KE1M0126.WAV",
@@ -688,7 +688,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Zbierz proszę wszystkie przedmioty z tego stołu."
+      "text_tts": "[spokojnie] Zbierz proszę wszystkie przedmioty z tego stołu."
     },
     "KE1M0127": {
       "filename": "KE1M0127.WAV",
@@ -729,7 +729,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Przeglądaj ekwipunek, aby zobaczyć przedmioty, które masz w kieszeniach... Gdy przedmiot jest wyświetlony, możesz go użyć... Zjedz coś, jeśli chcesz, a potem ruszaj dalej... Następna próba czeka po drugiej stronie metalowych drzwi."
+      "text_tts": "[spokojnie] Przeglądaj ekwipunek, aby zobaczyć przedmioty, które masz w kieszeniach. Gdy przedmiot jest wyświetlony, możesz go użyć. Zjedz coś, jeśli chcesz, a potem ruszaj dalej. Następna próba czeka po drugiej stronie metalowych drzwi."
     },
     "KE1M0128": {
       "filename": "KE1M0128.WAV",
@@ -743,7 +743,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Drzwi są zamknięte na klucz, ale otworzy je klucz ze stołu."
+      "text_tts": "[spokojnie] Drzwi są zamknięte na klucz, ale otworzy je klucz ze stołu."
     },
     "KE1M0129": {
       "filename": "KE1M0129.WAV",
@@ -768,7 +768,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Aby otworzyć drzwi, wybierz klucz z ekwipunku... Wyceluj w drzwi środkiem ekranu, aż się podświetlą, a następnie użyj klucza na drzwiach."
+      "text_tts": "[spokojnie] Aby otworzyć drzwi, wybierz klucz z ekwipunku. Wyceluj w drzwi środkiem ekranu, aż się podświetlą, a następnie „Użyj” klucza na drzwiach."
     },
     "KE1M0130": {
       "filename": "KE1M0130.WAV",
@@ -782,7 +782,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobrze."
+      "text_tts": "[spokojnie] Dobrze."
     },
     "KE1M0131": {
       "filename": "KE1M0131.WAV",
@@ -796,7 +796,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Teraz idź tym korytarzem do kolejnej próby."
+      "text_tts": "[spokojnie] Teraz idź tym korytarzem do kolejnej próby."
     },
     "KE1M0132": {
       "filename": "KE1M0132.WAV",
@@ -810,7 +810,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Teraz nauczysz się nowych umiejętności poruszania."
+      "text_tts": "[spokojnie] Teraz nauczysz się nowych umiejętności poruszania."
     },
     "KE1M0133": {
       "filename": "KE1M0133.WAV",
@@ -824,7 +824,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Najpierw wspnij się na linę, wykonując na nią „Skok”."
+      "text_tts": "[spokojnie] Najpierw wspnij się na linę, wykonując na nią „Skok”."
     },
     "KE1M0134": {
       "filename": "KE1M0134.WAV",
@@ -865,7 +865,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Poruszaj się, patrząc w górę lub w dół, aby wspinać się lub schodzić po linie... Obracaj się, by zmienić kierunek... Jeśli znów skoczysz, puścisz linę... Teraz wspnij się po linie na szczyt podestu."
+      "text_tts": "[spokojnie] Poruszaj się, patrząc w górę lub w dół, aby wspinać się lub schodzić po linie. Obracaj się, by zmienić kierunek. Jeśli znów użyjesz „Skoku”, puścisz linę. Teraz wspnij się po linie na szczyt podestu."
     },
     "KE1M0135": {
       "filename": "KE1M0135.WAV",
@@ -879,7 +879,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Znakomicie."
+      "text_tts": "[spokojnie] Znakomicie."
     },
     "KE1M0136": {
       "filename": "KE1M0136.WAV",
@@ -893,7 +893,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Rozpędź się i przeskocz nad przepaścią na drugą stronę strumienia."
+      "text_tts": "[spokojnie] Rozpędź się i przeskocz nad przepaścią na drugą stronę strumienia."
     },
     "KE1M0137": {
       "filename": "KE1M0137.WAV",
@@ -926,7 +926,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wygląda na to, że nieco zmokłeś, chłopcze... Upewnij się, że skaczesz w trakcie biegu, aby pokonać tak szeroką przerwę... Wspnij się znów po linie i spróbuj jeszcze raz."
+      "text_tts": "[spokojnie] Wygląda na to, że nieco zmokłeś, chłopcze. [stanowczo] Upewnij się, że używasz „Skoku” w trakcie biegu, aby pokonać tak szeroką przerwę. Wspnij się znów po linie i spróbuj jeszcze raz."
     },
     "KE1M0138": {
       "filename": "KE1M0138.WAV",
@@ -940,7 +940,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobry skok."
+      "text_tts": "[z uznaniem] Dobry skok."
     },
     "KE1M0139": {
       "filename": "KE1M0139.WAV",
@@ -954,7 +954,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Tę przeszkodę łatwo pokonać, jeśli wiesz jak."
+      "text_tts": "[spokojnie] Tę przeszkodę łatwo pokonać, jeśli wiesz jak."
     },
     "KE1M0140": {
       "filename": "KE1M0140.WAV",
@@ -979,7 +979,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Najpierw podejdź blisko ściany... Następnie skocz, aby chwycić krawędź muru i się podciągnąć."
+      "text_tts": "[spokojnie] Najpierw podejdź blisko ściany. Następnie wykonaj „Skok”, aby chwycić krawędź muru i się podciągnąć."
     },
     "KE1M0141": {
       "filename": "KE1M0141.WAV",
@@ -1004,7 +1004,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Dobra robota. Jestem wielce rad z twych postępów... Zdałeś ostatnią próbę na dziś."
+      "text_tts": "[z uznaniem] Dobra robota. Jestem wielce rad z twych postępów. [poważnie] Zdałeś ostatnią próbę na dziś."
     },
     "KE1M0142": {
       "filename": "KE1M0142.WAV",
@@ -1037,7 +1037,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jeśli chcesz, możesz zostać, by poćwiczyć wspinaczkę i skoki, albo pływanie, kucanie, wychylanie się czy czołganie... Gdy skończysz, wróć do swych komnat przez tamte czerwone drzwi... Żegnaj."
+      "text_tts": "[z namysłem] Jeśli chcesz, możesz zostać, by poćwiczyć wspinaczkę i skoki, albo pływanie, kucanie, wychylanie się czy czołganie. Gdy skończysz, wróć do swych komnat przez tamte czerwone drzwi. Żegnaj."
     },
     "KE1M0143": {
       "filename": "KE1M0143.WAV",
@@ -1062,7 +1062,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nader imponujące, chłopcze... Mam nadzieję, że użyjesz swego talentu z równie wielką rozwagą, co wprawą."
+      "text_tts": "[z uznaniem] Nader imponujące, chłopcze. [poważnie] Mam nadzieję, że użyjesz swego talentu z równie wielką rozwagą, co wprawą."
     }
   }
 }

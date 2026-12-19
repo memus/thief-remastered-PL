@@ -151,8 +151,8 @@
         "pauses_detected(count=2,max=0.50s)"
       ],
       "needs_review": false,
-      "skip": false,
-      "text_tts": "Lecz stój! Kogóż to widzę? Któż śmie ścinać drewno w mych włościach?"
+      "skip": true,
+      "text_tts": ""
     },
     "OP212402": {
       "filename": "OP212402.WAV",
@@ -184,8 +184,8 @@
         "pauses_detected(count=2,max=0.56s)"
       ],
       "needs_review": false,
-      "skip": false,
-      "text_tts": "Lecz stój! Kogóż to widzę? Któż śmie--"
+      "skip": true,
+      "text_tts": ""
     },
     "OP212404": {
       "filename": "op212404.wav",
@@ -287,7 +287,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Szuja!"
+      "text_tts": "[oburzona] Szuja!"
     },
     "OP212601": {
       "filename": "op212601.wav",
@@ -394,7 +394,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Czy mogę przyjąć pański płaszcz, panie? Chwileczkę... Pomocy! Złodziej!"
+      "text_tts": "Czy mogę przyjąć pański płaszcz, panie? Chwileczkę... [krzyczy] Pomocy! Złodziej!"
     },
     "OP2A0CO1": {
       "filename": "op2a0co1.wav",
@@ -761,7 +761,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Hmm? Zdało mi się, że coś widziałam..."
+      "text_tts": "Hmm? Zdawało mi się, że coś widziałam..."
     },
     "OP2A2__1": {
       "filename": "op2a2__1.wav",
@@ -912,7 +912,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Och! Dzieło Żniwiarza! Straże!"
+      "text_tts": "[przerażona] Och! Dzieło Kostuchy! [krzyczy] Straże!"
     },
     "OP2DIEA1": {
       "filename": "op2diea1.wav",
@@ -1106,7 +1106,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[jęczy] Oooch! Czy na sali jest lekarz?"
+      "text_tts": "[jęczy z bólu] Oooch... [słabym, cierpiącym głosem] Czy na sali... jest lekarz?"
     },
     "OP2LAR_1": {
       "filename": "op2lar_1.wav",
@@ -1131,7 +1131,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Co za bałagan! Straże!"
+      "text_tts": "Co za bałagan! [krzyczy] Straże!"
     },
     "OP2MIS_1": {
       "filename": "op2mis_1.wav",
@@ -1156,7 +1156,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Cóż to za rabunek? Straże!"
+      "text_tts": "[poirytowana] Cóż to za rabunek? [krzyczy] Straże!"
     },
     "OP2RBOD1": {
       "filename": "op2rbod1.wav",
@@ -1170,7 +1170,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mówię wam, on nie żyje! Krew na podłodze była jeszcze świeża!"
+      "text_tts": "[poirytowana, tłumaczącym tonem] Mówię wam, on nie żyje! Krew na podłodze była jeszcze świeża!"
     },
     "OP2RINT1": {
       "filename": "op2rint1.wav",
@@ -1273,7 +1273,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Straże! Złodziej! Nie pozwólcie mu ujść sprawiedliwości!"
+      "text_tts": "[krzyczy] Straże! Złodziej! Nie pozwólcie mu ujść bezkarnie!"
     },
     "OP2RUNA4": {
       "filename": "op2runa4.wav",
