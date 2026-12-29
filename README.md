@@ -6,24 +6,24 @@ Mod działa całkowicie bezinwazyjnie za pomocą parametru uruchomieniowego `-lo
 
 ---
 
-## Pobieranie (Paczki v1.2.2 / dubbing v1.5)
+## Pobieranie (Paczki v1.2.3 / dubbing v1.6)
 
-Projekt jest podzielony na **dwie niezależne paczki** dostępne w ramach wydania [`v1.2.2`](https://github.com/memus/thief-remastered-PL/releases/tag/v1.2.2), dzięki czemu możesz zainstalować samo spolszczenie tekstowe albo połączyć je z polskim dubbingiem:
+Projekt jest podzielony na **dwie niezależne paczki** dostępne w ramach wydania [`v1.2.3`](https://github.com/memus/thief-remastered-PL/releases/tag/v1.2.3), dzięki czemu możesz zainstalować samo spolszczenie tekstowe albo połączyć je z polskim dubbingiem:
 
-1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.2.2.zip`)**
-   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.2.2/thief_remastered_pl_v1.2.2.zip)
+1. **Spolszczenie tekstowe i napisy (`thief_remastered_pl_v1.2.3.zip`)**
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.2.3/thief_remastered_pl_v1.2.3.zip)
    - Zawiera: pełne tłumaczenie interfejsu, ksiąg, celów misji, napisów dialogowych oraz napisów do przerywników filmowych.
 
-2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.5.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
-   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.2.2/thief_remastered_pl_dubbing_v1.5.zip)
+2. **Polski dubbing AI (`thief_remastered_pl_dubbing_v1.6.zip`)** *(opcjonalnie, zalecana wcześniejsza instalacja paczki tekstowej)*
+   - Link do pobrania: [pobierz](https://github.com/memus/thief-remastered-PL/releases/download/v1.2.3/thief_remastered_pl_dubbing_v1.6.zip)
    - Zawiera: polskie kwestie mówione w formacie WAV (PCM 16-bit, 22050 Hz, mono).
 
 > [!NOTE]
-> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.5` jest w pełni kompatybilna z paczką tekstową `v1.2.2`.
+> **Dubbing został wykonany przy użyciu AI (ElevenLabs)** i wciąż może wymagać poprawek w poszczególnych kwestiach (m.in. intonacji, akcentu czy wymowy niektórych nazw własnych). Paczka dubbingowa `dubbing-v1.6` jest w pełni kompatybilna z paczką tekstową `v1.2.3`.
 
 > [!IMPORTANT]
 > **Stan prac nad dodatkiem *The Tarnished Mirror* (`thief-ttm`):**
-> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej `v1.2.2`.
+> Tekst, interfejs, księgi oraz napisy do dialogów i przerywników filmowych dla dodatku *The Tarnished Mirror* są **w pełni przetłumaczone** i znajdują się w paczce tekstowej `v1.2.3`.
 > **Brakuje jeszcze dubbingu audio dla *The Tarnished Mirror*** — kwestie mówione do tego dodatku są planowane w kolejnej aktualizacji paczki dubbingowej.
 
 ---
@@ -37,9 +37,14 @@ Projekt jest podzielony na **dwie niezależne paczki** dostępne w ramach wydani
   - `movies/*_pl.srt` — 21 plików dla kampanii głównej,
   - `movies/thief-ttm/*_pl.srt` — 6 plików dla dodatku *The Tarnished Mirror*.
 
-### Paczka 2: Polski dubbing (v1.5)
+### Paczka 2: Polski dubbing (v1.6)
 - **27 zestawów głosów** (`local/snd/<Głos>/Polish/*.wav`) z podstawowej kampanii *Thief: The Dark Project* oraz misji *Thief Gold* (m.in. Garrett, postacie fabularne, Straż, Młotowcy, Poganie, Złodzieje, Służba, Magowie, Goście Opery, Pustelnik).
 - Dźwięki niewerbalne, śpiew operowy oraz głosy istot nieludzkich pozostają w oryginalnej angielskiej wersji językowej.
+- **Co poprawiono w `dubbing-v1.6` ([#35](https://github.com/memus/thief-remastered-PL/issues/35)):**
+  - Pełny przegląd odsłuchowy i korekta brzmienia, wymowy oraz intonacji dla **Magów** (`mage1` — 96 plików, `mage2` — 102 pliki; nowy profil FX `mage_cCc_tight_shorter` oraz uzupełnienie 11 kwestii konwersacyjnych w `sync_policy.json`).
+  - Pełne odświeżenie **Ducha Brata Murusa** (`murus` — 35 plików; nowy profil FX `murus_cCc_crypt_light` bez chorusa z wyraźnym `c→C→c`, zamknięcie wcześniej oflagowanych kwestii).
+  - Przebudowa 3 kwestii specjalnych w **`MISC_VOS`** (`Gh1gold.wav` — nowy głos `Gh1gold_PL_DryBaritone` i silnik `cinematic_dark_chamber_v1` `v3_deep_stone_hall`, `Fac001.wav` — `v1_cCc_crypt_clear` z demonicznym sub-growlem, `Hh1m0401.wav` — `v2_balanced`). Pliki `STATUEM*` i `Renthank.wav` pozostają bez zmian.
+  - Punktowe poprawki w pozostałych głosach: `GUARD3` (16), `GUARD2` (10), `GUARD1` (8), `Garrett` (5), `THIEF1` (3), `Hammer2` (3), `Hammer1` (2), `sv1` (2), `thief2` (2), `Opera1` (1), `KEEPER1` (1), `Cutty` (1), `ape1` (1), `ape2` (1).
 - **Co poprawiono w `dubbing-v1.5` ([#34](https://github.com/memus/thief-remastered-PL/issues/34)):**
   - Pełny przegląd odsłuchowy i korekta brzmienia, wymowy oraz intonacji dla **Gości Opery** (`Opera1`, `Opera2` — nowy głos dla `Opera1`, pogłos `cave_v2`, śpiew operowy pozostawiony w oryginale), **Opiekunów** (`KEEPER1`, `Keeper2`) oraz **Służby** (`sv1`, `sv2` — pogłos `cave_v2` dla `sv1`).
   - Uzupełniono dyskretny pogłos `cave_v2` w części kwestii `Hammer1` i `Hammer2` oraz ujednolicono wymowę *Shalebridge* → **„Szejlbridż”**.
@@ -57,8 +62,7 @@ Projekt jest podzielony na **dwie niezależne paczki** dostępne w ramach wydani
   - Dodano dyskretne echo lochów dla strażników (`GUARD1`, `GUARD2`, `GUARD3`).
   - Ujednolicono wymowę i tekst wyzwiska *taffer* → **„szuja”** w całym dubbingu (zgodnie z paczką tekstową `v1.1.1`).
 - **Planowane kolejne aktualizacje dubbingu (korekta brzmienia i wymowy kolejnych głosów):**
-  - **`v1.6`** ([#35](https://github.com/memus/thief-remastered-PL/issues/35)) — Magowie: `mage1`, `mage2` (pozostała część po `sv1`, `sv2` wydanych w `v1.5`)
-  - **`v1.7`** ([#36](https://github.com/memus/thief-remastered-PL/issues/36)) — Postacie pojedyncze i specjalne: `Shrimp`, `Hermit`, `murus`, `Ramirez`, `ConTrick`, `EYE`, `MISC_VOS` (176 kwestii)
+  - **`v1.7`** ([#36](https://github.com/memus/thief-remastered-PL/issues/36)) — Pozostałe postacie pojedyncze i specjalne: `Shrimp`, `Hermit`, `Ramirez`, `ConTrick`, `EYE` (`murus` oraz przebudowane kwestie `MISC_VOS` wydane już w `v1.6`)
   - **`v1.8`** ([#37](https://github.com/memus/thief-remastered-PL/issues/37)) — Bestie / Małpoludy: `ape1`, `ape2` (287 kwestii)
   - **`v2.0`** ([#2](https://github.com/memus/thief-remastered-PL/issues/2)) — Dubbing dodatku *The Tarnished Mirror* (`thief-ttm`, ~1388 plików WAV)
 
