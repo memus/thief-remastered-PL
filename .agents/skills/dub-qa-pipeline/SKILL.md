@@ -91,3 +91,9 @@ If MCP is unavailable, equivalent standalone CLI commands exist in `scripts/dub_
 - `./.venv-qa/bin/python -m scripts.dub_pipeline.qa_engine --wav <CAND_WAV> --text "..." --voice <Voice> --stem <STEM>`
 - `./.venv-qa/bin/python -m scripts.dub_pipeline.kex_postprocess --raw-wav <CAND_WAV> --output-wav <OUT_WAV> --voice <Voice> --stem <STEM>`
   - Note: `kex_postprocess` only converts/processes the WAV. When using the CLI fallback instead of `dub_deploy_candidate`, also sync `pipeline_state.json` (`deployed_candidate`, `status`), `overrides/<Voice>.json`, and `batch_queue.json` (`status: "ready_to_listen"`, `ai_status`, `ai_note`) so `review_wavs.py --batch` shows `● [AI✓]` instead of `…`. **Important schema detail:** entries in `batch_queue.json` (`items[]`) are keyed by `path` (e.g. `local/snd/<Voice>/Polish/<STEM>.wav`) and do **not** contain `voice`/`stem` fields — always match by `path` (or `Path(item["path"]).stem`). Similarly, entries in `dub_work/overrides/<Voice>.json` are nested under `items` (not top-level).
+  - **Bulk / full-voice runs (> 5 lines) — use the universal runner:**
+    Never create one-off scratch wrapper scripts (`run_<voice>_qa.py`). Use the built-in universal runner that orchestrates the same modules as `scripts/dub_mcp_server.py` (`tts_client`, `qa_engine`, `kex_postprocess` incl. `sound_profile` FX, `state`, `manifest.json`, and `batch_queue.json` sorted with `manual_review` first while preserving unrelated voices):
+    ```bash
+    ./.venv-qa/bin/python -m scripts.dub_pipeline.run_voice_qa --voice <Voice> [--only-flagged] [--stems STEM1,STEM2] [--skip STEM1,STEM2] [--reopen-reviewed] [--text-overrides-json overrides.json] [--report report.json] [--dry-run]
+    ```
+    Always run `--dry-run` first when uncertain about which stems are included. Only pass `--reopen-reviewed` when the user explicitly asks to re-synthesize already-accepted (`reviewed`) lines.

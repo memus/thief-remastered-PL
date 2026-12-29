@@ -146,7 +146,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "O nie. Święty Symbol, który masz, nie został pobłogosławiony... Musisz znaleźć sposób, by zesłać nań Błogosławieństwo Budowniczego... Gdy to uczynisz, wróć tutaj."
+      "text_tts": "[w szoku] O nie! [wzdycha] Święty Symbol, który masz, nie został pobłogosławiony... Musisz znaleźć sposób, by zesłać nań Błogosławieństwo Budowniczego... Gdy to uczynisz, wróć tutaj."
     },
     "MURBOOK1": {
       "filename": "MURBOOK1.WAV",
@@ -294,7 +294,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Akolito — ocaliłeś mnie od wiecznego niepokoju — lecz proszę cię, pomóż także moim przyjaciołom z czasów życia... Przygotowałem im miejsca wiecznego spoczynku — lecz musisz złożyć ich ciała w grobach."
+      "text_tts": "[z powagą, spokojnie] Akolito — ocaliłeś mnie od wiecznego niepokoju — lecz proszę cię, pomóż także moim przyjaciołom z czasów życia... Przygotowałem im miejsca wiecznego spoczynku — lecz musisz złożyć ich ciała w grobach."
     },
     "MURCAND1": {
       "filename": "MURCAND1.WAV",
@@ -531,7 +531,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Byłeś mi wielką pomocą, przyjacielu — i winienem ci głęboką wdzięczność... Chciałbym móc dać ci klucz do bramy krużganka, lecz... przepadł dawno temu... Weź zamiast niego ten klucz... Otwiera zbrojownię na poddaszu... Jest tam coś, co przyda się tak przebiegłej osobie jak ty... Odchodzę teraz na spoczynek... Raz jeszcze — ci dziękuję."
+      "text_tts": "Bardzo mi pomogłeś, przyjacielu, i jestem ci ogromnie wdzięczny... Chciałbym dać ci klucz do bramy krużganka, lecz... dawno już przepadł... Weź w zamian ten klucz... Otwiera zbrojownię na poddaszu... Jest tam coś, co przyda się komuś tak sprytnemu jak ty... Czas mi już odejść na spoczynek... Raz jeszcze — dziękuję ci."
     },
     "MURGRAV": {
       "filename": "MURGRAV.WAV",
@@ -750,7 +750,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Akolito — ocaliłeś mnie od wiecznego niepokoju — lecz proszę cię, pomóż także moim przyjaciołom z czasów życia... Przygotowałem im miejsca wiecznego spoczynku — lecz musisz złożyć ich ciała w grobach... Pierwszy jest Brat Renault... Zginął w piwnicy Katedry... Proszę, idź po jego ciało i złóż je w jego grobie."
+      "text_tts": "[z powagą, spokojnie] Akolito — ocaliłeś mnie od wiecznego niepokoju — lecz proszę cię, pomóż także moim przyjaciołom z czasów życia... Przygotowałem im miejsca wiecznego spoczynku — lecz musisz złożyć ich ciała w grobach... Pierwszy jest Brat Renault... Zginął w piwnicy Katedry... Proszę, idź po jego ciało i złóż je w jego grobie."
     },
     "MURREN1": {
       "filename": "MURREN1.WAV",

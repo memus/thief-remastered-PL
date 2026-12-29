@@ -7,7 +7,7 @@
     "#7",
     "#8"
   ],
-  "must_sync_count": 194,
+  "must_sync_count": 205,
   "must_sync": [
     {
       "voice": "ConTrick",
@@ -1276,6 +1276,17 @@
     },
     {
       "voice": "mage1",
+      "stem": "mg110400",
+      "manifest_key": "thief.kpf:mage1/mg110400.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 6.547,
+      "duration_de_s": 5.829,
+      "duration_fr_s": 6.547,
+      "sync_limit_s": 6.547,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage1",
       "stem": "mg110402",
       "manifest_key": "thief.kpf:mage1/mg110402.wav",
       "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
@@ -1298,6 +1309,28 @@
     },
     {
       "voice": "mage1",
+      "stem": "mg110406",
+      "manifest_key": "thief.kpf:mage1/mg110406.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.42,
+      "duration_de_s": 3.941,
+      "duration_fr_s": 4.42,
+      "sync_limit_s": 4.42,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage1",
+      "stem": "mg110600",
+      "manifest_key": "thief.kpf:mage1/mg110600.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 5.542,
+      "duration_de_s": 4.525,
+      "duration_fr_s": 5.542,
+      "sync_limit_s": 5.542,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage1",
       "stem": "mg110602",
       "manifest_key": "thief.kpf:mage1/mg110602.wav",
       "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
@@ -1309,6 +1342,17 @@
     },
     {
       "voice": "mage1",
+      "stem": "mg110604",
+      "manifest_key": "thief.kpf:mage1/mg110604.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.108,
+      "duration_de_s": 7.042,
+      "duration_fr_s": 8.108,
+      "sync_limit_s": 8.108,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage1",
       "stem": "mg110606",
       "manifest_key": "thief.kpf:mage1/mg110606.wav",
       "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
@@ -1317,6 +1361,83 @@
       "duration_fr_s": 3.918,
       "sync_limit_s": 4.317,
       "sync_limit_lang": "DE"
+    },
+    {
+      "voice": "mage2",
+      "stem": "MG210401",
+      "manifest_key": "thief.kpf:mage2/MG210401.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.638,
+      "duration_de_s": 5.522,
+      "duration_fr_s": 4.638,
+      "sync_limit_s": 5.522,
+      "sync_limit_lang": "DE"
+    },
+    {
+      "voice": "mage2",
+      "stem": "MG210403",
+      "manifest_key": "thief.kpf:mage2/MG210403.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 8.677,
+      "duration_de_s": 6.73,
+      "duration_fr_s": 8.677,
+      "sync_limit_s": 8.677,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage2",
+      "stem": "MG210405",
+      "manifest_key": "thief.kpf:mage2/MG210405.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.309,
+      "duration_de_s": 3.782,
+      "duration_fr_s": 4.309,
+      "sync_limit_s": 4.309,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage2",
+      "stem": "mg210601",
+      "manifest_key": "thief.kpf:mage2/mg210601.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 3.024,
+      "duration_de_s": 1.921,
+      "duration_fr_s": 3.024,
+      "sync_limit_s": 3.024,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage2",
+      "stem": "mg210603",
+      "manifest_key": "thief.kpf:mage2/mg210603.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 4.921,
+      "duration_de_s": 4.084,
+      "duration_fr_s": 4.921,
+      "sync_limit_s": 4.921,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage2",
+      "stem": "MG210605",
+      "manifest_key": "thief.kpf:mage2/MG210605.WAV",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 21.498,
+      "duration_de_s": 17.51,
+      "duration_fr_s": 21.498,
+      "sync_limit_s": 21.498,
+      "sync_limit_lang": "EN"
+    },
+    {
+      "voice": "mage2",
+      "stem": "mg210607",
+      "manifest_key": "thief.kpf:mage2/mg210607.wav",
+      "reason": "Skryptowana konwersacja misyjna Thief Gold (naprzemienne linie NPC na timerze TrapConverse).",
+      "duration_en_s": 3.441,
+      "duration_de_s": 2.463,
+      "duration_fr_s": 3.441,
+      "sync_limit_s": 3.441,
+      "sync_limit_lang": "EN"
     },
     {
       "voice": "Opera2",

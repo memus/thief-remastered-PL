@@ -32,7 +32,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wielu nie przetrwa. Musimy spróbować zmienić bieg nurtu."
+      "text_tts": "[poważnie] Wielu nie przetrwa. Musimy spróbować zmienić bieg nurtu."
     },
     "MG210403": {
       "filename": "MG210403.WAV",
@@ -57,7 +57,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Suche i martwe jest niemal całe Miasto. Słońce się sprzeciwi, a konflikt zakończy się w płomieniach."
+      "text_tts": "[poważnie] Suche i martwe jest niemal całe Miasto. Słońce się sprzeciwi, a konflikt zakończy się w płomieniach."
     },
     "MG210405": {
       "filename": "MG210405.WAV",
@@ -71,7 +71,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wiatry postępu zawsze zmierzają ku grobowi."
+      "text_tts": "[poważnie, z namysłem] Wiatry postępu zawsze zmierzają ku grobowi."
     },
     "MG210601": {
       "filename": "mg210601.wav",
@@ -104,7 +104,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Och! Dlaczego, Arounie?"
+      "text_tts": "[spokojnie] O! Dlaczego, Arounie?"
     },
     "MG210603": {
       "filename": "mg210603.wav",
@@ -181,7 +181,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cóż, dziś albo jutro."
+      "text_tts": "[z namysłem] Cóż, dziś albo jutro."
     },
     "MG2A0CH1": {
       "filename": "mg2a0ch1.wav",
@@ -452,7 +452,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Mój przyjacielu, jest tu jakieś zakłócenie..."
+      "text_tts": "[podejrzliwie] Przyjacielu, coś zakłóca tu spokój..."
     },
     "MG2A1H_1": {
       "filename": "MG2A1H_1.WAV",
@@ -578,7 +578,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Jest tu jakaś obca obecność!"
+      "text_tts": "[bez emocji] [agresywnie] Jest tu jakaś obca obecność."
     },
     "MG2A2__2": {
       "filename": "MG2A2__2.WAV",
@@ -620,7 +620,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Odgłos intruza zakłóca powietrze!"
+      "text_tts": "[bez emocji] Odgłos kroków intruza niesie się w powietrzu."
     },
     "MG2A2H_2": {
       "filename": "MG2A2H_2.WAV",
@@ -645,7 +645,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wyjdź natychmiast, bo słyszę twą obecność."
+      "text_tts": "[pewny siebie, spokojnie, bez strachu] Wyjdź natychmiast! Wiem, że tu jesteś — słyszę cię."
     },
     "MG2A2SE1": {
       "filename": "MG2A2SE1.WAV",
@@ -659,7 +659,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Cienie zdradzają twe tchórzostwo, intruzie!"
+      "text_tts": "[spokojnie, z pewnością siebie] Cienie zdradzają twe tchórzostwo, intruzie."
     },
     "MG2A2SE2": {
       "filename": "MG2A2SE2.WAV",
@@ -673,7 +673,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wieczny Ogień cię pochłonie!"
+      "text_tts": "[bez emocji] Wieczny Ogień cię pochłonie."
     },
     "MG2A2SE3": {
       "filename": "MG2A2SE3.WAV",
@@ -762,7 +762,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Zwróciłeś mego brata Wiecznemu Ogniowi. Uczynię to samo z tobą!"
+      "text_tts": "[spokojnie, stanowczo] Zwróciłeś mego brata Wiecznemu Ogniowi. Uczynię to samo z tobą."
     },
     "MG2A3NA1": {
       "filename": "MG2A3NA1.WAV",
@@ -787,7 +787,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Ostrzegam cię... nie podnoś na mnie broni!"
+      "text_tts": "[agresywnie] [stanowczo] Ostrzegam cię... nie podnoś na mnie broni."
     },
     "MG2A3NA2": {
       "filename": "MG2A3NA2.WAV",
@@ -801,7 +801,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Stój spokojnie."
+      "text_tts": "[surowo] Stój spokojnie."
     },
     "MG2A3NA3": {
       "filename": "MG2A3NA3.WAV",
@@ -815,7 +815,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Stój nieruchomo niczym staw zimą."
+      "text_tts": "[surowo] Stój nieruchomo niczym staw zimą."
     },
     "MG2A3NA4": {
       "filename": "MG2A3NA4.WAV",
@@ -829,7 +829,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Jeden ruch przyniesie ci tylko śmierć!"
+      "text_tts": "[poirytowany] Jeden ruch przyniesie ci tylko śmierć!"
     },
     "MG2A3S_1": {
       "filename": "MG2A3S_1.WAV",
@@ -843,7 +843,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Nie uciekaj!"
+      "text_tts": "[agresywnie, stanowczo] Nie uciekaj!"
     },
     "MG2A3S_2": {
       "filename": "MG2A3S_2.WAV",
@@ -857,7 +857,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Nie próbuj zbiec!"
+      "text_tts": "[agresywnie, stanowczo] Nie próbuj zbiec!"
     },
     "MG2A3S_3": {
       "filename": "MG2A3S_3.WAV",
@@ -871,7 +871,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] To nie miejsce dla ciebie!"
+      "text_tts": "[władczo] [pewnie] To nie miejsce dla ciebie!"
     },
     "MG2A3SE1": {
       "filename": "MG2A3SE1.WAV",
@@ -885,7 +885,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Czy widzisz śmierć w ciemności?"
+      "text_tts": "[groźnie] Czy widzisz śmierć w ciemności?"
     },
     "MG2A3SE2": {
       "filename": "MG2A3SE2.WAV",
@@ -899,7 +899,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Cienie nie będą cię chronić wiecznie."
+      "text_tts": "[spokojnie, stanowczo] Cienie nie będą cię chronić wiecznie."
     },
     "MG2A3SE3": {
       "filename": "MG2A3SE3.WAV",
@@ -913,7 +913,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Twój los jest jak huragan, przed którym nie zdołasz uciec."
+      "text_tts": "[groźnie] Twój los jest jak huragan, przed którym nie zdołasz uciec."
     },
     "MG2ALMA1": {
       "filename": "MG2ALMA1.WAV",
@@ -927,7 +927,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Twe serce przyspieszy z każdym uderzeniem alarmu!"
+      "text_tts": "[agresywnie] Twe serce zabije szybciej przy każdym dźwięku alarmu."
     },
     "MG2ALMA2": {
       "filename": "MG2ALMA2.WAV",
@@ -941,7 +941,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Usłyszysz dźwięk swojej zguby!"
+      "text_tts": "[agresywnie] Usłyszysz dźwięk swojej zguby."
     },
     "MG2ALMW1": {
       "filename": "MG2ALMW1.WAV",
@@ -969,7 +969,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kto mnie atakuje?"
+      "text_tts": "[zdziwiony, podniesionym głosem] Kto mnie atakuje?!"
     },
     "MG2AMB_2": {
       "filename": "MG2AMB_2.WAV",
@@ -994,7 +994,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Aaach! Niewidzialny wróg mnie uderza!"
+      "text_tts": "[krzyczy z bólu] Aaach! Atakuje mnie niewidzialny wróg!"
     },
     "MG2AMB_3": {
       "filename": "MG2AMB_3.WAV",
@@ -1019,7 +1019,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Uuuchuch! Niegodny atak z ukrycia!"
+      "text_tts": "[z bólem] Uuch! Niegodny atak od tyłu!"
     },
     "MG2AMBW1": {
       "filename": "MG2AMBW1.WAV",
@@ -1033,7 +1033,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kto atakuje?"
+      "text_tts": "[agresywnie] [głośno] Kto mnie atakuje?"
     },
     "MG2ATB_1": {
       "filename": "MG2ATB_1.WAV",
@@ -1047,7 +1047,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Pochłonie cię ciemność."
+      "text_tts": "[spokojnie, stanowczo] Pochłonie cię ciemność."
     },
     "MG2ATB_2": {
       "filename": "MG2ATB_2.WAV",
@@ -1061,7 +1061,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Poczuj ukąszenie mego gniewu."
+      "text_tts": "[spokojnie, stanowczo] Poczuj ukąszenie mego gniewu."
     },
     "MG2ATB_3": {
       "filename": "MG2ATB_3.WAV",
@@ -1075,7 +1075,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Wzywam Żywioły, by cię poraziły!"
+      "text_tts": "[spokojnie, stanowczo] Wzywam Żywioły, by cię poraziły."
     },
     "MG2BAK_1": {
       "filename": "MG2BAK_1.WAV",
@@ -1089,7 +1089,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wiatr mnie zwiódł."
+      "text_tts": "[spokojnie, stanowczo] Wiatr mnie zwiódł."
     },
     "MG2BAK_2": {
       "filename": "MG2BAK_2.WAV",
@@ -1103,7 +1103,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wszystko znieruchomiało."
+      "text_tts": "[spokojnie] Wszystko znieruchomiało."
     },
     "MG2BAK_3": {
       "filename": "MG2BAK_3.WAV",
@@ -1117,7 +1117,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Powraca słodka cisza."
+      "text_tts": "[spokojnie, stanowczo] Powraca słodka cisza."
     },
     "MG2BAK_4": {
       "filename": "MG2BAK_4.WAV",
@@ -1125,13 +1125,13 @@
       "stt_en": "It was a false vision.",
       "stt_en_annotated": "It was a false vision.",
       "loc_en": "Twas a false vision.",
-      "loc_pl": "To była fałszywa wizja.",
+      "loc_pl": "To było tylko złudzenie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To była fałszywa wizja."
+      "text_tts": "[spokojnie, stanowczo] To było tylko złudzenie."
     },
     "MG2BAK_5": {
       "filename": "MG2BAK_5.WAV",
@@ -1139,13 +1139,13 @@
       "stt_en": "It was nothing.",
       "stt_en_annotated": "It was nothing.",
       "loc_en": "It was nothing.",
-      "loc_pl": "To było nic.",
+      "loc_pl": "To jednak nic takiego!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "To było nic."
+      "text_tts": "[bez emocji] To jednak nic takiego."
     },
     "MG2BOD_1": {
       "filename": "MG2BOD_1.WAV",
@@ -1170,7 +1170,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Skrzywdzono cię, lecz Wieczny Ogień oczyści wszelkie zło!"
+      "text_tts": "[z żalem] Skrzywdzono cię, lecz Wieczny Ogień oczyści wszelkie zło!"
     },
     "MG2BOD_2": {
       "filename": "MG2BOD_2.WAV",
@@ -1184,7 +1184,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Niech twa następna ścieżka będzie radośniejsza niż ta."
+      "text_tts": "[z żalem] Niech twa następna ścieżka będzie radośniejsza niż ta."
     },
     "MG2CHGA1": {
       "filename": "MG2CHGA1.WAV",
@@ -1198,7 +1198,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Spadnie na ciebie potęga Żywiołów!"
+      "text_tts": "[spokojnie, stanowczo] Spadnie na ciebie potęga Żywiołów."
     },
     "MG2CHGA2": {
       "filename": "MG2CHGA2.WAV",
@@ -1212,7 +1212,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Odbiorę ci dech, złodzieju!"
+      "text_tts": "[spokojnie, stanowczo] Odbiorę ci dech, złodzieju."
     },
     "MG2CHGW1": {
       "filename": "MG2CHGW1.WAV",
@@ -1226,7 +1226,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Ten intruz nas nie powstrzyma!"
+      "text_tts": "[spokojnie, stanowczo] Ten intruz nas nie powstrzyma."
     },
     "MG2CHGW2": {
       "filename": "MG2CHGW2.WAV",
@@ -1234,13 +1234,13 @@
       "stt_en": "The false one must not learn our ways.",
       "stt_en_annotated": "The false one must not learn our ways.",
       "loc_en": "The false one must not learn our ways!",
-      "loc_pl": "Ten fałszywiec nie może poznać naszych dróg!",
+      "loc_pl": "Ten fałszywiec nie może poznać naszych tajemnic.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Ten fałszywiec nie może poznać naszych dróg!"
+      "text_tts": "[spokojnie] [stanowczo] Ten fałszywiec nie może poznać naszych tajemnic."
     },
     "MG2DET_1": {
       "filename": "MG2DET_1.WAV",
@@ -1458,7 +1458,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Wkrótce nie stanie już na naszych ścieżkach!"
+      "text_tts": "[groźnie] Wkrótce przestanie wchodzić nam w drogę!"
     },
     "MG2HLO_1": {
       "filename": "MG2HLO_1.WAV",
@@ -1537,7 +1537,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Uuuch! Upadam!"
+      "text_tts": "[krzyczy z bólu] Aaaach! Upadam!"
     },
     "MG2HND_1": {
       "filename": "MG2HND_1.WAV",
@@ -1565,7 +1565,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Stoję bez szwanku."
+      "text_tts": "[kpiąco] Stoję bez szwanku."
     },
     "MG2LAR_1": {
       "filename": "MG2LAR_1.WAV",
@@ -1579,7 +1579,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Działają tu ręce obcego."
+      "text_tts": "[spokojnie, stanowczo] Działają tu ręce obcego."
     },
     "MG2LAR_2": {
       "filename": "MG2LAR_2.WAV",
@@ -1593,7 +1593,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Intruz wprowadził chaos do naszego Zakonu."
+      "text_tts": "[poważnie, z niepokojem] Intruz wprowadził chaos do naszego Zakonu."
     },
     "MG2LOS_1": {
       "filename": "MG2LOS_1.WAV",
@@ -1632,7 +1632,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Intruz na razie mi umknął."
+      "text_tts": "[spokojnie, stanowczo] Intruz na razie mi umknął."
     },
     "MG2M1603": {
       "filename": "MG2M1603.WAV",
@@ -1646,7 +1646,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Pory roku mijają szybciej, najeźdźco!"
+      "text_tts": "[po polsku] Pory roku mijają szybciej, najeźdźco!"
     },
     "MG2M1604": {
       "filename": "MG2M1604.WAV",
@@ -1660,7 +1660,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Uderza niczym gasnący wiatr!"
+      "text_tts": "[poirytowany] Uderza niczym gasnący wiatr."
     },
     "MG2M1609": {
       "filename": "MG2M1609.WAV",
@@ -1692,7 +1692,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] To nie jest na swoim miejscu."
+      "text_tts": "[spokojnie] [stanowczo] To nie jest na swoim miejscu."
     },
     "MG2MIS_2": {
       "filename": "MG2MIS_2.WAV",
@@ -1706,7 +1706,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Złodziejstwo!"
+      "text_tts": "[spokojnie, stanowczo] Złodziejstwo."
     },
     "MG2RBOD1": {
       "filename": "MG2RBOD1.WAV",
@@ -1734,7 +1734,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Kroczy Ostateczną Ścieżką."
+      "text_tts": "[po polsku] Kroczy Ostateczną Ścieżką."
     },
     "MG2RINT1": {
       "filename": "MG2RINT1.WAV",
@@ -1762,7 +1762,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nasz nieproszony gość ujawnił mi się."
+      "text_tts": "Nasz nieproszony gość sam mi się ujawnił."
     },
     "MG2RMIS1": {
       "filename": "MG2RMIS1.WAV",
@@ -1804,7 +1804,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Tego brakuje."
+      "text_tts": "[podejrzliwie] Czegoś tu brakuje."
     },
     "MG2ROTH1": {
       "filename": "MG2ROTH1.WAV",
@@ -1832,7 +1832,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Intruz skrada się po naszych wieżach!"
+      "text_tts": "[spokojnie, stanowczo] Intruz skrada się po naszych wieżach."
     },
     "MG2RUNA1": {
       "filename": "MG2RUNA1.WAV",
@@ -1846,7 +1846,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Wrócę z innymi, łotrze!"
+      "text_tts": "[spokojnie, stanowczo] Wrócę z innymi, łotrze."
     },
     "MG2RUNA2": {
       "filename": "MG2RUNA2.WAV",
@@ -1871,7 +1871,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Do mnie! Przybył intruz!"
+      "text_tts": "[głośno] [nawołuje] Do mnie! Przybył intruz!"
     },
     "MG2SEC_1": {
       "filename": "MG2SEC_1.WAV",
@@ -1885,7 +1885,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Ktoś wtargnął do naszego sanktuarium!"
+      "text_tts": "[poirytowany] [spokojnie] Ktoś wtargnął do naszego sanktuarium."
     },
     "MG2SEC_2": {
       "filename": "MG2SEC_2.WAV",
@@ -1899,7 +1899,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Jest tu ktoś z zewnątrz!"
+      "text_tts": "[spokojnie, stanowczo] Wkradł się tu obcy."
     },
     "MG2SMA_1": {
       "filename": "MG2SMA_1.WAV",
@@ -1927,7 +1927,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Panuje tu dysharmonia."
+      "text_tts": "[spokojnie, stanowczo] Panuje tu dysharmonia."
     },
     "MG2TELC1": {
       "filename": "MG2TELC1.WAV",
@@ -1941,7 +1941,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Oto on! Intruz został ujawniony."
+      "text_tts": "[spokojnie, stanowczo] Oto on. Intruz się ujawnił."
     },
     "MG2TELC2": {
       "filename": "MG2TELC2.WAV",
@@ -1955,7 +1955,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Fałszywy! Jest tutaj!"
+      "text_tts": "[spokojnie, stanowczo] Ten fałszywiec. Jest tutaj."
     },
     "MG2TELC3": {
       "filename": "MG2TELC3.WAV",
@@ -1969,7 +1969,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Znalazłem go!"
+      "text_tts": "[spokojnie, stanowczo] Znalazłem go."
     },
     "MG2TELC4": {
       "filename": "MG2TELC4.WAV",
@@ -1994,7 +1994,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[krzyczy] Śpieszcie się, bracia magowie! Złodziej jest tutaj!"
+      "text_tts": "[poirytowany] Śpieszcie się, bracia magowie! Złodziej jest tutaj!"
     },
     "MG2TELR1": {
       "filename": "MG2TELR1.WAV",
@@ -2002,13 +2002,13 @@
       "stt_en": "An intruder has come into the light.",
       "stt_en_annotated": "An intruder has come into the light.",
       "loc_en": "An intruder has come into the light.",
-      "loc_pl": "Intruz wyszedł na światło.",
+      "loc_pl": "Intruz wyszedł z cienia.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Intruz wyszedł na światło."
+      "text_tts": "[po polsku] Intruz wyszedł z cienia."
     },
     "MG2TELR2": {
       "filename": "MG2TELR2.WAV",
@@ -2016,13 +2016,13 @@
       "stt_en": "Join me against this outsider.",
       "stt_en_annotated": "Join me against this outsider.",
       "loc_en": "Join me against this outsider!",
-      "loc_pl": "Stańcie ze mną przeciw temu przybyszowi!",
+      "loc_pl": "Dołączcie do mnie. Powstrzymajmy tego obcego.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Stańcie ze mną przeciw temu przybyszowi!"
+      "text_tts": "[stanowczo, głośno, zwraca się do pozostałych] Dołączcie do mnie. Powstrzymajmy tego obcego."
     },
     "MG2TELR3": {
       "filename": "MG2TELR3.WAV",

@@ -80,7 +80,7 @@ Posłuchaj. Jest pewna księga, o której nie wiedziałeś.
 
 21
 00:02:03,730 --> 00:02:09,550
-Przyszedłem ci powiedzieć, że mądrze byłoby przeczytać ją teraz, jeśli wciąż rozumiesz glify.
+Przyszedłem ci powiedzieć, że mądrze byłoby przeczytać ją teraz, jeśli wciąż potrafisz czytać glify.
 
 22
 00:02:09,550 --> 00:02:13,380
@@ -92,7 +92,7 @@ Opiekun: Tak. Masz więcej przyjaciół, niż sądzisz.
 
 24
 00:02:16,590 --> 00:02:22,920
-Garrett: Powiedz moim „przyjaciołom”, że nie potrzebuję ich tajemnej księgi ani ostrzeżeń z glifów, ani ich posłańców.
+Garrett: Powiedz moim „przyjaciołom”, że nie potrzebuję ich tajemnej księgi, ani ostrzeżeń z glifów, ani ich posłańców.
 
 25
 00:02:22,920 --> 00:02:24,680

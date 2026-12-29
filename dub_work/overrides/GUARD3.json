@@ -752,7 +752,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Halo? Pokaż się."
+      "text_tts": "[czujnie, głośno] Halo? [krótka pauza] Pokaż się."
     },
     "SG3A1__2": {
       "filename": "SG3A1__2.WAV",
@@ -777,7 +777,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Halo? Jest tam ktoś?"
+      "text_tts": "[czujnie, głośno] Halo? [krótka pauza] Jest tam ktoś?"
     },
     "SG3A1__3": {
       "filename": "SG3A1__3.WAV",
@@ -785,7 +785,7 @@
       "stt_en": "Sir, was that you?",
       "stt_en_annotated": "Sir, [pause 1.18s] was that you?",
       "loc_en": "Sir... was that you?",
-      "loc_pl": "Panie... czy to pan?",
+      "loc_pl": "Szefie... to pan?",
       "detected_audio_events": [],
       "detected_pauses": [
         {
@@ -802,7 +802,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Panie... czy to pan?"
+      "text_tts": "[po polsku] Szefie... to pan?"
     },
     "SG3A1__4": {
       "filename": "SG3A1__4.WAV",

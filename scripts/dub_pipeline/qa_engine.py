@@ -401,9 +401,10 @@ def classify_register(features: Mapping[str, float], baseline: Mapping[str, Any]
 def estimate_sound_profile_tail_s(
     voice_profiles_path: Path,
     voice: str,
+    stem: str | None = None,
 ) -> float:
     """Szacuje ogon pogłosu (s) dodawany przez `sound_profile` dla danego głosu."""
-    profile = lookup_sound_profile(voice_profiles_path, voice)
+    profile = lookup_sound_profile(voice_profiles_path, voice, stem=stem)
     if profile is None:
         return 0.0
     reverb = profile.get("fx_chain", {}).get("reverb", {})
@@ -543,7 +544,7 @@ def evaluate_candidate(
         if duration_en_s is None:
             duration_en_s = en_dur_file
 
-    tail_s = estimate_sound_profile_tail_s(cfg.voice_profiles_path, voice)
+    tail_s = estimate_sound_profile_tail_s(cfg.voice_profiles_path, voice, stem=stem)
     predicted_dur_s = duration_raw_s + tail_s
 
     duration_ratio: float | None = None

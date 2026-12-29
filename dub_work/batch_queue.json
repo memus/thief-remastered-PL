@@ -1,32 +1,17 @@
 {
-  "batch_id": "2026-12-19T16:27:32+0100",
-  "voice": "translation_review",
-  "updated_at": "2026-12-19T17:12:08+0100",
+  "batch_id": "2026-12-21T12:33:58+01:00",
+  "voice": "mage2",
+  "updated_at": "2026-12-21T17:38:48+01:00",
   "items": [
     {
-      "path": "local/snd/mage2/Polish/mg210603.wav",
+      "path": "local/snd/MISC_VOS/Polish/Fac001.wav",
       "status": "ready_to_listen",
-      "note": "ZMIANA: „samych” → „osobiście”"
+      "updated_at": "2026-12-21T13:48:00+01:00"
     },
     {
-      "path": "local/snd/mage2/Polish/MG2A3S_3.WAV",
+      "path": "local/snd/MISC_VOS/Polish/Gh1gold.wav",
       "status": "ready_to_listen",
-      "note": "ZMIANA: „Nie należysz tutaj!” → „To nie miejsce dla ciebie!”"
-    },
-    {
-      "path": "local/snd/mage2/Polish/MG2CHGW2.WAV",
-      "status": "ready_to_listen",
-      "note": "ZMIANA: „Fałszywy” → „Ten fałszywiec”"
-    },
-    {
-      "path": "local/snd/mage2/Polish/MG2ROTH1.WAV",
-      "status": "ready_to_listen",
-      "note": "ZMIANA: „kto tu nie należy” → „kto nie powinien tu być”"
-    },
-    {
-      "path": "local/snd/mage2/Polish/MG2SEC_1.WAV",
-      "status": "ready_to_listen",
-      "note": "ZMIANA: „zostało najechane” → „Ktoś wtargnął do naszego sanktuarium!”"
+      "updated_at": "2026-12-21T13:48:00+01:00"
     },
     {
       "path": "local/snd/MISC_VOS/Polish/Hh1m0401.wav",
@@ -37,20 +22,18 @@
       "updated_at": "2026-12-19T17:01:00+0100"
     },
     {
-      "path": "local/snd/murus/Polish/MURREN2.WAV",
+      "path": "local/snd/GUARD3/Polish/SG3A1__1.WAV",
       "status": "ready_to_listen",
       "ai_status": "qa_passed",
-      "ai_note": "Regenerated cand_01 ('Brata Renaulta'); Whisper słyszy 'brata Renota' — odsłuchać wymowę! FX v2_cathedral_balanced.",
-      "note": "ZMIANA: „Renault” → „Renaulta” [sprawdzić wymowę!]",
-      "updated_at": "2026-12-19T17:10:30+0100"
+      "ai_note": "cand_01 (1 att, CER=0.000), FX cave_v2",
+      "updated_at": "2026-12-21T17:38:31+01:00"
     },
     {
-      "path": "local/snd/murus/Polish/MURROS1.WAV",
+      "path": "local/snd/GUARD3/Polish/SG3A1__2.WAV",
       "status": "ready_to_listen",
       "ai_status": "qa_passed",
-      "ai_note": "Regenerated cand_01 ('będziesz go potrzebować'); Whisper CER=0.0, FX v2_cathedral_balanced.",
-      "note": "ZMIANA: „będziesz potrzebować” → „będziesz go potrzebować”",
-      "updated_at": "2026-12-19T17:10:30+0100"
+      "ai_note": "cand_01 (1 att, CER=0.000), FX cave_v2",
+      "updated_at": "2026-12-21T17:38:48+01:00"
     }
   ]
 }

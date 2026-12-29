@@ -40,7 +40,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[poważnie] To prawda, że powrócił. Musimy być gotowi. Przed nami niespokojne wody."
+      "text_tts": "[spokojnie] [stanowczo] To prawda, że powrócił. Musimy być gotowi. Przed nami niespokojne wody."
     },
     "MG110402": {
       "filename": "mg110402.wav",
@@ -148,7 +148,7 @@
       ],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[spokojnie, stanowczo] Zaczekaj, bibliotekarzu. Rad jestem, że nasze ścieżki dziś się skrzyżowały."
+      "text_tts": "[spokojnie] [stanowczo] Zaczekaj, bibliotekarzu. Rad jestem, że nasze ścieżki dziś się skrzyżowały."
     },
     "MG110602": {
       "filename": "mg110602.wav",
@@ -1096,13 +1096,13 @@
       "stt_en": "'Twas a false vision.",
       "stt_en_annotated": "'Twas a false vision.",
       "loc_en": "Twas a false vision.",
-      "loc_pl": "To była fałszywa wizja.",
+      "loc_pl": "To było tylko złudzenie.",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[spokojnie, stanowczo] To była fałszywa wizja."
+      "text_tts": "[spokojnie, stanowczo] To było tylko złudzenie."
     },
     "MG1BAK_5": {
       "filename": "mg1bak_5.wav",

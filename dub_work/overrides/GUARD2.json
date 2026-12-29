@@ -3309,13 +3309,13 @@
       "stt_en": "Not me.",
       "stt_en_annotated": "Not me.",
       "loc_en": "Not me!",
-      "loc_pl": "Nie sądzę!",
+      "loc_pl": "Mnie to nie grozi!",
       "detected_audio_events": [],
       "detected_pauses": [],
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "Nie sądzę!"
+      "text_tts": "Mnie to nie grozi!"
     },
     "SG2C2501": {
       "filename": "Sg2c2501.wav",

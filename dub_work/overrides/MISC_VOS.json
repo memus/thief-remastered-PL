@@ -40,6 +40,9 @@
       ],
       "needs_review": false,
       "skip": false,
+      "profile": "misc_fac001",
+      "voice_id": "kQGuPkcFKMEARIzvy7Si",
+      "model_id": "eleven_v4",
       "text_tts": "Zejdź mi z oczu — złodzieju... bo pożałujesz."
     },
     "FAC002": {
@@ -74,7 +77,10 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
-      "text_tts": "[złowieszczo, upiornie, powoli] Moje podziękowania... nieznajomy."
+      "profile": "misc_gh1gold",
+      "voice_id": "kQGuPkcFKMEARIzvy7Si",
+      "model_id": "eleven_v4",
+      "text_tts": "Moje podziękowania... nieznajomy."
     },
     "HH1M0401": {
       "filename": "Hh1m0401.wav",
@@ -88,6 +94,7 @@
       "discrepancies": [],
       "needs_review": false,
       "skip": false,
+      "profile": "misc_hh1m0401",
       "text_tts": "[złowieszczo, władczo] Ten, kto chce skraść me serce, musi wpierw pokonać moje sługi."
     },
     "LEFT": {
@@ -193,6 +200,7 @@
       ],
       "needs_review": false,
       "skip": false,
+      "profile": "misc_renthank",
       "text_tts": "Nie wiem, kim jesteś... lecz dzięki twej ręce mogę wreszcie opuścić tę ziemię i udać się do Domu Budowniczego... Godzi się więc, bym cię wynagrodził... W zimowych tunelach pod krużgankiem poszukaj komnaty z malowidłem na jednej ze ścian... W prawym górnym rogu tego malowidła — wypatrz ukryty przycisk... Naciśnij go... Wszystko, co tam znajdziesz, należy do ciebie — wraz z mą pełną wdzięcznością... Żegnaj."
     },
     "RIGHT": {

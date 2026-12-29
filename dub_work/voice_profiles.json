@@ -34,7 +34,1225 @@
       "STATUEMF.WAV",
       "STATUEMA.WAV"
     ],
-    "updated_at": "2026-12-04T10:53:35+00:00"
+    "updated_at": "2026-12-21T13:18:00+00:00",
+    "note": "MISC_VOS grupuje różne postaci w jednym katalogu KEX local/snd/MISC_VOS/Polish/. Zamiast jednego wspólnego sound_profile używamy subprofiles per plik/postać. Posągi żywiołów (STATUEM*), LEFT, RIGHT i FAC002 (śmiech EN) pozostają poza tym podziałem.",
+    "subprofiles": {
+      "misc_fac001": {
+        "files": [
+          "Fac001.wav"
+        ],
+        "description": "Kamienna / demoniczna twarz — ten sam głęboki głos (Gh1gold_PL_DryBaritone) + oryginalne FX (cCc & pogłos ducha) + demoniczny sub-growl.",
+        "voice_id": "kQGuPkcFKMEARIzvy7Si",
+        "tts": {
+          "model_id": "eleven_v4",
+          "language_code": "pl"
+        },
+        "fx_preset_class": "face_colossal_echo",
+        "fx_preset_default": "v1_cCc_crypt_clear",
+        "fx_variants": {
+          "v1_cCc_crypt_clear": {
+            "preset_name": "v1_cCc_crypt_clear",
+            "description": "Lekkie obniżenie (-0.5 st, varispeed 0.96), zwarte pre-echo 0.45 s, czysta krypta RT60=1.80 s.",
+            "fx_chain": {
+              "engine": "misc_vos_fx_v1",
+              "pitch": {
+                "semitones": -1.8,
+                "formant": "preserved",
+                "varispeed": 0.92
+              },
+              "demonic": {
+                "level": 1.0,
+                "sub_growl_semitones": -7.5,
+                "sub_growl_gain": 0.55,
+                "sub_growl_lp_hz": 500.0,
+                "sub_growl_hp_hz": 55.0,
+                "sub_growl_delay_ms": 14.0,
+                "varispeed": 0.88,
+                "pre_echo_gain": 0.28
+              },
+              "mod": {
+                "filter": "",
+                "wet_mix": 0.0,
+                "voice_blend": 0.0,
+                "reverb_blend": 0.0
+              },
+              "eq_filter": "highpass=f=85,equalizer=f=180:t=q:w=1.0:g=2.5,lowpass=f=7000",
+              "pre_echo": {
+                "len_s": 0.45,
+                "decay_s": 0.65,
+                "gain": 0.34,
+                "fade_in_s": 0.06,
+                "hp_hz": 160.0,
+                "lp_hz": 2400.0,
+                "seed": 901,
+                "onset_only": false
+              },
+              "post_echo": {
+                "taps_ms_gain": [
+                  [
+                    240.0,
+                    0.24
+                  ],
+                  [
+                    480.0,
+                    0.12
+                  ]
+                ],
+                "hp_hz": 200.0,
+                "lp_hz": 2600.0,
+                "duck_strength": 0.45
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    14.0,
+                    0.9
+                  ],
+                  [
+                    26.0,
+                    1.0
+                  ],
+                  [
+                    42.0,
+                    0.78
+                  ],
+                  [
+                    66.0,
+                    0.6
+                  ],
+                  [
+                    98.0,
+                    0.44
+                  ],
+                  [
+                    142.0,
+                    0.3
+                  ]
+                ],
+                "late_start_s": 0.042,
+                "late_density": 0.11,
+                "late_gain": 0.48,
+                "rt60_s": 1.8,
+                "ir_length_s": 2.2,
+                "predelay_ms": 26.0,
+                "hf_damp_hz": 2200.0,
+                "hp_hz": 130.0,
+                "ir_seed": 951,
+                "ir_norm": "l2",
+                "dry_gain": 1.0,
+                "wet_gain": 0.38,
+                "tail_s": 0.95,
+                "wet_scale": 0.6,
+                "duck_strength": 0.15,
+                "wet_chorus": ""
+              },
+              "loudness": {
+                "mode": "active_rms_match_en",
+                "max_peak_db": -0.5
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          },
+          "v2_ghost_hall_cCc": {
+            "preset_name": "v2_ghost_hall_cCc",
+            "description": "Zbalansowany odpowiednik EN: -1.5 st, varispeed 0.93, pre-echo 0.55 s, chorus na warstwie wet, pogłos ducha RT60=2.30 s.",
+            "fx_chain": {
+              "engine": "misc_vos_fx_v1",
+              "pitch": {
+                "semitones": -1.5,
+                "formant": "shifted",
+                "varispeed": 0.93
+              },
+              "demonic": {
+                "level": 0.75,
+                "sub_growl_semitones": -6.75,
+                "sub_growl_gain": 0.413,
+                "sub_growl_lp_hz": 520.0,
+                "sub_growl_hp_hz": 55.0,
+                "sub_growl_delay_ms": 16.0
+              },
+              "mod": {
+                "filter": "chorus=0.78:0.86:28|44:0.26|0.18:0.30|0.48:1.2|1.6",
+                "wet_mix": 0.22,
+                "voice_blend": 0.0,
+                "reverb_blend": 0.85
+              },
+              "eq_filter": "highpass=f=80,equalizer=f=170:t=q:w=1.0:g=3.0,equalizer=f=2300:t=q:w=1.1:g=-2.5,lowpass=f=6500",
+              "pre_echo": {
+                "len_s": 0.55,
+                "decay_s": 0.75,
+                "gain": 0.38,
+                "fade_in_s": 0.06,
+                "hp_hz": 160.0,
+                "lp_hz": 2400.0,
+                "seed": 902,
+                "onset_only": false
+              },
+              "post_echo": {
+                "taps_ms_gain": [
+                  [
+                    250.0,
+                    0.26
+                  ],
+                  [
+                    500.0,
+                    0.13
+                  ]
+                ],
+                "hp_hz": 200.0,
+                "lp_hz": 2600.0,
+                "duck_strength": 0.45
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    16.0,
+                    0.9
+                  ],
+                  [
+                    30.0,
+                    1.0
+                  ],
+                  [
+                    48.0,
+                    0.8
+                  ],
+                  [
+                    74.0,
+                    0.62
+                  ],
+                  [
+                    112.0,
+                    0.46
+                  ],
+                  [
+                    164.0,
+                    0.32
+                  ]
+                ],
+                "late_start_s": 0.045,
+                "late_density": 0.12,
+                "late_gain": 0.52,
+                "rt60_s": 2.3,
+                "ir_length_s": 2.8,
+                "predelay_ms": 32.0,
+                "hf_damp_hz": 2000.0,
+                "hp_hz": 160.0,
+                "ir_seed": 952,
+                "ir_norm": "l2",
+                "dry_gain": 1.0,
+                "wet_gain": 0.44,
+                "tail_s": 1.15,
+                "wet_scale": 0.65,
+                "duck_strength": 0.1,
+                "wet_chorus": "chorus=0.78:0.86:28|44:0.26|0.18:0.30|0.48:1.2|1.6"
+              },
+              "loudness": {
+                "mode": "active_rms_match_en",
+                "max_peak_db": -0.5
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          },
+          "v3_stone_abyss_deep": {
+            "preset_name": "v3_stone_abyss_deep",
+            "description": "Głęboka kamienna otchłań: -2.5 st, varispeed 0.88, pre-echo 0.70 s, subtelny flanger/chorus, RT60=2.65 s.",
+            "fx_chain": {
+              "engine": "misc_vos_fx_v1",
+              "pitch": {
+                "semitones": -2.5,
+                "formant": "shifted",
+                "varispeed": 0.88
+              },
+              "demonic": {
+                "level": 1.0,
+                "sub_growl_semitones": -7.5,
+                "sub_growl_gain": 0.55,
+                "sub_growl_lp_hz": 520.0,
+                "sub_growl_hp_hz": 55.0,
+                "sub_growl_delay_ms": 18.0
+              },
+              "mod": {
+                "filter": "flanger=delay=4.2:depth=1.5:regen=18:width=48:speed=0.25:shape=sinusoidal:interp=quadratic,chorus=0.78:0.86:28|44:0.26|0.18:0.30|0.48:1.2|1.6",
+                "wet_mix": 0.35,
+                "voice_blend": 0.14,
+                "reverb_blend": 0.85
+              },
+              "eq_filter": "highpass=f=70,equalizer=f=155:t=q:w=1.0:g=3.5,equalizer=f=2200:t=q:w=1.0:g=-3.0,lowpass=f=6000",
+              "pre_echo": {
+                "len_s": 0.7,
+                "decay_s": 0.9,
+                "gain": 0.42,
+                "fade_in_s": 0.06,
+                "hp_hz": 150.0,
+                "lp_hz": 2200.0,
+                "seed": 903,
+                "onset_only": false
+              },
+              "post_echo": {
+                "taps_ms_gain": [
+                  [
+                    270.0,
+                    0.28
+                  ],
+                  [
+                    540.0,
+                    0.14
+                  ]
+                ],
+                "hp_hz": 180.0,
+                "lp_hz": 2400.0,
+                "duck_strength": 0.45
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    18.0,
+                    0.9
+                  ],
+                  [
+                    34.0,
+                    1.0
+                  ],
+                  [
+                    54.0,
+                    0.82
+                  ],
+                  [
+                    82.0,
+                    0.64
+                  ],
+                  [
+                    122.0,
+                    0.48
+                  ],
+                  [
+                    178.0,
+                    0.34
+                  ]
+                ],
+                "late_start_s": 0.045,
+                "late_density": 0.13,
+                "late_gain": 0.56,
+                "rt60_s": 2.65,
+                "ir_length_s": 3.2,
+                "predelay_ms": 35.0,
+                "hf_damp_hz": 1750.0,
+                "hp_hz": 140.0,
+                "ir_seed": 953,
+                "ir_norm": "l2",
+                "dry_gain": 1.0,
+                "wet_gain": 0.48,
+                "tail_s": 1.35,
+                "wet_scale": 0.68,
+                "duck_strength": 0.1,
+                "wet_chorus": ""
+              },
+              "loudness": {
+                "mode": "active_rms_match_en",
+                "max_peak_db": -0.5
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          }
+        },
+        "sound_profile": {
+          "preset_name": "v1_cCc_crypt_clear",
+          "description": "Lekkie obniżenie (-0.5 st, varispeed 0.96), zwarte pre-echo 0.45 s, czysta krypta RT60=1.80 s.",
+          "fx_chain": {
+            "engine": "misc_vos_fx_v1",
+            "pitch": {
+              "semitones": -1.8,
+              "formant": "preserved",
+              "varispeed": 0.92
+            },
+            "demonic": {
+              "level": 1.0,
+              "sub_growl_semitones": -7.5,
+              "sub_growl_gain": 0.55,
+              "sub_growl_lp_hz": 500.0,
+              "sub_growl_hp_hz": 55.0,
+              "sub_growl_delay_ms": 14.0,
+              "varispeed": 0.88,
+              "pre_echo_gain": 0.28
+            },
+            "mod": {
+              "filter": "",
+              "wet_mix": 0.0,
+              "voice_blend": 0.0,
+              "reverb_blend": 0.0
+            },
+            "eq_filter": "highpass=f=85,equalizer=f=180:t=q:w=1.0:g=2.5,lowpass=f=7000",
+            "pre_echo": {
+              "len_s": 0.45,
+              "decay_s": 0.65,
+              "gain": 0.34,
+              "fade_in_s": 0.06,
+              "hp_hz": 160.0,
+              "lp_hz": 2400.0,
+              "seed": 901,
+              "onset_only": false
+            },
+            "post_echo": {
+              "taps_ms_gain": [
+                [
+                  240.0,
+                  0.24
+                ],
+                [
+                  480.0,
+                  0.12
+                ]
+              ],
+              "hp_hz": 200.0,
+              "lp_hz": 2600.0,
+              "duck_strength": 0.45
+            },
+            "reverb": {
+              "type": "convolution_dungeon_discrete",
+              "early_reflections_ms": [
+                [
+                  14.0,
+                  0.9
+                ],
+                [
+                  26.0,
+                  1.0
+                ],
+                [
+                  42.0,
+                  0.78
+                ],
+                [
+                  66.0,
+                  0.6
+                ],
+                [
+                  98.0,
+                  0.44
+                ],
+                [
+                  142.0,
+                  0.3
+                ]
+              ],
+              "late_start_s": 0.042,
+              "late_density": 0.11,
+              "late_gain": 0.48,
+              "rt60_s": 1.8,
+              "ir_length_s": 2.2,
+              "predelay_ms": 26.0,
+              "hf_damp_hz": 2200.0,
+              "hp_hz": 130.0,
+              "ir_seed": 951,
+              "ir_norm": "l2",
+              "dry_gain": 1.0,
+              "wet_gain": 0.38,
+              "tail_s": 0.95,
+              "wet_scale": 0.6,
+              "duck_strength": 0.15,
+              "wet_chorus": ""
+            },
+            "loudness": {
+              "mode": "active_rms_match_en",
+              "max_peak_db": -0.5
+            },
+            "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+          }
+        }
+      },
+      "misc_hh1m0401": {
+        "files": [
+          "Hh1m0401.wav"
+        ],
+        "description": "Demoniczny strażnik serca — długie reverse pre-echo (~1.1 s), pitch-down, flanger/chorus i ciemny pogłos.",
+        "voice_id": "IK4C8gbgdmHnQK4N1YXO",
+        "tts": {
+          "model_id": "eleven_v4_turbo",
+          "language_code": "pl"
+        },
+        "fx_preset_class": "hh1_demonic_swell",
+        "fx_preset_default": "v2_balanced",
+        "fx_variants": {
+          "v1_subtle": {
+            "preset_name": "v1_subtle",
+            "description": "Subtelny demon: -2.0 st (formanty zachowane), pre-echo 0.90 s, lekki flanger/chorus, RT60=1.50 s.",
+            "fx_chain": {
+              "engine": "misc_vos_fx_v1",
+              "pitch": {
+                "semitones": -2.0,
+                "formant": "preserved",
+                "varispeed": 1.0
+              },
+              "mod": {
+                "filter": "flanger=delay=4.0:depth=1.4:regen=16:width=48:speed=0.30:shape=sinusoidal:interp=quadratic,chorus=0.80:0.82:28|42:0.24|0.18:0.35|0.52:1.4|1.8",
+                "wet_mix": 0.35,
+                "voice_blend": 0.28,
+                "reverb_blend": 0.6
+              },
+              "eq_filter": "highpass=f=80,equalizer=f=320:t=q:w=1.0:g=2.0,equalizer=f=2600:t=q:w=1.1:g=-3.0",
+              "pre_echo": {
+                "len_s": 0.9,
+                "decay_s": 0.95,
+                "gain": 0.36,
+                "fade_in_s": 0.06,
+                "hp_hz": 140.0,
+                "lp_hz": 1850.0,
+                "seed": 501,
+                "onset_only": true,
+                "onset_window_s": 1.2
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    22.0,
+                    1.0
+                  ],
+                  [
+                    39.0,
+                    0.8
+                  ],
+                  [
+                    64.0,
+                    0.62
+                  ],
+                  [
+                    96.0,
+                    0.46
+                  ],
+                  [
+                    142.0,
+                    0.32
+                  ]
+                ],
+                "late_start_s": 0.055,
+                "late_density": 0.08,
+                "late_gain": 0.42,
+                "rt60_s": 1.5,
+                "ir_length_s": 1.9,
+                "predelay_ms": 40.0,
+                "hf_damp_hz": 2100.0,
+                "hp_hz": 90.0,
+                "ir_seed": 505,
+                "ir_norm": "l2",
+                "dry_gain": 0.88,
+                "wet_gain": 0.32,
+                "tail_s": 0.6,
+                "wet_scale": 0.5,
+                "duck_strength": 0.6,
+                "wet_chorus": ""
+              },
+              "loudness": {
+                "mode": "active_rms_match_en",
+                "max_peak_db": -0.5
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          },
+          "v2_balanced": {
+            "preset_name": "v2_balanced",
+            "description": "Zbalansowany odpowiednik EN: -3.0 st, pre-echo 1.10 s, widmowy flanger/chorus, ciemna jaskinia RT60=1.95 s.",
+            "fx_chain": {
+              "engine": "misc_vos_fx_v1",
+              "pitch": {
+                "semitones": -3.0,
+                "formant": "shifted",
+                "varispeed": 1.0
+              },
+              "mod": {
+                "filter": "flanger=delay=4.6:depth=2.0:regen=24:width=62:speed=0.38:shape=sinusoidal:interp=quadratic,chorus=0.76:0.86:30|46:0.32|0.24:0.32|0.55:1.6|2.2",
+                "wet_mix": 0.5,
+                "voice_blend": 0.28,
+                "reverb_blend": 0.6
+              },
+              "eq_filter": "highpass=f=75,equalizer=f=260:t=q:w=1.0:g=2.5,equalizer=f=2500:t=q:w=1.0:g=-4.5",
+              "pre_echo": {
+                "len_s": 1.1,
+                "decay_s": 1.25,
+                "gain": 0.48,
+                "fade_in_s": 0.06,
+                "hp_hz": 130.0,
+                "lp_hz": 1700.0,
+                "seed": 502,
+                "onset_only": true,
+                "onset_window_s": 1.2
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    24.0,
+                    1.0
+                  ],
+                  [
+                    43.0,
+                    0.82
+                  ],
+                  [
+                    71.0,
+                    0.64
+                  ],
+                  [
+                    108.0,
+                    0.48
+                  ],
+                  [
+                    158.0,
+                    0.34
+                  ]
+                ],
+                "late_start_s": 0.05,
+                "late_density": 0.1,
+                "late_gain": 0.48,
+                "rt60_s": 1.95,
+                "ir_length_s": 2.4,
+                "predelay_ms": 42.0,
+                "hf_damp_hz": 1900.0,
+                "hp_hz": 85.0,
+                "ir_seed": 506,
+                "ir_norm": "l2",
+                "dry_gain": 0.84,
+                "wet_gain": 0.4,
+                "tail_s": 0.8,
+                "wet_scale": 0.5,
+                "duck_strength": 0.6,
+                "wet_chorus": ""
+              },
+              "loudness": {
+                "mode": "active_rms_match_en",
+                "max_peak_db": -0.5
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          },
+          "v3_heavy": {
+            "preset_name": "v3_heavy",
+            "description": "Ciężki wariant demoniczny: -4.0 st, mocne pre-echo 1.20 s, gęsty flanger/chorus, głęboki pogłos RT60=2.40 s.",
+            "fx_chain": {
+              "engine": "misc_vos_fx_v1",
+              "pitch": {
+                "semitones": -4.0,
+                "formant": "shifted",
+                "varispeed": 1.0
+              },
+              "mod": {
+                "filter": "flanger=delay=5.2:depth=2.5:regen=32:width=72:speed=0.45:shape=sinusoidal:interp=quadratic,chorus=0.72:0.88:34|52:0.38|0.28:0.35|0.62:1.8|2.6",
+                "wet_mix": 0.65,
+                "voice_blend": 0.28,
+                "reverb_blend": 0.6
+              },
+              "eq_filter": "highpass=f=70,equalizer=f=220:t=q:w=1.0:g=3.0,equalizer=f=2400:t=q:w=0.9:g=-5.5",
+              "pre_echo": {
+                "len_s": 1.2,
+                "decay_s": 1.45,
+                "gain": 0.6,
+                "fade_in_s": 0.06,
+                "hp_hz": 120.0,
+                "lp_hz": 1550.0,
+                "seed": 503,
+                "onset_only": true,
+                "onset_window_s": 1.2
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    26.0,
+                    1.0
+                  ],
+                  [
+                    48.0,
+                    0.84
+                  ],
+                  [
+                    78.0,
+                    0.68
+                  ],
+                  [
+                    118.0,
+                    0.5
+                  ],
+                  [
+                    172.0,
+                    0.36
+                  ]
+                ],
+                "late_start_s": 0.045,
+                "late_density": 0.12,
+                "late_gain": 0.55,
+                "rt60_s": 2.4,
+                "ir_length_s": 2.9,
+                "predelay_ms": 44.0,
+                "hf_damp_hz": 1700.0,
+                "hp_hz": 80.0,
+                "ir_seed": 507,
+                "ir_norm": "l2",
+                "dry_gain": 0.8,
+                "wet_gain": 0.48,
+                "tail_s": 1.0,
+                "wet_scale": 0.52,
+                "duck_strength": 0.6,
+                "wet_chorus": ""
+              },
+              "loudness": {
+                "mode": "active_rms_match_en",
+                "max_peak_db": -0.5
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          }
+        },
+        "sound_profile": {
+          "preset_name": "v2_balanced",
+          "description": "Zbalansowany odpowiednik EN: -3.0 st, pre-echo 1.10 s, widmowy flanger/chorus, ciemna jaskinia RT60=1.95 s.",
+          "fx_chain": {
+            "engine": "misc_vos_fx_v1",
+            "pitch": {
+              "semitones": -3.0,
+              "formant": "shifted",
+              "varispeed": 1.0
+            },
+            "mod": {
+              "filter": "flanger=delay=4.6:depth=2.0:regen=24:width=62:speed=0.38:shape=sinusoidal:interp=quadratic,chorus=0.76:0.86:30|46:0.32|0.24:0.32|0.55:1.6|2.2",
+              "wet_mix": 0.5,
+              "voice_blend": 0.28,
+              "reverb_blend": 0.6
+            },
+            "eq_filter": "highpass=f=75,equalizer=f=260:t=q:w=1.0:g=2.5,equalizer=f=2500:t=q:w=1.0:g=-4.5",
+            "pre_echo": {
+              "len_s": 1.1,
+              "decay_s": 1.25,
+              "gain": 0.48,
+              "fade_in_s": 0.06,
+              "hp_hz": 130.0,
+              "lp_hz": 1700.0,
+              "seed": 502,
+              "onset_only": true,
+              "onset_window_s": 1.2
+            },
+            "reverb": {
+              "type": "convolution_dungeon_discrete",
+              "early_reflections_ms": [
+                [
+                  24.0,
+                  1.0
+                ],
+                [
+                  43.0,
+                  0.82
+                ],
+                [
+                  71.0,
+                  0.64
+                ],
+                [
+                  108.0,
+                  0.48
+                ],
+                [
+                  158.0,
+                  0.34
+                ]
+              ],
+              "late_start_s": 0.05,
+              "late_density": 0.1,
+              "late_gain": 0.48,
+              "rt60_s": 1.95,
+              "ir_length_s": 2.4,
+              "predelay_ms": 42.0,
+              "hf_damp_hz": 1900.0,
+              "hp_hz": 85.0,
+              "ir_seed": 506,
+              "ir_norm": "l2",
+              "dry_gain": 0.84,
+              "wet_gain": 0.4,
+              "tail_s": 0.8,
+              "wet_scale": 0.5,
+              "duck_strength": 0.6,
+              "wet_chorus": ""
+            },
+            "loudness": {
+              "mode": "active_rms_match_en",
+              "max_peak_db": -0.5
+            },
+            "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+          }
+        }
+      },
+      "misc_gh1gold": {
+        "files": [
+          "Gh1gold.wav"
+        ],
+        "description": "Złoty Duch (Gh1gold) — ciemny, kinowy dubbing w kamiennej przestrzeni (cinematic_dark_chamber_v1, bez pitch-shiftingu i efektów syntetycznych).",
+        "voice_id": "kQGuPkcFKMEARIzvy7Si",
+        "tts": {
+          "model_id": "eleven_v4",
+          "language_code": "pl"
+        },
+        "fx_preset_class": "cinematic_dark_chamber",
+        "fx_preset_default": "v3_deep_stone_hall",
+        "fx_variants": {
+          "v1_intimate_chamber": {
+            "preset_name": "v1_intimate_chamber",
+            "description": "Subtelny mroczny omen: lekki varispeed 0.96, niski sub-growl (-5 st, LPF 480 Hz, 22%), komnata RT60=1.15 s, 16% Wet.",
+            "fx_chain": {
+              "engine": "cinematic_dark_chamber_v1",
+              "cleanup": {
+                "gate_threshold_db": -42.0,
+                "gate_ratio": 2.0,
+                "gate_attack_ms": 8.0,
+                "gate_release_ms": 160.0,
+                "gate_range_db": -18.0,
+                "gate_knee_db": 4.0,
+                "edge_fade_ms": 10.0
+              },
+              "subtractive_eq": {
+                "hpf_hz": 65.0,
+                "hpf_poles": 2,
+                "low_mid_cut_hz": 325.0,
+                "low_mid_cut_db": -2.0,
+                "low_mid_cut_q": 1.3
+              },
+              "deesser": {
+                "low_hz": 5000.0,
+                "high_hz": 8000.0,
+                "threshold_db": -26.0,
+                "ratio": 3.0,
+                "max_reduction_db": 3.5,
+                "attack_ms": 2.0,
+                "release_ms": 40.0
+              },
+              "compressor": {
+                "threshold_db": -22.0,
+                "ratio": 3.5,
+                "attack_ms": 14.0,
+                "release_ms": 100.0,
+                "knee_db": 6.0,
+                "makeup_db": 5.5
+              },
+              "tonal_eq": {
+                "low_boost_hz": 120.0,
+                "low_boost_db": 2.0,
+                "low_boost_q": 1.0,
+                "presence_boost_hz": 3500.0,
+                "presence_boost_db": 2.0,
+                "presence_boost_q": 1.2
+              },
+              "saturation": {
+                "drive": 1.4,
+                "asymmetry": 0.05,
+                "mix": 0.3
+              },
+              "demonic": {
+                "level": 0.35,
+                "varispeed": 0.96,
+                "sub_growl_semitones": -5.0,
+                "sub_growl_gain": 0.22,
+                "sub_growl_lp_hz": 480.0,
+                "sub_growl_hp_hz": 55.0,
+                "sub_growl_delay_ms": 12.0,
+                "pre_echo_gain": 0.0,
+                "pre_echo_len_s": 0.4,
+                "pre_echo_lp_hz": 1350.0
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    22.0,
+                    0.72
+                  ],
+                  [
+                    34.0,
+                    0.58
+                  ],
+                  [
+                    48.0,
+                    0.44
+                  ],
+                  [
+                    66.0,
+                    0.32
+                  ],
+                  [
+                    88.0,
+                    0.2
+                  ]
+                ],
+                "late_start_s": 0.04,
+                "late_density": 0.45,
+                "late_gain": 0.58,
+                "rt60_s": 1.15,
+                "ir_length_s": 1.7,
+                "predelay_ms": 26.0,
+                "hf_damp_hz": 3000.0,
+                "hp_hz": 180.0,
+                "ir_seed": 770,
+                "ir_norm": "l2",
+                "dry_gain": 1.0,
+                "wet_gain": 0.16,
+                "tail_s": 1.6
+              },
+              "output": {
+                "tail_pad_s": 1.6,
+                "trim_threshold_db": -60.0,
+                "trim_fade_out_ms": 30.0,
+                "true_peak_db": -1.0
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          },
+          "v2_dark_chamber_balanced": {
+            "preset_name": "v2_dark_chamber_balanced",
+            "description": "Wyraźnie demoniczny, kinowy (domyślny): varispeed 0.93, niski sub-growl (-5.5 st, LPF 500 Hz, 34%), ciemne pre-echo 0.4 s, komnata RT60=1.30 s, 18% Wet.",
+            "fx_chain": {
+              "engine": "cinematic_dark_chamber_v1",
+              "cleanup": {
+                "gate_threshold_db": -42.0,
+                "gate_ratio": 2.0,
+                "gate_attack_ms": 8.0,
+                "gate_release_ms": 160.0,
+                "gate_range_db": -18.0,
+                "gate_knee_db": 4.0,
+                "edge_fade_ms": 10.0
+              },
+              "subtractive_eq": {
+                "hpf_hz": 65.0,
+                "hpf_poles": 2,
+                "low_mid_cut_hz": 325.0,
+                "low_mid_cut_db": -2.0,
+                "low_mid_cut_q": 1.3
+              },
+              "deesser": {
+                "low_hz": 5000.0,
+                "high_hz": 8000.0,
+                "threshold_db": -26.0,
+                "ratio": 3.0,
+                "max_reduction_db": 3.5,
+                "attack_ms": 2.0,
+                "release_ms": 40.0
+              },
+              "compressor": {
+                "threshold_db": -22.0,
+                "ratio": 3.5,
+                "attack_ms": 14.0,
+                "release_ms": 100.0,
+                "knee_db": 6.0,
+                "makeup_db": 5.5
+              },
+              "tonal_eq": {
+                "low_boost_hz": 115.0,
+                "low_boost_db": 2.5,
+                "low_boost_q": 1.0,
+                "presence_boost_hz": 3400.0,
+                "presence_boost_db": 2.0,
+                "presence_boost_q": 1.2
+              },
+              "saturation": {
+                "drive": 1.55,
+                "asymmetry": 0.06,
+                "mix": 0.35
+              },
+              "demonic": {
+                "level": 0.6,
+                "varispeed": 0.93,
+                "sub_growl_semitones": -5.5,
+                "sub_growl_gain": 0.34,
+                "sub_growl_lp_hz": 500.0,
+                "sub_growl_hp_hz": 55.0,
+                "sub_growl_delay_ms": 14.0,
+                "pre_echo_gain": 0.16,
+                "pre_echo_len_s": 0.4,
+                "pre_echo_lp_hz": 1350.0
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    26.0,
+                    0.75
+                  ],
+                  [
+                    39.0,
+                    0.62
+                  ],
+                  [
+                    54.0,
+                    0.48
+                  ],
+                  [
+                    73.0,
+                    0.36
+                  ],
+                  [
+                    96.0,
+                    0.24
+                  ]
+                ],
+                "late_start_s": 0.045,
+                "late_density": 0.45,
+                "late_gain": 0.6,
+                "rt60_s": 1.3,
+                "ir_length_s": 1.9,
+                "predelay_ms": 30.0,
+                "hf_damp_hz": 2800.0,
+                "hp_hz": 170.0,
+                "ir_seed": 771,
+                "ir_norm": "l2",
+                "dry_gain": 1.0,
+                "wet_gain": 0.18,
+                "tail_s": 1.8
+              },
+              "output": {
+                "tail_pad_s": 1.8,
+                "trim_threshold_db": -60.0,
+                "trim_fade_out_ms": 30.0,
+                "true_peak_db": -1.0
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          },
+          "v3_deep_stone_hall": {
+            "preset_name": "v3_deep_stone_hall",
+            "description": "Głęboki demon z krypty: varispeed 0.90, potężny sub-growl (-7 st, LPF 520 Hz, 46%), ciemne pre-echo 0.5 s, sala RT60=1.50 s, 22% Wet.",
+            "fx_chain": {
+              "engine": "cinematic_dark_chamber_v1",
+              "cleanup": {
+                "gate_threshold_db": -42.0,
+                "gate_ratio": 2.0,
+                "gate_attack_ms": 8.0,
+                "gate_release_ms": 160.0,
+                "gate_range_db": -18.0,
+                "gate_knee_db": 4.0,
+                "edge_fade_ms": 10.0
+              },
+              "subtractive_eq": {
+                "hpf_hz": 65.0,
+                "hpf_poles": 2,
+                "low_mid_cut_hz": 325.0,
+                "low_mid_cut_db": -2.0,
+                "low_mid_cut_q": 1.3
+              },
+              "deesser": {
+                "low_hz": 5000.0,
+                "high_hz": 8000.0,
+                "threshold_db": -26.0,
+                "ratio": 3.0,
+                "max_reduction_db": 3.5,
+                "attack_ms": 2.0,
+                "release_ms": 40.0
+              },
+              "compressor": {
+                "threshold_db": -22.0,
+                "ratio": 3.5,
+                "attack_ms": 14.0,
+                "release_ms": 100.0,
+                "knee_db": 6.0,
+                "makeup_db": 5.5
+              },
+              "tonal_eq": {
+                "low_boost_hz": 110.0,
+                "low_boost_db": 3.0,
+                "low_boost_q": 1.0,
+                "presence_boost_hz": 3300.0,
+                "presence_boost_db": 2.0,
+                "presence_boost_q": 1.2
+              },
+              "saturation": {
+                "drive": 1.75,
+                "asymmetry": 0.07,
+                "mix": 0.4
+              },
+              "demonic": {
+                "level": 1.0,
+                "varispeed": 0.88,
+                "sub_growl_semitones": -7.5,
+                "sub_growl_gain": 0.55,
+                "sub_growl_lp_hz": 520.0,
+                "sub_growl_hp_hz": 55.0,
+                "sub_growl_delay_ms": 18.0,
+                "pre_echo_gain": 0.28,
+                "pre_echo_len_s": 0.5,
+                "pre_echo_lp_hz": 1300.0
+              },
+              "reverb": {
+                "type": "convolution_dungeon_discrete",
+                "early_reflections_ms": [
+                  [
+                    30.0,
+                    0.78
+                  ],
+                  [
+                    44.0,
+                    0.65
+                  ],
+                  [
+                    62.0,
+                    0.5
+                  ],
+                  [
+                    84.0,
+                    0.38
+                  ],
+                  [
+                    110.0,
+                    0.26
+                  ]
+                ],
+                "late_start_s": 0.05,
+                "late_density": 0.45,
+                "late_gain": 0.64,
+                "rt60_s": 1.5,
+                "ir_length_s": 2.2,
+                "predelay_ms": 34.0,
+                "hf_damp_hz": 2500.0,
+                "hp_hz": 160.0,
+                "ir_seed": 772,
+                "ir_norm": "l2",
+                "dry_gain": 1.0,
+                "wet_gain": 0.22,
+                "tail_s": 2.0
+              },
+              "output": {
+                "tail_pad_s": 2.0,
+                "trim_threshold_db": -60.0,
+                "trim_fade_out_ms": 30.0,
+                "true_peak_db": -1.0
+              },
+              "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+            }
+          }
+        },
+        "sound_profile": {
+          "preset_name": "v3_deep_stone_hall",
+          "description": "Głęboki demon z krypty: varispeed 0.90, potężny sub-growl (-7 st, LPF 520 Hz, 46%), ciemne pre-echo 0.5 s, sala RT60=1.50 s, 22% Wet.",
+          "fx_chain": {
+            "engine": "cinematic_dark_chamber_v1",
+            "cleanup": {
+              "gate_threshold_db": -42.0,
+              "gate_ratio": 2.0,
+              "gate_attack_ms": 8.0,
+              "gate_release_ms": 160.0,
+              "gate_range_db": -18.0,
+              "gate_knee_db": 4.0,
+              "edge_fade_ms": 10.0
+            },
+            "subtractive_eq": {
+              "hpf_hz": 65.0,
+              "hpf_poles": 2,
+              "low_mid_cut_hz": 325.0,
+              "low_mid_cut_db": -2.0,
+              "low_mid_cut_q": 1.3
+            },
+            "deesser": {
+              "low_hz": 5000.0,
+              "high_hz": 8000.0,
+              "threshold_db": -26.0,
+              "ratio": 3.0,
+              "max_reduction_db": 3.5,
+              "attack_ms": 2.0,
+              "release_ms": 40.0
+            },
+            "compressor": {
+              "threshold_db": -22.0,
+              "ratio": 3.5,
+              "attack_ms": 14.0,
+              "release_ms": 100.0,
+              "knee_db": 6.0,
+              "makeup_db": 5.5
+            },
+            "tonal_eq": {
+              "low_boost_hz": 110.0,
+              "low_boost_db": 3.0,
+              "low_boost_q": 1.0,
+              "presence_boost_hz": 3300.0,
+              "presence_boost_db": 2.0,
+              "presence_boost_q": 1.2
+            },
+            "saturation": {
+              "drive": 1.75,
+              "asymmetry": 0.07,
+              "mix": 0.4
+            },
+            "demonic": {
+              "level": 1.0,
+              "varispeed": 0.88,
+              "sub_growl_semitones": -7.5,
+              "sub_growl_gain": 0.55,
+              "sub_growl_lp_hz": 520.0,
+              "sub_growl_hp_hz": 55.0,
+              "sub_growl_delay_ms": 18.0,
+              "pre_echo_gain": 0.28,
+              "pre_echo_len_s": 0.5,
+              "pre_echo_lp_hz": 1300.0
+            },
+            "reverb": {
+              "type": "convolution_dungeon_discrete",
+              "early_reflections_ms": [
+                [
+                  30.0,
+                  0.78
+                ],
+                [
+                  44.0,
+                  0.65
+                ],
+                [
+                  62.0,
+                  0.5
+                ],
+                [
+                  84.0,
+                  0.38
+                ],
+                [
+                  110.0,
+                  0.26
+                ]
+              ],
+              "late_start_s": 0.05,
+              "late_density": 0.45,
+              "late_gain": 0.64,
+              "rt60_s": 1.5,
+              "ir_length_s": 2.2,
+              "predelay_ms": 34.0,
+              "hf_damp_hz": 2500.0,
+              "hp_hz": 160.0,
+              "ir_seed": 772,
+              "ir_norm": "l2",
+              "dry_gain": 1.0,
+              "wet_gain": 0.22,
+              "tail_s": 2.0
+            },
+            "output": {
+              "tail_pad_s": 2.0,
+              "trim_threshold_db": -60.0,
+              "trim_fade_out_ms": 30.0,
+              "true_peak_db": -1.0
+            },
+            "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
+          }
+        }
+      },
+      "misc_renthank": {
+        "files": [
+          "Renthank.wav"
+        ],
+        "description": "Duch Brata Renaulta (35 s monolog w katedrze). Obecny WAV ma już wbudowany FX d04h_renthank/Renthank_hq_v5_crypt_chorus_clear.wav.",
+        "voice_id": "IK4C8gbgdmHnQK4N1YXO",
+        "tts": {
+          "model_id": "eleven_v3",
+          "language_code": "pl"
+        },
+        "fx_preset_class": "renault_cathedral_ghost",
+        "fx_preset_current": "d04h_renthank/Renthank_hq_v5_crypt_chorus_clear.wav",
+        "fx_preset_default": "v2_murus_like"
+      }
+    }
   },
   "ConTrick": {
     "voice_id": "PHQoy255WJ40HqT6jR6s",
@@ -67,11 +1285,10 @@
       "MURINT.WAV",
       "MURSYM1.WAV"
     ],
-    "updated_at": "2026-12-04T14:38:00+00:00",
+    "updated_at": "2026-12-21T16:57:00+01:00",
     "sound_profile": {
-      "preset_name": "v2_cathedral_balanced",
-      "ticket": "d04c",
-      "description": "Duch Brata Murusa (Młotowiec): uroczysty, posępny głos z wyraźnym długim pogłosem kamiennej katedry, subtelnym widmowym pływaniem (flanger/chorus) i krótkim echem sylab wypełniającym pauzy między zdaniami.",
+      "preset_name": "murus_cCc_crypt_light",
+      "description": "Duch Brata Murusa (Młotowiec): lżejszy pogłos kamiennej krypty (RT60=1.45 s, predelay 26 ms, bez chorusa) + wyraźne widmowe c→C→c (reverse pre-echo 600 ms + echo po słowie 230/460 ms).",
       "tts": {
         "model_id": "eleven_v4_turbo",
         "language_code": "pl",
@@ -79,23 +1296,74 @@
         "notes": "Dla emocjonalnych kwestii jak MURBAD stosować polskie tagi ekspresji i stability=0.0 (np. '[w szoku] O nie! [wzdycha] ...')."
       },
       "fx_chain": {
-        "engine": "ffmpeg + numpy convolution IR",
-        "script": "dub_work/prototypes/d04c_murus/apply_fx.py",
+        "engine": "numpy convolution IR + cCc pre/post echo",
         "reverb": {
-          "type": "convolution_cathedral",
-          "rt60_s": 2.8,
+          "type": "convolution_dungeon_discrete",
+          "early_reflections_ms": [
+            [
+              14.0,
+              0.9
+            ],
+            [
+              26.0,
+              1.0
+            ],
+            [
+              42.0,
+              0.78
+            ],
+            [
+              66.0,
+              0.6
+            ],
+            [
+              98.0,
+              0.44
+            ],
+            [
+              142.0,
+              0.3
+            ]
+          ],
+          "late_start_s": 0.042,
+          "late_density": 0.11,
+          "late_gain": 0.5,
+          "rt60_s": 1.45,
+          "ir_length_s": 1.8,
           "predelay_ms": 26.0,
-          "ir_length_s": 3.4,
-          "hf_damp_hz": 3100.0,
-          "ir_seed": 202,
-          "dry_gain": 0.8,
-          "wet_gain": 0.72
+          "hf_damp_hz": 2100.0,
+          "hp_hz": 140.0,
+          "ir_seed": 961,
+          "ir_norm": "l2",
+          "dry_gain": 1.0,
+          "wet_gain": 0.1764,
+          "tail_s": 1.1
         },
-        "dry_mod_filter": "flanger=delay=3.5:depth=0.9:regen=8:width=28:speed=0.30:shape=sinusoidal:interp=quadratic",
-        "echo_filter": "aecho=0.82:0.86:105|185:0.22|0.12",
-        "wet_mod_filter": "flanger=delay=4.2:depth=1.8:regen=18:width=58:speed=0.35:shape=sinusoidal:interp=quadratic,chorus=0.78:0.85:32|46:0.28|0.20:0.30|0.48:1.2|1.6",
-        "eq_filter": "highpass=f=85,equalizer=f=400:t=q:w=1.0:g=1.8,equalizer=f=2800:t=q:w=1.2:g=-2.8",
-        "loudness_target": "match_ref_mean_volume (default -14.5 dB), peak <= -0.5 dB",
+        "pre_echo": {
+          "len_s": 0.6,
+          "decay_s": 0.75,
+          "gain": 0.3,
+          "fade_in_s": 0.06,
+          "hp_hz": 180.0,
+          "lp_hz": 2800.0,
+          "seed": 911
+        },
+        "post_echo": {
+          "taps_ms_gain": [
+            [
+              230.0,
+              0.2
+            ],
+            [
+              460.0,
+              0.09
+            ]
+          ],
+          "pad_s": 0.25,
+          "hp_hz": 180.0,
+          "lp_hz": 2800.0
+        },
+        "loudness_target": "peak <= -0.5 dB",
         "output_format": "pcm_s16le, 16-bit, 22050 Hz, mono"
       }
     }

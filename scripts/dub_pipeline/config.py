@@ -302,13 +302,33 @@ def lookup_voice_profile(voice_profiles_path: Path, voice: str) -> dict[str, Any
     return None
 
 
-def lookup_sound_profile(voice_profiles_path: Path, voice: str) -> dict[str, Any] | None:
-    """Wyszukuje sekcję `sound_profile` dla głosu w `voice_profiles.json`."""
+def lookup_sound_profile(
+    voice_profiles_path: Path,
+    voice: str,
+    stem: str | None = None,
+) -> dict[str, Any] | None:
+    """Wyszukuje sekcję `sound_profile` dla głosu (lub subprofile po `stem`) w `voice_profiles.json`."""
     entry = lookup_voice_profile(voice_profiles_path, voice)
     if entry is None:
         return None
     profile = entry.get("sound_profile")
-    return profile if isinstance(profile, dict) else None
+    if isinstance(profile, dict):
+        return profile
+    if stem is not None:
+        subprofiles = entry.get("subprofiles")
+        if isinstance(subprofiles, dict):
+            stem_upper = stem.strip().upper()
+            for sub in subprofiles.values():
+                if not isinstance(sub, dict):
+                    continue
+                files = sub.get("files")
+                if not isinstance(files, list):
+                    continue
+                stems = {Path(str(f)).stem.upper() for f in files if f}
+                if stem_upper in stems:
+                    sub_profile = sub.get("sound_profile")
+                    return sub_profile if isinstance(sub_profile, dict) else None
+    return None
 
 
 def find_case_insensitive_dir(base_dir: Path, name: str) -> Path | None:

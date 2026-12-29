@@ -90,17 +90,26 @@ def convert_to_kex_pcm(src_wav: Path, dst_wav: Path) -> None:
         raise
 
 
-def _apply_voice_sound_profile(wav_path: Path, profile: dict[str, Any]) -> str:
+def _apply_voice_sound_profile(
+    wav_path: Path,
+    profile: dict[str, Any],
+    en_ref: Path | None = None,
+) -> str:
     try:
         reverb_cfg = apply_sound_profile.validate_sound_profile(profile)
     except ValueError as exc:
         raise KexVerifyError(f"Nieprawidłowy sound_profile: {exc}") from exc
+    fx_chain = profile.get("fx_chain") or {}
+    if fx_chain.get("engine") == "misc_vos_fx_v1":
+        apply_sound_profile.render_profile_to_wav(
+            wav_path, wav_path, profile, en_ref=en_ref
+        )
+        return str(profile.get("preset_name") or "misc_vos_fx_v1")
     ir = apply_sound_profile.build_dungeon_ir(
         reverb_cfg, apply_sound_profile.EXPECTED_SAMPLE_RATE
     )
     samples, sr = apply_sound_profile.read_wav_mono_f64(wav_path)
     processed = apply_sound_profile.apply_convolution_reverb(samples, ir, reverb_cfg, sr)
-    fx_chain = profile.get("fx_chain") or {}
     if fx_chain.get("pre_echo"):
         processed = apply_sound_profile.apply_c_C_c_echo(
             dry_base=samples,
@@ -145,16 +154,19 @@ def run_kex_postprocess(
     # 1. Konwersja do pcm_s16le 22050 Hz mono
     convert_to_kex_pcm(raw_wav, output_wav)
 
-    # 2. sound_profile (jeśli zdefiniowany dla głosu w voice_profiles.json)
+    resolved_en_wav = en_wav if en_wav is not None else find_en_wav(cfg, voice, stem)
+
+    # 2. sound_profile (jeśli zdefiniowany dla głosu/stemu w voice_profiles.json)
     applied_profile: str | None = None
-    profile = lookup_sound_profile(cfg.voice_profiles_path, voice)
+    profile = lookup_sound_profile(cfg.voice_profiles_path, voice, stem=stem)
     if profile is not None:
-        applied_profile = _apply_voice_sound_profile(output_wav, profile)
+        applied_profile = _apply_voice_sound_profile(
+            output_wav, profile, en_ref=resolved_en_wav
+        )
 
     # 3. Selective must-sync atempo
     must_sync, configured_limit = _lookup_must_sync_limit(cfg.sync_policy_path, voice, stem)
     sync_mode = "must_sync" if must_sync else "free_duration"
-    resolved_en_wav = en_wav if en_wav is not None else find_en_wav(cfg, voice, stem)
 
     en_dur: float | None = None
     if resolved_en_wav is not None and resolved_en_wav.is_file():
